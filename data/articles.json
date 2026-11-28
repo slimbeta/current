@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T11:49:19+00:00",
+ "updated": "2026-11-28T20:06:02+00:00",
  "briefing": {
   "headline": "AI’s power demand, solar and the grid",
   "period": "Nov 22–28",
@@ -44,6 +44,96 @@
   ]
  },
  "articles": [
+  {
+   "url": "https://electrek.co/2026/11/28/hurricane-hit-georgia-driver-reminds-us-every-prepper-should-own-an-ev/",
+   "title": "Hurricane-hit Georgia driver reminds us: EVERY prepper should own an EV",
+   "source": "Electrek",
+   "desk": "news",
+   "published": "2026-11-28T15:41:29+00:00",
+   "seen": "2026-11-28T20:06:02+00:00",
+   "cats": [
+    "News",
+    "climate change",
+    "ev charging",
+    "offbeat",
+    "Solar"
+   ],
+   "description": "The luddites like to question the capabilities of EVs in emergency situations, but gas cars aren’t immune to disaster, either....",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://electrek.co/wp-content/uploads/sites/3/2026/11/prepped.jpg?quality=82&strip=all&resize=1200,628",
+   "lede": "The luddites like to question the capabilities of EVs in emergency situations, but gas cars aren’t immune to disaster, either....",
+   "tags": [
+    "power",
+    "transport"
+   ]
+  },
+  {
+   "url": "https://electrek.co/2026/11/28/not-sold-on-tesla-powerwall-there-are-some-great-home-battery-alternatives-out-there/",
+   "title": "Not sold on Tesla Powerwall? There are great battery alternatives out there [update]",
+   "source": "Electrek",
+   "desk": "news",
+   "published": "2026-11-28T14:00:13+00:00",
+   "seen": "2026-11-28T20:06:02+00:00",
+   "cats": [
+    "News",
+    "home battery",
+    "home solar",
+    "Tesla Powerwall"
+   ],
+   "description": "Between increasingly extreme weather, rising electricity demands, and the rapid expansion of data centers, energy independence is starting to look...",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://electrek.co/wp-content/uploads/sites/3/2026/07/home-solar-battery.png?resize=1200,628",
+   "lede": "Between increasingly extreme weather, rising electricity demands, and the rapid expansion of data centers, energy independence is starting to look...",
+   "tags": [
+    "power",
+    "transport"
+   ]
+  },
+  {
+   "url": "https://electrek.co/2026/11/28/harbinger-scores-another-240m-in-latest-investment-round/",
+   "title": "Harbinger scores $340M in latest funding rounds [update]",
+   "source": "Electrek",
+   "desk": "news",
+   "published": "2026-11-28T13:40:00+00:00",
+   "seen": "2026-11-28T20:06:02+00:00",
+   "cats": [
+    "News",
+    "electric trucks",
+    "electric vans",
+    "harbinger"
+   ],
+   "description": "Electric truck maker Harbinger has been racking up wins in recent months, and after scoring a $300 million order from...",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://electrek.co/wp-content/uploads/sites/3/2026/11/harbinger_EV.jpg?quality=82&strip=all&resize=1200,628",
+   "lede": "Electric truck maker Harbinger has been racking up wins in recent months, and after scoring a $300 million order from...",
+   "tags": [
+    "transport"
+   ]
+  },
+  {
+   "url": "https://electrek.co/2026/11/28/volvo-celebrates-a-half-century-of-electric-cars-as-elbil-turns-50/",
+   "title": "Volvo celebrates a half century of electric cars as Elbil turns 50",
+   "source": "Electrek",
+   "desk": "news",
+   "published": "2026-11-28T12:58:18+00:00",
+   "seen": "2026-11-28T20:06:02+00:00",
+   "cats": [
+    "News",
+    "concept cars",
+    "volvo"
+   ],
+   "description": "Offering less than 35 miles of range and a 40 mph top speed from its 9.5 kW electric motor and...",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://electrek.co/wp-content/uploads/sites/3/2026/11/volvo_elbi_MAIN.png?resize=1200,628",
+   "lede": "Offering less than 35 miles of range and a 40 mph top speed from its 9.5 kW electric motor and...",
+   "tags": [
+    "transport"
+   ]
+  },
   {
    "url": "https://www.pv-magazine.com/2026/11/28/integrating-agrivoltaics-with-batteries-for-rural-energy-and-food-security-in-west-africa/",
    "title": "Integrating agrivoltaics with batteries for rural energy and food security in West Africa",
@@ -301,6 +391,38 @@
    ]
   },
   {
+   "url": "https://www.pv-magazine.com/2026/11/28/walking-the-walk-is-more-important-than-the-climate-talk/",
+   "title": "Walking the walk is more important than the climate talk",
+   "source": "pv magazine",
+   "desk": "news",
+   "published": "2026-11-28T05:00:00+00:00",
+   "seen": "2026-11-28T20:06:02+00:00",
+   "cats": [
+    "Markets & Policy",
+    "Opinion"
+   ],
+   "description": "Nearly a quarter of countries have breached the Paris Agreement by not submitting new nationally determined contributions to the United Nations. This isn’t a one-off, or just exclusive to governments. Recent research found nearly 40% of companies missed or abandoned 2020 climate targets with no consequences.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://www.pv-magazine.com/wp-content/uploads/2026/10/kowhai-solar-farm.jpg",
+   "paragraphs": [
+    "We’ve seen thousands of organisations, institutions and even countries pledge their sustainability commitments. Yet little is known of what has actually been achieved, because setting a credible sustainability target is the first, and easiest, hurdle to jump.",
+    "Thankfully Australia is on track in its commitment to net-zero by 2050 – but that’s not to say the road to meeting commitments is simple.",
+    "For years, sustainability progress was measured through loud commitments – credible targets, clear roadmaps and reported progress, all of which were treated as signs of real momentum. This work built an important initial layer, but when it came to legitimate transitions, it has become a little murky.",
+    "The hard truth is that execution isn’t always the next step. It should be, but instead it is often where trade-offs start to surface.",
+    "First, there needs to be capital investments because electrification, cleaner energy and supply lines aren’t free. But this is a tough trade-off for executives.",
+    "It is often the executive team that must make trade-off decisions about assets, energy, suppliers and capital every day, and whether each decision aligns with a business’ bottom line.",
+    "Companies willing to invest in clean energy aren’t just reaching sustainability goals; they’re working towards operational security, resilience, cost control and competitiveness.",
+    "Energy efficiency is no longer an aloof target or a ‘nice to have’. It is part of a broader resilience strategy helping businesses manage volatile pricing, supply chain uncertainty and operational risk, and from a business standpoint, there’s no better time to say goodbye to a reliance on fossil fuels.",
+    "Organisations with strong emissions visibility are seeing just how beneficial the transition can be when data shows you how to navigate regulatory pressures and market risk. Data allows leaders to embed sustainability into core business decisions, so that they can make better decisions.",
+    "For many organisations, the answer to these questions is still too fragmented to answer them with confidence. That’s a major business and sustainability barrier."
+   ],
+   "lede": "Nearly a quarter of countries have breached the Paris Agreement by not submitting new nationally determined contributions to the United Nations. This isn’t a one-off, or just exclusive to governments.",
+   "tags": [
+    "policy"
+   ]
+  },
+  {
    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNOE5majR1REx0Vmx0anZoaHdQV3JIOVBveTJNMnYtYWZueHBvVkR1Vmc5elVNQkRsNjliUF9MTGFmRG1tRWgxMk5LcnJlQVU0N3B5SGVjc0FVeC1zOVJNU0lHM2RIZnBoV2F6VVZrc2dzbVhISzJlWlhkYlRhRjBOeHJjZEM?oc=5",
    "title": "The Chinese car champion turning to police and nurse robots",
    "source": "Financial Times",
@@ -314,6 +436,17 @@
     "china",
     "policy"
    ]
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMi3ARBVV95cUxQZ2NYVDh5NG4tWm52ZEs1RHlNc1hOYkdRSnFWWi1STXkyY2NvU2dKYy1NMzdmQ2R3ZnhoZTljQVlCQmFhQ3IwWkRXNHEwWHA0V1FPWEtyZXBxTXBmZVE4cG9ybWFBU3FvSDFUelhkMjVGZzN2YzhCNXJpYUFER25ub0lRczlWXzIyTWdSVmVfVFdQeU1KaXJlNGZHWm1jTHlwRlpxWkxJbVBhcGFod1JsRDRINkhHbm1aS1cxNWVLbG9aZHlsZjYwUXI1c2RRaGxkdXV5Qk5naWJSSms0U19FSWc4RGJFV2Q2b21QWXdaMThYaG03TUVLLU1FLU11OFNYWjVHVTBSQkpRd3h2SnoxT0xJVFFadXJGdkc2V2R3dFBscG90WXpCVXdoZGwwOHRmZHhJWkNBeEpsMHd3T241b3VxYllRY2E4MnVrWHNyWFpYdTVlZ2tnUHlheGpiTzZINFpLeElobWFXZjFNZzc4TlRsQURxRktfNDZfbktUY09VS204MFctcWx0WDRoZm4xVDY2Q0dkRVFveDRFS3RSUlJudkhuQm11amw2QjExVDZHZEZ2d01lQTJwdy1iUU5GZ0hqbTVITzNPZlZzTUd3OTBVcnpPeEdhUVh3MEFkblp2bElEaFc5TVhqSWVGZ3Q3WFl5UVl2VktvYWNucm1fa2lGd3AyOVl2VlktcUMtaFdsemNUR3BIU3pSTExiTnk3OUFpVUl0OXpFTGNkcHltX080dUMzdEtoRG9aTFVVWHo0SEowMHg1d2hfOXFnQ1dJWkdQdXJDR2ZjZzlo?oc=5",
+   "title": "Search",
+   "source": "IRENA",
+   "desk": "analysis",
+   "published": "2026-11-27T22:53:06+00:00",
+   "seen": "2026-11-28T20:06:02+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
   },
   {
    "url": "https://electrek.co/2026/11/27/volvo-a40-electric-articulated-haul-trucks-get-to-work-in-the-uk/",
@@ -334,6 +467,17 @@
    "fetched": true,
    "image": "https://electrek.co/wp-content/uploads/sites/3/2026/11/volvo-ce-and-lower-thames-crossing-03-2324x1200-1.jpg?quality=82&strip=all&resize=1200,628",
    "lede": "After becoming the world’s first all-electric 40 ton class articulated haul truck into regular series production earlier this year, the..."
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPT0ZyaHo3UzFZZU1XYmpSdnlUc2paM3lIdmZMNUFVejdJYW5UU0pLTFFGVFVHek1hTlo0UGdRWnJiTEw3Tll6T2NhTWQwOUJNbHcxOUZzZmg0ZVBjTEVUbnp6WGRkZkd6VjV4UW04WklYR3B6c2ZXdHFVY1A1dTRRV2N2MVNmbXRvaDFFM3FabUhJM2E0eFRzWFlSdlVfcnd3ZjZuNUtYX2tjWFhpdVpZZkxn?oc=5",
+   "title": "Pedro Sánchez Seeks Unlikely Win With Plea for Spaniards to Go Vote",
+   "source": "Bloomberg",
+   "desk": "news",
+   "published": "2026-11-27T20:24:01+00:00",
+   "seen": "2026-11-28T20:06:02+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
   },
   {
    "url": "https://electrek.co/2026/11/27/zoomlion-shows-off-sixty-electrified-ai-equipment-assets-at-bauma-2026/",
@@ -816,6 +960,17 @@
    "fetched": true
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNQW0wSnpQVFk0Y2l6VDdaM2RZbzN6TjJud1hXZWpZQ2JQMDBVZjU4Ulllbi1yYjJySWZqQ1NhSU9oZ2tNVWNzYzhVVVFLbDdINTNnRl9qQV9GZ0xiR2xaV3V3NjJqbUwzczhCU3NYUHVTbjVpemkxTVozVzNJbVdZWXYzcENmai1RYVNsZUZSdHBhUDBHd1I1NXlmS3NCTGdYdHkySDlhQWp0aGhnQkx6S3NB?oc=5",
+   "title": "Turkey Spent Nearly $700 Million to Host Failed Climate Summit",
+   "source": "Bloomberg",
+   "desk": "news",
+   "published": "2026-11-27T11:36:34+00:00",
+   "seen": "2026-11-28T20:06:02+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPZkpMc3l2cncwaEc5YzJBVmlxQmo2RTF2NEF1SUpfZWxXNzlGMXF2VnBxd2djY3dsMGJpdkd5OXVybUFmZlIwYzJmY09QS0poRzhBREhrVTQ4b29ob2x5WlRHd1RtNnB1NXZUMEhXUG01QzBBVlhZaHpTT1l4WG9HcUlBb3o?oc=5",
    "title": "Japanese carmakers’ sales collapse amid China market plunge",
    "source": "Financial Times",
@@ -1108,6 +1263,20 @@
    "lede": "Rezolv Energy has signed an agreement with Vestas to supply 45 turbines for the 292.5MW Dunarea East wind farm.",
    "tags": [
     "power"
+   ]
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPenc3M2hzMkpNMDdnbGs4UXNtak9EX09SbFRSTDN5XzU5OEM4MVlQMnRObnhDanVvR013WDVzNUl4b0x0TV91TV9peDI0aUgzdmZGN1BQQUJfZjRuU2tGRFhkTTczcE4tT0VYeUdIMFNic0RpYUI5YTlPb0pPMDUtTE1oUk93c1RJaHZYbThvQVB2anhtaE0tdmh1MW50NDZjYU5TVUV0US1VNlAy?oc=5",
+   "title": "The US Is Squandering Its Lead Over China in Aerospace",
+   "source": "Bloomberg",
+   "desk": "news",
+   "published": "2026-11-27T10:00:24+00:00",
+   "seen": "2026-11-28T20:06:02+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true,
+   "tags": [
+    "china"
    ]
   },
   {
@@ -1537,6 +1706,20 @@
    "desk": "news",
    "published": "2026-11-27T06:00:00+00:00",
    "seen": "2026-11-28T02:43:12+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true,
+   "tags": [
+    "china"
+   ]
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPdXlIeEtfSnMtUTQ3VksyY1VVZ2ZuMkxNV0ZpT1ppUDNMZF9HVTcxYTF4el9MTlNrOHBVQ1VqUkIwV1N3YWU4ZVNXM3JMOEF0OEEyRUw1emVPdDhNZ3NFU0tRay1jeEFTUVFLckdkUndkS0x5YzJWeF9EQ240VTV5aDF2MUo?oc=5",
+   "title": "China’s super-rich have a new obsession: million-dollar fish",
+   "source": "Financial Times",
+   "desk": "news",
+   "published": "2026-11-27T05:01:14+00:00",
+   "seen": "2026-11-28T20:06:02+00:00",
    "via_google": true,
    "ftries": 1,
    "fetched": true,
@@ -3040,6 +3223,17 @@
    "tags": [
     "policy"
    ]
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQZ3R4eVpFN2VlYjJKVXJvNlZuYzd4RVkxZ25DUGRhVE1WQkFZNTZpcENETUdXZXlSbkwzVGI3Z0VIZExHUDI0STVHQ2JWa1AtS1FsWG40WlRIUWFnTVdYeV80eFN0bVlTUnpNSG5veFdvaHczcUwxWWx5R1lKd01CbXE3Ums?oc=5",
+   "title": "Upgrade to US GDP figures keeps December rate rise in play for Fed",
+   "source": "Financial Times",
+   "desk": "news",
+   "published": "2026-11-25T16:07:13+00:00",
+   "seen": "2026-11-28T20:06:02+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
   },
   {
    "url": "https://electrek.co/2026/11/25/mammotion-luba-mini-2-awd-robot-mower-ego-multi-head-string-trimmer-portable-area-light-more/",
@@ -6314,6 +6508,17 @@
    ]
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNd2UxNmJ4UGhfSV9qVjNmbmFFUTVEVmZxLWlkNDVnNjVTRVVMcDZaRFVKVHJQOUJrQU40Q21wTXFxR1pqbVZRcTlDZ0xOS2loQm1SNWNBUDlyaExiZTR5UndlXzNhYU0xN2oxZnRMcUxpaDhlXzQ5QUlfY2NvWm1lMjhudnVkQ1U4aUVRZklESkFSQ1BKVGFpS3d4TEJER1BqUUx0dndhZGxmdDVuT3lLUWcxMmM?oc=5",
+   "title": "Spain Election Frontrunner Pledges Tax Cuts and Financial Audit",
+   "source": "Bloomberg",
+   "desk": "news",
+   "published": "2026-11-23T11:18:25+00:00",
+   "seen": "2026-11-28T20:06:02+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOd0tTdzFnVVpmQkQ5Xy1yYTNkRnFab2d4R2tIVEJJT19zWmMwMDF5bWJHcnJqc0dUdGxieHBIa3pfVW9IZjA1cVhqb3IwdEJfelcwWTNSQ1p0MUhiQzhmRHhNbU44blVQOEprNzluVHZ5OGlKc0hSLUpEei02MF95VEpKVUR1MTYyd29SVUJESUZQZ2tWbWt2Q1RYNDFvZmV5dzVRQnpzWm5sRVZidy1iTmtPMUVMZw?oc=5",
    "title": "Poland Targets Early 2027 Contract to Sign Final Contract for Flagship Nuclear Power Plant",
    "source": "Bloomberg",
@@ -6456,6 +6661,17 @@
    "desk": "analysis",
    "published": "2026-11-23T10:30:00+00:00",
    "seen": "2026-11-28T02:43:12+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNMGNqMnJ5X3FkQS1WTF90LVBZRVZwVF9kQkE5Zzl3RWhaU3lIZzV3RTdmWGhtRkJOa0Vxc2lreGtSSTFFZ0t1YWVHSC1CWnJvaUVHNjVDc2N4WmhySnN0bHRtWURMMngxUE5YaG5wU3QtaThHc1l1MDR6MnVnbm12aDBhX2RqclZMZXUyRGhzMzNTb0dGaUpkb2hmYVdib1BmcjNaV3FFOG9mUjItLVN3?oc=5",
+   "title": "Sánchez Proposes Tax on Fortunes Above €100 Million in Spain",
+   "source": "Bloomberg",
+   "desk": "news",
+   "published": "2026-11-23T10:07:12+00:00",
+   "seen": "2026-11-28T20:06:02+00:00",
    "via_google": true,
    "ftries": 1,
    "fetched": true
@@ -7147,6 +7363,17 @@
     "NOTE: any opinions expressed here are solely my own and do not necessarily reflect those of the Federal government, the State of Illinois, Electrek, or anyone else. Nothing here should be interpreted as a statement of official policy, legal guidance, or an endorsement unless expressly labeled as such."
    ],
    "lede": "Developed by Japanese material handling giant Tadano, the 35-ton V320RC wheeled electric pick & carry crane has spent the last few months proving itself at NMG Italia’s job sites, where it’s been handling heavy loads in…"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQVjRzODNqMGFZR2pJb2VpdV9BWFFtRHozalBXMEJqSFg0ZnNPeUxKa0VjTHlXREpLMjFENENNbEhjbkY2QXRwZW54Mi1hckJESzM0TG1qd3dSR2Vja2JLb3ppZXc0LWhxamY0VmZRX0lXdTlnNW0wWXhEelJObmFRZllDRjdXMHNmQzhMV2EyeUVNTF9TMUUzOVg5cEFCYkdBQjFYOURmS1hlbFhWSndpb0V0NA?oc=5",
+   "title": "Spain to Extend Windfall Tax on Banks Ahead of Nov. 29 Election",
+   "source": "Bloomberg",
+   "desk": "news",
+   "published": "2026-11-22T11:54:18+00:00",
+   "seen": "2026-11-28T20:06:02+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
   },
   {
    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOdWZfWjg2eXlGZmRkZ3BMNnBIVFppeFdONkNncm5ELS10MEdsMC1xOGhVVnpoTklmMHJ4b240ZUdtOXhFOVRFVnBjTDUtZDlrQjBKMnR1OU00cVpjQXVTbHFtb2xBaERINDRtWEhERmp1LWo3SlBidDBsNVVPSFVyMF80aFEzV3c2YkE3SENLc2t1Vl9nSFVRelhhVUNJdWhNNzdUSmxnUXllNnNkV2tncUdmaW0?oc=5",
@@ -10412,324 +10639,6 @@
    "lede": "Porsche’s latest electric vehicle isn’t a new Taycan or Macan EV. In fact, it’s not even a full-sized car.",
    "tags": [
     "transport"
-   ]
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNbEdXM2hFM1lVanRPdUJXZkw1azVfeWxfOV9MQXppTGJKVVA3YmRIeU1vYnNmYjR6NXhJd0pmc0YzMHVHRG1pcjlxQlFlVnVIbFA5VHJPQlpRU1h2cTFybUp4eUM3bFJaSC1NZVJzem83NnowYnlQNUdGYkRMVVN1ZXB4cUNrUk0?oc=5",
-   "title": "World Energy Outlook 2026 GPT",
-   "source": "IEA",
-   "desk": "analysis",
-   "published": "2026-11-19T11:32:20+00:00",
-   "seen": "2026-11-19T22:10:26+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://www.pv-magazine.com/2026/11/19/jackery-and-every-electric-launch-4-mwh-plug-in-battery-vpp-for-new-york-renters/",
-   "title": "Jackery and Every Electric launch 4 MWh plug-in battery VPP for New York renters",
-   "source": "pv magazine",
-   "desk": "news",
-   "published": "2026-11-19T11:12:45+00:00",
-   "seen": "2026-11-19T13:23:54+00:00",
-   "cats": [
-    "Technology & Products",
-    "Batteries",
-    "Energy Storage",
-    "Residential",
-    "United States"
-   ],
-   "description": "Jackery has partnered with Brooklyn-based aggregator Every Electric to shift air conditioning load peaks without permitting limitations.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://www.pv-magazine.com/wp-content/uploads/2026/11/jackery-everyelectric-image1-1.jpg",
-   "paragraphs": [
-    "Portable power station manufacturer Jackery and consumer energy aggregator Every Electric have partnered to roll out what they call North America’s first plug-in battery aimed at renters and apartment residents.",
-    "By aggregating behind-the-meter storage, the setup uses standard wall outlets rather than hardwired residential systems that require electricians.",
-    "The tie-up is part of an Every Electric program that has operated across Consolidated Edison’s New York City service territory since September. Roughly 2,000 portable power stations, mostly Jackery Explorer 2000 v2, are currently distributed across more than 1,000 households, providing 4 MWh of flexible storage capacity. According to the companies, nearly 50 MWh of energy has cycled through the units to date.",
-    "The companies are calling it the “continent’s first plug-and-play virtual power plant (VPP) distribution network based on self-contained, expandable portable power stations”.",
-    "Onboarding requires residents to register online, link their utility account, and plug a window or portable air conditioner into the drop-shipped battery’s passthrough outlet. Once connected to Wi-Fi via Jackery’s app, Every Electric’s cloud software automates charging during off-peak hours and discharges the battery to run the air conditioner during peak grid demand, while keeping backup capacity available for outages.",
-    "The setup is similar to how plug-in storage has worked in Europe’s balcony solar market, and requires no electrician labor, municipal permits, or other agreements.",
-    "Every Electric offers options, both tied to a portable battery and an air conditioning unit.",
-    "A third option appears to be accepting a BYO battery as well, and Every Electric has details of operating with other brands outside of Jackery, with photos showing EcoFlow and Bluetti portable power stations.",
-    "“Traditional solar and storage require a roof, a garage or a permanent professional installation, which leaves renters and multifamily residents out,” said Andrew Wang, co-founder and CEO of Every Electric. “With Every Electric, adding grid services capabilities lets any household with a wall outlet earn on their bills while supporting the broader electrical infrastructure.”",
-    "Both companies are demonstrating the platform at RE+ 2026 in Las Vegas from November 17 to 19, where Jackery is also exhibiting its modular Explorer 5000 Plus system with smart transfer switch support."
-   ],
-   "lede": "Jackery has partnered with Brooklyn-based aggregator Every Electric to shift air conditioning load peaks without permitting limitations.",
-   "tags": [
-    "industry",
-    "policy",
-    "power",
-    "transport"
-   ]
-  },
-  {
-   "url": "https://www.energy-storage.news/italy-macse-2-0-to-see-higher-clearing-prices-lower-capex-impact-but-enel-will-still-bid-hard-again-developer-says/",
-   "title": "Italy: MACSE 2.0 to see higher clearing prices, lower capex impact, but Enel ‘will still bid hard again’, developer says",
-   "source": "Energy-Storage.news",
-   "desk": "news",
-   "published": "2026-11-19T10:59:48+00:00",
-   "seen": "2026-11-19T13:23:54+00:00",
-   "cats": [
-    "News",
-    "BatteryManagementEurope",
-    "capacity market",
-    "enel",
-    "italy",
-    "macse"
-   ],
-   "description": "The second MACSE auction for energy storage in Italy is right around the corner and the dynamics are different this time around to last year’s inaugural event, a developer said.",
-   "ftries": 3,
-   "lede": "The second MACSE auction for energy storage in Italy is right around the corner and the dynamics are different this time around to last year’s inaugural event, a developer said.",
-   "tags": [
-    "policy",
-    "power"
-   ]
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPUE5IMDV0SUYxZjFXTU1wSC1WVjlqajgwb2JaWEJtemhWcmQzVzZOVEdTTk41SjhnbncxaVBPMzhKWC1iRDl5b0JfV2dPejR0UUE4SmZZanRZYlRGU1lHZndUVGh1R3BLbk5IS0VCdFlHSzhZSnhnTUhla2VVUFBRcDdyN3M?oc=5",
-   "title": "Building a grid for the age of power",
-   "source": "Ember",
-   "desk": "analysis",
-   "published": "2026-11-19T10:59:39+00:00",
-   "seen": "2026-11-19T13:23:54+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true,
-   "tags": [
-    "power"
-   ]
-  },
-  {
-   "url": "https://www.utilitydive.com/news/new-york-is-short-electric-resources-beginning-2033-iso/875155/",
-   "title": "New York state is short electric resources beginning 2033: ISO",
-   "source": "Utility Dive",
-   "desk": "news",
-   "published": "2026-11-19T10:55:14+00:00",
-   "seen": "2026-11-19T22:10:26+00:00",
-   "description": "New York will face an approximately 225 MW statewide resource deficiency, with the need for power resources growing to 1,850 MW by 2036, the state’s grid operator said Wednesday.",
-   "ftries": 3,
-   "lede": "New York will face an approximately 225 MW statewide resource deficiency, with the need for power resources growing to 1,850 MW by 2036, the state’s grid operator said Wednesday.",
-   "tags": [
-    "power"
-   ]
-  },
-  {
-   "url": "https://www.pv-magazine.com/2026/11/19/tesla-seeks-texas-tax-break-for-3-1-billion-polysilicon-plant/",
-   "title": "Tesla seeks Texas tax break for $3.1 billion polysilicon plant",
-   "source": "pv magazine",
-   "desk": "news",
-   "published": "2026-11-19T10:50:25+00:00",
-   "seen": "2026-11-19T13:23:54+00:00",
-   "cats": [
-    "Markets & Policy",
-    "Manufacturing",
-    "polysilicon"
-   ],
-   "description": "Tesla says it will build a polysilicon plant in Texas only if the state cuts its property tax bill, as it seeks to produce solar’s most China-dominated material at home.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://www.pv-magazine.com/wp-content/uploads/2025/08/Polysilicon_18-2048x1072-1.jpg",
-   "paragraphs": [
-    "The application, filed with the Tuloso-Midway Independent School District under the state’s Jobs, Energy, Technology and Innovation (JETI) program, has been published by the Texas Comptroller of Public Accounts.",
-    "Tesla describes the plant as “under consideration for development” and as the “upstream component of Tesla’s vertically integrated domestic solar manufacturing platform.” It says that “in the absence of the agreement the applicant would not make the proposed investment in this state” and that it is assessing locations in other jurisdictions.",
-    "The plant would produce ultra-high-purity polysilicon for single-crystal silicon ingots and N-type, high-efficiency solar cells. Its equipment list includes a hydrochlorination and trichlorosilane synthesis unit, chlorosilane distillation and purification trains, silicon tetrachloride recycling loops and Siemens chemical vapor deposition reactors. The filing does not state the plant’s production capacity.",
-    "Tesla said in the filing that more than 90% of the world’s solar-grade polysilicon is produced in China.",
-    "Under the schedule in the EY analysis, the project’s taxable value for school-district maintenance and operations taxes would be cut to zero from 2028 to 2030 and halved from 2031 through 2040. The Comptroller must review the application, and both the Office of the Governor and the school district’s board must approve an agreement before it takes effect.",
-    "The US government’s Section 232 tariffs and minimum import prices on polysilicon, which also impose a 15% duty on imported ingots, wafers, cells and modules, take effect on Dec. 4. The minimum import prices are designed to force foreign suppliers to match US production costs, raising the value of domestic feedstock in a market where US polysilicon production remains limited. Solar manufacturer Toyo secured US polysilicon supply to navigate trade barriers in January.",
-    "Tesla has been advancing a plan to build 100 GW of US PV manufacturing capacity by 2028, a target that has drawn scrutiny over whether Elon Musk’s solar ambitions are achievable. The company has taken a similar approach in storage, where it said in 2025 that its 10 GWh lithium iron phosphate cell factory in Nevada was nearing completion as it reduced reliance on imported cells.",
-    "This content is protected by copyright and may not be reused. If you want to cooperate with us and would like to reuse some of our content, please contact: [email protected]."
-   ],
-   "lede": "Tesla says it will build a polysilicon plant in Texas only if the state cuts its property tax bill, as it seeks to produce solar’s most China-dominated material at home.",
-   "tags": [
-    "china",
-    "industry",
-    "policy",
-    "power",
-    "transport"
-   ]
-  },
-  {
-   "url": "https://www.energy-storage.news/most-bess-supply-industry-not-ready-for-eu-2027-battery-regulations-report/",
-   "title": "Most of BESS supply industry is not ready for EU’s 2027 Battery Regulations, report says",
-   "source": "Energy-Storage.news",
-   "desk": "news",
-   "published": "2026-11-19T10:45:43+00:00",
-   "seen": "2026-11-19T13:23:54+00:00",
-   "cats": [
-    "News",
-    "batteries regulation",
-    "battery passport",
-    "due diligence",
-    "eu",
-    "supply chain"
-   ],
-   "description": "The EU is introducing several major regulations for batteries next year, including the Battery Passport and supply chain due diligence and traceability requirements, but the BESS industry is far from prepared.",
-   "ftries": 3,
-   "lede": "The EU is introducing several major regulations for batteries next year, including the Battery Passport and supply chain due diligence and traceability requirements, but the BESS industry is far from prepared.",
-   "tags": [
-    "industry",
-    "policy",
-    "power"
-   ]
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE8zYnY3SkM3cmRRUUF0b3Zsa19ZczI2Q25mM1J3aEc1NDJmUlBWb19QSHVKVGd0aTBjWGZyeG10Z0NhNXJtY3RwOU80NVprZ3NJMnJvekJDYXRhWnFvVnRXaXVzVDVoZHdRdHB3a1BHWjZWZThDamZyMDhPcWlfdw?oc=5",
-   "title": "Transcript: What Happens to U.S. Climate Policy After the Midterms?",
-   "source": "Heatmap",
-   "desk": "news",
-   "published": "2026-11-19T10:42:53+00:00",
-   "seen": "2026-11-20T03:18:13+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true,
-   "tags": [
-    "policy"
-   ]
-  },
-  {
-   "url": "https://www.pv-magazine.com/2026/11/19/at-cop31-longi-details-its-pathways-to-advance-global-green-development/",
-   "title": "At COP31, Longi details its pathways to advance global green development",
-   "source": "pv magazine",
-   "desk": "news",
-   "published": "2026-11-19T10:30:00+00:00",
-   "seen": "2026-11-19T13:23:54+00:00",
-   "cats": [
-    "Applications & Installations",
-    "Sponsored"
-   ],
-   "description": "Floria Wang, Head of Global Branding at LONGi, delivered a keynote speech at a side event on implementation and highlighted the company’s practical achievements in advancing the global energy transition.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://www.pv-magazine.com/wp-content/uploads/2026/11/Floria-Wang-Longi-scaled-e1795056110387.jpg",
-   "paragraphs": [
-    "The 31st Conference of the Parties (COP31) to the United Nations Framework Convention on Climate Change (UNFCCC) ran from 9 to 20 November 2026. On 11 November, at the side event “Clean Energy Systems: From NDCs to Implementation” – hosted by the Global Energy Interconnection Development and Cooperation Organization (GEIDCO) at the UNFCCC Capacity Building Hub – Floria Wang, Head of Global Branding at LONGi, delivered a keynote speech in which she shared the company’s practical achievements in advancing the global energy transition.",
-    "For diverse industrial fields such as manufacturing, construction, and logistics, LONGi provides customized photovoltaic and energy storage solutions that help enterprises replace traditional fossil fuels with clean electricity, effectively reducing operating costs and carbon footprints while enabling low-carbon and intelligent industrial transformation and upgrading.",
-    "LONGi actively promotes the “energy + rural revitalization” development model in many developing regions. For example, since 2024, Shaanxi Province has been rolling out the “PV+” rural revitalization demonstration project, under which the government provides overall coordination; village collectives establish village-owned new energy companies as the investment and loan entities; and farming households only provide rooftop space and bear no investment or loan risk. LONGi is responsible for the construction, operation, and maintenance of the power stations, while State Grid Shaanxi is responsible for grid capacity expansion and upgrading. Banks provide long-term green inclusive loans with an 18-year term. Power generation revenue is first used to repay loan principal and interest; after deducting loan repayments and operation and maintenance costs, net revenue is distributed between the village company and villagers at a ratio of 2:8. In addition, the project offers the option of installing air-source heat pumps, with dividend income from power generation covering heating expenses, allowing villagers to enjoy clean winter heating free of charge.",
-    "By integrating photovoltaic technology into urban buildings, public infrastructure, and transportation systems, LONGi helps cities build distributed clean energy networks, providing an energy foundation for smart city operations and bringing the benefits of green, low-carbon living to the wider public.",
-    "For remote regions with inadequate grid infrastructure, LONGi deploys off-grid and microgrid solar-storage systems, using clean energy to light up remote villages, ensure electricity for local healthcare, education, and people’s basic daily needs, and help address energy accessibility challenges in certain areas.",
-    "This content is protected by copyright and may not be reused. If you want to cooperate with us and would like to reuse some of our content, please contact: [email protected]."
-   ],
-   "lede": "Floria Wang, Head of Global Branding at LONGi, delivered a keynote speech at a side event on implementation and highlighted the company’s practical achievements in advancing the global energy transition.",
-   "tags": [
-    "china",
-    "policy",
-    "power",
-    "transport"
-   ]
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5GQlEzVjBUaWJkY21JRFpuVkhzZy1ZdGFFcXJsbUtpR0R1cnkyTF93MDdfZlRrRF9MRk9wOU1FZXhpakhUY21QdFRNVkZKUU9iUGpUVGpocFRrU1NIekl2VXRQeUhzQTZkdHZiWHpYRQ?oc=5",
-   "title": "What Happens to U.S. Climate Policy After the Midterms?",
-   "source": "Heatmap",
-   "desk": "news",
-   "published": "2026-11-19T10:13:34+00:00",
-   "seen": "2026-11-19T13:26:21+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true,
-   "tags": [
-    "policy"
-   ]
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9TYTFLUTRKQW9KUTVHX3RpWVRCRFRyalgzbHY2cTJsdlVmSWV2SHFaWUZ4dWszWFpCUmZEelJVMTVuZGdWa0EyUXJoNXBHNTBiSXBsdlRLa2gtZFRZZWxNczdCcw?oc=5",
-   "title": "The Surprising Senate Votes in the Bipartisan Permitting Bill",
-   "source": "Heatmap",
-   "desk": "news",
-   "published": "2026-11-19T10:13:34+00:00",
-   "seen": "2026-11-19T13:23:54+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true,
-   "tags": [
-    "policy"
-   ]
-  },
-  {
-   "url": "https://www.pv-magazine.com/2026/11/19/bolivia-launches-epc-tender-for-40-mwac-solar-project/",
-   "title": "Bolivia launches EPC tender for 40 MWac solar project",
-   "source": "pv magazine",
-   "desk": "news",
-   "published": "2026-11-19T10:08:02+00:00",
-   "seen": "2026-11-19T13:23:54+00:00",
-   "cats": [
-    "Markets & Policy",
-    "Americas",
-    "Utility-scale"
-   ],
-   "description": "Bolivia’s state-owned utility ENDE is seeking an EPC contractor for a project scheduled for completion in June 2028. The solar plant will be financed in part by a loan from German development bank KfW.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://www.pv-magazine.com/wp-content/uploads/2025/03/planta-solar-fotovoltaica-uyuni.jpg",
-   "paragraphs": [
-    "Bolivia’s state-owned power utility ENDE has launched an international tender for the engineering, procurement and construction (EPC) of the Contorno Bajo I solar plant, which will have a minimum nominal capacity of 40 MWac. The project will become the first large-scale solar power plant in the department of La Paz.",
-    "The tender, published on Nov. 16 under reference ENDE-KFW-2026-002, sets a 14-month implementation period from the signing of the contract. Construction is scheduled to begin in May 2027, with commissioning expected to be completed by June 2028.",
-    "The contract includes a 24.9/115 kV step-up substation, an approximately 800-meter-long, 115 kV interconnection line, and modifications to a bay at the Contorno Bajo substation, owned by ENDE Transmisión, to feed electricity into Bolivia’s National Interconnected System (SIN).",
-    "A separate tender for consulting and project supervision services is also underway, with bids due by Dec. 21. The contract covers construction supervision, equipment quality control, plant commissioning and training for ENDE personnel.",
-    "According to information released by ENDE in July, the solar plant will occupy 34 hectares at an altitude of more than 3,700 meters above sea level and will have an estimated operational lifetime of 25 years.",
-    "The original project design, announced in January 2023, included a lithium-ion battery energy storage system. However, the current tender notice makes no mention of a storage component.",
-    "This content is protected by copyright and may not be reused. If you want to cooperate with us and would like to reuse some of our content, please contact: [email protected]."
-   ],
-   "lede": "Bolivia’s state-owned utility ENDE is seeking an EPC contractor for a project scheduled for completion in June 2028. The solar plant will be financed in part by a loan from German development bank KfW.",
-   "tags": [
-    "policy",
-    "power"
-   ]
-  },
-  {
-   "url": "https://www.energy-storage.news/bw-ess-wattmen-500mw-battery-storage-france/",
-   "title": "BW ESS and Wattmen to develop 500MW of battery energy storage in France",
-   "source": "Energy-Storage.news",
-   "desk": "news",
-   "published": "2026-11-19T09:50:44+00:00",
-   "seen": "2026-11-19T13:23:54+00:00",
-   "cats": [
-    "News",
-    "battery energy storage",
-    "battery storage",
-    "bess",
-    "business",
-    "bw ess",
-    "energystorageeu",
-    "energystorageurope"
-   ],
-   "description": "BW ESS has partnered with Lyon-based developer Wattmen to develop around 500MW of BESS projects in France over the next three years.",
-   "ftries": 3,
-   "lede": "BW ESS has partnered with Lyon-based developer Wattmen to develop around 500MW of BESS projects in France over the next three years.",
-   "tags": [
-    "power"
-   ]
-  },
-  {
-   "url": "https://www.energymonitor.ai/news/penoles-atlas-sign-20-year-deal/",
-   "title": "Peñoles and Atlas sign 20-year solar and storage deal in Mexico",
-   "source": "Energy Monitor",
-   "desk": "news",
-   "published": "2026-11-19T09:49:26+00:00",
-   "seen": "2026-11-19T13:23:54+00:00",
-   "cats": [
-    "News"
-   ],
-   "description": "Peñoles signs 20-year renewable energy agreement with Atlas Renewable Energy to develop solar and battery storage project in Coahuila.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://www.energymonitor.ai/wp-content/uploads/sites/2/2026/11/Atlas-Renewable-Energy.jpg",
-   "paragraphs": [
-    "Mexican miner Peñoles has entered into a 20-year renewable energy supply agreement with Atlas Renewable Energy for the development of a solar generation and battery storage project in the state of Coahuila.",
-    "The new facility, planned to start operations in the first half of 2029, will provide Peñoles with approximately 550GWh of electricity per year through a 269MWp solar installation coupled with battery storage.",
-    "Combine business intelligence and editorial excellence to reach engaged professionals across 36 leading media platforms.",
-    "The agreement forms part of Peñoles’ strategy to strengthen the energy competitiveness of its northern Mexican operations and increase the share of renewable energy in its processes.",
-    "Peñoles reported in its 2025 Sustainability Report that 49.9% of the electricity it consumed came from renewable sources.",
-    "The forthcoming supply from Atlas Renewable Energy is estimated to avoid around 244,000t of CO₂ equivalent emissions annually.",
-    "As outlined in the agreement, the contracted solution includes Clean Energy Certificates (CELs), renewable energy and capacity, providing Peñoles with greater operational flexibility and supporting its long-term energy planning.",
-    "The addition of battery storage is designed to enable better management of electricity demand, which is considered important for energy-intensive industries such as mining.",
-    "The project also marks Atlas Renewable Energy’s first renewable energy supply agreement with a private-sector client in Mexico.",
-    "The company indicated in the announcement that this move expands its record of long-term supply agreements with large regional energy consumers in the mining, chemical, metals, cement and technology sectors across Latin America."
-   ],
-   "lede": "Peñoles signs 20-year renewable energy agreement with Atlas Renewable Energy to develop solar and battery storage project in Coahuila.",
-   "tags": [
-    "power"
    ]
   }
  ],
