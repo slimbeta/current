@@ -1,9 +1,9 @@
 {
- "updated": "2026-11-30T01:26:10+00:00",
+ "updated": "2026-11-30T11:38:15+00:00",
  "briefing": {
   "headline": "AI’s power demand, solar and the grid",
-  "period": "Nov 23–29",
-  "made": "2026-11-29T10:26:21+00:00",
+  "period": "Nov 24–30",
+  "made": "2026-11-30T11:38:15+00:00",
   "bullets": [
    {
     "text": "Between increasingly extreme weather, rising electricity demands, and the rapid expansion of data centers, energy independence is starting to look...",
@@ -12,38 +12,622 @@
     "theme": "AI’s power demand"
    },
    {
-    "text": "Agrivoltaics offers a sustainable solution to competing land-use demands by integrating solar energy generation and agriculture, enhancing food security, water efficiency and rural livelihoods.",
+    "text": "India added around 35.2 GW of solar capacity in the nine months ending Sep. 30, 2026, comprising 24.4 GW of utility-scale solar, 9.8 GW of rooftop solar and 1 GW of off-grid solar capacity—according to Q3 2026 (Jul-Sep)…",
     "source": "pv magazine",
-    "url": "https://www.pv-magazine.com/2026/11/28/integrating-agrivoltaics-with-batteries-for-rural-energy-and-food-security-in-west-africa/",
+    "url": "https://www.pv-magazine.com/2026/11/30/india-added-35-2-gw-of-solar-capacity-in-first-nine-months-of-2026/",
     "theme": "solar"
    },
    {
-    "text": "Coal is still China’s top source of electricity by a long shot, but solar is climbing the ranks and is poised to leapfrog hydropower this year.",
-    "source": "Canary Media",
-    "url": "https://www.canarymedia.com/articles/solar/solar-no-2-china-grid",
-    "theme": "the grid"
-   },
-   {
-    "text": "The financial picture for China-based battery OEM Narada Power has continued to worsen, and this year saw it fall to the lowest rating in the Battery StorageTech Bankability Ratings Report.",
+    "text": "Energy storage has become \"the cheapest, fastest, and most reliable way of providing flexibility\" on the grid, according to Pete Tillotson of Benchmark Mineral Intelligence.",
     "source": "Energy-Storage.news",
-    "url": "https://www.energy-storage.news/continued-operating-losses-for-narada-power-as-battery-oem-falls-to-lowest-bankability-rating/",
-    "theme": "clean-energy finance"
+    "url": "https://www.energy-storage.news/the-wave-is-about-to-breach-us-bess-deployments-top-500mwh-in-more-than-12-states-in-2026/",
+    "theme": "the grid"
    },
    {
     "text": "Executives went from touting data center pipelines to emphasizing the diversity of sources driving load growth, their shared concern over energy affordability and good relations with incoming officials.",
     "source": "Utility Dive",
     "url": "https://www.utilitydive.com/news/2026-q3-roundup-utilities-seek-to-reassure-investors-amid-election-fallout/875726/",
+    "theme": "clean-energy finance"
+   },
+   {
+    "text": "A conversation with Long Lam and Natalie Northrup of the Brattle Group.",
+    "source": "Volts",
+    "url": "https://www.volts.wtf/p/the-truth-about-data-centers-and",
     "theme": "power prices"
    },
    {
-    "text": "The luddites like to question the capabilities of EVs in emergency situations, but gas cars aren’t immune to disaster, either....",
-    "source": "Electrek",
-    "url": "https://electrek.co/2026/11/28/hurricane-hit-georgia-driver-reminds-us-every-prepper-should-own-an-ev/",
-    "theme": "EVs"
+    "text": "For big corporations in North Carolina with ambitious climate goals, the clean transition tariff is becoming something of a white whale.",
+    "source": "Canary Media",
+    "url": "https://www.canarymedia.com/articles/clean-energy/north-carolina-clean-transition-tariff-punt",
+    "theme": "tariffs"
    }
   ]
  },
  "articles": [
+  {
+   "url": "https://www.energy-storage.news/the-wave-is-about-to-breach-us-bess-deployments-top-500mwh-in-more-than-12-states-in-2026/",
+   "title": "‘The wave is about to breach’: US BESS deployments top 500MWh in more than 12 states in 2026",
+   "source": "Energy-Storage.news",
+   "desk": "news",
+   "published": "2026-11-30T11:03:54+00:00",
+   "seen": "2026-11-30T11:38:15+00:00",
+   "cats": [
+    "Analysis",
+    "News",
+    "battery",
+    "btm",
+    "california",
+    "china",
+    "commercial & industrial",
+    "data centre"
+   ],
+   "description": "Energy storage has become \"the cheapest, fastest, and most reliable way of providing flexibility\" on the grid, according to Pete Tillotson of Benchmark Mineral Intelligence.",
+   "ftries": 1,
+   "lede": "Energy storage has become \"the cheapest, fastest, and most reliable way of providing flexibility\" on the grid, according to Pete Tillotson of Benchmark Mineral Intelligence.",
+   "tags": [
+    "china",
+    "power"
+   ]
+  },
+  {
+   "url": "https://www.pv-magazine.com/2026/11/30/india-added-35-2-gw-of-solar-capacity-in-first-nine-months-of-2026/",
+   "title": "India installs 35.2 GW of solar in first nine months of 2026",
+   "source": "pv magazine",
+   "desk": "news",
+   "published": "2026-11-30T10:22:59+00:00",
+   "seen": "2026-11-30T11:38:15+00:00",
+   "cats": [
+    "Applications & Installations",
+    "Commercial & industrial",
+    "Highlights",
+    "Residential",
+    "Utility-scale"
+   ],
+   "description": "India added around 35.2 GW of solar capacity in the nine months ending Sep. 30, 2026, comprising 24.4 GW of utility-scale solar, 9.8 GW of rooftop solar and 1 GW of off-grid solar capacity—according to Q3 2026 (Jul-Sep) India RE Update by JMK Research.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://www.pv-magazine.com/wp-content/uploads/2025/07/Avaada-Group.jpg",
+   "paragraphs": [
+    "India installed approximately 35.2 GW of new solar capacity between January and September 2026, according to JMK Research’s latest quarterly India Renewable Energy Update.",
+    "Utility-scale solar additions reached 24.4 GW, up 8% from the corresponding period in 2025.",
+    "Rooftop solar installations surged 66% year on year to 9.8 GW, driven primarily by the PM Surya Ghar: Muft Bijli Yojana government subsidy scheme, which accounted for the majority of rooftop solar additions. By the end of September 2026, the program had facilitated the installation of 17.56 GW of residential rooftop solar capacity across approximately 5.95 million households.",
+    "JMK Research expects solar installations to gain momentum, with approximately 19.5 GW of new capacity projected for the fourth quarter of 2026 and the first quarter of 2027.",
+    "India added 8.9 GW of solar capacity in the third quarter of 2026, including 5.4 GW of utility-scale PV. Gujarat, Rajasthan, Uttar Pradesh and Karnataka collectively accounted for approximately 74% of total additions.",
+    "Uttar Pradesh led residential rooftop solar additions during the quarter with 751.41 MW, followed by Maharashtra with 628.55 MW and Gujarat with 544.17 MW.",
+    "Inverter shipments increased by 18% quarter on quarter. Sungrow led the market with a 30% share of total shipments, followed by TBEA (19%) and Sineng (16%).",
+    "Solar module shipments in India fell 1.34% quarter on quarter. Waaree led the market with a 22% share, followed by Adani (12%) and Premier Energies (9%).",
+    "As of Sept. 30, 2026, Adani, NTPC, ReNew, JSW Energy and Neyveli Lignite Corp. were the five leading developers by combined commissioned and pipeline capacity across utility-scale solar, wind and hybrid projects.",
+    "India’s cumulative solar module manufacturing capacity reached 272 GW at the end of September 2026, with 39 GW added during the third quarter. Of the total, 228.17 GW was included in the government’s Approved List of Models and Manufacturers (ALMM)."
+   ],
+   "lede": "India added around 35.2 GW of solar capacity in the nine months ending Sep. 30, 2026, comprising 24.4 GW of utility-scale solar, 9.8 GW of rooftop solar and 1 GW of off-grid solar capacity—according to Q3 2026 (Jul-Sep)…",
+   "tags": [
+    "power"
+   ]
+  },
+  {
+   "url": "https://www.pv-magazine.com/2026/11/30/pacific-hydro-puts-2-3-gw-australian-renewables-portfolio-up-for-sale/",
+   "title": "Pacific Hydro puts 2.3 GW Australian renewables portfolio up for sale",
+   "source": "pv magazine",
+   "desk": "news",
+   "published": "2026-11-30T10:15:00+00:00",
+   "seen": "2026-11-30T11:38:15+00:00",
+   "cats": [
+    "Markets & Policy",
+    "Energy Storage",
+    "Utility-scale"
+   ],
+   "description": "Pacific Hydro, an Australian renewables company owned by China's State Power Investment Corp. (SPIC), has launched a sale process for a 2.3 GW portfolio of solar, wind and energy storage projects.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://www.pv-magazine.com/wp-content/uploads/2026/11/Haughton-Solar-Farm.jpeg",
+   "paragraphs": [
+    "Pacific Hydro, a subsidiary of China’s SPIC, has commenced a structured sale process for its Australian renewable energy development portfolio as part of plans to maximize the performance of its existing generation and storage assets.",
+    "The portfolio comprises solar, wind, battery energy storage and pumped hydro projects under development across Queensland and Victoria, representing approximately 2.3 GW of potential capacity.",
+    "Included in the portfolio is the proposed 300 MW Haughton Solar Farm Stage 2 and a co-located 200 MW/400 MWh battery energy storage system (BESS) near Townsville in northern Queensland. It also includes the 201 MW/866 MWh Bendigo and Lang Lang BESS projects in Victoria, along with wind development and a pumped hydro project.",
+    "Pacific Hydro Chief Operating Officer Simon Maan said the decision to sell the projects follows a review of the company’s long-term strategic priorities and reflects a realignment of its investment priorities rather than a change in the company’s assessment of the commercial potential of the development portfolio.",
+    "“Our focus is on maximizing the performance of our existing generation assets and pursuing investment opportunities that offer a clearer pathway to construction and operation,” he said.",
+    "Pacific Hydro owns and operates wind, solar and hydropower assets totaling more than 660 MW and 130 MWh of battery energy storage in Victoria, Queensland, Western Australia, South Australia and New South Wales. It also owns retailer Tango Energy, which has more than 150,000 customers.",
+    "The company said the sale of the development portfolio is part of a strategic shift away from long-term, early-stage project development toward renewable energy generation, asset operations, energy retail and investment in more advanced projects.",
+    "“This is a change in our strategic focus, not a change in our long-term commitment to Australia,” Maan said. “We remain open to opportunities to expand our generation portfolio through investment in, acquisition of, or construction of more advanced renewable energy projects.”",
+    "Pacific Hydro is now looking to identify suitable buyers and said it will consider partnerships and alternative commercial arrangements that could support the progression and delivery of projects within the development portfolio.",
+    "The company also confirmed it will retain full ownership of its local retail electricity business, Tango Energy."
+   ],
+   "lede": "Pacific Hydro, an Australian renewables company owned by China's State Power Investment Corp. (SPIC), has launched a sale process for a 2.3 GW portfolio of solar, wind and energy storage projects.",
+   "tags": [
+    "china",
+    "policy",
+    "power"
+   ]
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxON04xQzczNXhMSTdiaTlvdWs1RVJHT3JKRzV6ZUdKR0hybk1LVV9OVEhIVjRpXy1zM0FBU3hWQUFTQ0lmaThvUkstZEFEWi1obnFYME10ZkxEMHN5ckRsSTBkUXhoMTU5WFlIME1ibDJ1UUxfWVNTV0lWUXdYbHlCWlJ0TXVuaTIxb2hnVnhUOHU3MERTMzQzbThmTjh0aVRZaU1BWWl3NnVBUXZTclgxVU53ajk?oc=5",
+   "title": "Spanish Conservatives Win, Look to Govern With Far-Right Vox",
+   "source": "Bloomberg",
+   "desk": "news",
+   "published": "2026-11-30T10:13:21+00:00",
+   "seen": "2026-11-30T11:38:15+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://www.pv-magazine.com/2026/11/30/romania-targets-70-smart-meter-coverage-by-2028/",
+   "title": "Romania targets 70% smart meter coverage by 2028",
+   "source": "pv magazine",
+   "desk": "news",
+   "published": "2026-11-30T10:13:20+00:00",
+   "seen": "2026-11-30T11:38:15+00:00",
+   "cats": [
+    "Markets & Policy",
+    "Commercial & industrial",
+    "Europe",
+    "Residential"
+   ],
+   "description": "Romania's distribution operators plan to integrate more than 3.35 million additional consumption points into smart metering systems over the next two years, according to the country's energy regulator.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://www.pv-magazine.com/wp-content/uploads/2026/05/amadeus-moga-hUChQE8I4z8-unsplash-scaled-e1779097857676.jpg",
+   "paragraphs": [
+    "Romania’s energy regulator ANRE has updated its national smart meter rollout schedule with a national target of 70% smart meter coverage across the country’s electricity consumption points by Dec. 31, 2028.",
+    "The updated schedule, approved by ANRE’s Regulatory Committee last week, sees distribution operators committing to integrate more than 3.35 million additional consumption points into smart metering systems by the end of 2028.",
+    "The target comprises the integration of around 1.36 million consumption points next year and almost 2 million the year after.",
+    "ANRE data states that over 3.57 million consumption points were integrated into smart metering systems by the end of last year, equivalent to around 34.5% of the national total. The cumulative implementation rate by the end of last year was approximately 98% of the target set under ANRE’s previous rollout schedule.",
+    "Progress varies across Romania’s eight distribution areas, with four concession areas exceeding their cumulative targets at the end of 2025. Under the 2028 target, coverage targets for the eight areas range from 52% to 86%.",
+    "ANRE’s latest statement says it has reviewed the technical documentation, proposed investments and cost-benefit analyses submitted for all eight concession areas, with the updated plans taking into account network modernisation needs and available European funding.",
+    "The regulator also highlighted funding opportunities through the EU’s Modernisation Fund, which it said could help accelerate investments in smart metering infrastructure and narrow implementation gaps between different regions.",
+    "The rollout of smart meters helps to enable billing based on actual electricity consumption without the need for periodic meter readings or consumer-submitted readings, allowing customers to monitor consumption in greater detail. Smart meters can also help distribution operators identify supply interruptions more quickly.",
+    "ANRE says it will monitor implementation of the revised schedule and verify that distribution operators meet their commitments. Failure to comply with regulatory obligations could result in sanctions, the regulator warned.",
+    "Figures published by ANRE last month put Romania’s renewable project pipeline at in excess of 114 GW, including 16.2 GW of projects backed by connection contracts, building permits and establishment authorisations."
+   ],
+   "lede": "Romania's distribution operators plan to integrate more than 3.35 million additional consumption points into smart metering systems over the next two years, according to the country's energy regulator.",
+   "tags": [
+    "policy"
+   ]
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBzenFXOGxVQnU2alpyTDhxRXBGNmdqN0I2NXNHbm1TRHNNdkZpeGJBUEgwNThvd25jcWM1QkxyMExORHlvRGcwVV9MUlhYVFVVQWYxb3FXVGlqb0c0VXZVMWFTRHNZdnQ1NlZvZmt2a3ZfSjNp?oc=5",
+   "title": "Transcript: How to Think About Climate Giving in 2026",
+   "source": "Heatmap",
+   "desk": "news",
+   "published": "2026-11-30T10:00:33+00:00",
+   "seen": "2026-11-30T11:38:15+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://www.utilitydive.com/spons/from-pipeline-to-power-what-will-determine-which-data-center-projects-get/875432/",
+   "title": "From pipeline to power: What will determine which data center projects get built?",
+   "source": "Utility Dive",
+   "desk": "news",
+   "published": "2026-11-30T10:00:00+00:00",
+   "seen": "2026-11-30T11:38:15+00:00",
+   "description": "Proposed capacity is only part of the picture. Understand which projects can secure power and what that means for utilities and large-load consumers.",
+   "ftries": 1,
+   "lede": "Proposed capacity is only part of the picture. Understand which projects can secure power and what that means for utilities and large-load consumers.",
+   "tags": [
+    "power"
+   ]
+  },
+  {
+   "url": "https://www.utilitydive.com/spons/why-ferc-order-1920-demands-a-common-language-for-transmission-planning/874842/",
+   "title": "Why FERC Order 1920 demands a common language for transmission planning",
+   "source": "Utility Dive",
+   "desk": "news",
+   "published": "2026-11-30T10:00:00+00:00",
+   "seen": "2026-11-30T11:38:15+00:00",
+   "description": "FERC Order 1920 has officially moved transmission planning from a technical exercise to a high-stakes regulatory requirement affecting transmission planning.",
+   "ftries": 1,
+   "lede": "FERC Order 1920 has officially moved transmission planning from a technical exercise to a high-stakes regulatory requirement affecting transmission planning.",
+   "tags": [
+    "policy",
+    "power"
+   ]
+  },
+  {
+   "url": "https://www.utilitydive.com/spons/why-most-mro-rfps-miss-the-point/874859/",
+   "title": "Why most MRO RFPs miss the point",
+   "source": "Utility Dive",
+   "desk": "news",
+   "published": "2026-11-30T10:00:00+00:00",
+   "seen": "2026-11-30T11:38:15+00:00",
+   "description": "Your MRO RFP isn't a pricing problem. It's a process problem. Here's how to fix it.",
+   "ftries": 1,
+   "lede": "Your MRO RFP isn't a pricing problem."
+  },
+  {
+   "url": "https://www.energy-storage.news/2-5gwh-kerang-bess-leads-week-of-storage-backed-epbc-act-referrals-in-australia/",
+   "title": "2.5GWh Kerang BESS leads week of storage-backed EPBC Act referrals in Australia",
+   "source": "Energy-Storage.news",
+   "desk": "news",
+   "published": "2026-11-30T09:53:48+00:00",
+   "seen": "2026-11-30T11:38:15+00:00",
+   "cats": [
+    "News",
+    "australia",
+    "battery energy storage",
+    "battery storage",
+    "bess",
+    "co-location",
+    "energystorageaus",
+    "epbc"
+   ],
+   "description": "Seven renewable energy projects, each including BESS, entered Australia's EPBC Act process over the past week.",
+   "ftries": 1,
+   "lede": "Seven renewable energy projects, each including BESS, entered Australia's EPBC Act process over the past week.",
+   "tags": [
+    "power"
+   ]
+  },
+  {
+   "url": "https://www.energy-storage.news/the-best-battery-site-in-spain-already-has-a-solar-plant-on-it/",
+   "title": "The best battery site in Spain already has a solar plant on it",
+   "source": "Energy-Storage.news",
+   "desk": "news",
+   "published": "2026-11-30T09:40:49+00:00",
+   "seen": "2026-11-30T11:38:15+00:00",
+   "cats": [
+    "Features",
+    "Guest blog",
+    "co-location",
+    "grid",
+    "grid connection",
+    "solar-plus-storage",
+    "spain"
+   ],
+   "description": "Already-connected solar PV plants are a great opportunity for deploying BESS in Spain, writes Ignacio López Martín from developer Capflex Energía.",
+   "ftries": 1,
+   "lede": "Already-connected solar PV plants are a great opportunity for deploying BESS in Spain, writes Ignacio López Martín from developer Capflex Energía.",
+   "tags": [
+    "power"
+   ]
+  },
+  {
+   "url": "https://www.pv-magazine.com/2026/11/30/european-power-suppliers-call-for-lower-taxes-on-electricity-bills/",
+   "title": "European power suppliers call for lower taxes on electricity bills",
+   "source": "pv magazine",
+   "desk": "news",
+   "published": "2026-11-30T09:30:00+00:00",
+   "seen": "2026-11-30T11:38:15+00:00",
+   "cats": [
+    "Markets & Policy",
+    "Commercial & industrial",
+    "Utility-scale"
+   ],
+   "description": "European governments should strip non-energy costs from electricity bills and focus support on energy-poor households instead of intervening broadly in power markets, says Brussels-based industry association Eurelectric.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://www.pv-magazine.com/wp-content/uploads/2026/11/dimitry-anikin-Nd-iUw6DtGY-unsplash-scaled.jpg",
+   "paragraphs": [
+    "European governments should cut electricity taxes and levies to the minimum permitted levels where fiscal space allows, according to new analysis by Eurelectric. The power industry association made the call in a freshly released paper setting out how suppliers can support customers through the transition and where government action is needed.",
+    "The group published the paper as its retail committee met in Dublin to discuss measures to address energy prices. It said energy affordability and electrification feature prominently on the agenda of Ireland’s rotating presidency of the Council of the European Union.",
+    "Eurelectric said the shift to a secure, decarbonized energy system will require investment in clean generation, grids, flexibility, and storage. It said households also face upfront electrification costs, including electric vehicles, heat pumps, and batteries.",
+    "“Europe needs to massively invest in electrification to achieve energy independence and a more efficient energy system over time,” said Kristian Ruby, secretary general of Eurelectric. “As we move forward with this transition, we have to make sure consumers can benefit along the way.”",
+    "The paper sets out three areas for government action. First, Eurelectric called for non-energy-related costs to be removed from electricity bills and for taxes and levies to be rebalanced away from electricity. The group said electricity is disproportionately taxed in many member states despite being the cleanest and most efficient form of final energy. Alongside lower taxes, it called for targeted exemptions for consumers in energy poverty where necessary.",
+    "Second, the group said governments should tackle energy poverty through targeted social policies and structural measures aimed at the households that need them most, rather than through broad intervention in electricity markets. It cited Ireland’s Energy Engage Code as an example of a national approach designed to support a fair and equitable market for consumers and suppliers.",
+    "Third, Eurelectric said policymakers should remove barriers to market-based supply prices, arguing that competitive prices and effective price signals are needed to reward flexibility, encourage efficient consumption, and let consumers participate more actively in the electricity system.",
+    "Eurelectric said Europe’s electricity suppliers are committing to help consumers manage electricity costs and reap the benefits of electrification. Its release did not set out specific commitments or targets.",
+    "“As the main interface between millions of households and the electricity market, we are committed to helping consumers navigate the transition,” said John MacNamara, chief executive officer of the Electricity Association of Ireland, ahead of the Dublin meeting. “Support can take many forms, from providing clear information and supporting energy efficiency to making electrification easier and enabling customers to participate more actively in the electricity system.”",
+    "The European Commission’s Electrification Action Plan, published in July, aims to raise electricity’s share of final energy demand from 23% to 46% by 2040 and to narrow the price gap between electricity and fossil fuels. The commission published it alongside a proposal that would let EU countries reduce network charges for certain consumer groups and taxes for energy-intensive businesses."
+   ],
+   "lede": "European governments should strip non-energy costs from electricity bills and focus support on energy-poor households instead of intervening broadly in power markets, says Brussels-based industry association Eurelectric.",
+   "tags": [
+    "policy",
+    "power",
+    "transport"
+   ]
+  },
+  {
+   "url": "https://www.energymonitor.ai/news/hsbc-am-unveils-vantura-energy/",
+   "title": "HSBC AM unveils Vantura Energy renewables platform in Australia",
+   "source": "Energy Monitor",
+   "desk": "news",
+   "published": "2026-11-30T09:17:08+00:00",
+   "seen": "2026-11-30T11:38:15+00:00",
+   "cats": [
+    "News"
+   ],
+   "description": "HSBC AM has launched a new platform, Vantura Energy, following its acquisition of ib vogt’s Australian renewable energy business.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://www.energymonitor.ai/wp-content/uploads/sites/2/2026/11/Solar-and-BESS-EM-30-11-26.jpg",
+   "paragraphs": [
+    "HSBC Asset Management (AM) has launched a new platform, Vantura Energy, following its acquisition of ib vogt’s Australian renewable energy business.",
+    "The new entity will take on a seed portfolio exceeding 2GW of hybrid solar and battery energy storage projects under development.",
+    "Combine business intelligence and editorial excellence to reach engaged professionals across 36 leading media platforms.",
+    "Vantura Energy will operate as a developer and independent power producer focused on scaling up renewable generation and storage.",
+    "According to HSBC AM, the platform’s strategy will include delivering its current pipeline, pursuing additional acquisitions, and developing new projects across Australia.",
+    "The team leading Vantura Energy has managed more than 15GW of renewable energy developments in the past.",
+    "The investment in Vantura Energy forms part of HSBC AM’s Energy Transition Infrastructure (ETI) team’s approach, which is concentrated on mid-market, value-added energy transition infrastructure in the Asia Pacific region.",
+    "Other investments by the ETI team include Tekoma Energy, which develops renewables in South Korea and Japan, and SP Mobility, a charge point operator in Singapore.",
+    "HSBC AM Asia Pacific ETI managing principal Rowan te Kloot said: “Vantura Energy offers an attractive opportunity to invest in Australia’s energy transition through an established platform, an experienced team, and a diversified seed portfolio of renewable generation and storage projects.",
+    "“We look forward to supporting its transition into an integrated independent power producer that delivers clean energy solutions to Australian consumers and long-term value for our investors.”"
+   ],
+   "lede": "HSBC AM has launched a new platform, Vantura Energy, following its acquisition of ib vogt’s Australian renewable energy business."
+  },
+  {
+   "url": "https://www.pv-magazine.com/2026/11/30/sinko-launches-r32-heat-pump-system-for-commercial-buildings/",
+   "title": "Sinko launches R32 heat pump system for commercial buildings",
+   "source": "pv magazine",
+   "desk": "news",
+   "published": "2026-11-30T09:08:20+00:00",
+   "seen": "2026-11-30T11:38:15+00:00",
+   "cats": [
+    "Technology & Products",
+    "Commercial & industrial",
+    "Heat pumps"
+   ],
+   "description": "The Japanese manufacturer has developed a heat pump system combining outdoor units with direct expansion air handling units. The new product reportedly reduces refrigerant charge by an average of 21% compared to conventional R410A-based systems.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://www.pv-magazine.com/wp-content/uploads/2026/11/upscaled_2x.png",
+   "paragraphs": [
+    "Japanese air conditioning equipment manufacturer Sinko Industries has launched a new heat pump air conditioning system based on difluoromethane (R32) refrigerant.",
+    "Dubbed Heat Pump Air Conditioner II A, the new product combines outdoor heat pump units with direct expansion (DX) air handling units (AHUs) and is designed for commercial and industrial air conditioning applications.",
+    "The system is available with outdoor unit configurations ranging from 8 HP to 54 HP, equivalent to approximately 22 kW to 150 kW of cooling capacity based on conventional industry ratings. Multiple units can be combined to achieve a total capacity of up to 756 kW.",
+    "The system supports airflow rates ranging from 1,500 m³/h to 40,000 m³/h and can be customized depending on building requirements and installation conditions.",
+    "According to the manufacturer, the new heat pump system can supply air at temperatures of up to 40 C in heating mode and as low as 10 C in cooling mode, with the latter intended to meet high latent cooling loads.",
+    "The company also claims the new system requires, on average, 21% less refrigerant than its R410A-based counterparts.",
+    "The heat pump relies on a sequential defrosting mechanism that enables multiple outdoor units to perform defrosting operations at different times, reportedly minimizing fluctuations in supply air temperature during winter operation.",
+    "The system features separate refrigerant circuits and divided heat exchanger coil sections, which reduce the amount of refrigerant charged into each circuit.",
+    "The AHUs are available in two configurations for indoor and outdoor installation, respectively. Both feature direct-drive plug fans and corrosion-resistant stainless steel frames.",
+    "The manufacturer said the system is suitable for applications in offices, hospitals, factories, warehouses, hotels, schools and large commercial facilities."
+   ],
+   "lede": "The Japanese manufacturer has developed a heat pump system combining outdoor units with direct expansion air handling units.",
+   "tags": [
+    "industry"
+   ]
+  },
+  {
+   "url": "https://www.pv-magazine.com/2026/11/30/denmark-proposes-large-scale-solar-park/",
+   "title": "Denmark proposes large-scale solar park",
+   "source": "pv magazine",
+   "desk": "news",
+   "published": "2026-11-30T09:01:44+00:00",
+   "seen": "2026-11-30T11:38:15+00:00",
+   "cats": [
+    "Applications & Installations",
+    "Batteries",
+    "Denmark",
+    "Energy Storage",
+    "Utility-scale"
+   ],
+   "description": "A 757-hectare area in northern Denmark could accommodate solar PV and battery storage installations with annual electricity generation of up to 757 GWh.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://www.pv-magazine.com/wp-content/uploads/2026/08/detait-Rfj1CfjbnDY-unsplash-scaled-e1788164329588.jpg",
+   "paragraphs": [
+    "Denmark’s Plan and Rural Development Agency (PLST) has put forward plans for a state energy park covering 757 hectares in the northern Jammerbugt municipality.",
+    "The agency published a draft designation and environmental report that backs the development of a state energy park comprising a solar installation with accompanying battery storage.",
+    "“The purpose is to promote solar cell plants with technical facilities, including batteries, as part of the goal of quadrupling solar and wind production on land by 2030,” PLST’s listing says.",
+    "The area was originally submitted for designation covering both solar and wind power in 2022 but the proposal has since been revised to focus exclusively on solar installations. Jammerbugt municipal council approved the revised designation on Aug. 27, 2026.",
+    "The environmental report estimates the area could accommodate installations producing between 568 GWh and 757 GWh of electricity annually, based on an assumed yield of 750 MWh to 1,000 MWh per hectare per year. On this basis, it says the climate effect of the project is “significantly positive”.",
+    "The assessment also concludes that all negative impacts of the proposed park are “non-significant”. The land designated for the plant is a sparsely populated, flat, low-lying area, according to the report, 91.8% of which is registered as cultivated fields. There are 22 existing wind turbines within the landscape, 19 of which are located within the proposed boundary.",
+    "The draft designation also establishes minimum distances for solar installations to nearby settlements and residential properties. These limits include 150 metres to villages, holiday-home areas and allotment-garden areas, while minimum distances to individual residences vary according to the number of sides surrounded by solar installations.",
+    "PLST’s proposal is being developed under Denmark’s law governing state-designated energy parks, which entered into force on Jul. 1, 2024. The legislation is intended to facilitate renewable energy development through designated areas with improved conditions for the deployment of solar and wind power, while taking into account other societal interests in land use.",
+    "Denmark deployed 337 MW of solar over the first half of the year, taking cumulative capacity to around 5.4 GW.",
+    "This content is protected by copyright and may not be reused. If you want to cooperate with us and would like to reuse some of our content, please contact: [email protected]."
+   ],
+   "lede": "A 757-hectare area in northern Denmark could accommodate solar PV and battery storage installations with annual electricity generation of up to 757 GWh.",
+   "tags": [
+    "power"
+   ]
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNQWh3Q1dPSXBKeWRoSk81MlY5MzN1RzRMRmxSVHZ0alFVVWFTN3A5VzVKa3hzZGtTMU00RE5QNGttWFcwY2NZTXZzMFhpQlowbUhtdWZINVBGakNraTdDMFpmQWh6ZUZiUzU5V1pGUWtEd2Y5ZHVQQWtyUXZSeXQ2Y2ZyaGtDVVlidTZsSEtSYVpkQ2JPeVFiVC1qNFNjN1BrakZibTlpRGVmRVhmbEU4Yw?oc=5",
+   "title": "National Grid reveals $15.7 billion UK energy investment plan",
+   "source": "Reuters",
+   "desk": "news",
+   "published": "2026-11-30T08:39:43+00:00",
+   "seen": "2026-11-30T11:38:15+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true,
+   "tags": [
+    "power"
+   ]
+  },
+  {
+   "url": "https://www.canarymedia.com/articles/utilities/public-power-ballot-measures-challenges",
+   "title": "Americans are mad at utilities, but public-power measures keep failing",
+   "source": "Canary Media",
+   "desk": "news",
+   "published": "2026-11-30T08:30:00+00:00",
+   "seen": "2026-11-30T11:38:15+00:00",
+   "description": "Communities in Michigan and Washington voted against taking over their local grids — showing how hard it is to create a public power utility in the 21st…",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://img.canarymedia.com/content/uploads/FranKorten.jpg?auto=compress%2Cformat&crop=focalpoint&fit=crop&fp-x=0.5&fp-y=0.5&h=630&q=82&w=1200&s=284f1aa68c43b2c1449270bb6f9ce97a",
+   "paragraphs": [
+    "Climate activists around the country saw this month’s midterm elections as a win. From congressional seats to governors’ mansions to local offices, progressive candidates leveraged voters’ frustration with the rising cost of living, especially high power bills, to defeat fossil fuel-friendly challengers.",
+    "But voters in two communities — Ann Arbor, Michigan, and Kitsap County, Washington — also rejected an idea that some say can address both climate change and affordability: replacing for-profit utilities with publicly owned ones.",
+    "On average, public utilities in the country charge lower electric rates and offer more reliable service than for-profit providers. Advocates contend that by being accountable to communities, they could transition to cleaner forms of energy faster than their counterparts beholden to shareholders and bottom lines.",
+    "Despite being in different regions of the country, the two community efforts unfolded in eerily similar ways. In each, private utilities spent roughly $ 2 million on local opposition campaigns, even using identical terms, like ​ “ too costly” and ​ “ too risky.” In the end, both initiatives failed, sharing the same fate as the vast majority of recent public power efforts around the country.",
+    "These results highlight the unique challenges of creating a new public power utility in the 21 st century. A century ago, building a new public utility meant building a new grid. Today, it means buying out the poles and wires already owned by a for-profit utility, a process that more closely resembles a hostile takeover.",
+    "Public power has been an important part of Washington’s history for almost as long as Washington has been a state. But the movement really took off in the 1930 s, triggered by two major events. First, a citizen-led state ballot initiative gave every community the right to form its own public utility district, or PUD. These new public agencies, run by elected commissioners, were empowered to provide power, water, and eventually internet to their constituents without taking a profit. Soon after, Congress created the Bonneville Power Administration, a New Deal-era agency that sold hydropower from the Columbia River. The new agency was required to give public utilities first dibs on its cheap hydropower, causing dozens of power districts to pop up around the state in the following decades.",
+    "It was in this golden age that Kitsap County — a community on the small peninsula across the Puget Sound from Seattle — formed its own public utility district intended to provide electricity. But the outbreak of World War II a few years later delayed that effort for long enough that its authorization expired. Today, the utility district oversees water and internet infrastructure but allows a private utility called Puget Sound Energy to provide power.",
+    "By the 1950 s, the red-scare movement took aim at public power. Private utility groups ran ads in national magazines. ​ “ It was ​ ‘ creeping communism,’ and had pictures of Russian dictators,” said Steve Johnson, the former executive director of the Washington Public Utility Districts Association. Since then, public power has been in a dry spell, with most community efforts failing in Washington and across the U.S."
+   ],
+   "lede": "Climate activists around the country saw this month’s midterm elections as a win.",
+   "tags": [
+    "policy",
+    "power"
+   ]
+  },
+  {
+   "url": "https://www.canarymedia.com/articles/heat-pumps/record-oil-prices-heat-pumps-new-england",
+   "title": "Record oil prices boost heat pumps in New England",
+   "source": "Canary Media",
+   "desk": "news",
+   "published": "2026-11-30T08:30:00+00:00",
+   "seen": "2026-11-30T11:38:15+00:00",
+   "description": "Unlike in most of the U.S., lots of homes in the Northeast rely on heating oil to endure the winter. Now, soaring prices have more people considering heat…",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://img.canarymedia.com/content/uploads/Heat-pump-on-yellow-wall-Seattle_Flickr.jpg?auto=compress%2Cformat&crop=focalpoint&fit=crop&fp-x=0.5&fp-y=0.5&h=630&q=82&w=1200&s=2ec387434bd079d4a99183ade3535bf3",
+   "paragraphs": [
+    "Four years ago, Kevin Malone and his wife bought a 100 -year-old home in Attleboro, Massachusetts. It came with an oil-burning heating system that had years of life left in it. After paying last winter’s skyrocketing heating oil prices, however, the couple decided the oil system was simply too expensive to rely on. So they relegated the fossil-fueled appliance to backup status and purchased a new, superefficient heat pump to handle most of their heating needs.",
+    "“ Every month we’d get slammed with an additional $ 300 to $ 400 oil bill,” he said of the economics behind his decision. Now, ​ “ I feel pretty good about going into the winter.”",
+    "Malone’s family is not the only one turning to heat pumps as the war in the Middle East drives heating oil prices to nearly $ 6 per gallon, up from about $ 3. 70 at this time last year. Even though New England electricity prices are among the highest in the country, making the switch to an air-source heat pump can save many households hundreds of dollars each winter — especially at today’s oil prices.",
+    "Though it’s too early for official numbers, heat pump installers report an influx of business they say is directly connected to the very high costs of warming homes with oil.",
+    "“ Unfortunately, the price of oil is really driving adoption,” said Nate Bowie, regional vice president at ReVision Energy, which installs heap pumps and solar systems in Maine, Massachusetts, and New Hampshire. ​ “ There’s no doubt about it.”",
+    "Heating oil is used widely in homes throughout the Northeast, but it’s rare in any other region aside from Alaska. Roughly half the households in Maine depend on oil for winter warmth, and in New Hampshire and Vermont oil is a more common heating fuel than natural gas. Together, some 1. 8 million New England households will have to figure out how to pay for multiple oil deliveries that could easily top $ 1, 000 each this year.",
+    "Heating oil is also the most emissions-intensive home heating fuel in common use, putting out 29 % more carbon dioxide per British thermal unit than natural gas. Getting more households to ditch oil in favor of air-source heat pumps — whose only emissions come from the electricity used to power them — has therefore been a climate priority in the region for years.",
+    "Maine’s first heat pump incentives were introduced in 2012. They expanded over the years, helping the state reach its goal of installing 100, 000 heat pumps by 2025 — a full two years ahead of schedule. Massachusetts is on pace to meet the same target, and the state has implemented seasonal electricity rates for heat pump owners to help it get there. A five-state accelerator program aimed at making cold-climate heat pumps the default choice for New England residents just hit its first anniversary, reporting encouraging progress.",
+    "“ We’re busier than we’ve ever been,” said Mark Kasdorf, founder and CEO of Massachusetts-based heat pump installer Forge.",
+    "At ReVision, interest in heat pumps started picking up a few months ago, Bowie said, and he expects the company’s installers to stay busy throughout the winter, typically a slower time for that work. And customers are committing to a purchase a lot faster than they were in the past, he said."
+   ],
+   "lede": "Four years ago, Kevin Malone and his wife bought a 100 -year-old home in Attleboro, Massachusetts. It came with an oil-burning heating system that had years of life left in it.",
+   "tags": [
+    "industry"
+   ]
+  },
+  {
+   "url": "https://www.energy-storage.news/maharashtra-approves-tariffs-for-2gw-4gwh-bess-procurement/",
+   "title": "Maharashtra approves tariffs for 2GW/4GWh BESS procurement",
+   "source": "Energy-Storage.news",
+   "desk": "news",
+   "published": "2026-11-30T08:30:00+00:00",
+   "seen": "2026-11-30T11:38:15+00:00",
+   "cats": [
+    "News",
+    "battery",
+    "india",
+    "maharashtra",
+    "Maharashtra Electricity Regulatory Commission",
+    "tariff"
+   ],
+   "description": "MERC has approved tariffs for MSEDCL’s procurement of 2,000MW/4,000MWh of standalone battery storage capacity.",
+   "ftries": 1,
+   "lede": "MERC has approved tariffs for MSEDCL’s procurement of 2,000MW/4,000MWh of standalone battery storage capacity.",
+   "tags": [
+    "policy",
+    "power"
+   ]
+  },
+  {
+   "url": "https://www.pv-magazine.com/2026/11/30/study-shows-catastrophic-structural-failure-of-hdpe-floats-at-brazilian-floating-pv-plants/",
+   "title": "Study shows ‘catastrophic structural failure’ of HDPE floats at Brazilian floating PV plants",
+   "source": "pv magazine",
+   "desk": "news",
+   "published": "2026-11-30T08:28:00+00:00",
+   "seen": "2026-11-30T11:38:15+00:00",
+   "cats": [
+    "Research & Development",
+    "BoS",
+    "Utility-scale"
+   ],
+   "description": "Brazilian researchers have analyzed HDPE floats from two floating solar plants after five years of operation, identifying significant differences in molecular architecture, oxidative stability, and mechanical performance. Their findings could help improve material selection and long-term reliability assessments for floating PV systems.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://www.pv-magazine.com/wp-content/uploads/2026/11/1-s2.0-S135063072601201X-gr4_lrg-scaled.jpg",
+   "paragraphs": [
+    "Researchers from the Federal University of Rio de Janeiro (UFRJ) and Brazil’s Electric Energy Research Center (Cepel) have conducted an extensive analysis of the high-density polyethylene (HDPE) floats used at the Sobradinho and Itumbiara floating PV plants in Brazil to assess material degradation after five years of operation, finding that the floating structures suffered a “catastrophic structural failure.”",
+    "Brazilian hydropower producer Companhia Hidroelétrica do São Francisco (Chesf) completed the 1 MW floating solar plant in November 2018 at the Sobradinho reservoir on the São Francisco River, in the northeastern state of Bahia. The pilot facility was developed as part of a broader research and development program aimed at diversifying electricity generation at Brazil’s hydropower reservoirs. The project was initially conceived as part of a 10 MW floating solar initiative encompassing the Sobradinho and Balbina hydropower facilities, with each site initially expected to host 5 MW of floating PV capacity.",
+    "The Itumbiara floating PV plant was developed by Brazilian power utility Eletrobras Furnas at the reservoir of the Itumbiara hydropower station on the Paranaíba River, on the border between the states of Goiás and Minas Gerais. The 200 kW floating array was deployed alongside an 800 kW ground-mounted PV system as part of a research and development project combining hydropower, solar power generation, battery storage, and green hydrogen production.",
+    "The researchers explained that, although HDPE offers high chemical resistance, mechanical strength, and relatively low costs, prolonged exposure to UV radiation, temperature fluctuations, wind, waves, and water can compromise its structural integrity. These combined stressors may trigger oxidative degradation, molecular chain scission, surface embrittlement, and crack propagation. Conventional accelerated laboratory aging tests, however, may not fully reproduce the complex interactions between environmental and mechanical stressors under actual operating conditions.",
+    "Against this backdrop, the scientists conducted an analysis combining molecular, chemical, thermal, morphological, rheological, and mechanical characterization to identify potential indicators of material degradation and structural failure. They analyzed HDPE floats installed in 2020 and retrieved in 2025 after five years of operation.",
+    "At Sobradinho, they compared an unaged reference component with the sun-exposed and permanently submerged surfaces of an aged float. At Itumbiara, they examined flat and concave components recovered following a structural failure that resulted in the partial submersion of the installation. Reported damage included perforations, fractured floats, and failures of mechanical connections and anchoring elements.",
+    "The scientists used gel permeation chromatography and melt flow index measurements to assess molecular weight distribution and polymer flow behavior. They also conducted thermal analysis, infrared spectroscopy, X-ray diffraction, and scanning electron microscopy to investigate oxidative stability, crystallinity, and surface degradation. Rheological measurements, tensile tests, hardness measurements, and heat deflection tests complemented the material characterization."
+   ],
+   "lede": "Brazilian researchers have analyzed HDPE floats from two floating solar plants after five years of operation, identifying significant differences in molecular architecture, oxidative stability, and mechanical performance.",
+   "tags": [
+    "power"
+   ]
+  },
+  {
+   "url": "https://www.pv-magazine.com/2026/11/30/ipvf-voltec-solar-commission-pilot-production-line-for-perovskite-silicon-tandem-modules/",
+   "title": "IPVF, Voltec Solar commission pilot production line for perovskite-silicon tandem modules",
+   "source": "pv magazine",
+   "desk": "news",
+   "published": "2026-11-30T07:45:48+00:00",
+   "seen": "2026-11-30T11:38:15+00:00",
+   "cats": [
+    "Research & Development",
+    "Cells & modules"
+   ],
+   "description": "The €30 million ($32.7 million) project aims to validate manufacturing processes ahead of a potential transition to commercial production in Alsace. Further research will focus on optimizing perovskite formulations, with a rooftop demonstrator planned for mid-2027.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://www.pv-magazine.com/wp-content/uploads/2026/11/IPVF-26.11.26-@emilerivet-29-1536x1024-1.jpg",
+   "paragraphs": [
+    "The French photovoltaic research institute Institut Photovoltaïque d’Île-de-France (IPVF) and French solar module manufacturer Voltec Solar have inaugurated a pilot production line for four-terminal (4T) perovskite-silicon tandem solar modules, marking a key milestone in their efforts to industrialize the technology.",
+    "Launched in 2022, the project officially entered its pre-industrial phase on Nov. 26. The pilot line enables the development and deposition of perovskite thin films on substrates measuring up to 30 cm × 60 cm, which are subsequently integrated with Voltec Solar’s silicon modules.",
+    "Located at IPVF’s facilities on the Paris-Saclay campus in Palaiseau, near Paris, the production line also incorporates characterization tools and processes to support long-term research and development in perovskite PV technology.",
+    "The pilot line is designed to identify and validate the equipment, manufacturing processes, and methods required for industrial-scale production. The partners aim to develop a stable prototype with a power conversion efficiency of 26% that complies with International Electrotechnical Commission (IEC) standards by the end of 2027, paving the way for industrial-scale production at Voltec Solar’s manufacturing facility in Alsace, eastern France.",
+    "The pilot production line and associated equipment account for €7.5 million of the project’s total budget of €30 million.",
+    "Research will continue at IPVF beyond the project’s initial efficiency target. Florian Hilt, director of the STaFF project, told pv magazine France that the research teams will aim to achieve a power conversion efficiency of 30% using the existing pilot line.",
+    "One of the key challenges in perovskite development is the wide range of possible material compositions. Researchers affiliated with IPVF, including those from the French National Center for Scientific Research (CNRS), have developed characterization techniques that are independent of specific material compositions.",
+    "The versatility of perovskite materials allows researchers to explore a wide range of potentially high-performing formulations. Modeling tools can predict their performance, while the pilot line enables researchers to validate these predictions through small-scale production.",
+    "By mid-2027, IPVF also plans to install a rooftop demonstrator featuring tandem solar modules manufactured at the facility.",
+    "In June 2026, IPVF and Delft University of Technology (TU Delft) in the Netherlands achieved a power conversion efficiency of 31% for a 4 cm² two-terminal (2T) perovskite-silicon tandem solar cell using fabrication processes compatible with industrial-scale production. In October 2025, the French research institute also demonstrated a bifacial perovskite mini-module with an efficiency of 16.8%, designed for subsequent integration into 4T tandem solar panels."
+   ],
+   "lede": "The €30 million ($32.7 million) project aims to validate manufacturing processes ahead of a potential transition to commercial production in Alsace.",
+   "tags": [
+    "industry",
+    "power",
+    "transport"
+   ]
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNRUVxOHZQTUgyejFZVU0zOFkzd2ptNTlNaXRScEdYUGJOb0dOQ1NveDBIeVpNcFc3elNjNTJ1UjBDUjZkMERUSWJCb0J1Y182MElaby1OWmQyeF9ueXRwaFFyX3VqOFJIU0RaZ0J2RTVXSnR1Q3FGMTlCODJQMDd5bXBQa1U?oc=5",
+   "title": "China widens lead in clinical trials as west falls behind",
+   "source": "Financial Times",
+   "desk": "news",
+   "published": "2026-11-30T05:01:02+00:00",
+   "seen": "2026-11-30T11:38:15+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true,
+   "tags": [
+    "china"
+   ]
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPaE5UVjJWNUNpWk5CTE1CSWRBNzU3V2V2LUk1dHY1a3FhR2dIbzRwS2tJNVp1TTFRbmN1c2k1VXJSLTMwTFh0TjR1S3p6NmdqSkJWanVhNXJNYzl1Y2tRbjFsZm92Z2lGYmZ5LXFqLWNCdzNhZkduXzVuZy13V3ZNZkZuNVdJXzEtYjBkUDRaa1p3bC1kUVhwVXVzSFowZ2k2YXNfMXNQWnFlMUlEdVpETHpR?oc=5",
+   "title": "Solar’s Long Boom Faces a Reckoning as Chinese Growth Craters",
+   "source": "Bloomberg",
+   "desk": "news",
+   "published": "2026-11-30T04:50:00+00:00",
+   "seen": "2026-11-30T11:38:15+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true,
+   "tags": [
+    "china",
+    "power"
+   ]
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxORHh2X1Q0cG9MMW91ZHVKRHhIWFV2VGFJYXlnUGVZZGNTSWJJSk8zSXlvdzI3N0JYcTRFOWFENUwtSGpFQk5hZEtsLUd4dWVJZkNxVVU2YjR0c25idXN0S1lwcnJFdmdES1Zzc3h3ajdJRU1KbzdRY1hmOTM2amJxSEVXeTNUbHZ3b2Y4TXZuSEljcnQyR0VMNWpmSDlWWEQ1SU1ReG43ZXZHcWgzd1RFTk11aTctODEyY0RVRS1BZXRwSHl4cEE?oc=5",
+   "title": "Vietnam-China JV launches autos factory, starts building chip, robotics plants",
+   "source": "Reuters",
+   "desk": "news",
+   "published": "2026-11-30T02:07:00+00:00",
+   "seen": "2026-11-30T11:38:15+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true,
+   "tags": [
+    "china",
+    "industry",
+    "transport"
+   ]
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOSk9WRGlWN0VvcUoxQ3pncnBQMy1TYkRIalc0Rk1udU5JdmhDUlNQSUJMTl9pRHRJTTMwVUpZTFA5OTI1QUtfQUJWQ0tCOElSbnNiTnhTSVdxRlRKR3VkRXliQkxMb1ROaFdZSlRua2xLa1RZTHRKckQ4ampEMDRKX2tuSjhUclNIZVZmbVBnbVdVMmVpSndGajBZbkl4OUtPeDNRenpvM0hjdGF5TkFBVVI1eTJPZU50d29WWlM0MGttZkxG?oc=5",
+   "title": "Getting the price right꞉ how tax changes help EU households electrify and lower bills",
+   "source": "Ember",
+   "desk": "analysis",
+   "published": "2026-11-29T23:28:13+00:00",
+   "seen": "2026-11-30T11:38:15+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true,
+   "tags": [
+    "policy"
+   ]
+  },
   {
    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNUkI2bVNuMkIyVEhYV0M5UWxDS1V4SUo5ejNTQVNCdC00LVUtQmRkVXhFWXE3T0paVXZzQ3ZMT1dLbWhqazEwcHpWRVduN0xOdFpuQjExdWRVQ1JYLVpjbXlZNEtKcFIzMGx4YWRjbzZEQzVXMmppVXYtOTl5VllLbHdPUnBuRnBaOUd5c1BLZTZXc1VtNElSS2UtVlJpeHpVeFhCcVc5SU5WMHhQcXJjamNuM0lLTjJxZVBsVEotUU02dzQ?oc=5",
    "title": "Investor certainty and community support are key to Indonesia- Singapore power trade",
@@ -77,6 +661,17 @@
     "china",
     "transport"
    ]
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQeTlQQ1lVSVhlb2ZiYWd6Q0lUS1VDdVg0dk54dFRlbktfTDVLTTlFbHY3cVdpSE1mdTU3RE5RZGY5RmhPdndVSGRKb0UyRXlUcUx1X3ZmaVNMdUJUdHZFR3ZXSFNEelZreTZvYm9SYVFUXy10M2NadTFxWEhuWEhjQlRnSnk3NXM5UVpTeU9sUlVDb1UxWFdUZks2SUx6OFh2dnJpT0N0aDFfdXdWTUQ4VzlZY3M?oc=5",
+   "title": "Spanish Right-Wing Bloc Set to Win Majority in General Election",
+   "source": "Bloomberg",
+   "desk": "news",
+   "published": "2026-11-29T19:02:47+00:00",
+   "seen": "2026-11-30T11:38:15+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
   },
   {
    "url": "https://electrek.co/2026/11/29/survey-sunday-the-long-awaited-blue-wave-is-finally-here-now-what/",
@@ -137,6 +732,17 @@
    ]
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMihwNBVV95cUxNLTV0ZDlBczlUbWtWZG90bG9HRW5wa0IwZkJzZXlqeTd1T0l4bHdUMU5CVGdmakJ3SWdFZUZfdnRDUm80akw4STJUeHVzaXYxWVl1ZVJzVlZENnY1czJXMmV5ckVPZnRlNVJkeWprSjFIUDdKaEFpOF9QYm9fYk1SdnM0LUVUS1B3NnlzeWtqWGw0b2paWkhvZW9HanhxcjAzUWRsV0M3a3N6R2t0Q0phaGF0SWM3bHU5Nk1WWWxKQ0Z1OTBHdHRkQ3BTN2l4ZS0wbnl5a1VmS2hQd0otQUVoNWVOU3Jnb293Wk03MjIyUk9CX3JKQmFGTkFacGJkbXprWmczOWo5b18yTG1FZC1iUEhFeGp1Ni00VG9VZE9jX0kySHlYbW5WZTIxNTZFNmlGbDRfVF8xb0Exc1B0NVR1cm1rcElsTDFLenl1YzJGVUVOc2dLUHUyenFwWHlJRkpnak96VlY4V21KSjVrNVJGTGEzaWxDd1pVend1YmFkaVBEdlhkd01n?oc=5",
+   "title": "Search",
+   "source": "IRENA",
+   "desk": "analysis",
+   "published": "2026-11-29T15:42:40+00:00",
+   "seen": "2026-11-30T11:38:15+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://electrek.co/2026/11/29/i-thought-these-rearview-mirror-sunglasses-were-a-gimmick-now-i-cant-ride-my-e-bikes-without-them/",
    "title": "I thought these rearview mirror sunglasses were a gimmick. Now I can’t ride my e-bikes without them",
    "source": "Electrek",
@@ -189,12 +795,34 @@
    "fetched": true
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPelRHNGtIVmJnMzlHS2ozTTlMS004UExxeHdhYkl0d2tSTzFhSmdaUlhvOXBuSUpRc05LNXhKREI1Tm05UjgxQ2FlM1hXb1NFenBma3AyWnFrLTAwZVI0Mml1TWc2N3F3YkJmRjJrTXQ1V2xQRmR4LU4yU19UV1FHSmZVV3QwRjY2SjE3RkVsb0E4a3NhNUY1aXFmZDZGb25EdVRadEZwVVBSVFU?oc=5",
+   "title": "IEA Head Says Rosebank Isn’t a ‘Gamechanger’ for UK Energy",
+   "source": "Bloomberg",
+   "desk": "news",
+   "published": "2026-11-29T12:09:27+00:00",
+   "seen": "2026-11-30T11:38:15+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQYUJDelhtNmJhQ3pINC1xVUs0bENpenRIQ1E3X0pwZFB2bGN6eHZOWU9nRVNQZmZYQTdaTlM0WERXYlNtZzR3WkJQSGpWNFZFN2MxeTJNNWZwZl85Z2FjRGc2ZDRiYW85NkhVMDdqR3hkY2hfQ01kT21aTXREU0hlVXlSYXM?oc=5",
    "title": "Will US jobs data ease calls for higher interest rates?",
    "source": "Financial Times",
    "desk": "news",
    "published": "2026-11-29T12:00:00+00:00",
    "seen": "2026-11-29T19:15:27+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMizANBVV95cUxPRUM4Nng3YUltTVg1QzVZYmdDaFFWZnpfOHRPREkzaXh6QWVFRDUxa2tvdEU0dXhIWmtEVVQ0WUZiQzd0WFZIX3FTR21KWFhFd2hUTzVRalAteFNYeUg3cHhGYzVCYlN2ZkpERUhHc0ZUdXZXYUw4YjVEdlNSR2RhSGUzdDMtaDVkalNxc2lGVXA0ZzNUclpkejhad1VfRU9vcWs1UXV4OXg1UEUzeGxDQ0lfRDhCYnpHZnBHbmJhQUtGZDNQWVFHRm1xajFMU1k3dFpqeXFxaTRHbkpsVWFMblBaT3pSVzF3Nm4wTmI4OTkwWjg5SkRBdFJFT0duV0N5WEVtZHdFZDlYdG8tU2lOdGRTSlRlb0hvOTZPNFJaOWdfS1Y0RG9Pc09EQkxSMWVoaFBHYW50ckhQZExXT2Vlc1lOMDhNTG0tYkNIQmZjYTQyZG96UmlNWVVzdVB1eU5vd01NdlNaSFgzNHJrbnpPN01vVFRIbzFCQnZXdnVxbFR6M2dOYW95UVc1ZjhiZzFDYzBqOW0zelRYYVRveFk2cDRMSHI2VzhqQTg4VEtsUld3aVByUGZYM2hsb2dIUEtzSFl2QlhwSDN5bUlZ?oc=5",
+   "title": "Search",
+   "source": "IRENA",
+   "desk": "analysis",
+   "published": "2026-11-29T10:52:45+00:00",
+   "seen": "2026-11-30T11:38:15+00:00",
    "via_google": true,
    "ftries": 1,
    "fetched": true
@@ -216,6 +844,20 @@
    "lede": "There’s something undeniably fun about a little moped-style electric bike. Maybe it’s the chunky tires, the long bench seat, or...",
    "tags": [
     "transport"
+   ]
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNZ1plYWduZEU0RUpSRVdJZ1VRRFBzbzJCeVhXS2RUTmwxMVhLSXEtZi0yYkwwb1ZIMm45ZnVuT3ZISGZfZmo3ZFBQR2hERmlXU0ZXUmxLR2lLYlVsNUFETmhVOFhaSS0tMHFaYVFSNHhBQWRpRlNBc2NRY2FMOGNaR3lmanJTNjM3aEVWblRoT1g5Tnp5R3lYQV94VlhDdjZUek1sNURPYWRkMTZuRTVWbUttbFI?oc=5",
+   "title": "Spain Kicks Off a Year of EU Elections With Far Right Advancing",
+   "source": "Bloomberg",
+   "desk": "news",
+   "published": "2026-11-29T07:00:00+00:00",
+   "seen": "2026-11-30T11:38:15+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true,
+   "tags": [
+    "policy"
    ]
   },
   {
@@ -9848,575 +10490,6 @@
    "description": "Spain's first batteries earn mostly from balancing services. As the fleet grows, value is broadening into arbitrage, capacity contracts and new demand, and the projects that capture it will be the ones structured for that mix, writes Roy Franco of renewables investor Energile.",
    "ftries": 3,
    "lede": "Spain's first batteries earn mostly from balancing services."
-  },
-  {
-   "url": "https://www.pv-magazine.com/2026/11/20/high-pressure-drives-irradiance-gains-across-south-east-asia-as-sichuan-misses-out/",
-   "title": "High pressure drives irradiance gains across South East Asia as Sichuan misses out",
-   "source": "pv magazine",
-   "desk": "news",
-   "published": "2026-11-20T09:14:20+00:00",
-   "seen": "2026-11-20T12:55:31+00:00",
-   "cats": [
-    "Applications & Installations",
-    "Opinion",
-    "Utility-scale"
-   ],
-   "description": "In a new weekly update for pv magazine, Solcast, a DNV company, reports that October 2026 saw solar irradiance exceed average levels by over 20% across southern China and Southeast Asia, driven by strong El Niño conditions, persistent high pressure, and reduced cloud cover. However, cloudiness in Sichuan and Chongqing, cold fronts, Typhoon Champi, and wildfire haze in Indonesia reduced solar irradiance in some areas.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://www.pv-magazine.com/wp-content/uploads/2026/11/GHI-Deviation-Asia-October-2026.png",
-   "paragraphs": [
-    "October 2026 brought unusually sunny conditions across much of southern China and mainland South East Asia, with irradiance 20%+ above average in the strongest-affected areas, according to analysis using the Solcast API. Persistent high pressure over South East Asia and the South China Sea, alongside a very strong El Niño, suppressed rainfall and cloud. Sichuan and Chongqing missed much of the irradiance boost, while repeated cold fronts and Typhoon Champi interrupted the broader pattern farther north and east.",
-    "The strongest positive irradiance anomalies stretched across Yunnan, Guangxi, Guangdong and Hainan, through northern Indochina and into the Philippines. Rainfall was up to 6 millimeters per day below average across much of the same region, helping keep skies clearer. October rainfall in the southern southwest was more than 50% below normal, with drought persisting in Yunnan, southwest Guizhou and southern Guangxi. Southern and central China were also more than 1.5 C warmer than average. Hong Kong recorded its warmest October, with a mean temperature of 27.6 C. A weaker northeast monsoon and persistent high pressure helped limit the usual influx of moisture and cloud, reinforcing the sunnier pattern during a very strong El Niño.",
-    "Sichuan and Chongqing were a notable exception. While surrounding regions recorded positive irradiance anomalies, the basin saw slightly below-average irradiance for October. More easterly winds than usual and lower pressure over the Sichuan Basin helped keep cloud concentrated over the region, with the surrounding terrain and anomalously high pressure limiting its dispersal. The additional cloud coincided with neutral to slightly above-average rainfall in October, in contrast with the drier conditions surrounding the basin and farther south.",
-    "Farther north and east, repeated cold-air outbreaks brought periods of increased cloud and precipitation, interrupting the otherwise favourable irradiance conditions. China experienced six cold-air outbreaks during October, 2.4 more than average. These brought rain and snow across parts of northern and eastern China, with eastern Hebei and most of Beijing receiving 50–100 mm of precipitation from 15–23 October.",
-    "Typhoon Champi provided another interruption to the broader pattern. The storm formed on 11 October and reached winds near 215 km/h, affecting Taiwan, Japan and China. Cloud and rainfall associated with the system reduced irradiance as it moved through the region, with 62,400 people evacuated in Shanghai due to the conditions. October was particularly active for tropical weather overall, with eight tropical cyclones across the South China Sea and western North Pacific during the month.",
-    "Farther south, Sumatra and Kalimantan recorded below-average irradiance despite substantial rainfall deficits. Indonesia had recorded more than 1.06 million fire hotspots by 14 October, with widespread smoke and haze reducing incoming sunlight despite the otherwise dry conditions. Aerosol optical depth shows where the heaviest concentrations of smoke and haze occurred during the month."
-   ],
-   "lede": "In a new weekly update for pv magazine, Solcast, a DNV company, reports that October 2026 saw solar irradiance exceed average levels by over 20% across southern China and Southeast Asia, driven by strong El Niño…",
-   "tags": [
-    "china",
-    "power"
-   ]
-  },
-  {
-   "url": "https://www.pv-magazine.com/2026/11/20/jinkosolar-claims-35-24-efficiency-for-perovskite-silicon-tandem-solar-cell/",
-   "title": "JinkoSolar claims 35.24% efficiency for perovskite-silicon tandem solar cell",
-   "source": "pv magazine",
-   "desk": "news",
-   "published": "2026-11-20T08:55:43+00:00",
-   "seen": "2026-11-20T12:55:31+00:00",
-   "cats": [
-    "Research & Development",
-    "Cells & modules"
-   ],
-   "description": "The result was confirmed by the Shanghai Institute of Microsystem and Information Technology of the Chinese Academy of Sciences.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://www.pv-magazine.com/wp-content/uploads/2026/11/Screenshot-2026-11-20-095419.v1.jpg",
-   "paragraphs": [
-    "Chinese solar module manufacturer JinkoSolar has announced that it has achieved a power conversion efficiency of 35.24% for a perovskite-silicon tandem solar cell.",
-    "The company said the result was certified by the Shanghai Institute of Microsystem and Information Technology of the Chinese Academy of Sciences (CAS). JinkoSolar previously achieved an efficiency of 34.82% with the same cell configuration.",
-    "“This efficiency breakthrough was made possible by multiple core technological innovations, including selective passivation technology for textured silicon surfaces in N-type TOPCon, a perovskite multi-component crystallization synchronization control strategy, and nanoscale interface passivation materials and light-management enhancement technologies,” the company said in a statement, adding that the efficiency improvement was achieved over five months.",
-    "The company did not disclose further technical details about the cell or the efficiency improvement.",
-    "The current world record for perovskite-silicon tandem solar cell efficiency is held by Chinese manufacturer Longi, which achieved 35.5% efficiency in July 2026. The result, obtained with a two-terminal tandem cell, was independently certified by the European Solar Test Installation (ESTI). It surpassed Longi’s previous certified record of 34.85%, announced in April 2025.",
-    "Longi also recently reported an efficiency of 35.31% for a tandem cell incorporating specially designed self-assembled molecules. Longi previously achieved a certified efficiency of 34.85% in April 2025 and an efficiency of 34.3% for a large-area tandem cell measuring 261 cm².",
-    "In January 2026, Chinese module maker Trinasolar achieved 32.6% efficiency for a large-area tandem cell developed with Huairou Laboratory, with the result certified by Germany’s Fraunhofer Institute for Solar Energy Systems (Fraunhofer ISE).",
-    "This content is protected by copyright and may not be reused. If you want to cooperate with us and would like to reuse some of our content, please contact: [email protected]."
-   ],
-   "lede": "The result was confirmed by the Shanghai Institute of Microsystem and Information Technology of the Chinese Academy of Sciences.",
-   "tags": [
-    "china",
-    "industry",
-    "power"
-   ]
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQU3BWdzJYX3pyUm1XeE1sRlZsMm5BZGQ2clNzNjlfWlNXZmctME0yTnV0a3RBSVFoUVlSd0xPSHd3NVVMNXRLdzBISFV6QmNoazhIem01dUk5d0xJb2ZTYTVMa0x1aTdaZks2MHlldHZ6Qm5xTHdGaDk2QVBkRFJHekZpQjI?oc=5",
-   "title": "Climate talks drop fossil fuel phaseout and pivot to carbon capture",
-   "source": "Financial Times",
-   "desk": "news",
-   "published": "2026-11-20T08:52:29+00:00",
-   "seen": "2026-11-23T02:47:16+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true,
-   "tags": [
-    "industry"
-   ]
-  },
-  {
-   "url": "https://www.canarymedia.com/articles/solar/2026-year-of-lost-solar-north-carolina",
-   "title": "It’s official: 2026 is the year of lost solar in North Carolina",
-   "source": "Canary Media",
-   "desk": "news",
-   "published": "2026-11-20T08:30:00+00:00",
-   "seen": "2026-11-20T12:55:31+00:00",
-   "description": "State regulators have doubled down on a spring decision to cancel 2026 bids for Duke Energy solar contracts, amounting to a gigawatt’s worth of missing…",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://img.canarymedia.com/content/uploads/Duette-Solar-Power-Plant-01.jpg?auto=compress%2Cformat&crop=focalpoint&fit=crop&fp-x=0.5&fp-y=0.5&h=630&q=82&w=1200&s=55fc47e2a88d313ca91dc3519608585f",
-   "paragraphs": [
-    "This spring, when North Carolina’s top utility regulator abruptly canceled bidding for new Duke Energy large solar contracts for 2026, critics filed an array of legal motions in protest, calling the unilateral order from the chair of the Utilities Commission ​ “ arbitrary and capricious” — and likely illegal.",
-    "But as the cases dragged on through the summer and fall, the clean energy industry and its advocates began to worry they had lost by default: The year was almost over, leaving no time for Duke to solicit proposals for new solar projects.",
-    "Now, the loss is official. On Monday, as part of its decision approving Duke’s long-term carbon reduction plan, the commission ruled that some solar megawatts the company had planned to procure in 2026 should be punted to future years. On Tuesday, the panel rejected pleas from a clean energy trade group and a coalition of nonprofits that it ​ “ reconsider” its spring order.",
-    "The rulings mean Duke will contract for an additional 2. 3 gigawatts of solar to come online by 2034, the company says, bringing the total added under a 2021 state law to about 6. 4 GW. That figure reflects over a gigawatt of solar foregone this year alone.",
-    "“ We just completely skipped a year of solar procurement in the state,” said Nick Jimenez, senior attorney with the Southern Environmental Law Center, which appealed the spring order on behalf of the Southern Alliance for Clean Energy, Vote Solar, and the Sierra Club. ​ “ That’s a huge missed opportunity in terms of bringing low-cost generation online in North Carolina.”",
-    "Jimenez and other advocates see the meager utility-scale solar investment as one among many flaws in Duke’s latest carbon reduction plan, a document required every two years to chart its course to zero carbon by 2050. The blueprint includes one of the largest natural gas buildouts in the U.S. and a delay in the retirement of costly coal plants.",
-    "The 2026 solar backsliding comes in part because of punishing tariffs and expiring tax credits pushed through by President Donald Trump and congressional Republicans; in their orders, commissioners noted that both policies make the renewable energy resource more expensive for customers. They also said there was a ​ “ reduced near-term need for solar” after the Republican-led state legislature last year repealed a requirement that Duke cut its carbon pollution by 70 % by 2030.",
-    "Playing catch-up in future years is certainly possible, solar industry leaders say, but it will be more expensive for North Carolina consumers, since continued inflation and tariff pressures make it likely that solar prices will rise after 2026.",
-    "“ We can no longer expect that the price of solar is going to go down every year,” said Carson Harkrader, a solar developer and chair of the Carolinas Clean Energy Business Association, the trade group that challenged the spring cancellation. ​ “ So when solar procurements are pushed out, we lose the opportunity to lock in our prices as early as possible and deliver lower-priced solar energy for ratepayers.”"
-   ],
-   "lede": "This spring, when North Carolina’s top utility regulator abruptly canceled bidding for new Duke Energy large solar contracts for 2026, critics filed an array of legal motions in protest, calling the unilateral order…",
-   "tags": [
-    "policy",
-    "power"
-   ]
-  },
-  {
-   "url": "https://www.canarymedia.com/articles/batteries/another-banner-year-us-energy-storage-installations",
-   "title": "It’s another banner year for batteries in the US",
-   "source": "Canary Media",
-   "desk": "news",
-   "published": "2026-11-20T08:30:00+00:00",
-   "seen": "2026-11-20T12:55:31+00:00",
-   "description": "Through the first nine months of this year, nearly a dozen states had already beat their annual installation records for energy storage.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://img.canarymedia.com/content/uploads/COTW-rooftop-solar-5_2026-11-19-213327_svui.png?auto=compress%2Cformat&crop=focalpoint&fit=crop&fp-x=0.5&fp-y=0.5&h=630&q=80&w=1200&s=0931f56560ae8a564cb8f1226bfe0c03",
-   "paragraphs": [
-    "See more from Canary Media’s ​ “ Chart of the Week” column. Batteries are booming in America.",
-    "Over the first nine months of this year, the U.S. installed 20 % more battery storage capacity than it did in the same period last year, according to a new report by the Solar Energy Industries Association and Benchmark Mineral Intelligence. Most of that capacity is from utility-scale installations, though it includes residential and commercial installations, too.",
-    "In the last decade, batteries have gotten exponentially cheaper and have rapidly become one of the most important grid technologies. The systems are relatively speedy to install, and their ability to store inexpensive surplus power for later has captivated utilities, data center developers, and households alike.",
-    "Even without the final three months of data for 2026, 11 states have already seen battery installations reach record levels this year: Alabama, Colorado, Georgia, Illinois, Iowa, Massachusetts, Michigan, Mississippi, Montana, Utah, and Virginia.",
-    "The bad news is that the report predicts residential installations will drop 8 % this year compared to 2025. That sector took a hit after the federal government ripped away incentives for home energy storage at the end of last year, though SEIA and Benchmark Mineral Intelligence say business is recovering faster than expected.",
-    "Despite the residential dip, the report authors expect overall battery capacity additions in 2026 to surpass last year’s figures by 26 %. It’s a testament to the tech’s broad appeal — and a bright spot for the energy transition, which will rely on abundant storage to spread wind and solar power through all hours of the day.",
-    "This site is protected by reCAPTCHA and the Google Privacy Policy and Terms of Service apply."
-   ],
-   "lede": "Through the first nine months of this year, nearly a dozen states had already beat their annual installation records for energy storage.",
-   "tags": [
-    "power"
-   ]
-  },
-  {
-   "url": "https://www.pv-magazine.com/2026/11/20/mexicos-solar-capacity-could-reach-43-8-gw-by-2035/",
-   "title": "Mexico’s solar capacity could reach 43.8 GW by 2035",
-   "source": "pv magazine",
-   "desk": "news",
-   "published": "2026-11-20T08:24:09+00:00",
-   "seen": "2026-11-20T12:55:31+00:00",
-   "cats": [
-    "Markets & Policy",
-    "Highlights",
-    "Mexico",
-    "Utility-scale"
-   ],
-   "description": "GlobalData has raised its solar growth forecast for Mexico by 6 GW, citing a growing pipeline of renewable energy projects. However, grid congestion, transmission constraints and regulatory uncertainty could slow deployment.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://www.pv-magazine.com/wp-content/uploads/2022/09/14.png",
-   "paragraphs": [
-    "Mexico’s installed solar capacity is expected to increase from 13.7 GW in 2025 to 43.8 GW by 2035, according to the latest report on the Mexican electricity market by research and consultancy firm GlobalData. The firm forecasts that renewables will account for 42.3% of the country’s total installed power capacity by 2035, up from 22.9% in 2025.",
-    "The latest projection represents an upward revision of 6 GW from GlobalData’s December 2025 forecast, which put Mexico’s installed solar capacity at 37.8 GW by 2035.",
-    "The Mexico Power Market Trends and Analysis by Capacity, Generation, Transmission, Distribution, Regulations, Key Players and Forecast to 2035 report projects that Mexico’s total installed power capacity will increase from 104.2 GW in 2025 to 156 GW in 2035, representing a compound annual growth rate of 4.1%. Over the same period, natural gas-fired generation capacity is expected to rise from 53.4 GW to 64.8 GW.",
-    "Despite the expansion of renewables, GlobalData expects thermal power plants to continue accounting for nearly 60% of Mexico’s electricity generation in 2035, while the share of renewables in the generation mix is projected to increase from 14.5% to 31.9%. The consultancy also forecasts that electricity consumption will rise from 328.5 TWh in 2025 to 423.2 TWh in 2035, driven by industrial nearshoring, the expansion of data centers, and growing demand for air conditioning.",
-    "Attaurrahman Ojindaram Saibasan, a power sector analyst at GlobalData, said the 2025 Electricity Sector Law and the binding nature of the 2025-2039 Electricity Sector Development Plan (PLADESE) have reshaped Mexico’s investment landscape. The new framework guarantees the state at least 54% of the electricity injected into the grid and gives a central role to mixed-investment projects involving the Federal Electricity Commission (CFE) and private companies.",
-    "GlobalData has identified a pipeline of power generation projects exceeding 45 GW, dominated by solar PV. However, it warned that transmission and distribution losses, estimated at around 11.5%, and congestion on transmission lines connecting northern Mexico with demand centers in central Mexico and the Bajío region could slow the connection of new projects to the grid.",
-    "“Mexico is not lacking in projects or resources. The pace of the transition will depend on whether the mixed-investment model can attract international developers – following years of regulatory uncertainty – and on whether the CFE can expand transmission infrastructure quickly enough,” said Saibasan.",
-    "This content is protected by copyright and may not be reused. If you want to cooperate with us and would like to reuse some of our content, please contact: [email protected]."
-   ],
-   "lede": "GlobalData has raised its solar growth forecast for Mexico by 6 GW, citing a growing pipeline of renewable energy projects. However, grid congestion, transmission constraints and regulatory uncertainty could slow deployment.",
-   "tags": [
-    "policy",
-    "power"
-   ]
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5Cd3M2UXVDOVhjaFNackczTnVQcVd3MU5KaW96ZVJOZzBJcHh0TjF4dUhsU2ZrVFJnRmtibW1xcDBZRGtZT3ZLTkhwdVdMZk5Wb0xDU1NUdjE2aW8?oc=5",
-   "title": "with Facebook",
-   "source": "Heatmap",
-   "desk": "news",
-   "published": "2026-11-20T08:10:18+00:00",
-   "seen": "2026-11-21T11:05:34+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://www.pv-magazine.com/2026/11/20/chinas-topcon-solar-module-export-prices-slip-as-makers-clear-low-efficiency-stock-ahead-of-new-standard/",
-   "title": "China’s TOPCon solar module export prices slip as makers clear low-efficiency stock ahead of new standard",
-   "source": "pv magazine",
-   "desk": "news",
-   "published": "2026-11-20T08:04:00+00:00",
-   "seen": "2026-11-20T12:55:31+00:00",
-   "cats": [
-    "Markets & Policy",
-    "Cells",
-    "Modules",
-    "Opinion",
-    "Silicon"
-   ],
-   "description": "In a new weekly update for pv magazine, OPIS, a Dow Jones company, provides a quick look at the main price trends in the global PV industry.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://www.pv-magazine.com/wp-content/uploads/2026/11/OPIS-PVMag_20261120_Graph-scaled.png",
-   "paragraphs": [
-    "Free-On-Board (FOB) China mainstream module prices edged lower this week, weighed down by continued price weakness in lower-efficiency modules, as manufacturers clear inventories ahead of a stricter module efficiency standard taking effect on Jan. 1, 2027.",
-    "Industry sources noted that manufacturers have stepped up inventory clearance efforts in the fourth quarter, anticipating weaker domestic offtake for lower-efficiency modules once the new standard comes into effect. Under the standard, the minimum efficiency for TOPCon modules sold in China will be 23.2%, corresponding to a power output of 630 W.",
-    "Major producers’ inventories of lower-efficiency modules are already running low, one leading manufacturer said, as most have shifted production lines toward higher-efficiency products and average module power ratings among major TOPCon producers have reached around 640 W. Most of the remaining lower-efficiency stock sits with smaller or tier-2 players, who are undercutting prices aggressively, the manufacturer said.",
-    "A top-tier integrated module manufacturer said aggressive discounting in the lower-efficiency segment has also placed downward pressure on mainstream module prices, as procurement teams increasingly use lower-priced offers as leverage in price negotiations. The manufacturer added that while policies aimed at curbing module oversupply and regulating prices could support the market over the longer term, intense price competition among manufacturers is likely to persist in the near term.",
-    "Meanwhile, a divergence between domestic and export module prices has become increasingly evident since the start of Q4 2026.",
-    "Domestic mainstream TOPCon module prices have softened amid weakening demand, while export prices have remained comparatively resilient, with market sources noting that manufacturers’ quotations for overseas markets have largely resisted the downward trend in domestic prices.",
-    "According to OPIS data, EXW China TOPCon module prices fell by more than 1.8% since the beginning of October, while FOB China TOPCon mainstream modules remained broadly unchanged, before edging down by 0.93% this week.",
-    "OPIS is a specialist business within Dow Jones Energy, a global energy intelligence business that brings together trusted price reporting, research and market intelligence across the energy value chain. OPIS publishes the OPIS Global Solar Markets Service, which includes pricing data for solar panels and components across Asia, Europe and the U.S., manufacturing capacity data, module forward curves, and a global solar policy tracker.",
-    "This content is protected by copyright and may not be reused. If you want to cooperate with us and would like to reuse some of our content, please contact: [email protected]."
-   ],
-   "lede": "In a new weekly update for pv magazine, OPIS, a Dow Jones company, provides a quick look at the main price trends in the global PV industry.",
-   "tags": [
-    "china",
-    "industry",
-    "policy",
-    "power"
-   ]
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQNTBGM01ldzBaMkxIWDQ5VUpZTWdwTkQ0QnV0eFZ6MjVIby1WMWlqcEJHVTlVVWtLaXZzVjNsM2dLVmRDTzVqcFhmQVczV0xiRzZ4bnRBeHYyOFJNeDRPRGE3ay0wa1NldW1uV3lkamg4Rmp5TmVXVnRSTW11ZUJadTZYellCUV93enVIYmpOMzRMVkRRb2ZFZkY5VjVUbkdzTlVVZVBudkVhQXVEYjc2S3VVWDczZ3V3bjNxR1cyX3lxU2lwS1hwNXpB?oc=5",
-   "title": "The take-off in African solar that official statistics can't yet see",
-   "source": "Ember",
-   "desk": "analysis",
-   "published": "2026-11-20T08:02:54+00:00",
-   "seen": "2026-11-21T02:17:55+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true,
-   "tags": [
-    "power"
-   ]
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBXcEc0VE1KMDc3QUhPQ0dpVFNvOGdCS3NLdEhPbVZXVmRqelV6aG4xWXc5MWMyMmd4OFJONS1YTVFpTWJ1a0xkRzlpdmloRUR2MTlPU01CN2JhRDdMbTg5eDlR?oc=5",
-   "title": "IRENA at COP31",
-   "source": "IRENA",
-   "desk": "analysis",
-   "published": "2026-11-20T08:00:00+00:00",
-   "seen": "2026-11-22T21:48:00+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true,
-   "tags": [
-    "policy"
-   ]
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1pdmc0Z0VuZHJyZHZkWERMQWpmQW0ydW1GRHh2ZnY3elh0aTJiUWh1eUx2SV9UemNNUURYYTlpZmFWWWVSbWVMekJZZnE0OWpJUXFGNzBYTDR6Y1RrRmN5N2x5S3JXaUpZUEpZdUxhb3ZPbl9KYmwxNGN4TQ?oc=5",
-   "title": "IRENA at UN Water Conference 2026",
-   "source": "IRENA",
-   "desk": "analysis",
-   "published": "2026-11-20T07:03:16+00:00",
-   "seen": "2026-11-20T12:55:31+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9EWnRucWZnQTFRX3hsekxoMEtNVTdlZzRUOUdHTnlSSVcySk5MUEtYZnEzODlIMkkza24waV8xd3VneGhPbkFJUEkycFFjTDNDMTgtTE1Sd0xHWWRTaTMzVms2SkgzRDNad04tWTVSeUU3TGlYYzFkUk90SQ?oc=5",
-   "title": "For Geopolitical Strategist Parag Khanna, Globalization Always Wins",
-   "source": "Bloomberg",
-   "desk": "news",
-   "published": "2026-11-20T06:00:00+00:00",
-   "seen": "2026-11-21T23:19:11+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNaUxSQlE3YTlodUx3ZVRaSnlCLVJtZVc5bUtURl8yaEQzZVk4bWdXdFlHdDgwTE1IOFFrZ3pvOTFvQ0s4Y2trSU9PWE4tUnZFQjMyWmZLeVY0aU9IaUFBWVdIVFlRaVZmdXRheEdmVHYyUU9JUnBMQVVhVzNwN2JGdDI5ZlJSVzdNb2tZV0dfaUpoVHJaRnFfcA?oc=5",
-   "title": "Britain, EU clinch food and youth deals ahead of 'brainstorm' on future ties",
-   "source": "Reuters",
-   "desk": "news",
-   "published": "2026-11-20T04:02:00+00:00",
-   "seen": "2026-11-22T06:51:11+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true,
-   "tags": [
-    "policy"
-   ]
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQdnhWU0tYZnFGOXIzVmpsZ3o0LVI2M0FZVXJfZU4xUllGMkZZUnlxT3dXZEc3MjlSTXI5RUE3bkI4RF9FdHNRRVlJdE8wS0VYdlJtTzVMUHlvSmZldjI3LS0ySHBfaV9KU1NrWVVKbUtOTlducjdZTFROWGZGMjFTUzIxcmRrRW9Xc1VRZ1d5MU1yNl9WNkk3dDZQOElueFY1QTI1QUZ0bUJiWkgxN2M4Tkpn?oc=5",
-   "title": "China Solar Cell Exports Rise for Second Month on Tariff Rush",
-   "source": "Bloomberg",
-   "desk": "news",
-   "published": "2026-11-20T03:40:00+00:00",
-   "seen": "2026-11-20T12:55:31+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true,
-   "tags": [
-    "china",
-    "policy",
-    "power"
-   ]
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPYWNIMlNjd1I2dzg4R0JUc2Jzb29wWElMQUJpZjhpR0NKeVVYWVJCX0xtNWEyRnVPelpSUC00Uk12aDZZQ3h2T0JKMkNMV3lyQTVoMjBIS040RDRremdwUjhRRGYyUS0ybG90ZS00bks1ckZYeDFDR3NlNGRHWkpaZVBjdTVjR2x0ZlFJbF9GR3ZnTWMtdi1fV19zZ3pDbmRqLW5NTENHVGljVHpZdFUwWWxTUnhCb0htWU9WNVA0dw?oc=5",
-   "title": "US Senate passes bipartisan bill to speed energy, infrastructure projects",
-   "source": "Reuters",
-   "desk": "news",
-   "published": "2026-11-20T03:17:00+00:00",
-   "seen": "2026-11-20T21:07:09+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true,
-   "tags": [
-    "policy"
-   ]
-  },
-  {
-   "url": "https://www.latitudemedia.com/news/senate-clears-permitting-reform-after-a-bitter-split-among-greens/",
-   "title": "Senate clears permitting reform after a bitter split among greens",
-   "source": "Latitude Media",
-   "desk": "news",
-   "published": "2026-11-20T03:11:03+00:00",
-   "seen": "2026-11-20T12:55:31+00:00",
-   "cats": [
-    "Policy",
-    "U.S. market",
-    "Congress",
-    "House",
-    "permitting",
-    "permitting bill",
-    "Senate"
-   ],
-   "description": "The bill could speed up major energy projects like solar farms, transmission lines, and gas pipelines.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://www.latitudemedia.com/wp-content/uploads/2026/11/Latitude-1920px-32-Image-2026-11-18T184851.398.jpg",
-   "paragraphs": [
-    "The Senate on Thursday, in a 62-33 vote, passed a bipartisan permitting reform bill that aims to speed up the construction of major energy infrastructure like clean energy, transmission lines, and gas pipelines.",
-    "Passage of the Bipartisan Affordability and American Jobs Act was far from guaranteed. It took years of negotiations and caused a split within the climate movement, exposing fractures among green groups. Both clean and fossil fuel energy developers, among other business groups, were immediately on board. But four key senators also had to make changes in recent weeks to address concerns from Tribes, investor-owned utilities, and environmentalists in order to win more votes.",
-    "Those changes were enough to sway the utility industry’s lobbying group, The Edison Electric Institute, and the climate advocacy group Evergreen Action. But nearly every Democratic member of the Senate Environment and Public Works Committee ultimately voted against it on Thursday, excluding Rhode Island Sen. Sheldon Whitehouse, a lead negotiator of the deal. Sen. Catherine Cortez Masto (D-Nev.) also voted no, in part over provisions narrowing Tribes’ consultation rights with the federal government over cultural and sacred sites.",
-    "The bill now heads the House, where a coalition of more than 100 moderate Democrats are warming to it. Some other members, including Reps. Jared Huffman (Calif.) and Rashida Tlaib (Mich.), are opposed and argue the party should hold out until next year when it controls Congress.",
-    "Supporters of BAAJA said this is their best shot at passing permitting reform, given President Donald Trump still has two years left in office and would likely veto a version pushed by Democrats. They also argue that enacting permitting reform is a way to deliver results as soon as possible for U.S. voters demanding that politicians make their lives more affordable and make data centers pay for their energy costs.",
-    "“We cannot keep holding out on permitting reform year after year, in the hopes that maybe, just maybe, we’re going to do it a little bit better next time,” Sen. Lisa Murkowski (R-Alaska) said during floor debate. “This is our best option, not only for now, but likely for years to come.”",
-    "There’s widespread agreement that it takes far too long to build energy projects in the U.S. The skyrocketing power demands of data centers, reshored manufacturing, and greater electrification of transportation and other industries has added new urgency to permitting reform. Utilities also need to continue upgrading the existing grid so it’s more resilient to extreme weather as global temperatures rise, primarily from burning fossil fuels.",
-    "BAAJA would set faster timelines for federal agencies to review and approve environmental permits for a long list of energy projects, as well as shorten the window parties have to sue from years to 150 days. The bill would also make it harder for courts to block projects under the National Environmental Policy Act, Clean Water Act, and Endangered Species Act. For example, construction could continue even if a court rules that a federal environmental review was deficient. Another section narrows the authority that states and Tribes have to deny projects over water pollution."
-   ],
-   "lede": "The bill could speed up major energy projects like solar farms, transmission lines, and gas pipelines.",
-   "tags": [
-    "policy",
-    "power"
-   ]
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQVXlTNEpiX0VwZUhHcF9PZ0hrUnUxSFRPVmMzR0pMdUtuY0pHQVBRdWd6UV9fNHg5M2RJSnVsUnJvUEdZNG1zMnk4MXV5NWFFc2llTHp0anBqVE9sTE92aE82d21raDVGT3BLU1BpNmFaLWc0S09UWmd5OG11Zkw0Uk8yYXpzcVhZS1lxU3p5N3hwMnRtLUpuTUNEdjlkVE9MamFRekdkZUkxV0lKSS1BVw?oc=5",
-   "title": "Honda Debuts Hybrid SUV for Asia in Pivot From Failed EV Bet",
-   "source": "Bloomberg",
-   "desk": "news",
-   "published": "2026-11-20T03:00:00+00:00",
-   "seen": "2026-11-20T12:55:31+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true,
-   "tags": [
-    "transport"
-   ]
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4xTDVwZ3I5dVZpR3ljUjE4WVY3NnBaUzBqTXdsRUpDZHN0endoNDlvaGZIQzNmcTA3YTFMSkljOVQ2eW1sTUJPbHRFVFgtVmZOV2Fsc0x3TXFoeDZOUUIzWWJEQVg1WGs?oc=5",
-   "title": "Heatmap Pro Is Hiring a VP of Sales",
-   "source": "Heatmap",
-   "desk": "news",
-   "published": "2026-11-20T01:41:14+00:00",
-   "seen": "2026-11-21T11:05:34+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQNWg4a2c5TDFXb1F2VjJnX1JUUnZCNlM1WGJ1bjFaWmY5NGVoSF9YQzZweER4eGFXT3VHREtnUTBxSlU4MEZpbzNWS2pHZ2JNR2VVQkotSUkxRFc4NzBtYk9ReXdZY1Z6NTV5YzJZX29IWE1UX0l2RkItU2NpaEhIRjR1a0Y?oc=5",
-   "title": "A thaw in India’s ties with Pakistan?",
-   "source": "Financial Times",
-   "desk": "news",
-   "published": "2026-11-20T01:30:32+00:00",
-   "seen": "2026-11-21T17:58:29+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://electrek.co/2026/11/19/gms-v2g-pilot-wants-to-pay-california-drivers-for-power-from-parked-evs/",
-   "title": "GM’s V2G pilot wants to pay California drivers for power from parked EVs",
-   "source": "Electrek",
-   "desk": "news",
-   "published": "2026-11-20T00:37:45+00:00",
-   "seen": "2026-11-20T03:18:13+00:00",
-   "cats": [
-    "News"
-   ],
-   "description": "GM’s V2G pilot offers more than $16,000 for home equipment and setup and could pay Southern California drivers for exporting EV power.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://electrek.co/wp-content/uploads/sites/3/2026/11/GM-hp-v2hsolutions.jpg?quality=82&strip=all&resize=1200,628",
-   "lede": "GM’s V2G pilot offers more than $16,000 for home equipment and setup and could pay Southern California drivers for exporting EV power.",
-   "tags": [
-    "transport"
-   ]
-  },
-  {
-   "url": "https://electrek.co/2026/11/19/nssl-keeps-growing-its-electric-terminal-truck-fleet-with-no-plans-to-stop/",
-   "title": "NSSL keeps growing its electric terminal truck fleet, with no plans to stop",
-   "source": "Electrek",
-   "desk": "news",
-   "published": "2026-11-20T00:30:53+00:00",
-   "seen": "2026-11-20T03:18:13+00:00",
-   "cats": [
-    "News",
-    "electric trucks",
-    "heavy equipment",
-    "orange ev"
-   ],
-   "description": "After taking delivery of its first Orange EV e-Triever electric yard tractor in 2024, NSSL saw the electric light. The...",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://electrek.co/wp-content/uploads/sites/3/2026/11/NSSL-OEV-Truck_cropped.jpg?quality=82&strip=all&resize=1200,628",
-   "lede": "After taking delivery of its first Orange EV e-Triever electric yard tractor in 2024, NSSL saw the electric light.",
-   "tags": [
-    "transport"
-   ]
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxObHhQcjdyV1I0MV9WaGxraEpScE9YSFhxMGpRYk4wMEZsSmFkaVZxalpYQktobUE1TXFkbTBtaGFoOS1IT1h3NG91d3JKV0hTMXpvbHhIT2lQM2JPcDNfSTJ0X3JzWkxRdlF0WW12blNQMkZ1ZHRNSVUyWVE0blhabG5lUnJxcHNtQkxUTmx2NDVPVUc1T25kY0trX2h1aHYxMUpZZkxpQzFqS2ZmNlE1WnpYb3I?oc=5",
-   "title": "US Lawmakers Near Deal to Ban Chinese Cars in Lame Duck Session",
-   "source": "Bloomberg",
-   "desk": "news",
-   "published": "2026-11-20T00:14:00+00:00",
-   "seen": "2026-11-21T23:19:11+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true,
-   "tags": [
-    "china"
-   ]
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE43VFprQ0oxZWNVOXFIYXFqM2U1UVd3ZmtjUm0yWWlOTEtmeHJXNURVaDBnMWhTc3R1NkZleW50Q1l6N0ZVdHJTR3hicGpmV0l4?oc=5",
-   "title": "What GTA and the IEA Teach Us About the Future of Energy",
-   "source": "Heatmap",
-   "desk": "news",
-   "published": "2026-11-19T23:53:34+00:00",
-   "seen": "2026-11-20T12:55:31+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMihwNBVV95cUxNTklkVF9Hb0NtTjc4Vk9jdE5yRXpIWmhHSzdnX2FTRDlhejR3cFhtUkRUTnJBWElSZy1yUTljekR6M2toZXJ6Ukg1bXJIekFhZ2UtemVWTnV4N09fdWJ5ZVlZODhheThwV1dhLWt2akVjOUpBQm9rWlFLSHRad0NqNDZiRVlINGxoNkxITjl4Z25PcTlNeXBWc21jRFlvNHBfUU9UZDV1endBQTN1WjBaRURzS3ExNzByWnRZSW0yM2ZqSkwyMHVEVUdnNVBWRXYyUGEwMWY0a2Nuand3LUZ1UHN4UllqMFV1YlYyWjQzZ3ZWd3l3VjBxbzN2ajZHUVZZd3hkOGI5UV9kNHY3cEZDR1hacThzWEJBRFpLeEJUWWYxN1l1WEk0SDdrQVZ0dVNxYjEyYWRDSlRiak5DYlVGUUVqMVVwTTQyQTZrSkVINTJoXzkzWHU5bkQ4OUJ5Q2ZGZzdRaU85NDFXSmt4TUNiUC1LN0pkdzRjdWo4ZzMzVFpZZS12TWpn?oc=5",
-   "title": "Search",
-   "source": "IRENA",
-   "desk": "analysis",
-   "published": "2026-11-19T22:58:12+00:00",
-   "seen": "2026-11-25T14:32:31+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://electrek.co/2026/11/19/alpitronics-new-sc-plant-to-build-400-kw-and-1-mw-fast-chargers/",
-   "title": "Alpitronic’s new SC plant to build 400 kW and 1 MW fast chargers",
-   "source": "Electrek",
-   "desk": "news",
-   "published": "2026-11-19T22:34:09+00:00",
-   "seen": "2026-11-20T03:18:13+00:00",
-   "cats": [
-    "News"
-   ],
-   "description": "Alpitronic’s South Carolina plant will produce 400 kW fast chargers and a 1 MW system capable of charging up to 8 EVs simultaneously.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://electrek.co/wp-content/uploads/sites/3/2026/11/3560-Stateview-Boulevard_2.jpg?quality=82&strip=all&resize=1200,628",
-   "lede": "Alpitronic’s South Carolina plant will produce 400 kW fast chargers and a 1 MW system capable of charging up to 8 EVs simultaneously.",
-   "tags": [
-    "transport"
-   ]
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPWm9DNVQ0d1BKS3RER2hpeGhpYmtwMDM5M19EQ0VxZ0VBMWJFSTMwOFlQN0VzMm9mV2pzOUU3MGNlS25PeEkxbDlxZHd2QVRfVVBlTkYycTNsMEtsQWdZcktpZkoyTDdyT0tyYXZvVjRZd3JORXM2WHcya3ZOVTN4YUI0Zm5KLXY0azdObThTWUJnRWFGMDJOQXFZM0hHZzgzbTFfWUdFTmc0SGVNeFhv?oc=5",
-   "title": "Republican Lawmakers Urge EPA to Reinstate Solar for All Program",
-   "source": "Bloomberg",
-   "desk": "news",
-   "published": "2026-11-19T22:25:20+00:00",
-   "seen": "2026-11-20T03:18:13+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true,
-   "tags": [
-    "policy",
-    "power"
-   ]
-  },
-  {
-   "url": "https://electrek.co/2026/11/19/byds-new-han-ev-spotted-without-camo-showing-off-fastback-design/",
-   "title": "BYD’s new Han EV spotted without camo, showing off its sleek fastback design",
-   "source": "Electrek",
-   "desk": "news",
-   "published": "2026-11-19T22:21:09+00:00",
-   "seen": "2026-11-20T03:18:13+00:00",
-   "cats": [
-    "News"
-   ],
-   "description": "Who doesn’t love a good fastback? BYD’s new Han was spotted completely undisguised, giving us an early look at its...",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://electrek.co/wp-content/uploads/sites/3/2026/11/BYD-Han-EV-Sportback.jpeg?quality=82&strip=all&resize=1200,628",
-   "lede": "Who doesn’t love a good fastback? BYD’s new Han was spotted completely undisguised, giving us an early look at its...",
-   "tags": [
-    "china",
-    "transport"
-   ]
-  },
-  {
-   "url": "https://www.latitudemedia.com/news/how-clean-energy-developers-can-shield-against-stranded-ai-power/",
-   "title": "How clean energy developers can shield against stranded AI power",
-   "source": "Latitude Media",
-   "desk": "news",
-   "published": "2026-11-19T22:18:55+00:00",
-   "seen": "2026-11-20T03:18:13+00:00",
-   "cats": [
-    "Data centers",
-    "Solar",
-    "AI",
-    "data centers",
-    "energy transition",
-    "solar"
-   ],
-   "description": "Cypress Creek CEO Kevin Smith on the tricky commercial terms of islanded power for data centers.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://www.latitudemedia.com/wp-content/uploads/2025/04/Latitude-1920px-32-Image-2025-04-17T125118.869.jpg",
-   "paragraphs": [
-    "In the last two years, expectations that any meaningful portion of new data centers will operate entirely islanded from the grid have been significantly tempered. But data center developers are still embracing off-grid power solutions to help get online more quickly.",
-    "While gas will be the dominant source of power, according to analysis from Latitude Intelligence, clean energy developers see an opportunity, too.",
-    "Building islanded power projects introduces new risks. But Kevin Smith, CEO of Cypress Creek Energy, a developer that builds solar and storage, said that company would be willing to do off-grid deals, providing certain commercial terms are met.",
-    "The company’s strong preference is to build projects that then sell power directly to the grid, Smith explained. That’s because doing an off-grid project “is like 3X the complexity of doing a grid-connected project, especially when you look at the reliability requirements that the hyperscalers are looking for in their data center.”",
-    "But there are a few contract terms that could shift the risks enough to make an off-grid project amenable to the company, Smith added. They include a guarantee that protects Cypress Creek’s investment if the data center doesn’t end up needing the power or pulls back early, and limits on the penalties Cypress Creek would face for failing to deliver the promised reliability. Such protections ensure the company isn’t on the hook for costs if a hyperscaler leaves.",
-    "Hyperscalers generally require “five nines” of reliability — nearly 100% uptime — and substantial pre-determined damages if the supplier falls short, Smith explained. “That’s technically very difficult to do.”",
-    "He added that power facilities have a 30- to 40-year useful life. But it’s less clear how quickly data centers become outdated, which is an added risk for off-grid power projects.",
-    "“Does that data center become outdated in five years? And now you’ve got a 40-year power plant attached to a five- to seven-year data center,” he said. “If you’re grid connected and you have a problem with your power contract, you can always find another buyer for that power.”",
-    "For now, Cypress Creek’s largest data center-connected project follows Smith’s preferred grid-tied model. The Steel River Energy Center in Mississippi County, Arkansas will send its power to the grid via Entergy Arkansas, rather than directly to Google’s data centers in the region. Google is an anchor investor and offtaker for its first two phases, which are expected to add 1.6 GWdc of solar generation and 1.9 GWh of battery storage to the regional grid. The full three-phase project is expected to reach 2.5 GW of solar and 2.9 GWh of storage when fully operational in 2029.",
-    "It’s not only off-grid solutions spurring concerns about stranded infrastructure. Front-of-meter projects are, too, which is already reshaping utility service agreements. A Latitude Intelligence analysis earlier this year found that tariffs increasingly include minimum bills, long-term commitments, and collateral requirements. Fifteen of 25 tariffs examined in the analysis included numerical billing floors, averaging around 80% of contracted demand."
-   ],
-   "lede": "Cypress Creek CEO Kevin Smith on the tricky commercial terms of islanded power for data centers.",
-   "tags": [
-    "power",
-    "transport"
-   ]
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQaEpueWc0R1FSdjNSYVF1c3pmRzlQTWc2RFJQV0p5TnZNdlJqZEExQ0xaczB0ZWNLcHhpWjlDWlBMSmo2SnFFUGlfVTI2OVotcGo5WENRdFc2WlJLZXNzb2RzWTFoMWZHOVYzWkNmbVFSSG5QZ3lCbUJNNXJFbjI4bUhvUEltV1JnV0RSVHQxQ2xrUFMzX1FSRWFNQQ?oc=5",
-   "title": "Why China’s Export Machine Seems Unstoppable",
-   "source": "Bloomberg",
-   "desk": "news",
-   "published": "2026-11-19T22:13:35+00:00",
-   "seen": "2026-11-22T06:51:11+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true,
-   "tags": [
-    "china"
-   ]
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9JTS1kWmRUVlVrRVFnNjNYOE9hYjlGRXRZc2xSS0QzVjZadU9lUVktZG1Zazl3YkpHR1dKTks4STRPaWl4ZlNubGJhV2JaaXVxTHNtbGJBaWVnRFBMdFZzX3Q2dDUyMW8tUGtsYkRR?oc=5",
-   "title": "Meta Joins the Clean Materials Race",
-   "source": "Heatmap",
-   "desk": "news",
-   "published": "2026-11-19T21:33:34+00:00",
-   "seen": "2026-11-20T03:18:13+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
   }
  ],
  "dropped": []
