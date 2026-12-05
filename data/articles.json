@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T10:43:59+00:00",
+ "updated": "2026-12-05T19:15:48+00:00",
  "briefing": {
   "headline": "The grid, clean-energy finance and AI’s power demand",
   "period": "Nov 29–Dec 5",
@@ -44,6 +44,102 @@
   ]
  },
  "articles": [
+  {
+   "url": "https://electrek.co/2026/12/05/why-nyc-is-trying-to-ban-street-legal-e-bikes/",
+   "title": "Why NYC is trying to ban street-legal e-bikes",
+   "source": "Electrek",
+   "desk": "news",
+   "published": "2026-12-05T18:18:16+00:00",
+   "seen": "2026-12-05T19:15:48+00:00",
+   "cats": [
+    "News"
+   ],
+   "description": "New York City is moving to ban an entire class of electric bicycles that, until now, have been perfectly street...",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://electrek.co/wp-content/uploads/sites/3/2025/07/NYC-bike-street-header.jpg?quality=82&strip=all&resize=1200,628",
+   "paragraphs": [
+    "We recently covered how the New York City Council voted this week to approve a package of new e-bike regulations, including a phase-out of Class 3 electric bicycles. Under existing New York rules, Class 3 e-bikes can provide motor assistance up to 25 mph (40 km/h), compared to 20 mph (32 km/h) for Class 1 and Class 2 models. NYC separately limits actual e-bike riding speeds to 15 mph (25 km/h).",
+    "The new legislation effectively says that isn’t enough. Even if riders obey the 15 mph speed limit, Class 3 e-bikes themselves will eventually be prohibited from NYC streets and other public places. Sales and rentals will be phased out first, followed by operation of the bikes after three years.",
+    "The reasoning provided by the council is fairly straightforward: safety. City leaders have pointed to increasing numbers of e-bike crashes and several particularly serious incidents involving electric micromobility devices. The Council argues that removing faster e-bikes will make streets safer for pedestrians and other road users.",
+    "An analysis from the NYC Comptroller’s office found that from 2020 through 2023, e-bikes were involved in just five pedestrian deaths. Even when e-bikes, electric scooters, and mopeds were combined, they accounted for only eight of 449 pedestrian fatalities, or 1.8%. Motor vehicles were involved in nearly all of the rest. In 2023, for example, two pedestrians were killed in crashes involving e-bikes, compared to 100 involving motor vehicles.",
+    "That doesn’t mean e-bike safety isn’t worth addressing. Dangerous riding, sidewalk riding, wrong-way riding, and excessive speeds are legitimate concerns. There are also deaths of e-bike riders themselves to consider, which number roughly a dozen per year in NYC, though these are often the result of car crashes and not the fault of riders themselves.",
+    "That figure leads to the real perpetrator of road deaths in NYC: cars and trucks. These full-size vehicles are responsible for nearly all road deaths each year in the city. This isn’t to say that some e-bike riders operating their e-bikes dangerously or illegally isn’t an issue, but it pales in comparison to the risks that already exist on roads and which are unrelated to e-bikes. However, daily road deaths caused by cars have largely become an issue that is merely accepted by the public. Hundreds of road deaths caused by cars go unnoticed, while single deaths caused by e-bikes cause an uproar and a rush to modify laws.",
+    "Banning a category of street-legal electric bicycles capable of 25 mph in favor of 20 mph e-bikes – rather than focusing enforcement on dangerous behavior – risks addressing the vehicle New Yorkers notice and complain about instead of the vehicles responsible for the overwhelming majority of serious road violence.",
+    "You can send Micah tips at Micah@electrek.co, or find him on Twitter, Instagram, or TikTok."
+   ],
+   "lede": "We recently covered how the New York City Council voted this week to approve a package of new e-bike regulations, including a phase-out of Class 3 electric bicycles.",
+   "tags": [
+    "policy",
+    "transport"
+   ]
+  },
+  {
+   "url": "https://electrek.co/2026/12/05/more-battery-powered-locomotives-headed-to-union-pacific-yards-in-2027/",
+   "title": "More battery-powered locomotives headed to Union Pacific yards in 2027",
+   "source": "Electrek",
+   "desk": "news",
+   "published": "2026-12-05T15:14:36+00:00",
+   "seen": "2026-12-05T19:15:48+00:00",
+   "cats": [
+    "News",
+    "heavy equipment",
+    "logistics",
+    "plug-in hybrid",
+    "trains"
+   ],
+   "description": "Railroad giant Union Pacific are putting batteries to work on multiple fronts in 2027, testing electric freight locomotives in Southern...",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://electrek.co/wp-content/uploads/sites/3/2026/12/UP_MAIN.jpg?quality=82&strip=all&resize=1200,628",
+   "paragraphs": [
+    "Railroad giant Union Pacific are putting batteries to work on multiple fronts in 2027, testing electric freight locomotives in Southern California while preparing to deploy a mew. battery-powered hybrid switcher concept across its rail yards in a bid to cut costs and carbon emissions.",
+    "Union Pacific deployed the first two Wabtec FLXdrive battery-electric locomotives (BELs) on its Southern California routes last month, beginning a field-testing pilot designed to assess the machines’ reliability and operational fit within the railroad’s existing freight service. The big BELs will be joined by six first-of-their-kind hybrid-electric slugs, co-developed by Union Pacific and its partner ZTR, that promise to cut fuel consumption by more than 80% compared to conventional diesel-electric locomotives.",
+    "We’ve featured Wabtec’s awesome FLXdrive BEL before, and marveled at the immense, massively heavy 2.7 MWh battery packs backed by advanced regenerative braking technology that can capture energy during downhill braking and feed it back into the battery in such a way that, on some routes and in some cases, could mean that the locomotives never need charging.",
+    "The ZTR hybrid switcher locomotive and slug deal, however, is something entirely new – and Union Pacific is excited about it.",
+    "In railroad parlance, a slug is a locomotive without its own engine or generator that draws electrical power from a separate, conventional locomotive known as a mother unit. The mother unit makes the electricity, then sends electrons to the slug drive its traction motors. Railroads have used them for decades to give existing locomotives extra pulling power at low speeds, particularly in switching yards, where heavy loads and frequent starts and stops put a premium on tractive effort.",
+    "What makes the new ZTR-developed slug so smart is that it’s got its own, massively heavy traction battery, so when it hooks up to a conventional diesel-electric locomotive, i t effectively turns the combination into a massive plug-in hybrid that’s expected to slash diesel fuel use by up to 80% in UP’s most extreme use cases.",
+    "“Testing technologies like battery-electric locomotives help us to better understand what’s possible by putting these emerging technologies to work in actual railroad operations,” explained Union Pacific Chief Executive Jim Vena, in an announcement.",
+    "The two Wabtec BELs are part of a larger, four-unit order, while the first of the hybrid unit prototypes was deployed this summer ( see page 34 of Union Pacific’s latest forward-looking financial filing ), with more reliability and feasibility testing set to take place throughout 2027.",
+    "Rising energy costs mean more people than ever are considering solar, and it’s always a good idea to get quotes from a few installers. To make sure you find a trusted, reliable installer near you at a competitive price, check out EnergySage, a free service that makes it easy for you to go solar. It has hundreds of pre-vetted solar installers competing for your business, ensuring you get high-quality solutions and save 20-30% compared to going it alone. Plus, it’s free to use, and you won’t get sales calls until you select an installer and share your phone number with them."
+   ],
+   "lede": "Railroad giant Union Pacific are putting batteries to work on multiple fronts in 2027, testing electric freight locomotives in Southern California while preparing to deploy a mew. battery-powered hybrid switcher concept…",
+   "tags": [
+    "transport"
+   ]
+  },
+  {
+   "url": "https://electrek.co/2026/12/05/port-of-oakland-gets-a-new-charging-depot-and-300-tesla-semis-to-go-with-it/",
+   "title": "Port of Oakland gets a new charging depot",
+   "source": "Electrek",
+   "desk": "news",
+   "published": "2026-12-05T14:31:39+00:00",
+   "seen": "2026-12-05T19:15:48+00:00",
+   "cats": [
+    "News",
+    "electric trucks",
+    "ev charging",
+    "ports"
+   ],
+   "description": "WattEV celebrated the grand opening of its eighth heavy-duty electric truck charging depot with a ribbon cutting this week at...",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://electrek.co/wp-content/uploads/sites/3/2026/12/watt_ev_MAIN.jpg?quality=82&strip=all&resize=1200,628",
+   "paragraphs": [
+    "WattEV celebrated the grand opening of its eighth heavy-duty electric truck charging depot with a ribbon cutting this week at the Port of Oakland. It’s going to be a busy one, too – because the Port used the event to confirm a 300-unit Tesla Semi truck order!",
+    "Along with the opening of Watt EV’s newest charging depot, the Port of Oakland is celebrating its own 100th year of operation in 2027, and it will kickoff its second century with widespread fleet electrification efforts next year, as hundreds of medium- and heavy-duty electric trucks begin to establish a new, zero-emission freight corridor from the Bay Area to Sacramento, the Central Valley, Nevada, and beyond – a huge environmental and quality of life win for Bay Area residents who live and work near the Port.",
+    "“We’re proud to be working with partners like the Port of Oakland, the Bay Area Air District, Tesla and the California Air Resources Board to be able to offer truckers in Northern California an electric transportation ecosystem that will blow away traditional diesel freight hauling,” said Salim Youssefzadeh, CEO and co-founder of WattEV. “Until now, most truck charging infrastructure has been concentrated in Southern California. This project marks a significant milestone for WattEV, Bay Area shippers, and California’s zero-emission freight future.”",
+    "The WattEV charging station will be available to any electric truck doing business on or near the Port, and is capable of charging up to 25 electric trucks at once at 240 kW, or up to seven trucks at 1.2 MW. For those of you doing the math, that makes this a substantial 8.5 MW charging site, which WattEV promises will help cut charging dwell times to under 30 minutes – a number it says will allow its customers to effectively compete with diesel refueling times but, crucially, without overwhelming the local grid.",
+    "“Electric trucks are coming to the Port of Oakland, and PG&E is proud to help power them,” said Madeline Silva, Head of PG&E’s Bay Area Region. “With Flex Connect, we’re connecting WattEV to the grid faster by using smart technology to make the most of the grid we already have, instead of waiting years for upgrades. This means cleaner air for West and East Oakland neighborhoods, as we replace diesel trucks with a clean freight. We’re grateful to WattEV, the Port and our state partners for showing what’s possible when we work together.””",
+    "Too bad there isn’t more economic incentive to clean the air. A pollution tax on diesel would help with a transition payment to companies that switch. The air improvements are that large.",
+    "The first batch of Tesla Semi trucks is expected to arrive before the end of 2026, with the remaining vehicles scheduled for delivery in 2027. The WattEV depot will continue to support other electric vehicles at the port in the meantime.",
+    "Rising energy costs mean more people than ever are considering solar, and it’s always a good idea to get quotes from a few installers. To make sure you find a trusted, reliable installer near you at a competitive price, check out EnergySage, a free service that makes it easy for you to go solar. It has hundreds of pre-vetted solar installers competing for your business, ensuring you get high-quality solutions and save 20-30% compared to going it alone. Plus, it’s free to use, and you won’t get sales calls until you select an installer and share your phone number with them."
+   ],
+   "lede": "WattEV celebrated the grand opening of its eighth heavy-duty electric truck charging depot with a ribbon cutting this week at the Port of Oakland.",
+   "tags": [
+    "transport"
+   ]
+  },
   {
    "url": "https://www.pv-magazine.com/2026/12/05/standalone-pv-is-pretty-much-dead-in-germany/",
    "title": "‘Standalone PV is pretty much dead in Germany’",
@@ -314,6 +410,32 @@
    ]
   },
   {
+   "url": "https://www.pv-magazine.com/2026/12/05/putting-two-and-two-together/",
+   "title": "Putting two and two together",
+   "source": "pv magazine",
+   "desk": "news",
+   "published": "2026-12-05T05:00:00+00:00",
+   "seen": "2026-12-05T19:15:48+00:00",
+   "cats": [
+    "Technology & Products",
+    "Modules",
+    "perovskites",
+    "tandem cells"
+   ],
+   "description": "Every major PV manufacturer has invested in perovskite tandems in one form or another, and while the technology is widely seen as having a role to play in the future of PV, widespread commercial application seems to remain perpetually just out of reach. Adopting a \"four terminal\" approach, depositing the perovskite cell onto glass rather than the silicon cell surface, could open up faster and less risky routes to market.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://www.pv-magazine.com/wp-content/uploads/2026/12/23655-scaled.jpeg",
+   "paragraphs": [
+    "In a research setting, many of the highest-performing perovskite-silicon tandem devices fabricated to date have taken a “two-terminal” approach, where the perovskite layer is deposited onto the surface of the silicon cell, and the cells are then interconnected into the module. Manufacturers focusing on this approach say it has advantages, including higher potential for efficiency …"
+   ],
+   "lede": "Every major PV manufacturer has invested in perovskite tandems in one form or another, and while the technology is widely seen as having a role to play in the future of PV, widespread commercial application seems to…",
+   "tags": [
+    "industry",
+    "power"
+   ]
+  },
+  {
    "url": "https://electrek.co/2026/12/04/samsung-sdi-ships-its-first-us-made-lfp-batteries-from-its-stellantis-plant/",
    "title": "Samsung SDI ships its first US-made LFP batteries from its Stellantis plant",
    "source": "Electrek",
@@ -502,6 +624,21 @@
     "Gamazaychikov recommends using the term “model development” rather than “training” to better reflect the ongoing nature of the activity behind an AI model. The report also recommends that companies report two energy footprints: one for the energy used to generate outputs and another for that used in development."
    ],
    "lede": "A new study estimates just how much energy AI model development is using."
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNX2pRZGY1VjBjQnp5U0w0UTFNWGhXd1RYTTlrMnFobFZqRXlULUNYUE82MmNmTVBmdUhISHpSY2xCeFV4Ui1qNU9nMUV6Wm95Y1dPYkxKb0hXbVhnZm9IQ0dqRWFVVjl2cFROWXVZbEdFM0ROYWxlc21JOEw0U0JoU3hMelBjaUxtVlpTQ3VpeTVGTUJYQXd6Ul9fSGVIdlNlN0hlSWxnTXhob2xVd1BZ?oc=5",
+   "title": "Brazil’s Battery Storage Push Draws $3.6 Billion in Auctions",
+   "source": "Bloomberg",
+   "desk": "news",
+   "published": "2026-12-04T21:10:13+00:00",
+   "seen": "2026-12-05T19:15:48+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true,
+   "tags": [
+    "policy",
+    "power"
+   ]
   },
   {
    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE10UFR4TEV0cHY2bFY4YndDWUJZSm9PUDUwN2c0Ni01cDFMdUlfRDNPMHduUVlIUEFYS1BVVXE3aFBxTU5MQlg2VlFOSnRuMGdqOGZUNklfQTlLakVmemNJYw?oc=5",
@@ -3250,6 +3387,17 @@
    ]
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPU0pPX2FmdmNpdFdDNGgtMmEwaEw3YzhkUEhTLWVfNVV3anhCcV9tb3MzWS1xQXR3aVI5NzFOa0JndjJDbTBIblhiR09QeE9TWjVPTXNaanJGaG5hM1djQXFSQ3V4ODJwTnl4RjduUm1kM0EwZExmRDJ0TnlycGIyMGs5elZ1LVkwR3ctZl9EdTZ5VlM2MTRFOXAxalJnVXp5ZkNTN1ZtODQyRFZsNmJVZVE1WQ?oc=5",
+   "title": "Ford to end car production in Germany after nearly a century",
+   "source": "Reuters",
+   "desk": "news",
+   "published": "2026-12-03T08:00:00+00:00",
+   "seen": "2026-12-05T19:15:48+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://www.energy-storage.news/video-choosing-and-negotiating-with-your-bess-optimiser/",
    "title": "VIDEO: Choosing and negotiating with your BESS optimiser",
    "source": "Energy-Storage.news",
@@ -3288,6 +3436,20 @@
    ]
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxORVRZeU9KaG9WUS1hczQxWVR0NWRXVUFzLVpjOTdfQWRTR0JWcmd3UVVjeGg5Yk5VMlpndERqSkxmV3BNQmhiUVBlczJ2S2ppRUh2X2N0Mm9yTGpiTXRuYzlYM3JiVEktZXV5Z3ZnTG9oTU5EdUtuU1dQTFVNaGtEZzlqbDNVZFdoS0NTSG5LaGZVd2hTUjhab1UwU3c4Qlptb19RWVdyYlZUOU9iMkE4?oc=5",
+   "title": "Hyundai Opens $2 Billion EV Plant Into Tougher Global Market",
+   "source": "Bloomberg",
+   "desk": "news",
+   "published": "2026-12-03T05:49:00+00:00",
+   "seen": "2026-12-05T19:15:48+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true,
+   "tags": [
+    "transport"
+   ]
+  },
+  {
    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQZjEwLVNNVTVDM1VrR09QelRDMnIxWEFmdVR1SF9uN0pZSE5ZOS00Zmp6ay1VY1I5dldyN0FVX2tTcUpqNkhYRFFrRlhBMUU2ZlB1RzFoWUZad1ZsbXpJWWdPUHRXMnNiNE1VSy03c3A5bUdBYVFGYkNpUVdYVDRLbG8ybDdaNVdLaC1HZkNJUjNyOHBaQVZWSkN6cU9KQQ?oc=5",
    "title": "Watch EU's Top Diplomat on Standing Up to Russia",
    "source": "Bloomberg",
@@ -3314,6 +3476,17 @@
    "tags": [
     "power"
    ]
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPOXdranNPLWQ1REk4ZlFaTzhqdXVYbldBMEhmSFRwT0lMQlBubnBqR1E5RFlFd3k3Wk9TN2x2MnRYN3VIM29hdENOZnVBa0RFc1VqbHJfUVFXSjVlN3lFd1NMbGM0RDd2dWtZbDQ1R1huUXpIR3VlTW55TEE4M3hPeEozV0ZMd2tBbVR1a0V1UG5scGZrc09lWm1ob1dxS0htVUxCVmY2QjJBRlB3SGFPQTNGUW9lZw?oc=5",
+   "title": "VinFast’s Third-Quarter Loss Widens Amid Overseas Cost Pressures",
+   "source": "Bloomberg",
+   "desk": "news",
+   "published": "2026-12-03T01:24:00+00:00",
+   "seen": "2026-12-05T19:15:48+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
   },
   {
    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBQOHN4RmpRa05WM1lPNWRWR2ZCS0FFYkFQajk3Y2FqVVNjSEQxYmhjMGZBelk2Y19NamJ5WVdRMFBRQWdIQU9BbzdfX2NuQ1FZaGhYT3lFNzRJdnZMM1UzRThhUQ?oc=5",
@@ -4033,6 +4206,20 @@
    ]
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOQUctY0ZKb2g4bnZXRjVWT2F5ZGZCNV9iZkdLdWNfQ08tYm55SFZlYlZrMU4zaU9DLUJ5cnpEY2d0M28zOTMwbmlVZ2pVNTdnX0NnS2ZYYmQxMVVVaGxaRElCSE9FeTE0RlhSdEZuUl9pLVRiSGFRTmt4Q2pCblJ3d0NXUk9La3hfWXF5ZlBVQzNXMWJYV3RZOVJZSE42ZkNOM2F5M29vMG1OSW5YNWxFajhzSEw?oc=5",
+   "title": "Europe Power Prices Surge to 2022 High as Wind Output Collapses",
+   "source": "Bloomberg",
+   "desk": "news",
+   "published": "2026-12-02T13:35:30+00:00",
+   "seen": "2026-12-05T19:15:48+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true,
+   "tags": [
+    "power"
+   ]
+  },
+  {
    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOY3MzbUxMXzRqQVltM3gwMUg3c2JuOEhXU1V6djBCTHFuNHZaQ3dNMDBlb01vR2dLZVhmQmpXZnM5OFJmUGt2ZTVWalpoRlBCMnVQc0JIdzl5WER1SFRQWTFBMHdKNkFMWFR3SnNadHJTMmRGdkhDUlN1enJrNkhoYzNmMXZFWTZaU1VWRGtrbmFVMnlIUzBoUFBxemE3UTJfdXczNXIyS2lhRk1RLWltRXNsaXc?oc=5",
    "title": "EDP Eyes European Growth But Warns About Grid Bottleneck Threat",
    "source": "Bloomberg",
@@ -4153,6 +4340,20 @@
    "lede": "Good Machine CEO Dave Solomon on prioritizing product repairability and designing solutions that underserved markets actually need.",
    "tags": [
     "policy",
+    "power"
+   ]
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNeGtjTkxFb0tFTF9LX1BtQk5CdXVNRFRjLUx4WGg2M01LYlNDTU44Yk04ZkM1Tll6a0FBcmFJS3gxSHdrSWRGSWZxRFZrQ1dwWEM5ZWZSXzhsRnNBR2FqZXZXdUNRVzVWT1VfbUV0VHY2dW5pd0lzUWF6U29TX3l6MGRCZFBySGtoOGxyeTVkNzFTSzFCQ1FtcWxnM2U5a19XUUxOUFFZUWZxMVVrd3VhTUpR?oc=5",
+   "title": "Japan to steer data centres to power-rich sites to meet rising demand",
+   "source": "Reuters",
+   "desk": "news",
+   "published": "2026-12-02T12:55:23+00:00",
+   "seen": "2026-12-05T19:15:48+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true,
+   "tags": [
     "power"
    ]
   },
@@ -4354,6 +4555,20 @@
    "tags": [
     "policy",
     "power"
+   ]
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNQ1NWSDZfNmd3MUZLUjhVdGpqMXFGZWdTSnpvX1RGS1dlZGc3eTE4LUktdWt2MTNzS2ExeTFtSG5GdmFiT3pNUnBESW5VeTI1VzZuUXJ1aXFTdGkyZ2t2anZDZXRpV2ZKZ3ZsZlNPajByRnFWcEVzU0hvM1dJYzQtWDBiQmtERjE3bFN3UjVxNHA0WFdFSWRKRi1XRnBGaTBHRlV1SS1PckF0a0Y1TXl1Ug?oc=5",
+   "title": "EU Environment Lawmakers Reach Deal on Carbon Reform Changes",
+   "source": "Bloomberg",
+   "desk": "news",
+   "published": "2026-12-02T11:41:52+00:00",
+   "seen": "2026-12-05T19:15:48+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true,
+   "tags": [
+    "policy"
    ]
   },
   {
@@ -4838,6 +5053,22 @@
    "image": "https://electrek.co/wp-content/uploads/sites/3/2026/12/Janus-Electric-US_MAIN.jpg?quality=82&strip=all&resize=1200,628",
    "lede": "Battery-powered semi truck startup Janus Electric has put its first-ever US diesel-to-electric truck conversion to work, bringing electric power and...",
    "tags": [
+    "transport"
+   ]
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPTzIxbUR4V2lCaVlvN2dwMl9jX1JvUmpSRVZyUzZ2VE0yT2U5dlJLY0ZlQUdUNFcwMkk4NUgtUnpubVhaVHF2cXJmNG5OXzNjSERycXV5NHVQanJ5Y1ZyY0wxbDFtdThjQjRFVVR1ckZ0Z0tGaHVrVUE2eDlwWXhUMEVBc3ZxMVFQTi1LYjhhOXFBODItNkxxcnJIMTdkU1NHMEg3VlU4QzliYUYyYU1tWU9ndG4?oc=5",
+   "title": "South Korea Plans EV Subsidy, Tax Credit Overhaul to Counter BYD",
+   "source": "Bloomberg",
+   "desk": "news",
+   "published": "2026-12-01T23:30:00+00:00",
+   "seen": "2026-12-05T19:15:48+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true,
+   "tags": [
+    "china",
+    "policy",
     "transport"
    ]
   },
@@ -10791,268 +11022,6 @@
    "lede": "The two agrivoltaic facilities will accommodate pheasant and partridge farming in France’s Loiret department. Both projects are expected to become operational in the summer of 2027.",
    "tags": [
     "power"
-   ]
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQM3lPSk9rZ0lOYUdCZVdBdUFob2dKYlJOUFJlaXluSFBuMGlyR3RVVXNOTldPUmhpbDQ5R2hhNlc3cFBDX2xDWGJuTjNTeExMVjMxTGJETXdEdVMzS1AzVWlyNnNUNF93RVU5bnhPdEE5Rzg5TFJ5bzN3bkVMVkc4Vkp6bU0tTnlrZ0ZZRXJKTkNoNE53VXZzeThOZ1l0d0VPamFna3RKUmFPc3c?oc=5",
-   "title": "A rights-based energy transition: Impacts, opportunities and challenges",
-   "source": "IRENA",
-   "desk": "analysis",
-   "published": "2026-11-26T07:36:14+00:00",
-   "seen": "2026-11-27T02:12:27+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true,
-   "tags": [
-    "transport"
-   ]
-  },
-  {
-   "url": "https://www.pv-magazine.com/2026/11/26/microchannel-heat-pipe-cuts-solar-panel-temperature-by-15-5-c/",
-   "title": "Microchannel heat pipe cuts solar panel temperature by 15.5 C",
-   "source": "pv magazine",
-   "desk": "news",
-   "published": "2026-11-26T07:21:02+00:00",
-   "seen": "2026-11-26T08:21:35+00:00",
-   "cats": [
-    "Research & Development",
-    "Cells & modules",
-    "Modules"
-   ],
-   "description": "UK and Chinese researchers have developed a photovoltaic-thermal module that uses a microchannel heat pipe to cool solar cells and recover waste heat. The system achieved a weighted overall energy efficiency of 78.94% under optimized operating conditions.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://www.pv-magazine.com/wp-content/uploads/2026/11/1-s2.0-S135943112604055X-gr1_lrg.jpg",
-   "paragraphs": [
-    "Scientists from the United Kingdom’s University of Nottingham and China’s Shandong Jianzhu University have developed a photovoltaic-thermal (PVT) module that uses a microchannel heat pipe (MCHP) to cool a solar panel and transfer waste heat to water.",
-    "The research team also developed a quasi-two-dimensional mathematical model to investigate the impact of key design parameters on the performance of the PVT-MCHP module.",
-    "“The optimal MCHP length ratio and cooling water flow rate are identified to provide practical design guidelines for balancing thermal efficiency against pumping power consumption,” the group explained. “Pumping power consumption is considered in electrical efficiency calculation to present a realistic assessment of net electrical energy output.”",
-    "The researchers initially developed the model in MATLAB to simulate heat transfer through the PV module, microchannel heat pipe, and water manifold. The model simulated refrigerant evaporation, condensation, and capillary return, while accounting for pumping power consumption in the calculation of net electrical efficiency.",
-    "The academics then built a prototype by bonding a commercial 210 W polycrystalline silicon solar panel to the evaporator section of a flat heat pipe via thermally conductive silicone. The heat pipe featured parallel channels with internal cross sections of 9 mm × 9 mm and axial grooves measuring 0.75 mm × 0.75 mm.",
-    "The scientists used R141b as the refrigerant and attached a dual-passage water manifold to the condenser section of the heat pipe. A pump circulated water through the manifold and a storage tank.",
-    "The team placed the prototype and a conventional PV panel side by side under an indoor solar simulator, with irradiance levels ranging from 200 W/m² to 940 W/m². The ambient temperature and water inlet temperature were kept constant at 37 C and 35.5 C, respectively, while the water flow rate was set at 0.138 m³/h.",
-    "After temperatures and electrical output stabilized at each irradiance level, the researchers measured electrical performance with a PV current-voltage analyzer.",
-    "“The MCHP maintains the PV temperature at 67.66 C, and the module reaches an electrical efficiency of 11.15% under the ambient temperature of 37 C and solar irradiance of 940 W/m2, whereas the conventional PV temperature goes up to 83.13 C and electrical efficiency is only 10.18% under the same test condition,” the scientists said. “The PV/T-MCHP module achieves average electrical, thermal, and weighted overall efficiencies of 11.87%, 47.10%, and 73.71%, respectively, in the solar irradiance range of 200 to 940 W/m2.”",
-    "The analysis showed that electrical efficiency decreased as the cooling water inlet temperature increased. Electrical efficiency also increased with the water flow rate up to 0.2 m³/h, before declining at higher flow rates. Thermal efficiency showed only marginal improvements beyond this threshold."
-   ],
-   "lede": "UK and Chinese researchers have developed a photovoltaic-thermal module that uses a microchannel heat pipe to cool solar cells and recover waste heat.",
-   "tags": [
-    "china",
-    "power"
-   ]
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPYTMwdFFNR3ZkUzJ5LUcxWkFpRDQ2UHllRWY5RW9Jam5nWVh4bGVsQTJTNk5EZWc2eEJaMnlRaE4yYUx6VWNVeVNFNjROSjEyM3FVYmNDNmtsUENLN1hDWTZadjBPTVo2SGtWLXJBYjFGU3FFVHEwZ1FNOUExb25JMHFhdlV0emNGZDNyektsOVR0eDVfenJRVGlRUTJsc1lnQ1VQOFlGX2RHUEVsN0ZEWTNB?oc=5",
-   "title": "Kenya Emerges as Top Destination for Chinese Solar Components",
-   "source": "Bloomberg",
-   "desk": "news",
-   "published": "2026-11-26T07:18:00+00:00",
-   "seen": "2026-11-26T19:01:56+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true,
-   "tags": [
-    "china",
-    "power"
-   ]
-  },
-  {
-   "url": "https://www.pv-magazine.com/2026/11/26/more-than-4-1-gw-of-large-scale-solar-projects-advance-across-mexico-since-september/",
-   "title": "More than 4.1 GW of large-scale solar projects advance across Mexico since September",
-   "source": "pv magazine",
-   "desk": "news",
-   "published": "2026-11-26T07:12:56+00:00",
-   "seen": "2026-11-26T08:21:35+00:00",
-   "cats": [
-    "Markets & Policy",
-    "Highlights",
-    "Utility-scale"
-   ],
-   "description": "New environmental approvals, generation permits, construction milestones and power purchase agreements highlight the continued expansion of Mexico’s utility-scale solar pipeline, with battery energy storage featuring prominently across the latest developments.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://www.pv-magazine.com/wp-content/uploads/2022/09/14.png",
-   "paragraphs": [
-    "Mexico’s utility-scale solar project pipeline continues to expand, with developments advancing across 15 states since September 10, according to a review of projects reported by pv magazine México.",
-    "Developers have submitted new environmental impact assessments to Mexico’s Ministry of Environment and Natural Resources (Semarnat), while other projects have secured environmental approvals, generation permits, equipment supply agreements or long-term electricity supply contracts.",
-    "Among the largest developments are a 621.17 MW solar plant in Veracruz, a 400 MW project in Jalisco and a 269 MW solar-plus-storage facility backed by a corporate power purchase agreement (PPA) in Coahuila.",
-    "In Veracruz, Semarnat has granted conditional environmental authorization to the 621.17 MW Cerro Colorado Solar project, promoted by Desarrollos y Soluciones Energéticas Eirene in the municipalities of Sayula de Alemán and Texistepec. The facility will feature 941,166 solar modules rated at 660 W and 1,803 Huawei inverters. The project covers approximately 1,063 hectares and includes battery energy storage, although its capacity has not been disclosed. Construction is expected to take two years. pv magazine México",
-    "In San Luis Potosí, Transformaes Creación Sostenible has submitted the 190.94 MW Parque Solar Peñasco project for environmental assessment. The development will have a nominal capacity of 150 MW and a 60.19 MW/240.77 MWh battery energy storage system (BESS). It will incorporate 289,296 Longi bifacial modules, Nextracker single-axis trackers and Power Electronics inverters, alongside Fluence Smartstack battery containers. Construction is expected to take 18 months.",
-    "In Campeche, Global Solar América 3 has obtained conditional environmental approval for its Planta Fotovoltaica Campeche project. The facility will be developed in two phases, increasing its installed capacity from 130.026 MWp to 180.08 MWp. The development will include 253,634 bifacial modules, battery storage and a 26.92 km transmission line. The project was previously selected under the mixed-investment scheme organized by Mexico’s Federal Electricity Commission (CFE).",
-    "In Coahuila, Atlas Renewable Energy and Mexican mining group Industrias Peñoles have signed a 20-year PPA supporting the development of a 269 MW solar-plus-storage project. The facility is expected to supply 550 GWh of electricity annually, with deliveries scheduled to begin in the first half of 2029. The project’s official name and battery storage capacity have not been disclosed.",
-    "In Jalisco, Mexico’s National Energy Commission (CNE) has granted a generation permit to the 120.71 MWac FV Cuquío project, developed by Green Park Energy, part of Spanish energy group Cox. The facility will incorporate 31.09 MW/96.23 MWh of battery storage and is expected to generate approximately 298.7 GWh annually. Construction is scheduled to begin in June 2027, with commercial operation targeted for December 2028.",
-    "Green Park Energy has also secured generation permits for its 145.31 MWac FV Villa Juárez project in Aguascalientes, incorporating 118.94 MWh of battery storage, and its 156.78 MWac FV San Diego de la Unión development in Guanajuato, featuring 137.22 MWh of storage."
-   ],
-   "lede": "New environmental approvals, generation permits, construction milestones and power purchase agreements highlight the continued expansion of Mexico’s utility-scale solar pipeline, with battery energy storage featuring…",
-   "tags": [
-    "policy",
-    "power"
-   ]
-  },
-  {
-   "url": "https://www.pv-magazine.com/2026/11/26/1-gw-solar-capacity-reaches-fid-in-q3-2026-a-confident-cer-boosts-2027-projection/",
-   "title": "Australia sees 1 GW of solar capacity reach FID in Q3",
-   "source": "pv magazine",
-   "desk": "news",
-   "published": "2026-11-26T06:52:16+00:00",
-   "seen": "2026-11-26T08:21:35+00:00",
-   "cats": [
-    "Applications & Installations",
-    "Markets & Policy",
-    "Batteries",
-    "Modules",
-    "Utility-scale"
-   ],
-   "description": "Following a record 5 GW of large-scale renewable energy investment to the end of Q3 2026, the Clean Energy Regulator has raised the lower bound of its 2026-2027 FID projection from 6 GW-8 GW, up to 8 GW-16 GW.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://www.pv-magazine.com/wp-content/uploads/2026/11/Ganymirra-and-Majors-Creek-Solar-Power-Station-Artist-Impression-scaled-1.jpeg",
-   "paragraphs": [
-    "Following a record 5 GW of large-scale renewable energy investment to the end of Q3 2026, up from 4.9 GW in 2025, the Clean Energy Regulator (CER) has raised the lower bound of its 2026-2027 final investment decision (FID) projection from 6 GW-8 GW, to 8 GW-16 GW.",
-    "“In the Q4 2025 Quarterly Carbon Market Report (QCMR), we projected that between 6 and 16 GW of large-scale renewable generation capacity would reach FID over 2026 and 2027. The record level of investment activity observed during 2026 has significantly reduced downside risks to this outlook,” the Q3 2026 QCMR report says.",
-    "Of the nine projects to reach FID in Q3 2026 totalling 2.1 GW, five received support under the Capacity Investment Scheme (CIS) including two solar projects in Queensland, the 150 MW Ganymirra Solar Power Station and 150 MW Majors Creek Solar Farm.",
-    "It was the fourth-strongest quarter for solar with 1 GW of capacity reaching FID. By mid-November 2026 all investments moved year-to-date FID to 5.5 GW.",
-    "“Solar accounted for 3.5 GW of FID in 2026 to date,” the report says. “Australian Renewable Energy Agency’s (ARENA) update to their Ultra Low-cost Solar white paper identified a range of opportunities to reduce the cost of deploying utility-scale solar in Australia, which could continue to strengthen the investment case for both standalone solar and hybrid solar-and-storage projects.”",
-    "The report also says the ARENA paper highlights improved cell and module efficiency, innovation in construction and deployment models, including automation, prefabrication, modular delivery, and digital and data-driven operational and maintenance optimisation as potential pathways to lower project costs.",
-    "The CER’s new large-scale battery pipeline tracker recorded 3.4 GW and 13.8 GWh of storage capacity reaching FID in Q3, taking the 2026 total to date to 5.1 GW and 20 GWh, where average capacity more than doubled from 265 MWh in 2025 to 621 MWh in the year so far.",
-    "Projects to reach FID included the 2,200 MWh Richmond Valley Solar Farm BESS in New South Wales (NSW), and the 1,860 MWh Baranduda Electrical Energy Reserve and 1,200 MWh Moorabool Battery, both in Victoria.",
-    "In Queensland, the 1,215 MWh Stage 3 South Pine Supernode BESS and 800 MWh Koolunga BESS, supported by the CIS, in South Australia (SA).",
-    "The QCMR cites the Australian Electricity Market Operator (AEMO) as reporting that average large-scale battery discharge also more than tripled year-on-year and that large-scale batteries set prices in a record 48% of National Electricity Market (NEM) dispatch intervals."
-   ],
-   "lede": "Following a record 5 GW of large-scale renewable energy investment to the end of Q3 2026, the Clean Energy Regulator has raised the lower bound of its 2026-2027 FID projection from 6 GW-8 GW, up to 8 GW-16 GW.",
-   "tags": [
-    "policy",
-    "power"
-   ]
-  },
-  {
-   "url": "https://www.pv-magazine.com/2026/11/26/indian-utilitys-300-mw-round-the-clock-renewables-tender-yields-tariffs-from-0-048-kwh/",
-   "title": "Indian utility’s 300 MW round-the-clock renewables tender yields tariffs from $0.048/kWh",
-   "source": "pv magazine",
-   "desk": "news",
-   "published": "2026-11-26T06:47:30+00:00",
-   "seen": "2026-11-26T08:21:35+00:00",
-   "cats": [
-    "Markets & Policy",
-    "India",
-    "Utility-scale"
-   ],
-   "description": "Noida Power Co. Ltd. has awarded 85 MW to ReNew and 215 MW to Purvah Green Power. The selected developers will supply renewable energy from projects integrated with storage under 25-year power purchase agreements.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://www.pv-magazine.com/wp-content/uploads/2026/10/Jasper_County_Indiana-scaled.jpg",
-   "paragraphs": [
-    "NPCL launched the tender to procure 300 MW of RTC power from interstate transmission system (ISTS)-connected renewable energy projects integrated with energy storage systems through tariff-based competitive bidding.",
-    "The selected developers will implement the projects on a build-own-operate (BOO) basis. NPCL will sign 25-year power purchase agreements (PPAs) with the winning bidders for the contracted capacity.",
-    "Under the tender terms, developers must supply at least 50% of the contracted capacity in each time block outside peak hours throughout the PPA period. During peak hours, they must supply at least 90% of the contracted capacity in each time block.",
-    "To optimize renewable energy generation, developers may sell surplus electricity to third parties or through power exchanges without obtaining a no-objection certificate from NPCL.",
-    "NPCL has previously participated in renewable energy procurement exercises in Uttar Pradesh. In October 2018, the New and Renewable Energy Development Agency of Uttar Pradesh (UPNEDA) launched a 550 MW solar tender, earmarking 50 MW for NPCL under a 25-year PPA. The tender set a tariff ceiling of INR 3.10/kWh.",
-    "In August 2026, the Solar Energy Corp. of India (SECI) concluded its 1 GW RTC renewable energy tender at tariffs ranging from INR 5.25/kWh to INR 5.26/kWh. In November 2025, Railway Energy Management Co. Ltd. (REMCL) awarded 1 GW of RTC renewable energy capacity at INR 4.35/kWh, with ReNew and Purvah Green Power securing 200 MW and 180 MW, respectively.",
-    "This content is protected by copyright and may not be reused. If you want to cooperate with us and would like to reuse some of our content, please contact: [email protected]."
-   ],
-   "lede": "Noida Power Co. Ltd. has awarded 85 MW to ReNew and 215 MW to Purvah Green Power. The selected developers will supply renewable energy from projects integrated with storage under 25-year power purchase agreements.",
-   "tags": [
-    "policy",
-    "power"
-   ]
-  },
-  {
-   "url": "https://www.pv-magazine.com/2026/11/26/beyond-silicons-ceiling-the-acceleration-of-perovskite-solar/",
-   "title": "Beyond silicon’s ceiling: The acceleration of perovskite solar",
-   "source": "pv magazine",
-   "desk": "news",
-   "published": "2026-11-26T06:35:29+00:00",
-   "seen": "2026-11-26T08:21:35+00:00",
-   "cats": [
-    "Technology & Products",
-    "Manufacturing",
-    "Solar Manufacturing USA"
-   ],
-   "description": "Perovskite tandem manufacturers are moving past laboratory efficiency records to prioritize long-term field durability, bankability, and gigawatt-scale commercial production.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://www.pv-magazine.com/wp-content/uploads/2025/11/Swift-Solar-Tandem-1536x1152-1.jpeg",
-   "paragraphs": [
-    "Beyond standard single-junction silicon solar technologies, which are rapidly approaching their theoretical efficiency ceilings, the solar industry is turning to perovskite tandem architectures to unlock the next wave of energy yield and cost reductions.",
-    "At a panel session during Solar Manufacturing USA 2026, hosted by pv magazine USA, industry executives and researchers outlined how leading developers are taking perovskite-on-silicon tandems out of the laboratory and into commercial deployment.",
-    "Ralf Preu, director of photovoltaics at Fraunhofer Institute for Solar Energy Systems ISE, put the technology shift into historical perspective, reflecting on how far solar manufacturing has progressed.",
-    "“My journey is more than 30 years in PV,” Preu noted, recalling an early visit to a 10 MW plant in Camarillo, California, which was once one of the three largest production sites in the world. “It’s great to see that with all the production sites, what was manufactured there in a year, we have it now in a few hours.”",
-    "Preu highlighted the absolute physical necessity of moving past single-junction silicon, pointing out that industrial cell efficiencies have drawn dangerously close to theoretical boundaries.",
-    "“The efficiency limit for silicon single junction is 29.4%. That’s the maximum you can get out of a solar cell, and we are now – with the announcement of Longi – we are so close to that with 28.1%. And even if we look at the module, we are at 26.4% efficiency. Obviously, there is not much to squeeze out of that theoretical efficiency limit anymore.”",
-    "To break through this wall, multijunction architectures are essential. “The main objective, how to get beyond that, is to go for tandems, and if you look at the potential of a perovskite-silicon tandem two-junction cell, this is at 43.2%, so 14% absolute more,” Preu explained, adding that triple junctions can eventually push theoretical efficiencies beyond 50%.",
-    "While early-stage perovskite research focused heavily on efficiency records, current efforts prioritize bankability, long-term outdoor stability, and scalable manufacturing. Presentations from Oxford PV, Caelux, Swift Solar, Tandem PV, and CubicPV highlighted distinct approaches to bridging the gap between gigawatt-scale production and commercial reliability.",
-    "The industry milestone of sending commercial perovskite products to field installations is no longer a distant projection. Dr. Laura Miranda, chief strategy officer at Oxford PV, detailed the company’s transition from early R&D to active manufacturing at its pilot line in Brandenburg an der Havel, Germany.",
-    "Oxford PV’s product strategy centers on its Centauri and Pegaso series modules, targeting mainstream utility installations alongside lightweight specialty applications."
-   ],
-   "lede": "Perovskite tandem manufacturers are moving past laboratory efficiency records to prioritize long-term field durability, bankability, and gigawatt-scale commercial production.",
-   "tags": [
-    "industry",
-    "power"
-   ]
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOTVlRN2V2QW5PbFJLQmQtYXMwczlVUWtmWGQ4M3RNZTJsZldXMFJBUUluQ0ltNzMtSUxkazFSMkZwVXVCbHREUUpXRVE5S3RydG96b0pzcm9GWVJGN3JvLThJM21oaEdBNDFZNGlNTWNxMEtHSndDZUV3SnBydW52dnJWekVmUFBJUlUyaWpjSzBZRVNLRlV4bmlReVd1V0J2bDhzX3M3WUdiU05x?oc=5",
-   "title": "Chinese Carmakers Double Sales in Europe on Hybrid Demand",
-   "source": "Bloomberg",
-   "desk": "news",
-   "published": "2026-11-26T06:15:00+00:00",
-   "seen": "2026-11-26T19:01:56+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true,
-   "tags": [
-    "china",
-    "transport"
-   ]
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNYTJ4c0t5ejRlU2QzdGl6MTA2TDBHUkR3M0FCaWE1MGRwem1YbEl0M2xRcHNkbGZvZWlhMzgyMTN5UDBNdHpyM1NPeWJGc2pKaV9ubjJYei01TEdERVU1bHkwOFFrWDlqeEZjcXNfVEp6QW1udUNPOGhENm9TcnI4THdWZ0RFeThtdGdtWHVzS01mR0lpT3dvYzlUdXRVZFhVNVpVcWVVMkZDTVpmci00cmJ3?oc=5",
-   "title": "Stocks and Bonds to Watch as Spain’s Voters Head to the Polls",
-   "source": "Bloomberg",
-   "desk": "news",
-   "published": "2026-11-26T06:00:00+00:00",
-   "seen": "2026-11-26T19:01:56+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPd3haZjlkaW9ySDJiNGpUQkFVWEZaekFmQmtqamVxUDlmQjVVWTJQWEZfbzBjeG4zY2hqdURHZVN3TkwyR2p6cTRnVHZleGUyR0hyZTAxQmNpS0hzZTI5ZHRWT19VZHl2OUlid2lua01tekMyWFJMaEt4NTdRQXBWRXNYd29LV0hBQnZ0OFI4OFBJZWVnRGFhbzY4OXJFYjBVblNpS2JDU2xnLVN2NWVfX3Rqakk1S2xMZ3p5RFEycC12Nm9x?oc=5",
-   "title": "Poland’s $1 Trillion Economy Faces Reckoning as Challenges Mount",
-   "source": "Bloomberg",
-   "desk": "news",
-   "published": "2026-11-26T05:00:00+00:00",
-   "seen": "2026-11-29T10:26:21+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQRENja0JkWDdhN1IxV05MWGpJc1laZGVDQ09BMjl4MjBJVEVFTmNUeEE2V2FGWWhQazBaN2F1cy1jTzUxOHIxaHNJTmQ1bUtyZWhsRlVZMVlXWkFCbG1rRDJkaU1mUHhkNlJwdGxCSnBCbFpUbkNEeGZta2lhLVJPbW9vVl9vS0RVMG1Ha3I5Uk1PTndYVzRUcmdBZV94bkUzaGVTYjNBa08?oc=5",
-   "title": "Why the Global Solar Buildout Is Starting to Slow Down",
-   "source": "Bloomberg",
-   "desk": "news",
-   "published": "2026-11-26T05:00:00+00:00",
-   "seen": "2026-11-26T19:01:56+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true,
-   "tags": [
-    "power"
-   ]
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOMmZTTk1adlJuZ2Z4cWtfeUxQNUdqLTRYeGtWdkpRb1ZmYmxxWVJqS2QtSy02ckpxZDAtODZwckFrZ2tTRTh2cTJnS0NQbXVXQ0p2ZnBPVDZPazhKODdKUVNZT3BzNlRWZmVsRDNMMVFOeENULUkzQkFjM3VKZ2gzUVBCYzhMLXVUdWVJS05jekNFdHR3UC1Qb2NRR1p1OFJ0Q2NzTjJES193UzJo?oc=5",
-   "title": "Xpeng Says Its Humanoid Robot Will Cost the Same as an EV",
-   "source": "Bloomberg",
-   "desk": "news",
-   "published": "2026-11-26T04:30:00+00:00",
-   "seen": "2026-11-28T02:43:12+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true,
-   "tags": [
-    "transport"
    ]
   }
  ],
