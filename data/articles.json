@@ -1,49 +1,318 @@
 {
- "updated": "2026-12-05T01:49:22+00:00",
+ "updated": "2026-12-05T10:43:59+00:00",
  "briefing": {
-  "headline": "Clean-energy finance, AI’s power demand and the grid",
-  "period": "Nov 28–Dec 4",
-  "made": "2026-12-04T19:05:55+00:00",
+  "headline": "The grid, clean-energy finance and AI’s power demand",
+  "period": "Nov 29–Dec 5",
+  "made": "2026-12-05T10:43:59+00:00",
   "bullets": [
    {
-    "text": "The project combines four-hour energy storage with grid-forming capabilities and an electrolyte leasing model to reduce upfront investment costs.",
+    "text": "The 700 MW Celtic Interconnector project is targeting full commercial operations in Q4 2028 when it will provide enough power for 450,000 homes.",
     "source": "pv magazine",
-    "url": "https://www.pv-magazine.com/2026/12/04/china-connects-100-mw-400-mwh-grid-forming-vanadium-flow-battery-storage-plant/",
-    "theme": "clean-energy finance"
-   },
-   {
-    "text": "Energy-Storage.news Premium hears from Sabah Bayatli, president of OCI Energy, at RE+ 2026, on interconnection delays, tax credits, and data centres.",
-    "source": "Energy-Storage.news",
-    "url": "https://www.energy-storage.news/tariffs-feoc-and-interconnection-delays-compound-for-us-bess-developers-says-oci-energy-president/",
-    "theme": "AI’s power demand"
-   },
-   {
-    "text": "The approval requires Meta to pay for all costs associated with the plant.",
-    "source": "Utility Dive",
-    "url": "https://www.utilitydive.com/news/texas-puc-approves-el-paso-electrics-500m-gas-plant-to-serve-meta-data-ce/876401/",
+    "url": "https://www.pv-magazine.com/2026/12/05/french-irish-interconnector-reaches-milestone-as-converter-station-goes-online/",
     "theme": "the grid"
    },
    {
     "text": "National Grid Electricity Transmission (NGET) has secured the National Wealth Fund’s commitment of £1.2bn ($1.55bn) for critical infrastructure investment to improve the reliability, affordability and resilience of…",
     "source": "Energy Monitor",
     "url": "https://www.energymonitor.ai/news/national-grid-uk-electricity-network/",
+    "theme": "clean-energy finance"
+   },
+   {
+    "text": "A new study estimates just how much energy AI model development is using.",
+    "source": "Latitude Media",
+    "url": "https://www.latitudemedia.com/news/why-training-ai-models-takes-much-more-energy-than-once-thought/",
+    "theme": "AI’s power demand"
+   },
+   {
+    "text": "US President Donald Trump has signed the Bipartisan American Affordability and Jobs Act of 2026 (BAAJA) into law.",
+    "source": "Energy-Storage.news",
+    "url": "https://www.energy-storage.news/trump-signs-baaja-into-law-bess-renewables-oil-and-gas-industries-all-claim-victory/",
     "theme": "power prices"
    },
    {
-    "text": "Trade protections known as Section 232 tariffs are taking effect, enforcing price floors for imported solar panels and their key precursor materials — plus an additional 15 % tariff in most cases.",
-    "source": "Canary Media",
-    "url": "https://www.canarymedia.com/articles/solar/america-solar-industry-new-tariffs",
+    "text": "Xcel’s 335 MW Arroyo 2 solar farm is online in Pueblo County, with plans to take over the grid connection from a nearby coal unit.",
+    "source": "Electrek",
+    "url": "https://electrek.co/2026/12/04/colorados-largest-solar-farm-is-now-online/",
     "theme": "solar"
    },
    {
-    "text": "New data from GAO shows just how many employees took the Trump administration’s deferred resignation offer last year.",
-    "source": "Latitude Media",
-    "url": "https://www.latitudemedia.com/news/whats-left-of-the-federal-governments-energy-innovation-staff/",
+    "text": "FERC now has the massive task of turning the reforms into regulation, while Democrats are still looking to make some edits.",
+    "source": "Canary Media",
+    "url": "https://www.canarymedia.com/articles/politics/permitting-bill-baaja-federal-regulation",
     "theme": "Washington"
    }
   ]
  },
  "articles": [
+  {
+   "url": "https://www.pv-magazine.com/2026/12/05/standalone-pv-is-pretty-much-dead-in-germany/",
+   "title": "‘Standalone PV is pretty much dead in Germany’",
+   "source": "pv magazine",
+   "desk": "news",
+   "published": "2026-12-05T10:00:00+00:00",
+   "seen": "2026-12-05T10:43:59+00:00",
+   "cats": [
+    "Markets & Policy",
+    "Energy Storage",
+    "Germany",
+    "Highlights",
+    "Utility-scale"
+   ],
+   "description": "Industry experts speaking at pv magazine Week Europe 2026 warned that falling solar capture prices, rising financing costs and regulatory uncertainty are fundamentally reshaping Europe’s PV market. Hybrid power purchase agreements, battery storage, financial discipline and diversified business models are emerging as key strategies for developers and independent power producers (IPPs) heading into 2027.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://www.pv-magazine.com/wp-content/uploads/2026/12/Week-Europe-2026-5.png",
+   "paragraphs": [
+    "Europe’s solar industry is undergoing a structural transformation as developers increasingly shift their focus from installed capacity to the value of the electricity generated by their assets.",
+    "Falling capture prices, negative electricity prices and growing curtailment are making standalone solar projects increasingly difficult to finance in several major European markets, while higher interest rates are putting additional pressure on developers’ balance sheets.",
+    "Speaking during the opening day of pv magazine Week Europe 2026, Martin Supancic, director of business development at Trina Solar, said the industry must rethink its approach to project development, revenue generation and capital allocation.",
+    "“I think PV standalone, in most cases, is pretty much dead in Germany, at least at this point,” he said.",
+    "The event brought together market analysts, renewable energy developers and IPPs to examine the outlook for Europe’s solar and battery storage markets in 2027, the emergence of hybrid power purchase agreements (PPAs) and the financial challenges facing project developers.",
+    "Raffaele Rossi, head of market intelligence at SolarPower Europe, said the European Union installed approximately 34 GW of new PV capacity in the first half of 2026, up 2% compared to the same period in 2025.",
+    "While the increase was relatively modest, Rossi said the figures were encouraging given the association’s previous expectations of a market contraction following record installations in 2025.",
+    "Higher energy prices associated with renewed fossil fuel supply concerns have helped sustain demand for solar, particularly in the rooftop segment in some EU member states.",
+    "“The market in 2026 proved somewhat resilient, at least in the first six months of the year,” Rossi said.",
+    "Germany and Spain recorded year-on-year declines of 4% and 6%, respectively, in the first half of 2026, while installations in France, Italy and Poland increased by 5%, 10% and 39%, respectively."
+   ],
+   "lede": "Industry experts speaking at pv magazine Week Europe 2026 warned that falling solar capture prices, rising financing costs and regulatory uncertainty are fundamentally reshaping Europe’s PV market.",
+   "tags": [
+    "policy",
+    "power",
+    "transport"
+   ]
+  },
+  {
+   "url": "https://www.pv-magazine.com/2026/12/05/we-can-prevent-a-solar-chernobyl/",
+   "title": "‘We can prevent a solar Chernobyl’",
+   "source": "pv magazine",
+   "desk": "news",
+   "published": "2026-12-05T09:30:00+00:00",
+   "seen": "2026-12-05T10:43:59+00:00",
+   "cats": [
+    "Applications & Installations",
+    "Europe",
+    "Utility-scale"
+   ],
+   "description": "Cybersecurity experts speaking at pv magazine Week Europe 2026 warned that AI-driven cyberattacks, ransomware and geopolitical tensions could increasingly threaten solar assets in 2027. They called for stronger cybersecurity standards, tighter control of remote access and greater investment in protecting PV infrastructure before a major incident undermines public confidence in renewable energy.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://www.pv-magazine.com/wp-content/uploads/2026/12/42.png",
+   "paragraphs": [
+    "The global solar industry is entering a critical phase in which increasingly sophisticated cyberattacks could threaten not only the profitability of PV assets but also public confidence in renewable energy technologies.",
+    "Speaking during the fourth and final day of pv magazine Week Europe 2026, Uri Sadot, CEO of cybersecurity specialist SolarDefend, drew a parallel with the nuclear industry, warning that a major cybersecurity incident could have far-reaching consequences for the energy transition.",
+    "Sadot argued that the technologies and cybersecurity practices needed to achieve levels of protection comparable to those of the financial services industry already exist. However, the solar sector must accelerate their adoption as artificial intelligence (AI) lowers barriers to entry for hackers and geopolitical tensions increase the risks facing critical energy infrastructure.",
+    "Roberto Setola, a professor at Italy’s Università Campus Bio-Medico di Roma, said the world is entering a period in which cyber incidents could have increasingly severe consequences for the economy and society – a phenomenon cybersecurity experts describe as a “cyber winter.”",
+    "The professor explained that AI is enabling attackers to operate with fewer resources, less technical expertise and considerably shorter preparation times. Defenders, meanwhile, face regulatory constraints and substantially higher costs.",
+    "The session also examined figures from the European Union Agency for Cybersecurity (ENISA), showing that public administration accounted for 32% of reported cyberattacks in 2025, followed by business services and transport at 8% each, manufacturing at 7%, and finance and banking at 6%.",
+    "Setola noted that almost 80% of attacks targeting public administrations were aimed at disrupting services rather than generating financial returns, reflecting the growing importance of geopolitical motivations.",
+    "The energy sector accounted for 4.8% of reported attacks, although Setola cautioned against interpreting this relatively low percentage as an indication of limited exposure.",
+    "While large energy companies have strengthened their defenses since Russia’s invasion of Ukraine, attackers are increasingly targeting smaller utilities, independent power producers (IPPs) and companies operating across the energy supply chain.",
+    "“More and more also small and medium enterprises are target for this type of attack,” Setola said."
+   ],
+   "lede": "Cybersecurity experts speaking at pv magazine Week Europe 2026 warned that AI-driven cyberattacks, ransomware and geopolitical tensions could increasingly threaten solar assets in 2027.",
+   "tags": [
+    "power"
+   ]
+  },
+  {
+   "url": "https://www.pv-magazine.com/2026/12/05/fraunhofer-ise-says-2-gw-of-batteries-could-curb-german-power-price-spikes/",
+   "title": "Fraunhofer ISE says 2 GW of batteries could curb German power price spikes",
+   "source": "pv magazine",
+   "desk": "news",
+   "published": "2026-12-05T09:00:00+00:00",
+   "seen": "2026-12-05T10:43:59+00:00",
+   "cats": [
+    "Markets & Policy",
+    "Batteries",
+    "Energy Storage",
+    "Germany"
+   ],
+   "description": "Fraunhofer ISE says 2 GW of four-hour battery storage could have reduced Germany’s record day-ahead price to €660 ($715)/MWh during a period of low wind generation, highlighting the role of short-duration storage in managing price spikes.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://www.pv-magazine.com/wp-content/uploads/2026/11/Kressbronn-1.JPG.jpeg",
+   "paragraphs": [
+    "Energy market specialists at Montel analyzed the data in more detail. They found that the wholesale electricity price during peak-load hours had tripled compared with the previous day. At €786.69/MWh, it also reached its highest level since the joint German-Luxembourg bidding zone was introduced in October 2018. Germany recorded the highest electricity prices in Europe, according to Montel.",
+    "The impact was not limited to periods of high demand. The average wholesale price for the entire day, or baseload price, rose by €320.21/MWh from the previous day to €558.05/MWh. Montel said this was the highest level since Sept. 1, 2022, at the height of the European energy crisis following the outbreak of the war in Ukraine.",
+    "Montel said the sharp price increase, which surprised even market participants because earlier auctions had indicated considerably lower prices, resulted from a combination of very low wind generation and high electricity demand. Its forecasts showed average wind power generation in Germany falling from 25.3 GW on Wednesday to just 5.5 GW on Thursday, 17.5 GW below the seasonal norm.",
+    "Low wind generation in neighboring European countries further exacerbated the situation. Residual load, defined as the share of electricity demand not met by wind and solar generation, was expected to rise from 39 GW to an average of 59.5 GW on Thursday. That was 24.4 GW above the seasonal norm, according to Montel. Analysts said residual load could reach 71 GW during the most expensive 15-minute period of the day.",
+    "The price increase particularly affected countries in Central and Eastern Europe. During the most expensive 15-minute period, prices in the Netherlands reached €925/MWh, Poland €942/MWh, the Czech Republic €937/MWh and Austria €892/MWh, according to Montel.",
+    "Montel energy market expert Vincent Thevenin attributed Germany’s high prices to a combination of low wind generation across much of Europe, high gas prices and strong electricity demand. Germany was importing as much electricity as possible, but cross-border transmission capacity was fully utilized, leaving prices in Central and Eastern Europe significantly higher than in France and Scandinavia, he said.",
+    "The period of low renewable generation is expected to persist in Germany for several more days, with Montel forecasting no immediate relief. Residual load is expected to remain at around 60 GW or higher on Friday and Monday. Electricity contracts for those days had already traded at €429/MWh and €515/MWh, respectively, on Wednesday. Day-ahead prices for Friday were again approaching €750/MWh at peak, with the daily average forecast at €491/MWh.",
+    "Montel said periods of low wind and solar generation are not exceptional in Germany and occur several times each winter. The current market developments illustrate the economic consequences of such weather conditions and add urgency to the political debate over new gas-fired power plants, battery storage and more flexible electricity demand.",
+    "On Thursday, the German Association of the New Energy Economy (BNE) hosted a webinar on how short- and long-duration energy storage can help ease wholesale electricity prices during periods of low renewable generation."
+   ],
+   "lede": "Fraunhofer ISE says 2 GW of four-hour battery storage could have reduced Germany’s record day-ahead price to €660 ($715)/MWh during a period of low wind generation, highlighting the role of short-duration storage in…",
+   "tags": [
+    "policy",
+    "power"
+   ]
+  },
+  {
+   "url": "https://www.pv-magazine.com/2026/12/05/chile-to-supply-japan-with-synthetic-gasoline-produced-from-green-hydrogen/",
+   "title": "Chile to supply Japan with synthetic gasoline produced from green hydrogen",
+   "source": "pv magazine",
+   "desk": "news",
+   "published": "2026-12-05T08:30:00+00:00",
+   "seen": "2026-12-05T10:43:59+00:00",
+   "cats": [
+    "Markets & Policy",
+    "Hydrogen",
+    "Utility-scale"
+   ],
+   "description": "HIF Chile and Idemitsu Kosan have signed an agreement to supply synthetic gasoline produced at the Haru Oni demonstration plant in Chile’s Magallanes region. The facility features a 1.2 MW electrolyzer and a 3.4 MW wind turbine.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://www.pv-magazine.com/wp-content/uploads/2026/12/d64fd47a-fa5b-402c-918d-1a908ece9840-1536x862-1.jpg",
+   "paragraphs": [
+    "HIF Chile, a subsidiary of HIF Global, and Japanese energy company Idemitsu Kosan have announced the signing of a commercial agreement for the supply of synthetic gasoline (e-gasoline) produced at the Haru Oni demonstration plant in Punta Arenas, in Chile’s southern Magallanes region. The fuel will be used for testing and demonstration activities in Japan.",
+    "Idemitsu Kosan, one of Japan’s leading suppliers of transportation fuels, has been a shareholder and strategic partner of HIF Global since 2024. The companies did not disclose the contracted fuel volumes, the financial terms of the agreement, or the delivery schedule.",
+    "“This agreement marks a new stage in the partnership between HIF and Idemitsu, bringing e-gasoline produced in Chile to Japan,” said César Norton, president and CEO of HIF Global. He added that the agreement would help the companies gain practical experience in developing a market for synthetic fuels in Japan.",
+    "The production process combines green hydrogen generated via electrolysis with biogenic carbon dioxide (CO2) to produce synthetic methanol, which is subsequently converted into gasoline. The company also plans to install a direct air capture (DAC) unit at the facility.",
+    "In October 2025, Haru Oni secured European certification for renewable fuels of non-biological origin (RFNBOs). According to HIF Global, it was the world’s first facility to obtain such certification for synthetic gasoline production.",
+    "The agreement expands the export markets for synthetic fuels produced in the Magallanes region. As previously reported by pv magazine, the Haru Oni plant exported 100,000 liters of synthetic fuels to Europe and the United States in 2024.",
+    "This content is protected by copyright and may not be reused. If you want to cooperate with us and would like to reuse some of our content, please contact: [email protected]."
+   ],
+   "lede": "HIF Chile and Idemitsu Kosan have signed an agreement to supply synthetic gasoline produced at the Haru Oni demonstration plant in Chile’s Magallanes region. The facility features a 1.2 MW electrolyzer and a 3.4 MW wind turbine.",
+   "tags": [
+    "industry",
+    "policy",
+    "power"
+   ]
+  },
+  {
+   "url": "https://www.pv-magazine.com/2026/12/05/france-seeks-to-terminate-feed-in-tariff-contracts-for-3-7-gw-of-solar/",
+   "title": "France seeks to terminate feed-in tariff contracts for 3.7 GW of solar",
+   "source": "pv magazine",
+   "desk": "news",
+   "published": "2026-12-05T08:00:00+00:00",
+   "seen": "2026-12-05T10:43:59+00:00",
+   "cats": [
+    "Markets & Policy",
+    "France",
+    "Highlights"
+   ],
+   "description": "The French government plans to prematurely terminate 20-year solar feed-in tariff contracts awarded under its 2006 and 2010 incentive schemes. The measure could affect 225,000 PV installations, including residential systems, with renewable energy associations warning of bankruptcies and higher financing costs.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://www.pv-magazine.com/wp-content/uploads/2024/08/3eOK-wEI-scaled-1.jpg",
+   "paragraphs": [
+    "After abandoning its previous attempt to retroactively revise solar feed-in tariffs (FITs) in 2023, the French government is now seeking to terminate the contracts altogether.",
+    "At a press briefing on Nov. 25, France’s Ministry of Economy and Energy announced plans to prematurely terminate legacy 20-year solar power purchase contracts awarded under the tariff decrees of July 10, 2006 (S06), Jan. 12, 2010 (S10), and Aug. 31, 2010 (S10B).",
+    "The measure could affect around 225,000 PV installations, including residential systems, representing a combined capacity of 3.7 GW.",
+    "Under the proposed timetable, incentives would end in February 2027 for PV installations with a capacity of 500 kW or more, followed by systems between 100 kW and 500 kW in July 2027. Contracts for installations below 100 kW would be terminated in November 2027, with an alternative support mechanism subject to the European Union’s de minimis state aid rules.",
+    "The government submitted an amendment to the 2027 budget bill on Nov. 26, with a Senate debate initially scheduled for Nov. 30.",
+    "France’s renewable energy association, Syndicat des énergies renouvelables (SER), strongly condemned the measure, describing the government’s approach as abrupt and irresponsible. It warned that the proposal could put numerous companies in financial difficulty and undermine confidence among investors and lenders.",
+    "The association called on senators to reject the proposal during the examination of the 2027 budget bill.",
+    "SER also warned that the retroactive termination of the contracts would force banks to reassess the risks associated with investments backed by government commitments. This could lead to higher risk premiums and financing costs, not only for solar projects but also for other infrastructure investments benefiting from public support.",
+    "According to the association, bank debt provided on a non-recourse basis accounts for at least 80% of the financing of the projects in question. Terminating the contracts without safeguard provisions could cause power producers to default on their loans, potentially leading to bankruptcies.",
+    "The French solar industry has urged the government to abandon the proposal and called on lawmakers to uphold the state’s contractual commitments and the rule of law, particularly at a time when private capital is increasingly needed to finance the country’s energy transition."
+   ],
+   "lede": "The French government plans to prematurely terminate 20-year solar feed-in tariff contracts awarded under its 2006 and 2010 incentive schemes.",
+   "tags": [
+    "policy",
+    "power"
+   ]
+  },
+  {
+   "url": "https://www.pv-magazine.com/2026/12/05/french-irish-interconnector-reaches-milestone-as-converter-station-goes-online/",
+   "title": "French-Irish interconnector reaches milestone as converter station goes online",
+   "source": "pv magazine",
+   "desk": "news",
+   "published": "2026-12-05T07:30:00+00:00",
+   "seen": "2026-12-05T10:43:59+00:00",
+   "cats": [
+    "Applications & Installations",
+    "France",
+    "Grid infrastructure",
+    "Ireland"
+   ],
+   "description": "The 700 MW Celtic Interconnector project is targeting full commercial operations in Q4 2028 when it will provide enough power for 450,000 homes.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://www.pv-magazine.com/wp-content/uploads/2026/12/a2b91b2a79290a38122eb58e33bd5489-900x600-1.jpg",
+   "paragraphs": [
+    "The converter station at the Irish end of the Celtic Interconnector project – a high-voltage direct-current (HVDC) cable linking the electricity grids of Ireland and France – has been energized, EirGrid has confirmed.",
+    "The Irish grid operator described the energization of the converter station, located in east Cork, southern Ireland, as a key milestone in the delivery of the Celtic Interconnector.",
+    "The converter station will now provide voltage support to the Irish electricity grid ahead of the project’s expected completion in 2028. When Irish authorities approved the interconnector in 2022, the project, which will enable the two countries to exchange up to 700 MW of electricity, was expected to be completed by 2026.",
+    "Despite delays, the project continues to progress, according to EirGrid and French grid operator RTE. EirGrid said the interconnector is expected to enter full commercial operation in the fourth quarter of 2028, with the capacity to supply enough electricity to power 450,000 homes.",
+    "The corresponding converter station in Ar Merzher, France, has already been energized and is providing support to the French electricity grid.",
+    "“This is a major step forward for the Celtic Interconnector and for Ireland’s energy future. Reaching the energization of the converter station is a significant milestone, and we thank the communities of east Cork for their continued support and cooperation throughout the project,” said EirGrid CEO Cathal Marley.",
+    "“For the first time, infrastructure built as part of the project will actively support the electricity system, strengthening grid stability even before the cable to France becomes operational,” Marley added.",
+    "Offshore works are also progressing, with further cable burial and protection works scheduled for early 2027. Two offshore cable-laying campaigns have already been completed, with 84 km of cable buried in Irish waters and 97 km in French waters.",
+    "Ireland is already connected to Great Britain’s electricity grid, but the Celtic Interconnector will provide its first direct connection to continental Europe’s electricity grid.",
+    "This content is protected by copyright and may not be reused. If you want to cooperate with us and would like to reuse some of our content, please contact: [email protected]."
+   ],
+   "lede": "The 700 MW Celtic Interconnector project is targeting full commercial operations in Q4 2028 when it will provide enough power for 450,000 homes.",
+   "tags": [
+    "power"
+   ]
+  },
+  {
+   "url": "https://www.pv-magazine.com/2026/12/05/emerging-solar-markets-are-being-built-from-the-rooftop-down/",
+   "title": "Emerging solar markets are being built from the rooftop down",
+   "source": "pv magazine",
+   "desk": "news",
+   "published": "2026-12-05T07:00:00+00:00",
+   "seen": "2026-12-05T10:43:59+00:00",
+   "cats": [
+    "Markets & Policy",
+    "Commercial & industrial",
+    "Opinion",
+    "Residential"
+   ],
+   "description": "In its latest column for pv magazine, Becquerel Institute examines the growth of emerging solar markets across Asia, Africa, the Middle East and small island states, highlighting gaps in official deployment statistics. It argues that grid infrastructure, energy storage, access to affordable financing and quality assurance, rather than falling module prices, will determine their future growth.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://www.pv-magazine.com/wp-content/uploads/2026/09/01-GoosWe_Romania_HomeProject.jpg",
+   "paragraphs": [
+    "What are the emerging solar markets that official statistics struggle to capture, from South Asian rooftops and Gulf tenders to African off-grid kits and island mini-grids? In this month’s column, Becquerel Institute argues that seeing these markets clearly is the first step to supporting their growth, and that grids, financing and quality, rather than module prices, will decide how far they can go.",
+    "Solar broke another record in 2025. According to the IEA PVPS Trends in Photovoltaic Applications 2026, around 690 GW was installed worldwide, bringing cumulative capacity close to 3 TW. China alone accounted for about 60% of new capacity, Asia and the Pacific for nearly three quarters, and the ten largest markets for close to nine in every ten new gigawatts.",
+    "Read only the headline numbers and the market looks as concentrated as ever. Look below them and a different picture appears. Growth is broadening: 36 countries installed more than 1 GW in 2025, three more than the year before, with a notable contribution from several countries in the Middle East and Africa. Some of the most consequential change is happening in markets that rarely make the headlines, from South Asia and the Gulf to Sub-Saharan Africa and small island states.",
+    "These markets are also the hardest to see. Many publish little or no official data, and much of their capacity sits behind the meter or off the grid. It is precisely this gap that the International Solar Alliance (ISA) set out to fill with its Global Solar Trends & Outlook 2026, after practitioners told it that existing global reports rarely reflect conditions in the Global South. What the available data shows is that emerging markets will not simply repeat the path Europe or China took: they are growing along two very different routes at once, and running into constraints that low module prices alone cannot solve.",
+    "The second route is bottom-up, and it is far harder to track. Pakistan added an estimated 14 GW in 2025, all of it distributed, as households and businesses sought protection from load shedding and an unreliable grid. In South Africa, years of power cuts pushed rooftop capacity to 8.5 GW, and in Brazil distributed systems made up around two thirds of the 12 GW installed. In each case, consumers are buying panels and, increasingly, batteries to secure their own supply rather than wait for large power-sector investments.",
+    "Both routes work, but they raise different challenges. Tenders deliver large volumes at low prices, but depend on grid capacity and creditworthy buyers. Rooftop booms give consumers resilience, but can leave utilities with generation they cannot see and a grid they no longer fully control.",
+    "Asia and the Pacific installed around 515 GW in 2025 and now holds about two thirds of the world’s cumulative capacity. Outside China, however, the region is far from uniform. India keeps growing on the back of large tenders, domestic manufacturing and support programmes that cover rooftops, solar pumping and off-grid systems. Thailand added 2.8 GW, while most other markets in the region remain below the gigawatt level, even as interest in commercial and industrial systems grows."
+   ],
+   "lede": "In its latest column for pv magazine, Becquerel Institute examines the growth of emerging solar markets across Asia, Africa, the Middle East and small island states, highlighting gaps in official deployment statistics.",
+   "tags": [
+    "policy",
+    "power"
+   ]
+  },
+  {
+   "url": "https://www.pv-magazine.com/2026/12/05/new-platform-to-predict-prices-and-optimize-bess-systems/",
+   "title": "New platform to predict prices and optimize BESS systems",
+   "source": "pv magazine",
+   "desk": "news",
+   "published": "2026-12-05T06:00:00+00:00",
+   "seen": "2026-12-05T10:43:59+00:00",
+   "cats": [
+    "Applications & Installations",
+    "Batteries",
+    "Energy Storage"
+   ],
+   "description": "New Greening presents Enflexa, a platform specializing in price forecasting, BESS optimization, and access to electricity markets. The tool will be offered as a service to third parties and is designed to operate with both standalone BESS systems and hybrid installations that combine storage and renewable generation.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://www.pv-magazine.com/wp-content/uploads/2026/12/Screenshot-2026-12-04-160648.png",
+   "paragraphs": [
+    "Granada-based company New Greening has launched Enflexa, a platform specializing in price prediction and optimization of battery energy storage systems (BESS). The tool will be offered to third parties as a service tailored to the specific characteristics of each asset, for both stand-alone BESS systems and hybrid installations with renewable energy generation.",
+    "The platform combines three components: a price prediction engine, an operation optimization engine, and a connection interface with electricity markets.",
+    "The Forecasting Engine uses proprietary models to anticipate price movements. According to the company, the operating model for the Day-Ahead market has an average hourly error of 3.57%.",
+    "The Optimization Engine uses these forecasts to define the operating strategy for each battery, determining the charge and discharge cycles based on the asset’s characteristics and the anticipated market conditions.",
+    "The Market Interface connects operating strategies with electricity markets. Currently, Enflexa has an operational connection to the OMIE Day-Ahead and Intraday markets.",
+    "The platform will be complemented by a web application for technical and financial modeling to analyze BESS projects with a resolution of 15 minutes.",
+    "The company explains that the tool will allow users to compare storage configurations, evaluate battery degradation associated with different operating strategies, analyze the impact of technical parameters of batteries from different manufacturers on the IRR of projects, and perform sensitivity analyses with different long-term price scenarios.",
+    "The company also plans to include new models for the intraday market and adjustment services, in addition to the gradual incorporation of other markets and flexibility mechanisms. The platform also anticipates incorporating multi-market optimization capabilities and asset portfolio management.",
+    "This content is protected by copyright and may not be reused. If you want to cooperate with us and would like to reuse some of our content, please contact: [email protected]."
+   ],
+   "lede": "New Greening presents Enflexa, a platform specializing in price forecasting, BESS optimization, and access to electricity markets.",
+   "tags": [
+    "power",
+    "transport"
+   ]
+  },
   {
    "url": "https://electrek.co/2026/12/04/samsung-sdi-ships-its-first-us-made-lfp-batteries-from-its-stellantis-plant/",
    "title": "Samsung SDI ships its first US-made LFP batteries from its Stellantis plant",
@@ -322,6 +591,17 @@
    ]
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9nbkNOUjBGbjlXWTM2Vmo0dzlDMmo3V2tSeGlxdDJscl9zdUcxZTh3dmxqeUlhUnpGX3lVUk5FWnVSUkMzOElOWUlzdzFoNXQ2QnRkWUdfQm0?oc=5",
+   "title": "Jennie Wilson",
+   "source": "Ember",
+   "desk": "analysis",
+   "published": "2026-12-04T17:09:30+00:00",
+   "seen": "2026-12-05T10:43:59+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://electrek.co/2026/12/04/musk-admits-tesla-hw3-chip-defect-millions/",
    "title": "Elon Musk admits millions of Tesla HW3 cars shipped with a defective chip",
    "source": "Electrek",
@@ -357,6 +637,17 @@
    "tags": [
     "transport"
    ]
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNMTFfektONkhHS0wzX3pDejBBRDFfSC1heG1ITXo0TURZZFRaOE5IQ0xITVVFVHJwVkwwVHZiYjc2Qy0zcWgzMjhmSDNCTzVFaXkxTGtDZm1pU1BQcUlCSXhmVXdsVHlHb18zc0hmTjBxMmgtaldlU2dURGNUVG00VjV5WnNzdm9Ccm9fV0R4RGlvaXdOcnczZlFXQXFpWnBYMy1CM05lVGhsTEFQREtodUxQa05kblg0dnZtNXZDdw?oc=5",
+   "title": "Volkswagen deal unrealistic this year, union says, as strikes near",
+   "source": "Reuters",
+   "desk": "news",
+   "published": "2026-12-04T16:39:49+00:00",
+   "seen": "2026-12-05T10:43:59+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
   },
   {
    "url": "https://electrek.co/2026/12/04/ryvid-is-teasing-a-mysterious-new-low-cost-electric-motorcycle-called-the-remix/",
@@ -420,7 +711,7 @@
     "ferc"
    ],
    "description": "US President Donald Trump has signed the Bipartisan American Affordability and Jobs Act of 2026 (BAAJA) into law.",
-   "ftries": 2,
+   "ftries": 3,
    "lede": "US President Donald Trump has signed the Bipartisan American Affordability and Jobs Act of 2026 (BAAJA) into law.",
    "tags": [
     "policy",
@@ -597,7 +888,7 @@
     "feoc"
    ],
    "description": "Energy-Storage.news Premium hears from Sabah Bayatli, president of OCI Energy, at RE+ 2026, on interconnection delays, tax credits, and data centres.",
-   "ftries": 2,
+   "ftries": 3,
    "lede": "Energy-Storage.news Premium hears from Sabah Bayatli, president of OCI Energy, at RE+ 2026, on interconnection delays, tax credits, and data centres.",
    "tags": [
     "policy",
@@ -622,7 +913,7 @@
     "ess"
    ],
    "description": "US long-duration energy storage (LDES) startup Noon Energy has deployed its first commercial-scale energy storage system (ESS) as part of a pilot project in East Palo Alto, California, US.",
-   "ftries": 2,
+   "ftries": 3,
    "lede": "US long-duration energy storage (LDES) startup Noon Energy has deployed its first commercial-scale energy storage system (ESS) as part of a pilot project in East Palo Alto, California, US.",
    "tags": [
     "power"
@@ -705,7 +996,7 @@
    "published": "2026-12-04T13:32:04+00:00",
    "seen": "2026-12-04T19:05:55+00:00",
    "description": "The approval requires Meta to pay for all costs associated with the plant. It’s slated to begin operation as an islanded generation resource in 2027, but it could connect to the grid later. Regulators called on state lawmakers to address the cost issue.",
-   "ftries": 2,
+   "ftries": 3,
    "lede": "The approval requires Meta to pay for all costs associated with the plant. It’s slated to begin operation as an islanded generation resource in 2027, but it could connect to the grid later.",
    "tags": [
     "policy",
@@ -1126,6 +1417,17 @@
    "fetched": true
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNaXQyM0pUX2RQSVhna2hyRWJnWjJMNFVrLU9zcEF5Qmx1WEd2Vk56UmZPcjI0ekdiNDkzeWRQY2ZWNEIxUjRwNlkwQmNvVW9HNW55X0ZWNU1ubk02VmVJVWQ5MFMtN3k0MWY1Q1dhMWh4dmFBb2E1NzNHSWtTLVhxdW1mVlFzT3ByMkd3VS1WUThRWE5ENzM5QmJiLVBNTk5GVV9mSU5fN0ZqQQ?oc=5",
+   "title": "Renewables hit nearly two-thirds of Germany's power mix in Q3",
+   "source": "Reuters",
+   "desk": "news",
+   "published": "2026-12-04T09:02:09+00:00",
+   "seen": "2026-12-05T10:43:59+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://www.pv-magazine.com/2026/12/04/ukrainian-healthcare-facilities-install-5-5-mw-of-solar-in-2026/",
    "title": "Ukrainian healthcare facilities install 5.5 MW of solar in 2026",
    "source": "pv magazine",
@@ -1541,6 +1843,20 @@
    "tags": [
     "power",
     "transport"
+   ]
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9xWnZEdHE2LUktZkdlcFdXLS0xZFlnSXU5T0FFVTVuQ0ttZjU4c2tCbE9nbFJ2aUluQ1BKUjJneXN6dzMtN3Q4dFRkemZtb0tiM3VhNE1lWmhMUWhRU2p5bTFCQVU?oc=5",
+   "title": "What Data Centers Hooking Up to the Grid Means for Clean Energy",
+   "source": "Heatmap",
+   "desk": "news",
+   "published": "2026-12-04T01:10:26+00:00",
+   "seen": "2026-12-05T10:43:59+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true,
+   "tags": [
+    "power"
    ]
   },
   {
@@ -2072,6 +2388,17 @@
    "desk": "news",
    "published": "2026-12-03T16:05:26+00:00",
    "seen": "2026-12-04T09:41:45+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNZXhvaFZRRTBWd3dZRkFjMk9MUmJoSmdBcTBGWWZZd0g2Z1hJekRaQmwtaU05LVg3QW45YklKa0MtdklObVdmb1RJblFDR2UyZEtFRnh4Z1Q5azBiT3VTbGtqN0FCaHBNMlJncFFNSHBSQ2RBdTBPeHh3dWtkY0dkWXhrNy1wVUlqeTdsYm9qNnNOaVlnbmljLTgzQk90Q3pScXZVc20zX29SZkxvMEJ6TmNCbGQ?oc=5",
+   "title": "India’s Newest Carmaker Targets 100,000 Sales in First Year",
+   "source": "Bloomberg",
+   "desk": "news",
+   "published": "2026-12-03T15:48:04+00:00",
+   "seen": "2026-12-05T10:43:59+00:00",
    "via_google": true,
    "ftries": 1,
    "fetched": true
@@ -2739,6 +3066,21 @@
    ]
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOYnAzUUdEbk80QTIyRUhENTE3TGwtdjU4ZGtBZnIybW9uMmVWYUliQnhjNThEdHJCS1RJMUN2YmM3NDJkME0tcU96YnNsSTBCbi1SejFpbkw5SFlza0h6VDhTZV90WmhaekkxLWFWNzRqU0Z5cGRGZ2tGWWwtUW8zZDZVaEludVE3dHFJT01tdkcxMVdITEhvdDhENWtzUzhERjFGTlcwWW9OcTcydDF6bWpYYlRyZw?oc=5",
+   "title": "BYD CEO Meets Prime Minister Magyar After EV Backlash in Hungary",
+   "source": "Bloomberg",
+   "desk": "news",
+   "published": "2026-12-03T10:00:21+00:00",
+   "seen": "2026-12-05T10:43:59+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true,
+   "tags": [
+    "china",
+    "transport"
+   ]
+  },
+  {
    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNUUtURGhmYmhLNHRySXJxeThSdTdYMGFFQWpxOEs2bk1RZUJVM0plR2ZBZTFEUk93dGpuSXRuWXJ4ZzhLc1lzLXVBOXVxMWMzcVdKekFkT0IxaVRoX0hqaUczUnNzUkd3ZVFSRnBEN21jdEx5WFZrNEk0SldJdjVzU1czV1llOUxteVk2WmhEdEY3TmdoWjhNN19yeklPUXZCak9TelpVcXpPYTJCako3VjNWcjF1eWM?oc=5",
    "title": "Uber’s South African EV Partner Raises Funds to Expand Fleet",
    "source": "Bloomberg",
@@ -2988,6 +3330,20 @@
    ]
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPQ3UzdktIMEtwSDEtMXNsaEtXLXFhVmpRS1hTdUgweFdCVm4tT2NDLXR5NHk2S3c4ang3RzhIOVNjczRqUkRYeXFnbF9tRy03SkF5VkpGVElUOUdUWEJSMENmN0FkT3NQVTNaQTh6TnhpR0wwUmZjdGtSbVAtNG84dGlHMnZ2eEwzbVhZVGZGaV9VQ1p0OWc1Wk16ZmNmUTYyd2g1ejBHX3BQd0ZRTWJ3LXMzRjg4NkptOGlwcw?oc=5",
+   "title": "Battery storage is plugging in at a third of Britain’s retired coal power sites",
+   "source": "Ember",
+   "desk": "analysis",
+   "published": "2026-12-03T00:50:57+00:00",
+   "seen": "2026-12-05T10:43:59+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true,
+   "tags": [
+    "power"
+   ]
+  },
+  {
    "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNaDlqQUw2WUVJT0tKZmNVSWsydWhGWE5pY05IcVRuUlpJR0ZXN2Q3bkhIOEIxanpNT2ctbndadndHSTJrV1RhSldsZXJRUGJMREZPQzNxOHVBX3VLVHBEVWxvd3MxbTRtanVUekZ2N1l3dVZXQ2NCU0tOaTJrc3JLV1RnWnRhdjRCU1NuSm50eUFBdEdBTWo3dy0yVThIU2xpbW50OGlUTHVpQ3Rlcm1UaFpSN09zcjZjTnk0ZFhxeGpidElPMXRhbVB5UjF0TEc1WEVKeHNUbTZxQzg?oc=5",
    "title": "From coal to batteries: Britain is utilising a third of its retired coal power sites for battery storage",
    "source": "Ember",
@@ -2999,6 +3355,20 @@
    "fetched": true,
    "tags": [
     "power"
+   ]
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNcHM3WktpeTd0UmJldXBnZGZITzBPUU4xaWQ4RU0tbDZLZlZsUk1MdHlIMmczVTdIcjUxdHhvcUNMby05SlV1VTFHVzAzc3RwdnpWeE1YTjhNd2wwQXFfRGtydFhvOTJOSUg5cmxTT1JyYjlaV1hJM2JORmVTNkNISGMwUDdnaExoRkJ1STl6d1dOd1hHVEV3NV84ak9ZcmFYVFhrX1I3VmJRUEV6cW4zaHliZFNwMUNWcERBTg?oc=5",
+   "title": "UK BEV sales surge to record high since ZEV Mandate launch, industry data shows",
+   "source": "Reuters",
+   "desk": "news",
+   "published": "2026-12-03T00:16:23+00:00",
+   "seen": "2026-12-05T10:43:59+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true,
+   "tags": [
+    "policy"
    ]
   },
   {
@@ -3635,6 +4005,20 @@
    ]
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOMk9uVVZOcUVROXcwcjBWUzBuWm1MMGkwTGFiYzZpMGtzM0xhRDRhNW9WZ24wakJRQTZ4bnBIQmY4akExRmZSazhKcl9zX3dXMXc0SVFGSHBkZmJnOFVsNXVEV29tN2Y1dHhyMkp2RHllb1dneEROSEQwMmVrbHhBNS1MNHhIczZhQURMcVU1cTViY0drZzJyeUxsN1B0MUhQVmZ4MEVfNDZJXzNVMi1GdzQwcVY?oc=5",
+   "title": "Chile's ENAP, Spain's Ignis sign MOU on potential data center supply",
+   "source": "Reuters",
+   "desk": "news",
+   "published": "2026-12-02T13:44:36+00:00",
+   "seen": "2026-12-05T10:43:59+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true,
+   "tags": [
+    "power"
+   ]
+  },
+  {
    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxORFhVcTBkT3pDWnNQVmVKVDVPZHRiTFpOTWtKYW9xaDQwY1ZVb0JOb0p6T1V4Q0kyamxTMnhjb0NxVjZXcjVNSTJ0UjBJZEh2OWUxUkNicDQyR1pKdmRjOVoxTUFUVURWUXotOTVuUnJfTzY4YV91UExPWm05ZXI2eUlQQ0VWTS1xU3pwY3VnYVhQYldYVHJ1V0szQ2N2ZHRzRWJnTDJBc19zOXdkS0tVcU44MDZDX0xfWHZkUXY0bFdKbGl3c3E1aHc2bw?oc=5",
    "title": "Chinese clean energy firm PCG Power brings in new investors as it seeks to capitalize on AI boom",
    "source": "Reuters",
@@ -4039,6 +4423,17 @@
    "fetched": true
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9ReVNMV2FMYk1kcU1SaDdORUpBVU5oU0dDenhjTjdlZW1FeTYwMWlETkgwWDZmT0NZWjEyeWprN2VCYllTcmpVLUo4SnZWNzJSM3FFeXpMQV9Nbi0yWjFWeHdR?oc=5",
+   "title": "Europe Electrification Data",
+   "source": "Ember",
+   "desk": "analysis",
+   "published": "2026-12-02T10:54:38+00:00",
+   "seen": "2026-12-05T10:43:59+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://www.pv-magazine.com/2026/12/02/key-takeaways-from-italia-solare-forum-in-rome/",
    "title": "Key takeaways from Italia Solare Forum in Rome",
    "source": "pv magazine",
@@ -4069,6 +4464,20 @@
    "tags": [
     "industry",
     "policy",
+    "power"
+   ]
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPZ2VnZzZhN2NiQ0NBOEotX0VLMndmSzR5TWFBSzFaYjVjdklCLU1VMlgxNmt1NzNZMWVVRzlWcE5JSFFqRUVUclFoODV3UVV1Rlo4NVZfa3RLbEpsQjNGckl5eFh0STQ0Y2c1bnVjYUFkbG1GSS05WDlfR1NTU1FEYl9CT1N5V3V6Yl9TdXNCQmwySERIQnpkT09CUjE2OGp5bFVwc01NUy15QWx0cWNsNnRHZ29UU1l1OEFGUm1mQ3c?oc=5",
+   "title": "France’s Grid Lifts 2050 Power Demand View on AI, Lower Available Biomass",
+   "source": "Bloomberg",
+   "desk": "news",
+   "published": "2026-12-02T10:47:15+00:00",
+   "seen": "2026-12-05T10:43:59+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true,
+   "tags": [
     "power"
    ]
   },
@@ -4668,6 +5077,17 @@
     "policy",
     "power"
    ]
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNNHUtb2RzakRJTWNFdTVEYURNVkFMQ29pY09wR2RkcWNSWDZ3TTZPdVFBMVUzZmg4UTAtdXJueHpwSGlSakd4NHM3ZE1tQjBkTzVoVDIzNVZkOWhBZHJFMHIwV3d5Yzh4SHBGaFRXbzZKa2ZsSUNUcWdBMmo3RTEybmo0U1lOT3lvQ0xCdmc0OGpHbDRlR1NiRzdXN25CTTVDcTBpUjlIQ3JWTzRFSmc?oc=5",
+   "title": "Henry Ford laid its foundation stone. Now German plant is closing",
+   "source": "Reuters",
+   "desk": "news",
+   "published": "2026-12-01T16:59:19+00:00",
+   "seen": "2026-12-05T10:43:59+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
   },
   {
    "url": "https://electrek.co/2026/12/01/kia-notches-seventh-straight-month-us-sales-growth-electrified-models/",
@@ -7857,6 +8277,17 @@
    ]
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5Cd3M2UXVDOVhjaFNackczTnVQcVd3MU5KaW96ZVJOZzBJcHh0TjF4dUhsU2ZrVFJnRmtibW1xcDBZRGtZT3ZLTkhwdVdMZk5Wb0xDU1NUdjE2aW8?oc=5",
+   "title": "with Facebook",
+   "source": "Heatmap",
+   "desk": "news",
+   "published": "2026-11-28T06:25:46+00:00",
+   "seen": "2026-12-05T10:43:59+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQbnYwUE4zSDdyVl8tV1cwN0hhcEtWT0ExcGFCVTFDM0FSb20tYmpxRlctSHlHN3Y4YzFaNVZoMG1COVRMc0VsT3hkXzZaM1d2NElEaVRFb3hiOURaNlBNdC05T2ZJdGNxZzhzTzZDVTdkMHVVRWNaLVp6QWpLcFhSejBtN2w?oc=5",
    "title": "US military repelled drones at RAF base",
    "source": "Financial Times",
@@ -10621,473 +11052,6 @@
    "ftries": 1,
    "fetched": true,
    "tags": [
-    "transport"
-   ]
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPT0d2VXNiaWpldm1PNUhWWnNOM0lYazlualJrSlpoSGR5VHVhS2o0ekhLUHYxRmRiaEFPYXVwZV9FTnVaS1lVaHhHaEhmbEZHWUZ1ZVRzd0pOVE81ZkQxYkFjclBMU2N5bUdPOUc0ZkNuSV9UMmcxNmFYdDRCcko4QkFmb2JLTHpXYTZ2SlpIbzRJdDZ1ck1mN2xzaUlZWUotVnJTdFNQc2JlVUp4SW02WnMwTG4?oc=5",
-   "title": "Macy’s Thanksgiving Parade Moved to Saturday on NYC Storm",
-   "source": "Bloomberg",
-   "desk": "news",
-   "published": "2026-11-26T03:45:00+00:00",
-   "seen": "2026-11-28T11:49:19+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQb09ZVVB3eEJlREZXRUxKVC1GaEtlemkzbmhhQUp0NVR2S1lySVY2Q0h5YzRLd3ZCRkpQbFpzYzBCbXVQT3YtTFdyVnk5NEQyQU1XRUxOaXVRa1Nrc1FuTWlDYjd5cVpXbTRSTkVXSld0eVBMSDFKTkxKZ3d3U09Hekpwb2E5OFZuN3VSdHRJSkFUZWQ3SW5TX3p2QnNfYWhUbERWVFVhaXJLYXI2MkdfbFB3?oc=5",
-   "title": "Japan Gets First Malaysia Bio-LNG Shipment in Green Fuel Push",
-   "source": "Bloomberg",
-   "desk": "news",
-   "published": "2026-11-26T03:24:00+00:00",
-   "seen": "2026-11-27T10:54:12+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNZzNtOUdnTHJCQ2FCUGIyOXp4STRoQ2p4NTduYVNjYzF6eGFTUTE4LUFTRUZUUjlFZ0cyWVV0enBBNDNHazJIWTdiZUs3VHg3ckw3bjhhYndIN1g2Q21vcUh2RkFKcHp1TW1NQmpPS0VfQy1uMnBRZ1FTMzg1akN2UlVZUkVqRnh5OHFfWElYNWVnazFfSXV0WTlPclFNOUdEcU9Dbmg3c2xacldjNHpZZjFJYWM?oc=5",
-   "title": "Billions in Data Center Deals Grind to Halt After AI Chip Curbs",
-   "source": "Bloomberg",
-   "desk": "news",
-   "published": "2026-11-26T01:19:00+00:00",
-   "seen": "2026-11-30T01:26:10+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true,
-   "tags": [
-    "power"
-   ]
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNU2kyNzEzNnE2bzVBLThTckw2N0Z0ZHRRS29qUzN6cDVOWGxDZU5LaWlXdGxpc25CLVgxYW1sYzVpd2JFUFJLWnhxQVRkTGJobk9RT0ZySUtZRzk3ckZueDd1bG1NN3BzclFZVU5OTGVqWjBnTTBWbFdqelc0YjQzWjJqXzI2R3JzY2ppWEpQRWFqWEFUNlQtNlV4Z2J3YWR1OXl5aWZfZUQzTkVQczl5dGhoMHY?oc=5",
-   "title": "San Francisco Coastline Is Swamped by Record-High King Tides",
-   "source": "Bloomberg",
-   "desk": "news",
-   "published": "2026-11-25T22:37:49+00:00",
-   "seen": "2026-11-28T02:43:12+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://electrek.co/2026/11/25/chargepoint-and-pistenbully-have-a-charging-plan-for-ski-resorts/",
-   "title": "ChargePoint and PistenBully have a charging plan for ski resorts",
-   "source": "Electrek",
-   "desk": "news",
-   "published": "2026-11-25T22:25:23+00:00",
-   "seen": "2026-11-25T23:38:10+00:00",
-   "cats": [
-    "News"
-   ],
-   "description": "ChargePoint and PistenBully maker Kässbohrer are bringing EV chargers for electric snow groomers and visitors’ EVs to ski resorts.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://electrek.co/wp-content/uploads/sites/3/2026/11/PistenBullyxChargePoint_0.jpg?quality=82&strip=all&resize=1200,628",
-   "paragraphs": [
-    "The next EV to plug in at a ski resort might be the one that groomed your trail. ChargePoint has struck a deal with Kässbohrer, the German company behind PistenBully snow groomers, to bring charging to ski resorts and indoor ski facilities across Europe and North America.",
-    "Under the agreement, Kässbohrer will connect its customers with ChargePoint for chargers, software, and support with planning, installation, and day-to-day operations. Resorts can use the same provider for the snow groomers and other vehicles they keep at the maintenance depot, as well as for the EV chargers skiers use while they’re out on the slopes.",
-    "Kässbohrer’s first fully electric groomer, the PistenBully 100 E, uses electric motors to move the machine and spin the tiller that smooths the snow. It has a 196 kWh battery and can handle up to three hours of normal grooming on a charge, according to the manufacturer. It can take up to 22 kW on AC or 150 kW on a DC fast charger. It fast charges from zero to 100% in about an hour.",
-    "ChargePoint says Kässbohrer accounts for more than half of the snow groomers sold worldwide each year. Resorts can start working with the companies now. Which resorts will install ChargePoint’s chargers first, and how many will go in, are TBC.",
-    "If you’ve ever considered going solar, make it easy by finding a trusted, reliable solar installer near you that offers competitive pricing by checking out EnergySage. It has hundreds of pre-vetted solar installers competing for your business, ensuring you get high-quality solutions and save 20-30% compared to going it alone. Plus, it’s free to use, and you won’t get sales calls until you select an installer and share your phone number with them.",
-    "Your personalized solar quotes are easy to compare online, and you’ll get access to unbiased Energy Advisors to help you every step of the way. Get started here."
-   ],
-   "lede": "ChargePoint and PistenBully maker Kässbohrer are bringing EV chargers for electric snow groomers and visitors’ EVs to ski resorts.",
-   "tags": [
-    "transport"
-   ]
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE44X2ZCX1pvSTc5b2hrTzEwVDNIenJMSjdRdEN5QldVMDdRR1JxVHYySXhYeGdxQ0hlZlF1Z2lnRDRwZFRsc3B1SkxhWXNfS3l6aENrTk1HdWRLOFZQ?oc=5",
-   "title": "What the Permitting Bill Says About Data Centers",
-   "source": "Heatmap",
-   "desk": "news",
-   "published": "2026-11-25T21:45:37+00:00",
-   "seen": "2026-11-25T23:38:10+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true,
-   "tags": [
-    "policy",
-    "power"
-   ]
-  },
-  {
-   "url": "https://electrek.co/2026/11/25/kia-lucid-vw-slash-ev-prices-by-10000-black-friday/",
-   "title": "Kia, Lucid, and Volkswagen are slashing EV prices by $10,000+ for Black Friday",
-   "source": "Electrek",
-   "desk": "news",
-   "published": "2026-11-25T21:31:38+00:00",
-   "seen": "2026-12-05T01:49:22+00:00",
-   "cats": [
-    "News"
-   ],
-   "description": "Forget waiting in line for a discounted TV or other gadget you probably don’t need. If you’ve been looking to...",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://electrek.co/wp-content/uploads/sites/3/2026/11/EV-deals-black-friday-10000.jpeg?quality=82&strip=all&resize=1200,628",
-   "paragraphs": [
-    "Nearly 263,000 EVs were sold in the US in the third quarter, according to Kelley Blue Book, marking the most since the record-setting third quarter of 2025.",
-    "Both the Gravity and Air can add up to 200 miles of range in under 12 minutes with 400 kW DC fast charging.",
-    "Since the ID.4 is discontinued after the 2026 model year, it might not be so easy to find one. Volkswagen said the remaining inventory is very limited.",
-    "With the new 2027 models arriving, automakers are offering generous discounts and other financing deals on 2026 models to clear inventory.",
-    "Toyota is currently offering a deal on the 2026 bZ Woodland, its bigger, more rugged electric SUV for Black Friday that’s worth checking out.",
-    "None of the Kia promotions are new. They’ve been the same since September at least. (I bought an EV3 that month).",
-    "Peter Johnson is covering the auto industry’s step-by-step transformation to electric vehicles. He is an experienced investor, financial writer, and EV enthusiast. His enthusiasm for electric vehicles, primarily Tesla, is a significant reason he pursued a career in investments. If he isn’t telling you about his latest 10K findings, you can find him enjoying the outdoors or exercising"
-   ],
-   "lede": "Nearly 263,000 EVs were sold in the US in the third quarter, according to Kelley Blue Book, marking the most since the record-setting third quarter of 2025.",
-   "tags": [
-    "transport"
-   ]
-  },
-  {
-   "url": "https://electrek.co/2026/11/25/tesla-emag-germany-machining-company-optimus/",
-   "title": "Tesla quietly sets up a company at German machine maker EMAG’s HQ",
-   "source": "Electrek",
-   "desk": "news",
-   "published": "2026-11-25T21:00:40+00:00",
-   "seen": "2026-11-25T23:38:10+00:00",
-   "cats": [
-    "News",
-    "europe",
-    "Germany",
-    "humanoid robots",
-    "Tesla",
-    "tesla optimus"
-   ],
-   "description": "Tesla registered a new company at machine-tool maker EMAG's German HQ. Local reports say 220 EMAG workers could join Tesla to work on humanoid robots.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://electrek.co/wp-content/uploads/sites/3/2023/05/Tesla-Bot-Optimus-hero.jpg?quality=82&strip=all&resize=1200,628",
-   "paragraphs": [
-    "Tesla has registered a new German company whose business address is the headquarters of EMAG, a struggling machine-tool maker that builds production equipment for the gears inside humanoid robots.",
-    "Neither company confirmed a deal. But the paper trail is hard to ignore, and it lines up neatly with Tesla’s push to mass-produce Optimus.",
-    "The company is called Tesla Machining Technologies Management SE. Germany’s official company register lists it under HRB 315756 at the Munich district court, with €120,000 in share capital and a business address of Austraße 24 in Salach, a small town east of Stuttgart. That’s EMAG’s home base.",
-    "It didn’t start out as a Tesla company. The register shows it was first entered on August 26 as “Blitz 26-299 SE,” a shell company. Law firms sell these pre-registered shells so buyers can skip weeks of incorporation paperwork, and Tesla renamed this one earlier this month.",
-    "Business Insider Germany, which reported the change based on a notice in the federal gazette, says three people run it: Maximilian Stromberger, Tesla Germany’s 33-year-old head of sales, an American robotics engineer, and the head of HR at Tesla’s Grünheide factory.",
-    "The HR chief is the interesting name. You don’t need one to hold a passive stake in a supplier, but you do if you’re about to take on employees.",
-    "Local press near Salach has been on this for over a week. On November 23, the Stuttgarter Nachrichten reported that signs of a Tesla entry were piling up and that EMAG had briefed its workforce at a large staff meeting the week before. Business Insider dates that meeting to November 16.",
-    "Today, the same paper went further. It reports that around 220 EMAG employees will move to Tesla, that the two companies have been working together for some time, and that the deal is about humanoid robots. The full story is paywalled, and none of it has been confirmed by either company.",
-    "EMAG, with roots going back to 1867, makes turning, grinding, and gear-cutting machines, mostly for car parts like transmissions and drivetrains. The auto slowdown hit it hard. A year ago, EMAG said it would cut 455 jobs in Germany, roughly 300 of them in Salach, which is about a third of its domestic staff. It lost €42 million on €496 million of revenue in 2024, per Business Insider. It has been talking to potential investors ever since.",
-    "But EMAG has also been chasing a new market. Its website has an entire section on manufacturing humanoid robot actuator parts: flexsplines, wave generators, and planetary gears."
-   ],
-   "lede": "Tesla registered a new company at machine-tool maker EMAG's German HQ. Local reports say 220 EMAG workers could join Tesla to work on humanoid robots.",
-   "tags": [
-    "transport"
-   ]
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPMVVHT0RrcFA5ZTBDVVhtcHdtNEdyTWswVGdocnhkX0JGYXljVEtWSGppeHNRSHRPUFBPZTBfLXpSeXVrM2RsdmJ0bnJlcFlmNkFiNUxqWDQtblFzcjdVSDNiRThEbEdtRzlSOW9URDYxYUZPMDlFZ0h0Zk1RSUN4YWE4Tk9CV1E2ekdQODVHSktDMXdKejdJNzl4cEUyVUlnQnItaE1XRkgwRVdrT05FYUY5dU4zZw?oc=5",
-   "title": "SpaceX Wins Government Approval to Launch Space Data Centers",
-   "source": "Bloomberg",
-   "desk": "news",
-   "published": "2026-11-25T20:54:12+00:00",
-   "seen": "2026-11-29T10:26:21+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true,
-   "tags": [
-    "policy",
-    "power"
-   ]
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNVk5uRnprd285MEw5V2prcHR6bXljVGN4cUZuOHA4eHJUZkFzOVFnS1QtYnZaal8yYUYxa0t1cW84WjVzQWpub0czSGxUblh3STB6WnZxcThWZUxNRDk2emliZ0tfTmk5U3YxY3FZRXdEYWNyb2VMTmlkZE5RNWZHOS12OWdjSkpNdzhGU0Z4NWo3VmpSZHNXWGNJZUFpZjl2T2xuUkRKRXBpOTFqVFdFLXFvV0xHd1czWDFKbFU3OWFGU21B?oc=5",
-   "title": "US authorizes SpaceX to deploy 1 million satellites for data centers in space",
-   "source": "Reuters",
-   "desk": "news",
-   "published": "2026-11-25T20:44:01+00:00",
-   "seen": "2026-11-25T23:38:10+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true,
-   "tags": [
-    "power"
-   ]
-  },
-  {
-   "url": "https://electrek.co/2026/11/25/toyota-reveal-first-erev-looks-like-highlander/",
-   "title": "Toyota is about to unveil its first extended-range EV, and it looks like the Highlander",
-   "source": "Electrek",
-   "desk": "news",
-   "published": "2026-11-25T20:07:07+00:00",
-   "seen": "2026-11-25T23:38:10+00:00",
-   "cats": [
-    "News"
-   ],
-   "description": "Toyota is set to reveal its first extended-range electric vehicle (EREV) on November 27, and from the first look, it...",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://electrek.co/wp-content/uploads/sites/3/2026/11/Toyota-Highlander-first-EREV.jpeg?quality=82&strip=all&resize=1200,628",
-   "paragraphs": [
-    "Toyota is set to reveal its first extended-range electric vehicle (EREV) on November 27, and from the first look, it could be based on its flagship Highlander SUV.",
-    "The EREV is Toyota’s fifth “electrified” vehicle, a term that now spans pure electric vehicles (EVs), plug-in hybrids (PHEVs), hybrids (HEVs), and fuel-cell electric vehicles (FCEVs).",
-    "Unlike fully electric vehicles, an EREV also uses a gas engine that serves as a generator to recharge the battery when it gets low, thereby extending the driving range.",
-    "EREVs use a smaller battery than a pure electric vehicle, while the engine is typically smaller than a PHEV. While they are quieter and often cheaper than a plug-in, EREVs are also less efficient than a pure EV.",
-    "A Nikkei report in September claimed that Toyota was preparing to begin production of its first EREV in China in Spring 2027.",
-    "It appears the rumors are true. Toyota’s joint venture in China, GAC Toyota, posted a preview on its Weibo account with the caption #Toyota doesn’t rush but range-extended.",
-    "Toyota didn’t confirm the name, but all signs point to it being the Highlander EREV. The blurry preview looks like the Highlander, and when translated into English, a part of the text below it reads “Cash in on the classics. Global flagship SUV. Not a quick fix, but a range extender.”",
-    "GAC Toyota will reveal the new EREV at the Guangzhou Motor Show on November 27. Check back for the full details.",
-    "According to the Nikkei report, Toyota aims to produce 200,000 EREVs in 2027. In 2028, it expects production to double to around 400,000 units.",
-    "While Toyota likely won’t bring the extended-range EV to the US, it is set to launch the fully electric version of its three-row Highlander in early 2027 (shown above on the left)."
-   ],
-   "lede": "Toyota is set to reveal its first extended-range electric vehicle (EREV) on November 27, and from the first look, it could be based on its flagship Highlander SUV.",
-   "tags": [
-    "transport"
-   ]
-  },
-  {
-   "url": "https://electrek.co/2026/11/25/worx-40v-20-inch-cordless-snow-blower-anker-solix-e10-system-more/",
-   "title": "Worx 40V 20-inch cordless snow blower + 2x batteries $350 low, Anker SOLIX E10 system exclusive new lows from $3,609, more",
-   "source": "Electrek",
-   "desk": "news",
-   "published": "2026-11-25T19:00:00+00:00",
-   "seen": "2026-11-25T23:38:10+00:00",
-   "cats": [
-    "News"
-   ],
-   "description": "The Amazon Black Friday Sale is well under way, with a highlight of picks for you down below, while the...",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://electrek.co/wp-content/uploads/sites/3/2026/11/Worx-Anker-SOLIX-Velotric-EGO-Eve-GDs-FI.jpg?quality=82&strip=all&resize=1200,628",
-   "paragraphs": [
-    "Head below for other New Green Deals we’ve found today and, of course, Electrek’s best EV buying and leasing deals. Also, check out the new Electrek Tesla Shop for the best deals on Tesla accessories.",
-    "***Note: We haven’t included any of the exclusive bonus savings into the prices you see below, so be sure to use our code 9TO5DEALS5 at checkout for the absolute best prices during this sale."
-   ],
-   "lede": "Head below for other New Green Deals we’ve found today and, of course, Electrek’s best EV buying and leasing deals. Also, check out the new Electrek Tesla Shop for the best deals on Tesla accessories.",
-   "tags": [
-    "transport"
-   ]
-  },
-  {
-   "url": "https://electrek.co/2026/11/25/hyundai-ioniq-3-spotted-us-affordable-ev-update/",
-   "title": "Hyundai IONIQ 3 spotted on US roads: Is the affordable EV coming to the US? [update]",
-   "source": "Electrek",
-   "desk": "news",
-   "published": "2026-11-25T18:31:28+00:00",
-   "seen": "2026-11-25T23:38:10+00:00",
-   "cats": [
-    "News"
-   ],
-   "description": "Hyundai’s new IONIQ 3 checks all the boxes as an affordable EV: it offers over 300 miles of range, a practical...",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://electrek.co/wp-content/uploads/sites/3/2026/11/Hyundai-IONIQ-3-spotted-US.jpeg?quality=82&strip=all&resize=1200,628",
-   "paragraphs": [
-    "Hyundai’s new IONIQ 3 checks all the boxes as an affordable EV: it offers over 300 miles of range, a practical interior, and Hyundai’s new Pleos infotainment system. So, will Hyundai bring it to the US?",
-    "The Hyundai IONIQ 3 is now on sale across Europe and the UK as a smaller sibling to the IONIQ 5, positioned between the Inster EV and Hyundai Kona Electric.",
-    "Although it’s part of the IONIQ sub-brand, the IONIQ 3 features a new “Aero Hatch” design. The new look “reimagines the compact EV silhouette,” Hyundai said, designed to optimize efficiency and interior space.",
-    "The response so far has been “extraordinary,” Ashley Andrew, president of Hyundai Motor UK, said after launching the IONIQ 3 last month.",
-    "According to Andrew, the compact EV received “more customers registering their interest before launch than any new Hyundai we’ve introduced in the UK,” and that’s including gas-powered and electric vehicles.",
-    "The first reviews of the IONIQ 3 have been overwhelmingly positive, highlighting its efficiency, practical interior, and affordable price tag.",
-    "Update 11/25/2026: A Hyundai spokesperson told Electrek that “it’s likely that the IONIQ 3 that was apparently spotted in the US recently was the same unit that was brought in for World Car of the Year’s annual test days” held in Pasadena, California.",
-    "It looks like the IONIQ 3 will be another affordable, practical EV the US will miss out on.",
-    "The update from Hyundai comes after the IONIQ 3 was recently captured driving on public US roads, raising speculation, or perhaps hope, that it will come to the States after all.",
-    "The model spotted in the images from KindelAuto is the IONIQ 3 N Line, a sportier, higher-priced trim."
-   ],
-   "lede": "Hyundai’s new IONIQ 3 checks all the boxes as an affordable EV: it offers over 300 miles of range, a practical interior, and Hyundai’s new Pleos infotainment system. So, will Hyundai bring it to the US?",
-   "tags": [
-    "transport"
-   ]
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQRmdGMDdiZVhMaEZiM2hLVlNhdXQzZkM1b2F5NXFYaWZzbC1mX25kLU56ZThrNjFmZ2JVMW9fbjJhbUMwMXdzN3JLYXAyNE02a0FqclFyblhxZmxfbWRLVlQ5OFdoQkdmNEF1ZTlZUzRVVkkxQm14eDY0R1ZtUXJpRWhaNDE5c1hOM3pUYUhiRmJ1NnlTaGVrQk9uNGwwU2w5UmliTkRpZGQ?oc=5",
-   "title": "US to cap India tariff at 17% if trade deal is reached, USTR says",
-   "source": "Reuters",
-   "desk": "news",
-   "published": "2026-11-25T18:26:10+00:00",
-   "seen": "2026-11-25T23:38:10+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true,
-   "tags": [
-    "policy"
-   ]
-  },
-  {
-   "url": "https://www.latitudemedia.com/news/googles-grid-deal-in-ohio-tests-a-faster-path-to-data-center-power/",
-   "title": "Google’s grid deal in Ohio tests a faster path to data center power",
-   "source": "Latitude Media",
-   "desk": "news",
-   "published": "2026-11-25T18:19:09+00:00",
-   "seen": "2026-11-25T23:38:10+00:00",
-   "cats": [
-    "Data centers",
-    "Grid edge",
-    "advanced conductors",
-    "advanced transmission technologies",
-    "data centers",
-    "Google",
-    "Ohio Power"
-   ],
-   "description": "Google plans to spend $10.8 million on advanced transmission technology, and hopes other tech giants will adopt its model.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://www.latitudemedia.com/wp-content/uploads/2026/11/shutterstock_2838359027-scaled.jpg",
-   "paragraphs": [
-    "Google and Ohio Power plan to test a new way for the hyperscaler to pay for advanced transmission upgrades, potentially unlocking faster access to power and shielding other customers from the costs.",
-    "Those advanced conductors are expected to unlock 700 MW of additional headroom on the grid compared to a standard rebuild by 2031. That boost depends on a separate transmission project underway by Ohio Power and other partners coming online by 2031. Some 300-miles of new lines would bring more power into central Ohio, and advanced conductors can carry between 40% to 70% more electricity than conventional wires. This’ll allow Ohio Power to squeeze more power out of an existing corridor.",
-    "The first-of-its-kind approach comes as hyperscalers are under pressure to pay for their own energy costs and more, especially after so many candidates who campaigned on the issue won their races in the midterms.",
-    "“We want to demonstrate that this kind of investment can work, not just for our data center pipeline but to enable a significant amount of more headroom for other customers in a utility’s service territory,” Ellen Zuckerman, Google’s head of energy market development for North and South America, told Latitude Media. “This is a path others can hopefully follow to unlock capacity that exists on the grid today if we deploy more innovative technologies.”",
-    "Higher capacity conductors are among a suite of advanced transmission technologies that utilities could deploy on the grid. ATTs can be faster and cheaper than building new lines, saving ratepayers money over the long term and helping unlock the speed-to-power data center developers demand.",
-    "Advanced conductors can cost 33% to 75% less than a new transmission line while unlocking double the capacity, according to separate studies by the Department of Energy, and researchers at GridLab and UC Berkeley. But adoption by incumbent utilities has been slow, in part because their profit model overseen by state regulators rewards spending over efficiency, and ATTs can lack clear cost-recovery pathways.",
-    "Zuckerman said there are a lot of barriers to getting advanced conductors on the grid, including the utility profit model and installers’ unfamiliarity with the technology. But Google and AEP — the parent of Ohio Power — have a track record of innovation, she added, citing the clean transition tariff launched in 2024. The tariff is aimed at allowing Google to pay a higher rate for power to fund emerging generation technologies, such as advanced geothermal or long-duration energy storage.",
-    "Google’s investment in advanced reconductors is an extension of that work, Zuckerman said. “You can think of this as expanding the clean transition tariff from generation to also incorporating the transmission system.”",
-    "Ohio in 2025 also enacted a law directing state regulators to map out how data centers and other large load customers can partner with utilities to deploy ATTs. That law is part of a broader push by state and federal policymakers to accelerate adoption."
-   ],
-   "lede": "Google plans to spend $10.8 million on advanced transmission technology, and hopes other tech giants will adopt its model.",
-   "tags": [
-    "power"
-   ]
-  },
-  {
-   "url": "https://electrek.co/2026/11/25/suzuki-revives-ignis-low-cost-global-ev-images/",
-   "title": "The Suzuki Ignis is back, and this time it will be a low-cost EV sold globally [Images]",
-   "source": "Electrek",
-   "desk": "news",
-   "published": "2026-11-25T17:46:20+00:00",
-   "seen": "2026-11-25T23:38:10+00:00",
-   "cats": [
-    "News"
-   ],
-   "description": "Suzuki offered a first look at the all-new Ignis, its first compact EV designed specifically for global markets. Suzuki revives...",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://electrek.co/wp-content/uploads/sites/3/2026/11/Suzuki-Ignis-EV.jpeg?quality=82&strip=all&resize=1200,628",
-   "paragraphs": [
-    "The first-generation Ignis went on sale back in 2000 as a three- and five-door hatchback, and in 2016, Suzuki reintroduced it as a compact crossover.",
-    "After discontinuing the gas-powered version just last year, Suzuki is now bringing the Ignis back. This time, as a fully electric compact EV.",
-    "Suzuki revealed the all-new Ignis EV on Wednesday, deeming it the brand’s “first compact EV for global markets.”",
-    "The electric city car is based on the original Ignis and clearly draws inspiration from the e Sky, Suzuki’s first kei EV that debuted last month in Japan.",
-    "Unlike the e Sky, the new Ignis EV is designed for global markets, including Europe. Suzuki said the Ignis was developed under the concept of “Easy to Switch,” which, as you can guess, means it’s designed to make it easy for drivers to switch from a gas-powered car to electric.",
-    "To ensure it can handle urban areas and winding roads in Europe and other regions, Suzuki put the electric city car through “extensive testing” on public roads.",
-    "Suzuki fine-tuned the chassis and power delivery specifically for the different road conditions and needs of drivers in major global markets.",
-    "The global Ignis EV is also slightly larger than the e Sky, measuring 3,570 mm long, 1,565 mm wide, and 1,635 mm tall, with a 2,460 mm wheelbase.",
-    "It’s built on the same dedicated “HEARTECT-e” EV platform as the e Sky, with a single electric motor that delivers 90 hp (67 kW) and 98 lb-ft (133 Nm) of torque."
-   ],
-   "lede": "The first-generation Ignis went on sale back in 2000 as a three- and five-door hatchback, and in 2016, Suzuki reintroduced it as a compact crossover.",
-   "tags": [
-    "transport"
-   ]
-  },
-  {
-   "url": "https://www.utilitydive.com/news/what-is-holding-back-bidirectional-ev-charging-as-a-grid-resource/875766/",
-   "title": "What is holding back bidirectional EV charging as a grid resource?",
-   "source": "Utility Dive",
-   "desk": "news",
-   "published": "2026-11-25T16:12:22+00:00",
-   "seen": "2026-11-25T23:38:10+00:00",
-   "description": "Costs remain high and tech solutions are incomplete, but experts say careful utility program design and a new generation of vehicle charging solutions will bring value to both consumers and the grid.",
-   "ftries": 3,
-   "lede": "Costs remain high and tech solutions are incomplete, but experts say careful utility program design and a new generation of vehicle charging solutions will bring value to both consumers and the grid.",
-   "tags": [
-    "power",
-    "transport"
-   ]
-  },
-  {
-   "url": "https://www.carbonbrief.org/media-reaction-who-is-to-blame-for-cop31-failure",
-   "title": "Media reaction: Who is to blame for COP31 ‘failure’?",
-   "source": "Carbon Brief",
-   "desk": "news",
-   "published": "2026-11-25T16:09:13+00:00",
-   "seen": "2026-11-25T23:38:10+00:00",
-   "cats": [
-    "Uncategorized",
-    "COP31",
-    "Media reaction",
-    "UN climate summit",
-    "UN climate talks"
-   ],
-   "description": "In this article, Carbon Brief draws together media reactions from around the world to show the diversity of responses to the COP31 outcome.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://www.carbonbrief.org/wp-content/uploads/2026/11/media-reax-china.jpg",
-   "paragraphs": [
-    "COP31 came to a dramatic close last weekend when a coalition of nations rejected the proposed “Antalya pact”, citing its failure to mention fossil fuels.",
-    "The tense final moments and lack of a much-anticipated “pact” have sparked extensive media coverage around the world.",
-    "Many commentators have rushed to label the COP31 outcome a “ failure ”, questioning what it means for the future of the UN climate process and a “ divided world ”.",
-    "There has been much finger-pointing, with some outlets attributing COP31’s “collapse” to “ oil-rich nations ”, while others blame Europe’s “ reluctance” to provide more climate finance.",
-    "While it is not accurate to say there was “ no agreement” at COP31, the media response demonstrates the complexity of the divergent views on display at the Antalya conference.",
-    "COP31 ended without agreement on a proposed “Antalya pact”, which had been pushed by the Turkey-Australia presidency.",
-    "The final text was rejected by at least 32 countries, including the EU, the UK and some climate-vulnerable countries, in chaotic scenes as the talks overran by two days.",
-    "An Irish Times editorial said the outcome was an “unprecedented ending of a COP without any agreement or roadmap forward”.",
-    "As veteran “COP-watchers” explained for an article on CB Connect, the summit reached agreement on many decisions, even though the presidency’s “cover decision” failed.",
-    "Referring to the rejection of the cover decision, Melbourne University climate researchers Prof Jacqueline Peel and Prof Kathryn Bowen wrote in the Conversation that “these texts have always been add-ons to the formal negotiation process”."
-   ],
-   "lede": "In this article, Carbon Brief draws together media reactions from around the world to show the diversity of responses to the COP31 outcome.",
-   "tags": [
-    "policy"
-   ]
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQZ3R4eVpFN2VlYjJKVXJvNlZuYzd4RVkxZ25DUGRhVE1WQkFZNTZpcENETUdXZXlSbkwzVGI3Z0VIZExHUDI0STVHQ2JWa1AtS1FsWG40WlRIUWFnTVdYeV80eFN0bVlTUnpNSG5veFdvaHczcUwxWWx5R1lKd01CbXE3Ums?oc=5",
-   "title": "Upgrade to US GDP figures keeps December rate rise in play for Fed",
-   "source": "Financial Times",
-   "desk": "news",
-   "published": "2026-11-25T16:07:13+00:00",
-   "seen": "2026-11-28T20:06:02+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://electrek.co/2026/11/25/mammotion-luba-mini-2-awd-robot-mower-ego-multi-head-string-trimmer-portable-area-light-more/",
-   "title": "Mammotion LUBA Mini 2 AWD robot mower $1,599 low, EGO Multi-Head string trimmer $300 low + portable area light $199, more",
-   "source": "Electrek",
-   "desk": "news",
-   "published": "2026-11-25T16:06:34+00:00",
-   "seen": "2026-11-25T23:38:10+00:00",
-   "cats": [
-    "News"
-   ],
-   "description": "The Amazon Black Friday Sale is in full swing, and with it comes a large amount of tool deals, some...",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://electrek.co/wp-content/uploads/sites/3/2026/11/Mammotion-EGO-Greenworks-GDs-FI.jpg?quality=82&strip=all&resize=1200,628",
-   "paragraphs": [
-    "Head below for other New Green Deals we’ve found today and, of course, Electrek’s best EV buying and leasing deals. Also, check out the new Electrek Tesla Shop for the best deals on Tesla accessories."
-   ],
-   "lede": "Head below for other New Green Deals we’ve found today and, of course, Electrek’s best EV buying and leasing deals. Also, check out the new Electrek Tesla Shop for the best deals on Tesla accessories.",
-   "tags": [
-    "transport"
-   ]
-  },
-  {
-   "url": "https://electrek.co/2026/11/25/eu-delays-tesla-fsd-vote-december-15-tcmv/",
-   "title": "EU pushes back Tesla ‘Full Self-Driving’ vote meeting again, now set for December 15",
-   "source": "Electrek",
-   "desk": "news",
-   "published": "2026-11-25T15:45:37+00:00",
-   "seen": "2026-11-25T23:38:10+00:00",
-   "cats": [
-    "News",
-    "eu",
-    "europe",
-    "Self-driving",
-    "Tesla",
-    "Tesla FSD"
-   ],
-   "description": "The EU committee that could approve Tesla's Assisted Driving (FSD) across Europe now meets December 15. A 'no' would void 12 national approvals.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://electrek.co/wp-content/uploads/sites/3/2025/12/Tesla-Full-Self-Driving-.png?resize=1200,628",
-   "paragraphs": [
-    "The EU committee that could approve Tesla’s “Full Self-Driving,” now sold in Europe as Tesla Assisted Driving, across the whole bloc won’t meet on December 1 as planned. The meeting is now December 15.",
-    "A European Commission spokesperson confirmed the new date to Reuters. The Technical Committee on Motor Vehicles (TCMV) has already discussed Tesla’s file at two meetings without putting it to a vote.",
-    "Two weeks isn’t much on its own. But it’s the latest in a long line of European dates that didn’t hold.",
-    "In late 2025, Tesla told owners the Dutch regulator RDW had “committed” to approving FSD in February 2026. The RDW publicly corrected it. The Dutch approval came on April 10. Tesla then pointed owners to an EU-wide vote on October 6, and the TCMV agenda for that meeting had no vote on it.",
-    "Even the new date took a minute to settle. Belgium’s Flanders transport ministry first said the meeting had moved to December 7 before the Commission clarified it’s December 15. Nobody has given a reason for the change.",
-    "And a meeting isn’t a vote. The committee can discuss the file again and push the decision into 2027. Elon Musk said on Tesla’s Q3 call in October that he’d be surprised if EU-wide approval took longer than the first quarter of 2027.",
-    "EU-wide approval needs at least 15 of the 27 member states, representing at least 65% of the EU’s population.",
-    "Twelve countries have recognized the Dutch approval so far: the Netherlands, Belgium, Croatia, Czechia, Denmark, Estonia, Finland, Latvia, Lithuania, Slovakia, Slovenia, and, last week, Italy, where Tesla has started the rollout. Using Eurostat population figures, we count those 12 at roughly 29% of the EU’s population.",
-    "Germany is the obvious next yes. Berlin got Tesla to drop the “Full Self-Driving” name in Europe and then cut the system’s speed margin from 50% to 10% over the limit in exchange for its support. That would bring the yes camp to about 47%.",
-    "So Tesla still needs France, or both Spain and Poland, to get over 65%. Not a sure thing. Sweden asked the EU in June to reject the system unless Tesla removed the ability to drive above the posted limit at all."
-   ],
-   "lede": "The EU committee that could approve Tesla's Assisted Driving (FSD) across Europe now meets December 15. A 'no' would void 12 national approvals.",
-   "tags": [
-    "policy",
     "transport"
    ]
   }
