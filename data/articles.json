@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T19:05:55+00:00",
+ "updated": "2026-12-05T01:49:22+00:00",
  "briefing": {
   "headline": "Clean-energy finance, AI’s power demand and the grid",
   "period": "Nov 28–Dec 4",
@@ -44,6 +44,210 @@
   ]
  },
  "articles": [
+  {
+   "url": "https://electrek.co/2026/12/04/samsung-sdi-ships-its-first-us-made-lfp-batteries-from-its-stellantis-plant/",
+   "title": "Samsung SDI ships its first US-made LFP batteries from its Stellantis plant",
+   "source": "Electrek",
+   "desk": "news",
+   "published": "2026-12-04T23:34:18+00:00",
+   "seen": "2026-12-05T01:49:22+00:00",
+   "cats": [
+    "News"
+   ],
+   "description": "A Kokomo, Indiana, factory built to make EV batteries is now shipping Samsung SDI’s first LFP battery systems for the grid.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://electrek.co/wp-content/uploads/sites/3/2026/12/Samsung-SDI-LFP-battery.jpg?quality=82&strip=all&resize=1200,628",
+   "paragraphs": [
+    "Samsung SDI has shipped its first battery energy storage systems (BESS) using lithium iron phosphate (LFP) cells made in Indiana. They’re coming out of the Kokomo factory that Samsung SDI and Stellantis originally planned to use to make EV batteries.",
+    "Joint venture StarPlus Energy began producing LFP cells in October, and mass production and shipments of the finished storage system began on December 2. The Samsung Battery Box 2.0 is the company’s first all-in-one storage system to use LFP cells.",
+    "Samsung SDI says the new system is designed to keep heat from spreading from one cell to the next and uses software to spot early signs of battery trouble. The company says the system passed UL Solutions’ large-scale fire test.",
+    "StarPlus Energy’s Kokomo plant now makes cells for two kinds of grid batteries. Samsung SDI announced a 1 gigawatt-hour (GWh) deal in October to supply Alpha Omega Power with its older Battery Box 1.7, which uses nickel cobalt aluminum cells.",
+    "There’s a much bigger order for Indiana’s LFP batteries. In November, grid storage developer Jupiter Power signed up for 16 GWh over three years starting in 2029. That brings its total orders from Samsung SDI to about 27 GWh across two deals.",
+    "For a sense of scale, the US installed 48.3 GWh of energy storage in the first nine months of 2026, according to the Solar Energy Industries Association and Benchmark Mineral Intelligence. Total US installations have now topped 200 GWh.",
+    "If you’re looking to replace your old HVAC equipment, it’s always a good idea to get quotes from a few installers. To make sure you’re finding a trusted, reliable HVAC installer near you that offers competitive pricing on heat pumps, check out EnergySage. EnergySage is a free service that makes it easy for you to get a heat pump. They have pre-vetted heat pump installers competing for your business, ensuring you get high quality solutions. Plus, it’s free to use!",
+    "Your personalized heat pump quotes are easy to compare online and you’ll get access to unbiased Energy Advisors to help you every step of the way. Get started here. – *ad"
+   ],
+   "lede": "A Kokomo, Indiana, factory built to make EV batteries is now shipping Samsung SDI’s first LFP battery systems for the grid.",
+   "tags": [
+    "industry",
+    "power",
+    "transport"
+   ]
+  },
+  {
+   "url": "https://www.latitudemedia.com/news/pjms-most-awkward-capacity-auction-yet/",
+   "title": "PJM’s most awkward capacity auction yet",
+   "source": "Latitude Media",
+   "desk": "news",
+   "published": "2026-12-04T22:47:43+00:00",
+   "seen": "2026-12-05T01:49:22+00:00",
+   "cats": [
+    "Data centers",
+    "Regulation"
+   ],
+   "description": "When it comes to PJM, federal regulators “are looking for a fight.”",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://www.latitudemedia.com/wp-content/uploads/2026/12/Latitude-1920px-32-Image-2026-12-04T174706.331.jpg",
+   "paragraphs": [
+    "The Mid-Atlantic’s next capacity auction, designed to secure generation for the 2029-2030 delivery year, is slated to open next week. And it’s shaping up to be as chaotic and highly-watched as its predecessors, coming as it does amid a fierce regulatory debate over whether it will leave PJM ratepayers to cover billions of dollars in data center power costs.",
+    "PJM’s recent base residual auctions have all been messy and somewhat controversial. Repeated delays, mounting supply shortages, and market rule fights plagued the grid operator even before artificial intelligence took off. Then the data center boom arrived in full force, sending peak demand forecasts surging and exacerbating existing problems.",
+    "But next week’s auction is even more unusual. It sits in the limbo between the market’s prior form and a significant redesign that is underway but not yet finalized. It’s also the last auction under Pennsylvania Gov. Josh Shapiro’s price cap, and likely the last on a three-year forward schedule.",
+    "Perhaps most importantly: Next week’s auction was originally supposed to happen after the one-time backstop reliability procurement auction. The latter is part of PJM’s plan to secure new generation outside the standard capacity market, and close immediate supply gaps created in part by data center demand. PJM had hoped to run that auction in October. But the Federal Energy Regulatory Commission put a pause on the action until next year, and rejected PJM’s proposal for a framework that would have curtailed large loads that don’t bring their own capacity. Together, the two moves pushed the backstop auction procurement window into the spring.",
+    "Consumer advocates have joined the monitor in raising alarms over the threat of “phantom” data center load, which won’t actually materialize. According to the monitor, roughly four gigawatts of delayed or already-canceled data center projects could inflate the auction’s procurement target and ensure the market clears at the maximum price.",
+    "Consumer advocates across multiple PJM states filed an emergency complaint last week, asking FERC to step in and delay the auction until PJM updates its load forecasts and strips out unverified data center demand. They argued that conducting the auction now forces consumers to pay for speculative load, using outdated projections.",
+    "PJM’s board rejected a similar request in late November, arguing that delaying bidding would disrupt commercial markets, without solving the region’s underlying capacity crunch. FERC hasn’t yet ruled on the latest complaint.",
+    "Not everyone agrees that a delay, or else removing data center load, would actually fix the problems underlying this very strange auction.",
+    "Stripping out a single year’s incremental data center load likely wouldn’t be enough to pull clearing prices below the cap, explained Julia Hoos, head of the eastern U.S. at Aurora Energy Research. That’s because PJM’s supply deficit is so steep that the market will simply buy all available generation at the price cap regardless."
+   ],
+   "lede": "When it comes to PJM, federal regulators “are looking for a fight.”",
+   "tags": [
+    "policy",
+    "power"
+   ]
+  },
+  {
+   "url": "https://www.latitudemedia.com/news/whats-real-about-the-grids-cybersecurity-risks/",
+   "title": "What’s real about the grid’s cybersecurity risks?",
+   "source": "Latitude Media",
+   "desk": "news",
+   "published": "2026-12-04T22:35:37+00:00",
+   "seen": "2026-12-05T01:49:22+00:00",
+   "cats": [
+    "Grid edge",
+    "Resilience",
+    "cyber",
+    "cybersecurity",
+    "power grid",
+    "risk"
+   ],
+   "description": "It's been a week of alarming warnings, in a month of alarming incidents.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://www.latitudemedia.com/wp-content/uploads/2026/12/Latitude-1920px-32-Image-2026-12-04T173315.353.jpg",
+   "paragraphs": [
+    "In May 2025, Payal Thakkar told Latitude Media reporter Bianca Giacobone that “cybersecurity is the next storm” when it comes to utility resilience. A watchdog had recently warned of an increase in the number of weak spots on the grid, and cyberattacks were up over previous years.",
+    "At the time, artificial intelligence was beginning to create a paradox for utilities. AI was in part to blame for those new risks, but it could also be used to help defend vulnerable systems — though Thakkar, who is the industrials and energy cybersecurity leader for EY Americas, noted that utilities tend to be cautious about adopting new technologies.",
+    "But the world has radically changed in the year and a half since then. We are now firmly in the cybersecurity storm, as AI supercharges cyber risk, and public alarm.",
+    "In a single week, Microsoft, Chase Bank, and the NSA’s classified network all went down. The leading theory is that patches rushed to fix software vulnerabilities, themselves exposed by AI, were to blame. Concern over the impact of widespread tech failures has mounted so much that — as evidenced by both a New York Times trend piece, and the advice of a few of my better-prepared colleagues — “prepping” has gone mainstream.",
+    "Then this week, we saw a joint statement from the National Security Agency and two other federal cyber agencies, essentially warning that AI has gotten so good at math that it could endanger the encryption systems guarding digital information. They urged organizations to upgrade their encryption standards as soon as possible.",
+    "On the same day, a group of AI and tech giants released a joint statement of their own: Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle said that they “strongly” support that guidance.",
+    "But when it comes to the power grid, what is the actual risk? How exposed is the infrastructure that so many of our essential services rely on?",
+    "But there’s a Catch-22: Rushing the fixes may itself cause outages, as evidenced by the Microsoft-Chase-NSA incidents.",
+    "Jonathan Monken is a senior partner at Converge Strategies, where he works on cybersecurity strategies for critical industries and runs threat exercises for utilities. “You’re actually undermining the structural integrity of the wall you’re trying to build” with these patches, he said on Open Circuit this week.",
+    "AI has exposed the years of underinvestment in the grid’s cybersecurity, Monken added, suggesting that these vulnerabilities are the “new normal.” He called for a sharp increase in spending — although I wonder how that will play in 2027, given that load growth has already sparked contentious rate case fights and political discontent directed at utilities nationwide."
+   ],
+   "lede": "It's been a week of alarming warnings, in a month of alarming incidents.",
+   "tags": [
+    "power"
+   ]
+  },
+  {
+   "url": "https://electrek.co/2026/12/04/colorados-largest-solar-farm-is-now-online/",
+   "title": "Colorado’s largest solar farm is now online",
+   "source": "Electrek",
+   "desk": "news",
+   "published": "2026-12-04T22:34:56+00:00",
+   "seen": "2026-12-05T01:49:22+00:00",
+   "cats": [
+    "News"
+   ],
+   "description": "Xcel’s 335 MW Arroyo 2 solar farm is online in Pueblo County, with plans to take over the grid connection from a nearby coal unit.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://electrek.co/wp-content/uploads/sites/3/2026/12/Arroyo-solar-Xcel-Energy-Colorado.jpg?quality=82&strip=all&resize=1200,628",
+   "paragraphs": [
+    "Colorado’s largest solar farm is online. Xcel Energy announced on December 3 that Arroyo 2 Solar, a 335-megawatt (MW) project in Pueblo County, had started sending power to the grid.",
+    "The solar farm plugs into the grid at Pueblo’s Comanche substation. Xcel plans for Arroyo 2 to take over the grid connection used by the Comanche Unit 2 coal generator once that unit retires.",
+    "Colorado regulators previously moved the coal unit’s retirement back a year, to the end of 2026, after another unit, Comanche 3, went offline. Xcel has asked to keep Comanche Unit 2 available until March 2028 as part of its plan to meet electricity demand over the next two years.",
+    "Xcel ranks Arroyo 2 as the 27th-largest operating solar farm in the US. The utility says construction provided around 500 local jobs, and the plant now has several operations jobs.",
+    "If you’ve ever considered going solar, make it easy by finding a trusted, reliable solar installer near you that offers competitive pricing by checking out EnergySage. It has hundreds of pre-vetted solar installers competing for your business, ensuring you get high-quality solutions and save 20-30% compared to going it alone. Plus, it’s free to use, and you won’t get sales calls until you select an installer and share your phone number with them.",
+    "Your personalized solar quotes are easy to compare online, and you’ll get access to unbiased Energy Advisors to help you every step of the way. Get started here.",
+    "Michelle Lewis is a writer and editor on Electrek and an editor on DroneDJ, 9to5Mac, and 9to5Google. She lives in White River Junction, Vermont. She has previously worked for Fast Company, the Guardian, News Deeply, Time, and others. Message Michelle on Twitter or at michelle@9to5mac.com. Check out her personal blog."
+   ],
+   "lede": "Xcel’s 335 MW Arroyo 2 solar farm is online in Pueblo County, with plans to take over the grid connection from a nearby coal unit.",
+   "tags": [
+    "power"
+   ]
+  },
+  {
+   "url": "https://electrek.co/2026/12/04/top-10-ev-price-drops-since-tax-credit-ended-hyundai-ioniq-5-leads-7350-in-savings/",
+   "title": "Top 10 EV price drops since the tax credit ended: Hyundai IONIQ 5 leads with $7,350 in savings",
+   "source": "Electrek",
+   "desk": "news",
+   "published": "2026-12-04T21:58:04+00:00",
+   "seen": "2026-12-05T01:49:22+00:00",
+   "cats": [
+    "News"
+   ],
+   "description": "The $7,500 US tax credit is gone, but some electric vehicles are thousands of dollars cheaper than they were a...",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://electrek.co/wp-content/uploads/sites/3/2026/12/Top-10-EV-price-drops-tax-credit.jpeg?quality=82&strip=all&resize=1200,628",
+   "paragraphs": [
+    "Nearly 263,000 EVs were sold in the US in the third quarter, up 6.1% and the highest quarterly total since the record Q3 2025, according to Cox Automotive.",
+    "While EV sales were still down 39.5% from the record-setting third quarter of 2025, the decline was expected after buyers rushed to claim the credit before it expired. The “reset phase,” according to Stephanice Valdez Streaty, director of industry insights at Cox Automotive, is largely behind us.",
+    "A new December 2026 report from Rerev reveals the top 10 EVs with the biggest price drops since the tax credit ended.",
+    "The now-discontinued Honda Prologue ranked second with a 15.8% price change. Honda lowered Prologue prices in April.",
+    "The Genesis Electrified GV70 ranked sixth (-9.1%), followed by the Audi Q6 e-tron (-2%), Audi Q6 Sportback e-tron (-1.9%), Cadillac Optiq (-1.8%), and Volvo EX40 (-0.3%).",
+    "The study examined 51 EVs, or every electric model in the US that was on sale in September 2025 and is still on sale today. Several discontinued models with no current version or nothing to compare were left out, such as the Ford F-150 Lightning, Tesla Model S/X and Cybertruck, VW ID.4, Nissan Ariya, Kia Niro EV, Hyundai IONIQ 6, Acura ZDX, and Mercedes EQB and EQE Sedan.",
+    "Each vehicle is priced at the same model, the cheapest variant on sale in September 2025 that is still available today.",
+    "The starting price is the base MSRP for that version and does not include the destination fee or other taxes and fees. It compares the September 2025 price to the current price as of November 2026.",
+    "Want to take a closer look at one for yourself? Now might be a good time to snag one. We can help you find what’s sitting on dealer lots near you. We’ve included links below to show what’s available in your area."
+   ],
+   "lede": "Nearly 263,000 EVs were sold in the US in the third quarter, up 6.1% and the highest quarterly total since the record Q3 2025, according to Cox Automotive.",
+   "tags": [
+    "policy",
+    "transport"
+   ]
+  },
+  {
+   "url": "https://www.latitudemedia.com/news/why-training-ai-models-takes-much-more-energy-than-once-thought/",
+   "title": "Why training AI models takes much more energy than once thought",
+   "source": "Latitude Media",
+   "desk": "news",
+   "published": "2026-12-04T21:35:58+00:00",
+   "seen": "2026-12-05T01:49:22+00:00",
+   "cats": [
+    "Artificial intelligence",
+    "Research",
+    "AI",
+    "energy use",
+    "models"
+   ],
+   "description": "A new study estimates just how much energy AI model development is using.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://www.latitudemedia.com/wp-content/uploads/2026/12/Latitude-1920px-32-Image-2026-12-04T163533.275.jpg",
+   "paragraphs": [
+    "Artificial intelligence proponents and opponents have long gone back and forth over what would seem a simple question: What is the environmental impact of using AI tools?",
+    "If you look at the energy use and emissions of a single LLM query, as many have, it doesn’t seem so substantial. For example, influential AI blogger Andy Masley estimated that a ChatGPT prompt, or inference, is roughly as carbon-intensive as using a microwave oven for 3 seconds, or a laptop for a minute. His work was later amplified in a New York Times opinion piece this summer arguing that “the environmental case against data centers is flawed.”",
+    "But AI sustainability engineer Boris Gamazaychikov argues that just evaluating AI’s impact query-by-query doesn’t make sense, especially against the backdrop of the data center boom.",
+    "“How does that square with what we’re seeing with the AI build out?” Gamazaychikov asked in an interview with Latitude Media. “Why do we need all these gigawatts?”",
+    "Part of the answer, of course, is volume, as many millions of prompts quickly pile up. But it also comes down to the intensive computational power required to train AI models — though the labs have historically obscured the specific numbers. A new report by Gamazaychikov and his colleagues at Sustainable AI Group, however, uses newly available data to provide more insight into just how much power that model training requires.",
+    "Since generative AI burst into public attention about four years ago, the accepted thinking has been that the energy use fell into two categories: first, training the model; then its use to respond to prompts (also known as inference). The training would require a lot of energy at first, the thinking went. Then, over time, the energy used for inference would overtake that.",
+    "The report Gamazaychikov co-authored, “Beyond Inference” used audited dated from Anthropic from 2025 to determine how much energy went into training and development of AI models. The group found that development accounts for about 62% of the energy that went into any type of AI output, including chat response, images and video. (At the high end, the estimate is 74% of energy use.)",
+    "Gamazaychikov recommends using inference figures as a starting point for measuring energy use and multiplying those by 1.6.",
+    "The reason that training is still such a significant share of a model’s energy use is that there are often many more phases of training beyond the runs that precede a model’s public use, according to the report, and the model’s final training run captures only part of the associated energy use. At some AI labs, that further training to improve models can use more computing power than did the initial training.",
+    "Gamazaychikov recommends using the term “model development” rather than “training” to better reflect the ongoing nature of the activity behind an AI model. The report also recommends that companies report two energy footprints: one for the energy used to generate outputs and another for that used in development."
+   ],
+   "lede": "A new study estimates just how much energy AI model development is using."
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE10UFR4TEV0cHY2bFY4YndDWUJZSm9PUDUwN2c0Ni01cDFMdUlfRDNPMHduUVlIUEFYS1BVVXE3aFBxTU5MQlg2VlFOSnRuMGdqOGZUNklfQTlLakVmemNJYw?oc=5",
+   "title": "Europe’s Tilt Back Toward Nuclear Is Almost Complete",
+   "source": "Heatmap",
+   "desk": "news",
+   "published": "2026-12-04T20:35:31+00:00",
+   "seen": "2026-12-05T01:49:22+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true,
+   "tags": [
+    "power"
+   ]
+  },
   {
    "url": "https://electrek.co/2026/12/04/5-long-range-evs-one-charge-which-goes-farthest-video/",
    "title": "5 long-range EVs, one charge",
@@ -216,7 +420,7 @@
     "ferc"
    ],
    "description": "US President Donald Trump has signed the Bipartisan American Affordability and Jobs Act of 2026 (BAAJA) into law.",
-   "ftries": 1,
+   "ftries": 2,
    "lede": "US President Donald Trump has signed the Bipartisan American Affordability and Jobs Act of 2026 (BAAJA) into law.",
    "tags": [
     "policy",
@@ -393,7 +597,7 @@
     "feoc"
    ],
    "description": "Energy-Storage.news Premium hears from Sabah Bayatli, president of OCI Energy, at RE+ 2026, on interconnection delays, tax credits, and data centres.",
-   "ftries": 1,
+   "ftries": 2,
    "lede": "Energy-Storage.news Premium hears from Sabah Bayatli, president of OCI Energy, at RE+ 2026, on interconnection delays, tax credits, and data centres.",
    "tags": [
     "policy",
@@ -418,7 +622,7 @@
     "ess"
    ],
    "description": "US long-duration energy storage (LDES) startup Noon Energy has deployed its first commercial-scale energy storage system (ESS) as part of a pilot project in East Palo Alto, California, US.",
-   "ftries": 1,
+   "ftries": 2,
    "lede": "US long-duration energy storage (LDES) startup Noon Energy has deployed its first commercial-scale energy storage system (ESS) as part of a pilot project in East Palo Alto, California, US.",
    "tags": [
     "power"
@@ -501,7 +705,7 @@
    "published": "2026-12-04T13:32:04+00:00",
    "seen": "2026-12-04T19:05:55+00:00",
    "description": "The approval requires Meta to pay for all costs associated with the plant. It’s slated to begin operation as an islanded generation resource in 2027, but it could connect to the grid later. Regulators called on state lawmakers to address the cost issue.",
-   "ftries": 1,
+   "ftries": 2,
    "lede": "The approval requires Meta to pay for all costs associated with the plant. It’s slated to begin operation as an islanded generation resource in 2027, but it could connect to the grid later.",
    "tags": [
     "policy",
@@ -785,6 +989,69 @@
    ]
   },
   {
+   "url": "https://www.pv-magazine.com/2026/12/04/researchers-use-historical-cloud-patterns-to-improve-solar-forecasting/",
+   "title": "Researchers use historical cloud patterns to improve solar forecasting",
+   "source": "pv magazine",
+   "desk": "news",
+   "published": "2026-12-04T10:39:18+00:00",
+   "seen": "2026-12-05T01:49:22+00:00",
+   "cats": [
+    "Research & Development",
+    "Highlights"
+   ],
+   "description": "Research from Greece developed a new solar forecasting model that achieved 15% to 30% lower day-ahead forecasting errors than established approaches across 26 stations spanning polar, temperate, desert, subtropical and tropical climates.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://www.pv-magazine.com/wp-content/uploads/2026/12/GA_SIM_SC_3x2-scaled.png",
+   "paragraphs": [
+    "A research team from the Institute for Environmental Research and Sustainable Development within the National Observatory of Athens and India’s National Institute of Technology Karnataka has developed a day-ahead solar irradiance forecasting framework that can be adjusted using observations taken early in the day.",
+    "The model is presented in the research paper “ Similarity-based solar power forecasting: A technical advance for global energy systems ,” available in the journal Energy and AI.",
+    "Known as the Similarity-based Forecasting Model (SIM), the framework combines a novel, multi-dimensional spatio-temporal index with a convolutional neural network to identify similarities between atmospheric conditions based on how clouds evolve over time. The index considers three characteristics of cloud behaviour: transitions between clear and cloudy conditions, average cloud movement speeds and changes in the direction of cloud movement.",
+    "The model compares current cloud patterns with historical satellite observations spanning more than a decade, at resolutions of 0.5 km to 2 km. After identifying the most similar historical weather pattern, it uses cloud development from the following day as the basis for its forecast. This initial forecast is then adjusted using the first two real-time satellite observations from the day that is being predicted, allowing it to account for differences between the historical analogue and actual cloud conditions.",
+    "Corresponding author Panagiotis Kosmopoulos told pv magazine the research highlighted how “atmospheric similarity can serve as a powerful forecasting paradigm for solar energy applications”.",
+    "He explained the SIM was based around the idea that cloud systems repeatedly exhibit analogous dynamical behaviors.",
+    "“By identifying historical atmospheric situations with similar cloud transition patterns, movement speeds and trajectory changes, it becomes possible to anticipate how the atmosphere is likely to evolve the following day,” he explained.",
+    "Kosmopoulos said the approach proved effective across a range of global climate conditions, with the SIM tested at 26 Baseline Surface Radiation Network (BSRN) stations spanning polar, temperate, desert, subtropical and tropical climates.",
+    "Findings in the research paper highlight the SIM achieved a root mean square error (RMSE) of 54.6 W/m² and a mean absolute error (MAE) of 31.4 W/m². These results represent 15% to 30% lower forecasting errors than numerical weather prediction, time-series, cloud-motion-vector and persistence-based approaches.",
+    "“The model achieved consistently lower forecasting errors than established forecasting approaches without requiring any regional retraining or site-specific optimization,” Kosmopoulos explained. He added that the work points toward a large shift in environmental prediction, with similarity-based methods gaining traction alongside recent advances in artificial intelligence."
+   ],
+   "lede": "Research from Greece developed a new solar forecasting model that achieved 15% to 30% lower day-ahead forecasting errors than established approaches across 26 stations spanning polar, temperate, desert, subtropical and…",
+   "tags": [
+    "power"
+   ]
+  },
+  {
+   "url": "https://www.pv-magazine.com/2026/12/04/november-irradiance-rises-in-northern-europe-as-storms-cloud-the-south/",
+   "title": "November irradiance rises in northern Europe as storms cloud the south",
+   "source": "pv magazine",
+   "desk": "news",
+   "published": "2026-12-04T10:37:02+00:00",
+   "seen": "2026-12-05T01:49:22+00:00",
+   "cats": [
+    "Markets & Policy",
+    "Opinion",
+    "Utility-scale"
+   ],
+   "description": "In a new weekly update for pv magazine, Solcast, a DNV company, reports that November saw a sharp north–south divide in European solar irradiance, with clear skies driving levels 20–30% above average across northern Europe. Persistent cloud and rain reduced irradiance by 20% or more across Italy, the Alps and western Balkans, while western Iberia recorded smaller deficits of 5–15%.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://www.pv-magazine.com/wp-content/uploads/2026/12/Ocotber-ghi-anomaly-europe-2027.jpg",
+   "paragraphs": [
+    "November brought a pronounced north-south split in solar irradiance across Europe, according to analysis using the Solcast API. High pressure over northern Europe in the first part of the month brought clearer skies from Scandinavia through the North Sea and Baltic regions. In the south, cloud and rain from repeated low-pressure systems reduced irradiance across Italy, the western Balkans and western Iberia.",
+    "Across northern Europe, the clearest positive anomalies extended from Norway and southern Sweden through Denmark, northern Germany and the Netherlands to Poland. Irradiance in these areas was roughly 20-30% above the 2007-2025 November average, with the strongest positive anomaly over central Poland. The high pressure helped suppress cloud formation and maintain clearer skies. However, the seasonal context is important: November days are short at these latitudes, so even a relatively large percentage increase in irradiance represents only a modest increase in available solar energy.",
+    "Further south, repeated cloudy and wet spells produced the opposite pattern. Irradiance was around 20% or more below average across the Alps, much of Italy and the western Balkans. A cold cyclone over central and southern Italy opened the month on 1-3 November, bringing heavy rain along the Adriatic. Another low-pressure spell followed from 10-13 November, when Bologna, Venice and Rijeka recorded virtually no direct sunshine.",
+    "Atlantic fronts then returned rain and cloud through much of the second half of the month. The wet conditions were particularly notable around Rijeka, where November is already typically wet, but estimated rainfall still reached nearly twice the 2007-2025 November average.",
+    "Western Iberia also finished November below average, although the irradiance deficits were generally smaller at around 5-15% across parts of Portugal and western Spain. Storm Bruna stalled northwest of the Iberian Peninsula from 8-13 November, before Storm Charles affected Portugal on 11 November, when Porto and Vigo (Spain) recorded no direct sunshine. A separate cold front, fed by a long corridor of moisture, brought widespread rain to Portugal from 20-22 November. By 24 November, mainland Portugal had already received about 180% of its normal rainfall for the whole month. Yet the irradiance loss was modest compared with the rainfall. The wet weather was concentrated in a few episodes, and southern and eastern Spain remained close to normal.",
+    "Solcast produces these figures by tracking clouds and aerosols at 1-2km resolution globally, using satellite data and proprietary AI/ML algorithms. This data is used to drive irradiance models, enabling Solcast to calculate irradiance at high resolution, with typical bias of less than 2%, and also cloud-tracking forecasts. This data is used by more than 350 companies managing over 350 GW of solar assets globally.",
+    "This content is protected by copyright and may not be reused. If you want to cooperate with us and would like to reuse some of our content, please contact: [email protected]."
+   ],
+   "lede": "In a new weekly update for pv magazine, Solcast, a DNV company, reports that November saw a sharp north–south divide in European solar irradiance, with clear skies driving levels 20–30% above average across northern Europe.",
+   "tags": [
+    "policy",
+    "power"
+   ]
+  },
+  {
    "url": "https://www.energymonitor.ai/news/statkraft-agreement-offshore-wind-farm/",
    "title": "Statkraft signs agreement for UK’s offshore wind farm",
    "source": "Energy Monitor",
@@ -987,6 +1254,20 @@
     "china",
     "industry",
     "policy"
+   ]
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPNWhEY1p2N0t3VURfZFpITVhIQjk1S1hBX3o3djBPLUhOcEQ2X3VpUTFTX2VGdU5mWkZqZkhRWmZWS0FJb2tPM1o1TnhORm10S1dnLU5Ga1hsV3k1MFpSdEtLdHZDcnlpMFJwWjA5VzFselpaekFNZnZOeW5seXJzNDFRVlBSeGhfRVZBZk9PR1R1cl9aVnFKZ1JCUnlaaWt5ZWhMSjU4M2dGX0N1WVNBaVY2MEpBbklrRFlvM1NzWXZRX3M?oc=5",
+   "title": "Portugal could attract $28 billion in data centre investment by 2032, industry says",
+   "source": "Reuters",
+   "desk": "news",
+   "published": "2026-12-04T08:27:59+00:00",
+   "seen": "2026-12-05T01:49:22+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true,
+   "tags": [
+    "power"
    ]
   },
   {
@@ -1216,7 +1497,7 @@
     "policy"
    ],
    "description": "The Philippines now has its “first comprehensive rules” for energy storage in the electric power industry, governing licensing, connection, remuneration and operation.",
-   "ftries": 2,
+   "ftries": 3,
    "lede": "The Philippines now has its “first comprehensive rules” for energy storage in the electric power industry, governing licensing, connection, remuneration and operation.",
    "tags": [
     "policy",
@@ -1255,7 +1536,7 @@
     "silicon carbide"
    ],
    "description": "An industry panel at an event in Shanghai this week agreed solid-state transformer (SST) technology is already moving from the technical validation stage to early adoption in data centre power systems.",
-   "ftries": 2,
+   "ftries": 3,
    "lede": "An industry panel at an event in Shanghai this week agreed solid-state transformer (SST) technology is already moving from the technical validation stage to early adoption in data centre power systems.",
    "tags": [
     "power",
@@ -1623,6 +1904,20 @@
    "lede": "Volvo’s three-row electric SUV is getting more expensive. With the entry-level Single Motor Volvo EX90 out of the lineup for..."
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxONG1hVWMxa196RjYxaDZQamdKQUZyS21KMHpmMkNwdjJvX0lEUUxfYkdXZy12OWZNSG5neTV2YXBoekNfdElMMWpZZ1EtbWR5ZURCbWRCUGZXWHZnZWZfakEwVXh0RzJPVkJhbF9VSlVqdWNxdnE4R21QZ1d2WWU2dXdRVTgxbjltNkFKaWFSVC1jckxhV0l1cGV5V0YwRFhaaDI5UEpKYXc3QTZSbzZDUWxXZHhXUQ?oc=5",
+   "title": "US Democrats seek to regroup on climate after permitting bill battle",
+   "source": "Reuters",
+   "desk": "news",
+   "published": "2026-12-03T19:39:11+00:00",
+   "seen": "2026-12-05T01:49:22+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true,
+   "tags": [
+    "policy"
+   ]
+  },
+  {
    "url": "https://electrek.co/2026/12/03/byd-hungary-szeged-factory-slips-2027/",
    "title": "BYD reaffirms Hungary EV factory, but production slips to 2027",
    "source": "Electrek",
@@ -1698,7 +1993,7 @@
    "published": "2026-12-03T17:58:59+00:00",
    "seen": "2026-12-04T09:41:45+00:00",
    "description": "The bill speeds construction and shields existing permits, but groups like the Natural Resources Defense Council said they expect the Trump administration to find other ways to limit clean energy development.",
-   "ftries": 2,
+   "ftries": 3,
    "lede": "The bill speeds construction and shields existing permits, but groups like the Natural Resources Defense Council said they expect the Trump administration to find other ways to limit clean energy development.",
    "tags": [
     "policy"
@@ -2021,7 +2316,7 @@
    "published": "2026-12-03T14:16:51+00:00",
    "seen": "2026-12-04T09:41:45+00:00",
    "description": "New England is “a really tough place” to invest, but it’s unlikely the region will build new gas-fired power plants, so the value of the existing generating fleet will eventually rise, said Energy Capital Partners’ Andrew Gilbert.",
-   "ftries": 2,
+   "ftries": 3,
    "lede": "New England is “a really tough place” to invest, but it’s unlikely the region will build new gas-fired power plants, so the value of the existing generating fleet will eventually rise, said Energy Capital Partners’ Andrew Gilbert.",
    "tags": [
     "power"
@@ -2091,7 +2386,7 @@
    "published": "2026-12-03T13:50:29+00:00",
    "seen": "2026-12-04T09:41:45+00:00",
    "description": "With capital increasingly deployed to accommodate concentrated loads, utilities must become more sophisticated in evaluating the commercial durability of demand, writes NextEra’s Oladolapo Bello.",
-   "ftries": 2,
+   "ftries": 3,
    "lede": "With capital increasingly deployed to accommodate concentrated loads, utilities must become more sophisticated in evaluating the commercial durability of demand, writes NextEra’s Oladolapo Bello.",
    "tags": [
     "power"
@@ -2444,6 +2739,20 @@
    ]
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNUUtURGhmYmhLNHRySXJxeThSdTdYMGFFQWpxOEs2bk1RZUJVM0plR2ZBZTFEUk93dGpuSXRuWXJ4ZzhLc1lzLXVBOXVxMWMzcVdKekFkT0IxaVRoX0hqaUczUnNzUkd3ZVFSRnBEN21jdEx5WFZrNEk0SldJdjVzU1czV1llOUxteVk2WmhEdEY3TmdoWjhNN19yeklPUXZCak9TelpVcXpPYTJCako3VjNWcjF1eWM?oc=5",
+   "title": "Uber’s South African EV Partner Raises Funds to Expand Fleet",
+   "source": "Bloomberg",
+   "desk": "news",
+   "published": "2026-12-03T09:53:41+00:00",
+   "seen": "2026-12-05T01:49:22+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true,
+   "tags": [
+    "transport"
+   ]
+  },
+  {
    "url": "https://www.energy-storage.news/dnv-bess-industry-evolution-makes-technical-due-diligence-more-important-than-ever/",
    "title": "DNV: BESS industry evolution makes technical due diligence ‘more important than ever’",
    "source": "Energy-Storage.news",
@@ -2637,6 +2946,20 @@
    ]
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQZjEwLVNNVTVDM1VrR09QelRDMnIxWEFmdVR1SF9uN0pZSE5ZOS00Zmp6ay1VY1I5dldyN0FVX2tTcUpqNkhYRFFrRlhBMUU2ZlB1RzFoWUZad1ZsbXpJWWdPUHRXMnNiNE1VSy03c3A5bUdBYVFGYkNpUVdYVDRLbG8ybDdaNVdLaC1HZkNJUjNyOHBaQVZWSkN6cU9KQQ?oc=5",
+   "title": "Watch EU's Top Diplomat on Standing Up to Russia",
+   "source": "Bloomberg",
+   "desk": "news",
+   "published": "2026-12-03T05:05:09+00:00",
+   "seen": "2026-12-05T01:49:22+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true,
+   "tags": [
+    "policy"
+   ]
+  },
+  {
    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOMTJ6dTJqdk9LSjd4Q2t2Sy1VeHlkOHVPenpnS3UtNmNCNFQ5YjlOMTdCTldXMXl0OU9QbUliLVZFN0hYZFZyRExZem9IaXlBOHRGUEYwbzVhNVl2UWZsbDFpTUJvSWZOWUpQdlJCREdVSl9aTnVuZ1UwZklrd1VMS2RYYVVMcEthelF6NHB1elQ1djc5TFhVS0hEalc2MWFUY2pEdHEzbUJ3a09qd25rMmFmbw?oc=5",
    "title": "Australia Power Prices May Rise 20% by 2036 If Renewables Stall",
    "source": "Bloomberg",
@@ -2754,6 +3077,17 @@
    "tags": [
     "policy"
    ]
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNSGZVNEpyZDBRVXFrVFQ3X2RNWGx0ZjlNTFlOOFBEX3BMU3p4VU5nOGwzZXNCTHRqeFRpV09SQXFvREdua0RWTmdOV1N4ZTdEemlRNWFlYmFGV2J3X3ViVzJYOUhSUWx4QklVZThtSkd0R1FVbEJ0ZW4wb1NBUF96Y1dhS2g?oc=5",
+   "title": "Flock Safety to cut 28% of workforce as AI ‘surveillance state’ backlash takes toll",
+   "source": "Financial Times",
+   "desk": "news",
+   "published": "2026-12-02T21:15:23+00:00",
+   "seen": "2026-12-05T01:49:22+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
   },
   {
    "url": "https://www.canarymedia.com/articles/transmission/transmission-lines-winner-permitting-reform-bill",
@@ -2912,6 +3246,67 @@
    ]
   },
   {
+   "url": "https://electrek.co/2026/12/02/30k-chevy-bolt-ev-about-to-disappear-production-reportedly-ends-next-month/",
+   "title": "The $30,000 Chevy Bolt EV is about to disappear as GM ends production next month, sources say",
+   "source": "Electrek",
+   "desk": "news",
+   "published": "2026-12-02T18:48:38+00:00",
+   "seen": "2026-12-05T01:49:22+00:00",
+   "cats": [
+    "News"
+   ],
+   "description": "General Motors will reportedly end production of its most affordable electric car, the Chevy Bolt EV, next month after a disappointing return....",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://electrek.co/wp-content/uploads/sites/3/2026/12/Chevy-Bolt-EV-production-end.jpeg?quality=82&strip=all&resize=1200,628",
+   "paragraphs": [
+    "We knew the new and improved Chevy Bolt EV ( check out our review) was only coming back for a limited time, but GM didn’t say exactly for how long.",
+    "Just before production began in November 2025, a source close to the matter told Reuters that GM planned to build fewer EVs than expected, including the new Chevy Bolt.",
+    "The source claimed that GM was delaying the start of a second shift at its Fairfax assembly plant outside of Kansas City “indefinitely,” where the new Bolt is currently manufactured.",
+    "GM announced earlier this year that it plans to convert the Fairfax facility to produce only gas-powered vehicles, starting with the Chevy Equinox (ICE) in 2027. With plans to add the Buick Envision in 2028, GM was initially expected to end Chevy Bolt EV production around mid-2027.",
+    "According to the latest update, it will be sooner than expected. Sources familiar with the matter told GMAuthority that production of the current Chevy Bolt EV is set to end on January 15, 2027.",
+    "Despite the affordable price tag, sales have been disappointing. In the first nine months of 2026, GM sold just over 8,000 Chevy Bolt EVs in the US. The Cadillac Lyriq and Optiq are both outselling it. Even Honda’s discontinued Prologue is outselling the Bolt with 13,289 units sold through September.",
+    "The new Bolt was initially expected to be the first of a new family of affordable electric cars. When, or if, we will see those now seems unlikely.",
+    "GM is backtracking and now plans to build hybrid versions of its SUVs at its Lansing Delta Township plant in Michigan, as early as 2027.",
+    "It hasn’t been confirmed, but GM is expected to introduce hybrid versions of the Chevrolet Traverse, GMC Acadia, and Buick Enclave."
+   ],
+   "lede": "We knew the new and improved Chevy Bolt EV ( check out our review) was only coming back for a limited time, but GM didn’t say exactly for how long.",
+   "tags": [
+    "transport"
+   ]
+  },
+  {
+   "url": "https://electrek.co/2026/12/02/congress-passes-energy-permitting-reform-and-its-probably-a-good-thing/",
+   "title": "Congress passes energy permitting reform and it’s (probably?) a good thing",
+   "source": "Electrek",
+   "desk": "news",
+   "published": "2026-12-02T18:35:49+00:00",
+   "seen": "2026-12-05T01:49:22+00:00",
+   "cats": [
+    "News"
+   ],
+   "description": "Congress has passed a massive permitting reform bill that will make it easier to build energy projects - both dirty and clean ones.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://electrek.co/wp-content/uploads/sites/3/2026/06/Earthrise-Energy.jpg?quality=82&strip=all&resize=1200,628",
+   "paragraphs": [
+    "Congress has passed a massive energy permitting reform package, in a rare example of bipartisanship. The bill will make it easier to build energy projects of all sorts – both fossil fuel and renewable. Here’s why that’s probably a good thing.",
+    "The Bipartisan American Affordability and Jobs Act (BAAJA) passed the Senate in a 62-33 vote in November, and passed the House in a 249-176 vote on Tuesday. Both votes were bipartisan, but in both cases were supported by more republicans than Democrats.",
+    "The bill is a massive, sweeping reform package which will make environmental reviews faster, will restrain some executive action that would slow down or cancel energy projects, and will add limitations on how long energy projects are subject to procedural lawsuits.",
+    "Republicans have sought similar permitting reforms for many years, but generally have wanted to limit those reforms to oil & gas projects, while adding red tape to wind and solar projects. This bill instead cuts red tape for all energy projects, both dirty and clean, and thus was able to garner Democratic support.",
+    "It was adopted in the face of a significant spike in energy prices worldwide. The spike has been driven largely by overuse of energy by inefficient AI data centers, and by a disastrous war of choice in Iran which was launched 9 months ago by a man who cannot legally hold office in the US.",
+    "While the bill does nothing to end the latter (with the hope that a new Democratic Congress can do that when seated next month), it does put some limits on the former. Even though BAAJA aids data center buildout by making energy projects easier to build, it also requires data centers to pay higher rates to make up for the extra transmission infrastructure needed to serve them.",
+    "The response to the bill has been varied. Labor groups are supportive, particularly the building trades, which will see an increase in work associated with building these projects. Business groups, including the renewables industry and electric vehicle advocacy groups, are generally supportive.",
+    "Environmental groups are split, with most of the heavy hitters opposed to the bill. They have concerns about modifications to the National Environmental Policy Act, which has allowed these groups to stop excessive dirty projects in the past. The worry is that oil & gas projects, especially those being hastily-built to feed data centers, will be “ locked in” without proper review.",
+    "But most analyses suggest that BAAJA will result in a small amount of emissions reductions, along with a lowering of consumer prices as more supply comes online.",
+    "Whether this is all a good thing or not is speculative, and depends highly on which direction government goes from here. But I think it’s more likely to be good than bad – which longtime readers here likely find interesting given my fervent opposition to anything resembling republican energy policy."
+   ],
+   "lede": "Congress has passed a massive permitting reform bill that will make it easier to build energy projects - both dirty and clean ones.",
+   "tags": [
+    "policy"
+   ]
+  },
+  {
    "url": "https://www.utilitydive.com/news/dc-council-passes-sweeping-energy-utility-reform-legislation/876161/",
    "title": "DC council passes sweeping energy, utility reform legislation",
    "source": "Utility Dive",
@@ -2924,6 +3319,37 @@
    "tags": [
     "policy",
     "power"
+   ]
+  },
+  {
+   "url": "https://electrek.co/2026/12/02/hondas-new-alpha-suv-20000-ev/",
+   "title": "Honda’s new Alpha SUV is the $20,000 EV we want, but can’t have",
+   "source": "Electrek",
+   "desk": "news",
+   "published": "2026-12-02T17:15:35+00:00",
+   "seen": "2026-12-05T01:49:22+00:00",
+   "cats": [
+    "News"
+   ],
+   "description": "Honda launched the Alpha, its first 100% electric SUV produced in India. It will be exported and sold in global...",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://electrek.co/wp-content/uploads/sites/3/2026/12/Honda-Alpha-electric-SUV.jpeg?quality=82&strip=all&resize=1200,628",
+   "paragraphs": [
+    "Honda launched the Alpha, its first 100% electric SUV produced in India. It will be exported and sold in global markets, but not the US.",
+    "Honda’s new Alpha electric SUV may look a bit familiar. That’s because it’s the production version of the 0 Series SUV, the sleek fully electric SUV that Honda was supposed to produce in the US.",
+    "The Japanese automaker abandoned the 0 Series SUV and sedan (Saloon), alongside the Acura RSX, all of which were scheduled to be built at its production hub in Ohio starting this year on its dedicated in-house “Zero” EV platform.",
+    "Honda said that several factors led to the decision, “including the easing of fossil fuel regulations and revisions to EV incentives.”",
+    "While the US will miss out, Honda confirmed the Alpha will be exported from India to overseas markets, such as Europe and Asia.",
+    "Like the concept, the new electric SUV features Honda’s new design language, including an illuminated H mark and signature lighting.",
+    "Measuring 4,359 mm long, 1,810 mm wide, and 1,585 mm tall, with a 2,660 mm wheelbase, Honda’s electric SUV is relatively small. It’s about the size of the Kia EV3.",
+    "The Honda Alpha uses a 51.3 kWh LFP battery pack that provides an ARAI-certified range of 502 km, or about 312 miles on a single charge. With 90 kW charging, Honda said the electric SUV can charge from 15% to 80% in about 32 minutes.",
+    "Honda offers it solely as a front-wheel-drive model. The Alpha is powered by a single front-mounted electric motor that delivers 162 hp (165 PS) and 144 lb-ft (196 Nm) of max torque.",
+    "Inside, the battery’s cell-to-pack (CTP) structure opens up interior space, offering 548 L of luggage capacity with the rear seats upright. When the rear seats are folded, luggage capacity expands to 1,220 L."
+   ],
+   "lede": "Honda launched the Alpha, its first 100% electric SUV produced in India. It will be exported and sold in global markets, but not the US.",
+   "tags": [
+    "transport"
    ]
   },
   {
@@ -3220,6 +3646,20 @@
    "fetched": true,
    "tags": [
     "china"
+   ]
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOY3MzbUxMXzRqQVltM3gwMUg3c2JuOEhXU1V6djBCTHFuNHZaQ3dNMDBlb01vR2dLZVhmQmpXZnM5OFJmUGt2ZTVWalpoRlBCMnVQc0JIdzl5WER1SFRQWTFBMHdKNkFMWFR3SnNadHJTMmRGdkhDUlN1enJrNkhoYzNmMXZFWTZaU1VWRGtrbmFVMnlIUzBoUFBxemE3UTJfdXczNXIyS2lhRk1RLWltRXNsaXc?oc=5",
+   "title": "EDP Eyes European Growth But Warns About Grid Bottleneck Threat",
+   "source": "Bloomberg",
+   "desk": "news",
+   "published": "2026-12-02T13:24:59+00:00",
+   "seen": "2026-12-05T01:49:22+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true,
+   "tags": [
+    "power"
    ]
   },
   {
@@ -3586,6 +4026,17 @@
     "industry",
     "policy"
    ]
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOX3JUQWZMM2ZyR0tVQVFrVTJNclNPQ0lONTkxNTB5aG0zRTBMaVhXM0hZeUtTQ0hwREN5U19SV3I3SnR0SENFWEVlQ25PamhKUS1TS0Jkdi1qcXhFS2J5MTk5VEVGTFVYeWp3c0NzYmRVdTNjVC1xa01nTWhWMXNrcWV0TDl1TEZjZlp1OThZMmZ1d1F0Z1hYSGtraF9HQ045dGFzNGZvcURBeUNqNTRoa1FQVGxYU3IydDY5RU82YkNlbmJRZjFMYkQ5WFowZw?oc=5",
+   "title": "COMMENTARY: Japan's coal-fired power generation overtakes gas as LNG prices bite",
+   "source": "Reuters",
+   "desk": "news",
+   "published": "2026-12-02T11:01:47+00:00",
+   "seen": "2026-12-05T01:49:22+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
   },
   {
    "url": "https://www.pv-magazine.com/2026/12/02/key-takeaways-from-italia-solare-forum-in-rome/",
@@ -4247,6 +4698,17 @@
    "tags": [
     "policy"
    ]
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQMFlSMGdoOE9NRm55OERFbFVrNzhiRldtT0VnLXNMc2tqY2hWdHROamJOVXdaZzJrbTBKZWpKNWVLZlQ2ZVNTR3lVckx2cy1mT0pTZUs1V1BKcjRhWGxCX2dSRHpWR2xXamdUSnNJTUQxRVlPZHZIeG83cmh2QU1Sbm5NdUtSU01zOVBmY2JjU2FkTGJYdnJ0d0otZHJucnNFUU1XMnZfRVZXbF9xeU4wb3FaOA?oc=5",
+   "title": "African Development Bank Plans $250 Million for Green Transport",
+   "source": "Bloomberg",
+   "desk": "news",
+   "published": "2026-12-01T16:06:23+00:00",
+   "seen": "2026-12-05T01:49:22+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
   },
   {
    "url": "https://www.utilitydive.com/news/duke-energy-indiana-requests-431m-rate-hike-for-coal-plants-grid-upgrades/876004/",
@@ -10252,6 +10714,34 @@
    ]
   },
   {
+   "url": "https://electrek.co/2026/11/25/kia-lucid-vw-slash-ev-prices-by-10000-black-friday/",
+   "title": "Kia, Lucid, and Volkswagen are slashing EV prices by $10,000+ for Black Friday",
+   "source": "Electrek",
+   "desk": "news",
+   "published": "2026-11-25T21:31:38+00:00",
+   "seen": "2026-12-05T01:49:22+00:00",
+   "cats": [
+    "News"
+   ],
+   "description": "Forget waiting in line for a discounted TV or other gadget you probably don’t need. If you’ve been looking to...",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://electrek.co/wp-content/uploads/sites/3/2026/11/EV-deals-black-friday-10000.jpeg?quality=82&strip=all&resize=1200,628",
+   "paragraphs": [
+    "Nearly 263,000 EVs were sold in the US in the third quarter, according to Kelley Blue Book, marking the most since the record-setting third quarter of 2025.",
+    "Both the Gravity and Air can add up to 200 miles of range in under 12 minutes with 400 kW DC fast charging.",
+    "Since the ID.4 is discontinued after the 2026 model year, it might not be so easy to find one. Volkswagen said the remaining inventory is very limited.",
+    "With the new 2027 models arriving, automakers are offering generous discounts and other financing deals on 2026 models to clear inventory.",
+    "Toyota is currently offering a deal on the 2026 bZ Woodland, its bigger, more rugged electric SUV for Black Friday that’s worth checking out.",
+    "None of the Kia promotions are new. They’ve been the same since September at least. (I bought an EV3 that month).",
+    "Peter Johnson is covering the auto industry’s step-by-step transformation to electric vehicles. He is an experienced investor, financial writer, and EV enthusiast. His enthusiasm for electric vehicles, primarily Tesla, is a significant reason he pursued a career in investments. If he isn’t telling you about his latest 10K findings, you can find him enjoying the outdoors or exercising"
+   ],
+   "lede": "Nearly 263,000 EVs were sold in the US in the third quarter, according to Kelley Blue Book, marking the most since the record-setting third quarter of 2025.",
+   "tags": [
+    "transport"
+   ]
+  },
+  {
    "url": "https://electrek.co/2026/11/25/tesla-emag-germany-machining-company-optimus/",
    "title": "Tesla quietly sets up a company at German machine maker EMAG’s HQ",
    "source": "Electrek",
@@ -10599,567 +11089,6 @@
    "tags": [
     "policy",
     "transport"
-   ]
-  },
-  {
-   "url": "https://electrek.co/2026/11/25/vws-affordable-electric-suv-sporty-upgrade-gti-dna/",
-   "title": "Volkswagen’s new affordable electric SUV gets a sporty upgrade with GTI DNA",
-   "source": "Electrek",
-   "desk": "news",
-   "published": "2026-11-25T15:44:05+00:00",
-   "seen": "2026-11-26T08:21:35+00:00",
-   "cats": [
-    "News"
-   ],
-   "description": "Volkswagen gave its entry-level electric SUV a sporty makeover with GTI-inspired performance. The new ID. Cross R-Line tops the range...",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://electrek.co/wp-content/uploads/sites/3/2026/11/Volkswagen-ID-Cross-R-Line.jpeg?quality=82&strip=all&resize=1200,628",
-   "paragraphs": [
-    "Volkswagen gave its entry-level electric SUV a sporty makeover with GTI-inspired performance. The new ID. Cross R-Line tops the range with added power and style, but there’s more to it than meets the eye.",
-    "While VW’s R-Line is typically just a style and equipment upgrade rather than a true performance upgrade, the range-topping ID. Cross version borrows its electric motor, battery, and chassis from the ID. Polo GTI.",
-    "The flagship ID. Cross R-Line model, which will go on sale in March 2027, will use the same 222 hp (166 kW) front-mounted electric motor with up to 290 Nm of torque, which VW said enables it to sprint from 0 to 62 mph (0 to 100 km/h) in 6.9 seconds.",
-    "It will also use the same 52 kWh nickel-manganese-cobalt (NMC) battery, providing a WLTP range of up to 266 miles (428 km).",
-    "The range-topping version comes with VW’s custom chassis technology, also used in the ID. Polo GTI, which includes an electronically controlled front differential lock, DCC adaptive chassis control, and progressive steering.",
-    "As such, the flagship R-Line model is 15 mm lower than the standard ID. Cross. The lower ride height and front differential lock help to improve traction, driving stability, and control, while DCC automatically adjusts to road conditions.",
-    "The 222 hp (166 kW) version debuts with an exclusive new Traction profile with different drive modes, including Eco, Comfort, Sport, and Individual.",
-    "The entry-level version uses a 132 hp (99 kW) electric motor and a 37 kWh battery, providing a WLTP range of up to 195 miles (314 km).",
-    "The entry-level version gains “extensive” R-Line standard equipment, including R-Line style bumpers, vertical daytime headlights, and 19″ alloy wheels.",
-    "Other standard features include Volkswagen’s interactive ID. Light with LED matrix headlights, Keyless Access, Adaptive Cruise Control (ACC), and a rear-view camera."
-   ],
-   "lede": "Volkswagen gave its entry-level electric SUV a sporty makeover with GTI-inspired performance. Cross R-Line tops the range with added power and style, but there’s more to it than meets the eye."
-  },
-  {
-   "url": "https://www.pv-magazine.com/2026/11/25/ress-6-provisional-results-solar-pv-ireland/",
-   "title": "Ireland approves 1,367 MW of solar in sixth renewables auction",
-   "source": "pv magazine",
-   "desk": "news",
-   "published": "2026-11-25T15:37:20+00:00",
-   "seen": "2026-11-25T23:38:10+00:00",
-   "cats": [
-    "Applications & Installations",
-    "Markets & Policy",
-    "Commercial & industrial",
-    "Residential",
-    "Utility-scale"
-   ],
-   "description": "Ireland’s sixth onshore renewables auction (RESS 6) provisionally greenlit a total of 1,367 MW of solar across 22 projects.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://www.pv-magazine.com/wp-content/uploads/2020/07/07015_Ireland_opt.jpeg",
-   "paragraphs": [
-    "Ireland’s grid operator EirGrid has published the provisional results of the sixth onshore Renewable Electricity Support Scheme auction (RESS 6). As in previous years, solar dominated this auction, with 1,367.24 MW of PV provisionally approved across 22 projects.",
-    "In comparison, just 188.05 MW of onshore wind was provisionally successful across six projects.",
-    "On paper, RESS 6 results show an increase compared with the 860 MW provisionally approved as part of RESS 5 in September 2025.",
-    "A total deemed energy quantity of 1,894.04 GWh was provisionally successful in RESS 6, with solar’s portion of this coming in at 1,317.48 GWh. Just under 1 TWh – 977.67 GWh – of solar was provisionally unsuccessful.",
-    "Four RESS 6 projects did not qualify in this year’s auction, all of which were solar. Thirteen projects withdrew – six solar and seven wind.",
-    "Most of the provisionally successful solar projects are in the east of the country, near where the country’s first utility-scale solar farm was switched on in 2022, in County Meath.",
-    "Irish developers Soleire Renewables and Harmony Solar were the most prolific developers by project capacity named.",
-    "Solar Ireland CEO Ronan Power pointed out that although the auction’s outcome was positive, more solar capacity could have been successful if the unsuccessful projects were included. Power said Ireland said effectively “said no to a further 1 GW of solar capacity”, turning down an opportunity to get more renewables on the grid.",
-    "But Power also emphasized that the results are still provisional and subject to final approval and implementation. “The priority now must be to turn provisional awards into renewable electricity projects on the ground. We should judge the outcome not only by the capacity awarded, but by the capacity that is ultimately built and connected. The longer-term success of the auction will depend on whether the projects awarded support can secure finance, connect to the grid and reach construction. We also need to understand what happened to the projects that were unsuccessful or withdrawn, particularly as the current framework places significant cost and risk on developers.”",
-    "RESS 6 results are due to be finalized on Dec. 9, with notice of awards scheduled for Jan. 11, 2027."
-   ],
-   "lede": "Ireland’s sixth onshore renewables auction (RESS 6) provisionally greenlit a total of 1,367 MW of solar across 22 projects.",
-   "tags": [
-    "policy",
-    "power"
-   ]
-  },
-  {
-   "url": "https://www.pv-magazine.com/2026/11/25/italy-awards-16-gwh-of-battery-storage-in-second-auction/",
-   "title": "Italy awards 16 GWh of battery storage in second auction",
-   "source": "pv magazine",
-   "desk": "news",
-   "published": "2026-11-25T15:32:57+00:00",
-   "seen": "2026-11-25T23:38:10+00:00",
-   "cats": [
-    "Markets & Policy",
-    "BESS",
-    "Energy Storage"
-   ],
-   "description": "Italy's second Electricity Storage Capacity Procurement Mechanism (MACSE) auction awarded all 16 GWh of capacity offered for delivery in 2029, with a weighted average price 12% below the level recorded in the previous auction.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://www.pv-magazine.com/wp-content/uploads/2026/11/Screenshot-2026-11-25-at-10.59.16.jpeg",
-   "paragraphs": [
-    "Italy’s second Electricity Storage Capacity Procurement Mechanism (MACSE) auction, for delivery in 2029, awarded all 16 GWh of capacity on offer across 16 battery energy storage system (BESS) projects, averaging 1 GWh each.",
-    "The results are detailed in the auction report published by Italian grid operator Terna. The outcome points to strong participation from market operators and greater price competition than expected. Initial industry reactions have been marked by disbelief, and a full analysis is not yet available. The results appear to indicate a highly competitive market, with awards concentrated among a smaller group of developers, creating challenges for projects that were not selected.",
-    "Terna said around 67 GWh of new projects had qualified for the auction, while submitted bids totaled approximately 43 GWh – nearly three times the 16 GWh procurement requirement.",
-    "Projects representing the 27 GWh of submitted capacity that was not awarded now have fewer options. They can seek revenue in the merchant market, pursue tolling agreements or rely on Italy’s capacity market. A recent revision of capacity-market rating and derating coefficients will also affect projects in southern Italy. For a battery with a four-hour energy-to-power ratio, the capacity recognized for auction purposes, known as probabilistic available capacity (CDP), is 51% in the Center-South region and 21% in the South, Calabria, Sicily and Sardinia.",
-    "The second MACSE auction confirms market interest in developing electrochemical energy storage in Italy. As renewable generation expands, flexible capacity is becoming increasingly important to the power system. The source also points to geopolitical tensions as a factor making electrification an increasingly necessary industrial choice.",
-    "The Center-South region recorded the lowest marginal and weighted average premiums, both at €10,716/MWh-year. The South and Calabria region recorded the highest, with a marginal premium of €12,792/MWh-year and a weighted average premium of €11,575/MWh-year.",
-    "The largest BESS project selected in the second MACSE auction was a 3,399 MWh installation in the South and Calabria region developed by Enel Produzione. Enel Produzione secured a total of 7,337 MWh, almost half of the overall capacity awarded. A2A Storage followed with 2,244 MWh, while A2A Energiefuture secured a further 364 MWh.",
-    "Other major awardees included BESS by Erry, with 1,667 MWh in the South and Calabria region, and Field Melfi, with 1,138 MWh in the same region. Other selected developers included ACL SPV 2, Five-E Italy Orange 2, Nardò Solar Energy, PVexo Apollo 2, Saturn and W Selargius.",
-    "This content is protected by copyright and may not be reused. If you want to cooperate with us and would like to reuse some of our content, please contact: [email protected]."
-   ],
-   "lede": "Italy's second Electricity Storage Capacity Procurement Mechanism (MACSE) auction awarded all 16 GWh of capacity offered for delivery in 2029, with a weighted average price 12% below the level recorded in the previous auction.",
-   "tags": [
-    "policy",
-    "power"
-   ]
-  },
-  {
-   "url": "https://www.utilitydive.com/news/cheyenne-light-microsoft-google-data-center-bright-horizon/875739/",
-   "title": "Bright Horizon utility lands Microsoft data center deals amid Wyoming buildout",
-   "source": "Utility Dive",
-   "desk": "news",
-   "published": "2026-11-25T15:00:39+00:00",
-   "seen": "2026-11-25T23:38:10+00:00",
-   "description": "Cheyenne Light — with a 439-MW peak load record — is working on a 3-GW near-term data center pipeline, with an additional 2.5 GW in emerging opportunities, per company officials.",
-   "ftries": 3,
-   "lede": "Cheyenne Light — with a 439-MW peak load record — is working on a 3-GW near-term data center pipeline, with an additional 2.5 GW in emerging opportunities, per company officials.",
-   "tags": [
-    "power"
-   ]
-  },
-  {
-   "url": "https://electrek.co/2026/11/25/nio-10000-battery-swap-stations-52-billion-batteries-2030/",
-   "title": "NIO targets 10,000 battery swap stations and $52B in batteries by 2030",
-   "source": "Electrek",
-   "desk": "news",
-   "published": "2026-11-25T14:43:33+00:00",
-   "seen": "2026-11-26T08:21:35+00:00",
-   "cats": [
-    "News",
-    "battery swap",
-    "china",
-    "nio"
-   ],
-   "description": "NIO plans over 10,000 battery swap stations and $52 billion in battery assets by 2030, more than double its network. Here's what it will take.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://electrek.co/wp-content/uploads/sites/3/2026/10/nio-record.jpg?quality=82&strip=all&resize=1200,628",
-   "paragraphs": [
-    "That’s more than double the swap network NIO runs in China today. And it comes from a company that already missed its last big swap station target.",
-    "NIO shared the targets today at NIO IN 2026, its annual technology event, held in Guangzhou to mark the company’s 12th anniversary. NIO Power also expects to deliver over 10 billion kWh of energy per year through charging and battery swapping by the end of the decade.",
-    "As of November 11, NIO had 4,252 battery swap stations in China, alongside 5,584 charging stations, according to the company’s latest network count.",
-    "Getting to 10,000 by 2030 means adding roughly 1,400 swap stations per year for four straight years. NIO added 679 in 2024 and 681 in 2025. So the new plan needs about double the company’s recent pace.",
-    "Even this year’s goal of “at least 1,000” new stations looks tight. NIO had 3,729 swap stations in February when it celebrated its 100 millionth swap, which means it has added just over 500 since then.",
-    "There’s also some history here. At its 2021 Power Day, NIO committed to more than 4,000 battery swap stations worldwide by the end of 2025, with about 1,000 of them outside China. By February 2026, it had about 3,700, almost all of them in China.",
-    "The energy target is just as aggressive. NIO’s swap network had delivered 5.28 billion kWh in total by February, after roughly eight years of operation. The 2030 goal is nearly twice that every year, although it also counts NIO’s charging stations.",
-    "NIO has been moving the heavy capital off its own books. Under deals like its agreement with Zhongan Energy to build 500 swap stations within a year, partners own the stations while NIO handles the technology and operations. NIO Power says it has now co-built more than 900 swap stations with partners.",
-    "The hardware is also getting better. NIO opened its first fifth-generation swap stations in August, and they’re the first to serve all three of its brands. That includes the compact firefly, which couldn’t use older stations because of its shorter wheelbase.",
-    "NIO CFO Stanley Qu, who also heads NIO Power, presented the unit as NIO’s showcase for running a business with AI agents, using them to manage battery value, station operations, and energy efficiency."
-   ],
-   "lede": "NIO plans over 10,000 battery swap stations and $52 billion in battery assets by 2030, more than double its network.",
-   "tags": [
-    "china"
-   ]
-  },
-  {
-   "url": "https://www.energy-storage.news/fluence-claims-us-production-delays-under-control-in-first-earnings-call-under-transformation-strategy/",
-   "title": "Fluence claims US production delays under control in first earnings call under transformation strategy",
-   "source": "Energy-Storage.news",
-   "desk": "news",
-   "published": "2026-11-25T14:36:37+00:00",
-   "seen": "2026-11-25T23:38:10+00:00",
-   "cats": [
-    "News",
-    "aidc",
-    "bankability",
-    "data centre",
-    "domestic content",
-    "financial results",
-    "fluence",
-    "manufacturing"
-   ],
-   "description": "Fluence’s interim management team has provided details of the battery storage integrator’s transformation plan, following recent challenges and setbacks.",
-   "ftries": 3,
-   "lede": "Fluence’s interim management team has provided details of the battery storage integrator’s transformation plan, following recent challenges and setbacks.",
-   "tags": [
-    "industry",
-    "power"
-   ]
-  },
-  {
-   "url": "https://www.utilitydive.com/news/2026-q3-roundup-utilities-seek-to-reassure-investors-amid-election-fallout/875726/",
-   "title": "2026 Q3 earnings roundup: Utilities seek to reassure investors amid election fallout",
-   "source": "Utility Dive",
-   "desk": "news",
-   "published": "2026-11-25T14:22:42+00:00",
-   "seen": "2026-11-25T23:38:10+00:00",
-   "description": "Executives went from touting data center pipelines to emphasizing the diversity of sources driving load growth, their shared concern over energy affordability and good relations with incoming officials.",
-   "ftries": 3,
-   "lede": "Executives went from touting data center pipelines to emphasizing the diversity of sources driving load growth, their shared concern over energy affordability and good relations with incoming officials.",
-   "tags": [
-    "power"
-   ]
-  },
-  {
-   "url": "https://www.energy-storage.news/who-is-sungrid-yukon-energy-terminates-elusive-contractor-for-canada-bess/",
-   "title": "Who is SunGrid? Yukon Energy terminates elusive contractor for Canada BESS",
-   "source": "Energy-Storage.news",
-   "desk": "news",
-   "published": "2026-11-25T14:13:13+00:00",
-   "seen": "2026-11-25T14:32:31+00:00",
-   "cats": [
-    "News",
-    "battery",
-    "bess",
-    "canada",
-    "contractors",
-    "contracts",
-    "energy storage",
-    "engineering"
-   ],
-   "description": "A grid-scale battery energy storage system (BESS) planned for the Yukon Territory of northern Canada has lost its contractor, Canadian battery storage engineering and construction company SunGrid.",
-   "ftries": 3,
-   "lede": "A grid-scale battery energy storage system (BESS) planned for the Yukon Territory of northern Canada has lost its contractor, Canadian battery storage engineering and construction company SunGrid.",
-   "tags": [
-    "power"
-   ]
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPUTRMbWY1UXFycTFRMXBld3JTVWQ3Qm9taksya2U5d3UyaEVkSWNtME92TzFfRmp3bWM3WUlhMGhXRFBSVzNiNTFjaFNYVEtRNXlIdnhsYmI0djhfQXc4VERTNVEybk50NzZsbUFaMXZYU1JkZzhQSmhwQmJJeDJQY2pJNjd4VUVTbHU3ZXVBUDZNRDB5MTd4LWtNbDlCZFh2Vnlub2xTN195djVKRVdLcFVPcjVLUXpm?oc=5",
-   "title": "US core capital goods orders beat expectations in October",
-   "source": "Reuters",
-   "desk": "news",
-   "published": "2026-11-25T14:04:09+00:00",
-   "seen": "2026-11-27T02:12:27+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOX0JvdlFDMFFhRGFxV3RhcFlCZjMxYXBGWUZkOVF6MzR0enBrNGZ5SHhHZm1QdlJFRVFNRHhTRkpuZm9jVzdsSmFKcVhIMnI5MkNnU3MxXzBOWEZ6VzhhX2hjTHRwZFFmMEVxdGFkdnQyRXZhaXA0STBzeHFiZE8waHB3U01xWTZGTHVuLTYwaUNGa0stWklOcjZIZmZJbnpWMjZSZXZReG55MHgwQlAyai14T1dkZw?oc=5",
-   "title": "Freshfields Said to Face Blowback in Abu Dhabi Over Leaked Email",
-   "source": "Bloomberg",
-   "desk": "news",
-   "published": "2026-11-25T14:00:41+00:00",
-   "seen": "2026-11-30T01:26:10+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://www.eia.gov/todayinenergy/detail.php?id=68504",
-   "title": "Almost 60% of primary energy used for electricity is lost to conversion and transmission",
-   "source": "EIA Today in Energy",
-   "desk": "analysis",
-   "published": "2026-11-25T14:00:00+00:00",
-   "seen": "2026-12-04T19:05:55+00:00",
-   "description": "Energy Information Administration - EIA - Official Energy Statistics from the U.S. Government",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://www.eia.gov/todayinenergy/images/2026.11.24/main.png?1796411180",
-   "paragraphs": [
-    "Data source: U.S. Energy Information Administration, Monthly Energy Review Note: Btu=British thermal units To compare production and consumption across different resources, we convert to a common energy metric, British thermal units (Btu), which typically measures the heat content of the fuels such as petroleum, natural gas, and coal that are burned for energy. For energy sources such as hydropower, wind, solar, and geothermal that aren’t combusted to create energy, we apply a constant conversion factor based on the heat content of electricity.",
-    "For combustible fuels, EIA uses thermal conversion factors to convert the physical units into heat content values. Because these factors can change based on the specific characteristics of fuels being produced at different points in time, we update our conversion factors each year.",
-    "We publish heat content data for more than 30 petroleum products, 4 types of coal, and natural gas. Each fuel has a unique chemistry and heat content, and the heat content can vary based on the different types of fuel in the mix. For example, the heat content of anthracite coal is higher than the heat content of lignite. The aggregate heat content of coal generally varies based on the mix of the different types of coal produced and consumed.",
-    "The aggregate heat contents for petroleum consumption and production have declined in recent decades because of decreasing use of residual fuel oil, which has relatively high heat content, and increasing use of fuels with a lower heat content—such as motor gasoline, distillate fuel oil, and hydrocarbon gas liquids.",
-    "Our heat content estimates for natural gas have fluctuated within a relatively narrow range because of highly consistent pipeline specifications. Methane, the primary component of natural gas, has a heat content of 1,010 Btu per cubic foot. Other gases such as ethane, biomass gases, synthetic gases, and supplemental gases, which may be left in the natural gas stream, have higher heat content values.",
-    "Total coal thermal conversion factors depend on the relative mix of coal types consumed and produced that year. Anthracite and bituminous coals have higher heat contents than lignite and subbituminous coals. Subbituminous coal production and consumption have increased over time, bringing down coal’s aggregate heat contents.",
-    "To measure how efficient a power plant is at converting the fuel into electricity, we use heat rates. While thermal conversion factors measure the heat content of a fuel, heat rates measure the efficiency of power plants to convert fuel into heat and then into electricity. The heat rate is the amount of energy used to generate one kilowatthour (kWh) of electricity. The lower the heat rate, the higher the efficiency of a power plant to convert fuel into electricity.",
-    "Since 2001—the earliest year in our data—heat rates for electricity generation from coal and petroleum have risen slightly, while the heat rate for electricity generation from natural gas has gone down, due in part to more efficient combined-cycle plants coming online."
-   ],
-   "lede": "Data source: U.S. Energy Information Administration, Monthly Energy Review Note: Btu=British thermal units To compare production and consumption across different resources, we convert to a common energy metric, British…",
-   "tags": [
-    "policy",
-    "power"
-   ]
-  },
-  {
-   "url": "https://www.latitudemedia.com/news/hyperscaler-emissions-are-soaring-do-they-need-better-climate-goals/",
-   "title": "Hyperscaler emissions are soaring. Do they need better climate goals?",
-   "source": "Latitude Media",
-   "desk": "news",
-   "published": "2026-11-25T14:00:00+00:00",
-   "seen": "2026-11-25T14:32:31+00:00",
-   "cats": [
-    "Artificial intelligence",
-    "Corporates",
-    "climate",
-    "emissions",
-    "goals",
-    "hyperscaler",
-    "Meta"
-   ],
-   "description": "Meta is re-evaluating long-held 2030 goals, while Amazon is adopting a new metric entirely.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://i0.wp.com/www.latitudemedia.com/wp-content/uploads/2026/11/Latitude-1920px-32-Image-2026-11-24T162328.006.jpg?fit=1920%2C1280&ssl=1",
-   "paragraphs": [
-    "As their greenhouse gas emissions soar, two of the biggest tech companies in the world are changing how they measure climate and sustainability goals: Meta is re-evaluating long-held 2030 goals, and Amazon is adopting a still-ill-defined “carbon intensity” measure.",
-    "Big tech companies for years maintained ambitious net-zero pledges, championing clean energy power purchase agreements, investing in carbon removal and debating the best approach to carbon accounting. But the AI boom has overwritten all of those priorities, and as a result, emissions have skyrocketed as hyperscalers race to secure power for more compute, much of it generated in dirtier parts of the country’s electric grid or from planned off-grid gas-burning turbines.",
-    "According to Louise Bammel, a corporate accountability researcher at the nonprofit NewClimate Institute, existing climate pledges are out of step with this new world.",
-    "“Both Meta and Amazon are massively expanding new gas power plants, so the question arises if and how realistic it is that their emissions will fall,” Bammel said.",
-    "The latest sustainability report from Meta, released last week, showed a roughly 45% increase in net carbon emissions from the previous year, an increase so substantial that the report’s authors said that they are reassessing climate targets.",
-    "“We remain committed to net zero, but are re-evaluating the 2030 timeline and interim milestone,” Meta told Latitude Media in a statement. “We’ll continue investing in emissions reductions and reporting our progress annually.” A Meta spokesperson added that the company will continue to focus on clean energy procurement and more efficient design to address emissions, and aims to provide an update on its plans within the year.",
-    "Meta reported 21.7 million metric tons of carbon dioxide equivalent last year in its total emissions inventory, and 11.8 million metric tons in net emissions after including other factors that reduce carbon dioxide output.",
-    "Meanwhile, Amazon, which reported a 16% emissions increase in its most recent sustainability report, announced last week a new sustainability target built on a measure of the carbon intensity of its energy use. The company said its new aim is to reduce the carbon dioxide per unit of energy used by 65% by 2030, compared to 2019 levels.",
-    "Chris Roe, director of worldwide carbon at Amazon, told Latitude Media that the company is still committed to reaching net zero by 2040. Amazon also still backs The Climate Pledge, which it co-founded in 2019 and has encouraged more than 700 companies to adopt net-zero goals. But the AI boom has Amazon’s emissions heading in the wrong direction, and fast. Like Meta, the company has embraced fossil fuels, and is poised to become one of the world’s largest users of behind-the-meter gas.",
-    "“We’ve always said that our path to net zero by 2040 will not be linear, and here we are,” Roe said. He laid out an argument for “good growth” that makes carbon intensity a tool to decouple emissions growth from economic growth."
-   ],
-   "lede": "Meta is re-evaluating long-held 2030 goals, while Amazon is adopting a new metric entirely."
-  },
-  {
-   "url": "https://www.volts.wtf/p/the-truth-about-data-centers-and",
-   "title": "The truth about data centers and electricity prices",
-   "source": "Volts",
-   "desk": "analysis",
-   "published": "2026-11-25T13:58:09+00:00",
-   "seen": "2026-11-25T14:32:31+00:00",
-   "byline": "David Roberts",
-   "description": "A conversation with Long Lam and Natalie Northrup of the Brattle Group.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://substackcdn.com/image/fetch/$s_!93TT!,w_1200,h_600,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-video.s3.amazonaws.com%2Fvideo_upload%2Fpost%2F222718244%2F0cd4a2c6-994a-44c5-8350-f9e710a125e2%2Ftranscoded-1795534136.png",
-   "paragraphs": [
-    "Are data centers raising everyone else’s electricity rates? The extremely unsatisfying answer is, it depends. A new report puts numbers on it: depending on circumstances, a large new load can cut other customers’ rates as much as 6 percent or raise them as much as 9 percent. The good news is that most of what makes the difference is under regulators’ control. I talk with authors Long Lam and Natalie Northrup about the tools available, from minimum bills to “bring your own power.”",
-    "According to the polls, Americans are quite angry at data centers for raising their electricity prices. But … are data centers raising their electricity prices? If you’ve paid attention to the ongoing research and analysis around this question, you’re probably aware that the answer is an extremely unsatisfying “it depends.”",
-    "A new report from the Brattle Group and the Energy Systems Integration Group tries to put some meat on the bones of that “it depends.” Its authors modeled one enormous new load hooking up to the grid under dozens of scenarios. Depending on the circumstances, that same load either cut everyone else’s rates by around 6 percent or raised them by roughly 9 percent.",
-    "What determines whether costs go up or down? It’s mostly stuff we have under our control: whether the grid has spare capacity, whether the big customer shows up as promised, and the rules governing what big new loads pay. The report puts rough numbers on each effect, across four very different US power markets. It’s quite clarifying.",
-    "My guests today are the report’s lead author, Long Lam, and his co-author Natalie Northrup, both at The Brattle Group. Long works on load growth, from forecasting to tariffs; Natalie studies how flexible resources make money in power markets.",
-    "Many state governments and the US Congress are arguing over who pays for data centers. It’s a big element in the much-discussed federal permitting bill. So it seems like a good moment to help all you Volts listeners get a somewhat more sophisticated understanding of just when data centers hurt the rest of us ratepayers, and when they help. Let’s get into it.",
-    "PJM Filing - Interim Resource Adequacy Service and Large Load Registry (FERC Docket ER26-3515)",
-    "Indiana Utility Regulatory Commission - Order on NIPSCO and GenCo Data Center Special Contract (Cause No. 46322)",
-    "David Roberts: With no further ado, Long Lam, Natalie Northrup, welcome to Volts. Thank you so much for coming.",
-    "David Roberts: All right. Long, let’s start with you. You have been studying this basic issue for a while now. There was a big Lawrence Berkeley National Lab report around this a couple of years ago that made a big impression. Talk a little bit about your history with this issue and why this report now."
-   ],
-   "lede": "A conversation with Long Lam and Natalie Northrup of the Brattle Group.",
-   "tags": [
-    "policy",
-    "power"
-   ]
-  },
-  {
-   "url": "https://www.pv-magazine.com/2026/11/25/utmolight-unsw-achieve-19-6-efficiency-for-2-81-m%c2%b2-perovskite-solar-module/",
-   "title": "UtmoLight, UNSW achieve 19.6% efficiency for 2.81 m² perovskite solar module",
-   "source": "pv magazine",
-   "desk": "news",
-   "published": "2026-11-25T13:29:00+00:00",
-   "seen": "2026-11-25T14:32:31+00:00",
-   "cats": [
-    "Research & Development",
-    "Cells & modules"
-   ],
-   "description": "The reported result corresponds to a power output of around 551 W and represents a 15% relative efficiency increase over UtmoLight’s previous benchmark. The module was tested at Germany’s Fraunhofer Institute for Solar Energy Systems (Fraunhofer ISE).",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://www.pv-magazine.com/wp-content/uploads/2026/11/Unbenannt.jpeg",
-   "paragraphs": [
-    "Chinese perovskite solar module manufacturer UtmoLight and researchers from the University of New South Wales (UNSW) in Australia have reportedly achieved a stabilized power conversion efficiency of 19.6% for a single-junction perovskite solar module measuring 2.81 m².",
-    "According to technical documentation seen by pv magazine, the result was obtained through maximum power point tracking (MPPT) tests conducted at Germany’s Fraunhofer Institute for Solar Energy Systems (Fraunhofer ISE).",
-    "The reported full-area efficiency corresponds to a power output of approximately 551 W under standard test conditions.",
-    "The result represents an improvement of 2.56 percentage points over UtmoLight’s previous efficiency benchmark for modules of comparable size, equivalent to a relative efficiency increase of around 15%.",
-    "Maintaining high power conversion efficiencies while increasing module size remains one of the main challenges in the commercialization of perovskite photovoltaics. Large-area module fabrication requires precise control of thin-film uniformity, crystallization, defect passivation, electrical interconnections, and interface quality.",
-    "The collaboration combines UNSW’s expertise in materials science and device engineering with UtmoLight’s large-area processing and industrial manufacturing capabilities.",
-    "Earlier this year, the two partners achieved a certified stabilized efficiency of 23.5% for a 30 cm × 30 cm single-junction perovskite solar submodule with an aperture area of 676 cm².",
-    "The researchers eliminated the conventional nickel oxide layer through a fabrication process that enables the direct formation of a hole-selective contact.",
-    "The UNSW team subsequently announced plans to scale up the technology to a module area of 2.8 m², targeting a power conversion efficiency of between 18% and 19%.",
-    "UtmoLight has been working on the development of commercial-sized perovskite solar modules for several years. In November 2024, the company unveiled a 450 W perovskite solar panel with a power conversion efficiency of 16.1%, an area of 2.8 m², and a dual-glass design."
-   ],
-   "lede": "The reported result corresponds to a power output of around 551 W and represents a 15% relative efficiency increase over UtmoLight’s previous benchmark.",
-   "tags": [
-    "china",
-    "industry",
-    "power"
-   ]
-  },
-  {
-   "url": "https://www.pv-magazine.com/2026/11/25/poweroad-unveils-modular-lfp-battery-system-with-up-to-245-76-kwh-of-storage/",
-   "title": "Poweroad unveils modular LFP battery system with up to 245.76 kWh of storage",
-   "source": "pv magazine",
-   "desk": "news",
-   "published": "2026-11-25T13:22:48+00:00",
-   "seen": "2026-11-25T14:32:31+00:00",
-   "cats": [
-    "Technology & Products",
-    "Batteries",
-    "Commercial & industrial",
-    "Energy Storage"
-   ],
-   "description": "Poweroad's new battery storage system is available in high- and low-voltage configurations and features 5.12 kWh lithium iron phosphate (LFP) battery modules based on CATL cells. The high-voltage version can also be equipped with a 20 kW electric vehicle charger.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://www.pv-magazine.com/wp-content/uploads/2026/11/IMG_6445-scaled.jpeg",
-   "paragraphs": [
-    "Chinese energy storage specialist Poweroad is showcasing a new modular battery energy storage system at the Genera trade show in Madrid, Spain.",
-    "Dubbed Meta Node, the system is designed for residential and small-scale commercial and industrial (C&I) applications and is available in both high- and low-voltage configurations.",
-    "“Both units are modular and can offer a storage capacity of around 60 kWh by stacking up to 12 battery modules,” Federico Larcher del Río, Poweroad’s country manager for Spain and Portugal, told pv magazine. “The towers can then be connected in parallel to achieve a total capacity of 245 kWh.”",
-    "The high-voltage system has an operating voltage range of 172.8 V to 688.8 V and a storage capacity ranging from 20.48 kWh to 61.44 kWh per tower. It features a maximum operating current of 100 A and a nominal operating current of 50 A.",
-    "The low-voltage version has an operating voltage range of 43.2 V to 57.6 V and a storage capacity ranging from 5.12 kWh to 61.44 kWh per tower. Its maximum operating current is 200 A.",
-    "Both systems utilize the same 5.12 kWh battery module, which relies on LFP cells supplied by Chinese battery manufacturer CATL. The module measures 590 mm x 390 mm x 133 mm and weighs 50 kg.",
-    "The manufacturer claims a lifespan of 8,000 cycles. The modules feature a balancing current of 5 A, IP55-rated protection, natural cooling and an operating temperature range of -20 C to 55 C with heating.",
-    "The high-voltage battery can also be equipped with an optional 20 kW DC electric vehicle (EV) charging module featuring a CCS2 connector and an output voltage range of 200 V to 500 V. The air-cooled device measures 590 mm x 390 mm x 215 mm and comes with a 3-meter charging cable.",
-    "Larcher said the product is being distributed across Europe and that the company is currently expanding its presence in the Spanish market through distributors such as AutoSolar.",
-    "“The system is scalable and very versatile when it comes to adding storage capacity,” he said. “If an installation was initially sized for a smaller storage capacity, it can be expanded in the future.”"
-   ],
-   "lede": "Poweroad's new battery storage system is available in high- and low-voltage configurations and features 5.12 kWh lithium iron phosphate (LFP) battery modules based on CATL cells.",
-   "tags": [
-    "china",
-    "industry",
-    "power",
-    "transport"
-   ]
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOcjZ1MUw5RG5fdk0tUjNTRFNIRzl5amR0VklFSzdTOUlUS2hxNWk5aV9xcm5VWmQtZGRkdXVKMWZ3Um5qZHluSFp4MGNIdHNETlZPck1RcmJmUC1oZHFtWFdYT29PbkdjUU1IbjQyWE9GRFJZdXFwTVFRMEtDcl81bXpDS3RHSHNka3VSbGlHNmNFV09uMTE1aExBRVkxUldZUmpwX3hYdGduS1BJcW1QRlY4ZjdyYkZyWTI0dVBB?oc=5",
-   "title": "Trump unveils new tariffs over excess industrial capacity, undeterred by midterms defeat",
-   "source": "Reuters",
-   "desk": "news",
-   "published": "2026-11-25T13:15:00+00:00",
-   "seen": "2026-11-26T08:21:35+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true,
-   "tags": [
-    "policy"
-   ]
-  },
-  {
-   "url": "https://www.pv-magazine.com/2026/11/25/uk-small-scale-battery-deployment-set-to-double-annual-record-in-2026/",
-   "title": "UK small-scale battery deployment set to double annual record in 2026",
-   "source": "pv magazine",
-   "desk": "news",
-   "published": "2026-11-25T13:15:00+00:00",
-   "seen": "2026-11-25T14:32:31+00:00",
-   "cats": [
-    "Applications & Installations",
-    "BESS",
-    "Energy Storage"
-   ],
-   "description": "Deployment data from certification body MCS reveals small-scale battery storage installations in 2026 are close to doubling annual record set in 2026. Policy support expected to fuel further growth in 2027.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://www.pv-magazine.com/wp-content/uploads/2026/11/B-Craig-Michael-Renewables_clearsign.jpg",
-   "paragraphs": [
-    "UK small-scale battery storage deployment has accelerated in 2026, with the latest data from certification body MCS showing new monthly and annual records.",
-    "MCS recorded 73,115 certified battery storage installations to the end of October 2026, up from 41,460 certified installations in 2025.",
-    "MCS certification applies to battery storage installations with power output up to 50 kW. While not a legal requirement, certification is typically required by UK energy suppliers to gain access to payments for exporting to the grid.",
-    "Monthly certified installations peaked in July 2026 with 9,382 recorded. Nine of the top ten months on record for installations were in 2026, with 4,343 installations in October 2025 the tenth strongest month. Matching the installation rate from 2025 in the final quarter would see 2026 volumes more than double the previous annual deployment record.",
-    "The solar attachment rate for UK small-scale batteries was also high. MCS records show around 82% of certified battery storage systems installed in 2026 were also completed at the same time as solar panels.",
-    "Rising battery storage installations comes as the UK government rolls out further support for energy efficiency upgrades to homeowners. The recently launched Warm Homes Loan Scheme sees the UK government work with lenders to de-risk finance for energy efficient home upgrades, such as battery storage, to lower the interest rate offered to consumers at the point of sale. Means tested grants are also available for qualifying low-income homes.",
-    "More policy support is coming. Battery storage deployment is expected to benefit from new building regulations in England, which begin a phased rollout from March 2027. Under the new Future Homes Standard builders in England will need to meet more stringent energy efficiency standards, which battery storage and solar installations support.",
-    "Lisa Cooke, managing director of MCS, predicted that the new building regulations would support further growth for solar and energy storage deployment in UK homes.",
-    "“These numbers are only set to increase as the industry, particularly the new build market, prepares to deliver the Future Homes Standard. With this increased demand, the need for quality installations is more apparent than ever,” Cooke said, adding that MCS has redeveloped its installer scheme “putting quality at the heart of everything we do.”",
-    "The certification body is also developing a product standard for battery storage. Under the current certification regime, MCS certifies installation businesses and solar products, however it does not yet operate a battery storage product standard."
-   ],
-   "lede": "Deployment data from certification body MCS reveals small-scale battery storage installations in 2026 are close to doubling annual record set in 2026. Policy support expected to fuel further growth in 2027.",
-   "tags": [
-    "policy",
-    "power"
-   ]
-  },
-  {
-   "url": "https://www.energy-storage.news/trina-storage-launches-genset-battery-hybrid-solution-targeting-ai-data-centre-power-demand/",
-   "title": "Trina Storage launches genset-battery hybrid solution targeting AI data centre power demand",
-   "source": "Energy-Storage.news",
-   "desk": "news",
-   "published": "2026-11-25T13:12:33+00:00",
-   "seen": "2026-11-25T14:32:31+00:00",
-   "cats": [
-    "Features",
-    "Interviews",
-    "News",
-    "battery",
-    "bess",
-    "data centre",
-    "data centres",
-    "fire safety"
-   ],
-   "description": "Energy-Storage.news speaks with Trina Storage’s Mike Watson about the company’s genset-BESS solution and its approach to safety.",
-   "ftries": 3,
-   "lede": "Energy-Storage.news speaks with Trina Storage’s Mike Watson about the company’s genset-BESS solution and its approach to safety.",
-   "tags": [
-    "power",
-    "transport"
-   ]
-  },
-  {
-   "url": "https://www.pv-magazine.com/2026/11/25/afore-unveils-all-in-one-propane-heat-pump-for-residential-applications/",
-   "title": "Afore unveils all-in-one propane heat pump for residential applications",
-   "source": "pv magazine",
-   "desk": "news",
-   "published": "2026-11-25T13:09:16+00:00",
-   "seen": "2026-11-25T14:32:31+00:00",
-   "cats": [
-    "Technology & Products",
-    "Heat pumps",
-    "Residential"
-   ],
-   "description": "The new air-to-water heat pump series features nominal heating capacities ranging from 8.03 kW to 11.75 kW and coefficients of performance of up to 5.70. The systems can achieve an outlet water temperature of up to 75 C.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://www.pv-magazine.com/wp-content/uploads/2026/11/IMG_6449-scaled.jpeg",
-   "paragraphs": [
-    "Chinese inverter and energy storage system manufacturer Afore is expanding its product offering to include residential heating and cooling solutions, with the introduction of a new series of air-to-water heat pumps designed specifically for the European market.",
-    "The new products, which rely on R290 (propane) as the refrigerant, are intended for both standalone applications and integration into residential energy systems combining solar power generation, battery storage, and electric vehicle charging.",
-    "“The heat pump can be sold independently or as part of a complete system,” Afore Vice General Manager Dong Chen told pv magazine.",
-    "Chen explained that, through an external energy management system (EMS) featuring artificial intelligence (AI) capabilities, homeowners can optimize electricity consumption based on fluctuations in electricity prices while maximizing the use of solar power and stored energy.",
-    "The company offers both single-phase and three-phase heat pumps, with the latter primarily targeting the German market, Chen said.",
-    "The new all-in-one system combines an outdoor monobloc heat pump with an indoor hydraulic module integrating a buffer tank, a domestic hot water tank, circulation pumps, valves, expansion vessels, and an intelligent control system.",
-    "The series is available in three versions with nominal heating capacities of 8.03 kW, 9.88 kW, and 11.75 kW. Their maximum heating capacities at an outdoor temperature of 7 C and an outlet water temperature of 35 C are 12 kW, 14 kW, and 16 kW, respectively.",
-    "Under the same temperature conditions, the systems feature coefficients of performance (COPs) ranging from 4.42 to 5.70. At an outlet water temperature of 55 C, their COPs range from 3.08 to 4.06.",
-    "The three models have an energy efficiency rating of A+++ for space heating at 35 C and A++ at 55 C, as well as an A rating for domestic hot water production.",
-    "The heat pumps can operate at ambient temperatures ranging from -25 C to 43 C in heating mode and achieve a maximum outlet water temperature of 75 C."
-   ],
-   "lede": "The new air-to-water heat pump series features nominal heating capacities ranging from 8.03 kW to 11.75 kW and coefficients of performance of up to 5.70. The systems can achieve an outlet water temperature of up to 75 C.",
-   "tags": [
-    "china",
-    "industry",
-    "power"
-   ]
-  },
-  {
-   "url": "https://www.pv-magazine.com/2026/11/25/belgium-forecast-to-reach-28-6-gw-of-solar-by-2035/",
-   "title": "Belgium forecast to reach 28.6 GW of solar by 2035",
-   "source": "pv magazine",
-   "desk": "news",
-   "published": "2026-11-25T13:00:00+00:00",
-   "seen": "2026-11-25T14:32:31+00:00",
-   "cats": [
-    "Markets & Policy",
-    "Research & Development",
-    "Batteries",
-    "Commercial & industrial",
-    "Energy Storage",
-    "Europe",
-    "Highlights",
-    "Residential"
-   ],
-   "description": "GlobalData expects Belgium’s solar capacity to more than double from 2025 levels, with distributed installations leading growth amid rising electricity demand and declining nuclear capacity.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://www.pv-magazine.com/wp-content/uploads/2026/11/patrick-robert-doyle-_tddzDnQeko-unsplash.jpg",
-   "paragraphs": [
-    "Belgium is on track to deploy 28.6 GW of solar by 2035, according to analysis by GlobalData.",
-    "Solar is already the largest technology in Belgium’s capacity mix, the UK-based consultancy says, with 12.8 GW of installed capacity in 2025, equivalent to 43.4% of its total.",
-    "Attaurrahman Ojindaram Saibasan, Power Analyst at GlobalData, told pv magazine he expects Belgium’s solar capacity to grow at a compound annual growth rate of around 8% to 2035.",
-    "He explained that as the country’s nuclear fleet contracts, falling to 2.1 GW last year, and with no new reactors committed to, most new supply has to come from renewables.",
-    "“Solar is the fastest and lowest-cost option to deploy at scale [while] electricity demand is set to rise as transport, heating and industry electrify,” he explained. “Electric vehicles, heat pumps and the industrial clusters around Antwerp and Ghent will all increase consumption.”",
-    "He added that regional policy, such as Flanders’ requirement for rooftop solar on large commercial and public buildings with high electricity use, also continues to support deployment.",
-    "Saibasan said the build out of solar will be led by distributed solar systems, which make up most of Belgium’s existing solar fleet, as land for large ground-mounted plants is limited.",
-    "“We expect commercial and industrial rooftops to be the strongest segment. The Flemish building mandate, high retail tariffs and corporate demand for on-site clean power all favour self-consumption,” Saibasan said. He added residential growth will continue but more slowly now that net metering has been withdrawn in the regions of Flanders and Wallonia.",
-    "Saibasan said grid capacity and revenue stand as the biggest obstacles that could prevent Belgium reaching the 28.6 GW projection.",
-    "“Distribution networks were not designed for large volumes of rooftop solar flowing back into the grid, so local congestion and connection delays could slow installations,” he said. “Frequent negative power prices at midday, already a feature of the Belgian market, also reduce the value of uncontrolled solar output and weaken the case for merchant projects.”"
-   ],
-   "lede": "GlobalData expects Belgium’s solar capacity to more than double from 2025 levels, with distributed installations leading growth amid rising electricity demand and declining nuclear capacity.",
-   "tags": [
-    "policy",
-    "power"
-   ]
-  },
-  {
-   "url": "https://www.energy-storage.news/italys-second-macse-auction-clears-12-lower-than-first-enel-bw-ess-a2a-and-field-among-winners/",
-   "title": "Italy’s second MACSE auction clears 12% lower than first; Enel, BW ESS/A2A and Field among winners",
-   "source": "Energy-Storage.news",
-   "desk": "news",
-   "published": "2026-11-25T12:42:38+00:00",
-   "seen": "2026-11-25T14:32:31+00:00",
-   "cats": [
-    "News",
-    "BatteryManagementEurope",
-    "italy",
-    "macse",
-    "terna"
-   ],
-   "description": "Italy TSO Terna has concluded its second MACSE auction, procuring 16GWh of long-term BESS capacity at a lower clearing price than 2025’s auction.",
-   "ftries": 3,
-   "lede": "Italy TSO Terna has concluded its second MACSE auction, procuring 16GWh of long-term BESS capacity at a lower clearing price than 2025’s auction.",
-   "tags": [
-    "policy",
-    "power"
    ]
   }
  ],
