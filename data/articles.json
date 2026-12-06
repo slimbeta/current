@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-06T08:53:49+00:00",
+ "updated": "2026-12-06T17:54:02+00:00",
  "briefing": {
   "headline": "The grid, clean-energy finance and AI’s power demand",
-  "period": "Nov 29–Dec 5",
-  "made": "2026-12-05T10:43:59+00:00",
+  "period": "Nov 30–Dec 6",
+  "made": "2026-12-06T17:54:02+00:00",
   "bullets": [
    {
-    "text": "The 700 MW Celtic Interconnector project is targeting full commercial operations in Q4 2028 when it will provide enough power for 450,000 homes.",
-    "source": "pv magazine",
-    "url": "https://www.pv-magazine.com/2026/12/05/french-irish-interconnector-reaches-milestone-as-converter-station-goes-online/",
+    "text": "This podcast explores practical strategies for building a more resilient, flexible, and future-ready electric grid amid today's evolving utility challenges.",
+    "source": "Utility Dive",
+    "url": "https://www.utilitydive.com/spons/podcast-the-grid-resilience-exchange-conversations-on-utilities-challen/825650/",
     "theme": "the grid"
    },
    {
-    "text": "National Grid Electricity Transmission (NGET) has secured the National Wealth Fund’s commitment of £1.2bn ($1.55bn) for critical infrastructure investment to improve the reliability, affordability and resilience of…",
-    "source": "Energy Monitor",
-    "url": "https://www.energymonitor.ai/news/national-grid-uk-electricity-network/",
+    "text": "Industry experts speaking at pv magazine Week Europe 2026 warned that falling solar capture prices, rising financing costs and regulatory uncertainty are fundamentally reshaping Europe’s PV market.",
+    "source": "pv magazine",
+    "url": "https://www.pv-magazine.com/2026/12/05/standalone-pv-is-pretty-much-dead-in-germany/",
     "theme": "clean-energy finance"
    },
    {
@@ -44,6 +44,62 @@
   ]
  },
  "articles": [
+  {
+   "url": "https://electrek.co/2026/12/06/why-id-rather-have-a-45-lb-e-bike-than-a-100-mile-e-bike/",
+   "title": "Why I’d rather have a 45 lb e-bike than a 100-mile e-bike",
+   "source": "Electrek",
+   "desk": "news",
+   "published": "2026-12-06T14:56:06+00:00",
+   "seen": "2026-12-06T17:54:02+00:00",
+   "cats": [
+    "News"
+   ],
+   "description": "If you spend enough time looking at electric bikes, it’s easy to start believing that more is always better. More...",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://electrek.co/wp-content/uploads/sites/3/2024/10/ride1up-roadster-V3-header-e-bike.jpg?quality=82&strip=all&resize=1200,628",
+   "paragraphs": [
+    "If you spend enough time looking at electric bikes, it’s easy to start believing that more is always better. More battery, more range, more motor… more everything.",
+    "And that’s how we’ve ended up with plenty of e-bikes tipping the scales at 70, 80, or even 100 lb (45 kg or more), often justified by enormous batteries capable of taking riders farther than most will ever need to go.",
+    "But after riding hundreds of different e-bikes over the years, I’ve increasingly found myself appreciating the opposite approach. Give me a reasonably sized battery and a lightweight bike that I can actually live with.",
+    "My Ride1Up Roadster V3 is a good example. At around 40 lb (18 kg), it’s not featherweight by conventional bicycle standards, but in the e-bike world it feels downright svelte. And yet I’m not really giving up much to get there.",
+    "I still get Class 3 speeds of around 25 mph (40 km/h) if I lean into the pedaling (it’s a torque sensor bike so it keeps you honest), relatively quick acceleration, and around 45 miles (70 km) of real-world range in my typical riding.",
+    "In practice, that means I usually charge the bike about once a week. Sometimes I’ll charge it twice in a week, but that’s generally more because I like the peace of mind of seeing a fuller battery gauge than because I actually need the extra range. I can often get away with a single charge each week.",
+    "That experience has reinforced something I think gets lost in the e-bike spec-sheet wars: the best range isn’t necessarily the longest range. It’s enough range.",
+    "A 100-mile (160 km) e-bike sounds fantastic on a product page. And for riders who actually cover huge distances, it can be fantastic. For some of us, that could mean charging just twice a month.",
+    "But batteries are heavy. Building an e-bike around a massive battery also tends to encourage everything else to get bigger: heavier frames, beefier wheels, larger tires, stronger racks, and other components capable of supporting the increased weight.",
+    "Pretty soon you’ve got an e-bike that weighs as much as a small motorcycle. I’ve been there, and they’re heavy!"
+   ],
+   "lede": "If you spend enough time looking at electric bikes, it’s easy to start believing that more is always better. More battery, more range, more motor… more everything.",
+   "tags": [
+    "transport"
+   ]
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPS3lCaXFneG9SQjhhM092RVZNM2czX2QyaGNUMFhmeW03R19SdEFmbnh4TGNjdTRYQ0Z4MklSMTBzUVFNZTB1bTFqUDVoUm9WOVFkSzlZWjRLRlRaNWdfYkhLYnVSMTYwRTBzOEJpWV8wM1BEeU1PUlFuNGR2ck9uNjRSN2VSR3JZdktWV3dVZ0l1ZEwzUHBQakJFSmxkVFhYcTM5RG9PV1RpU1dCblYtcTBQODk?oc=5",
+   "title": "Clean-Tech Bets Backfire as Investors Navigate AI ‘Recalibration’",
+   "source": "Bloomberg",
+   "desk": "news",
+   "published": "2026-12-06T12:00:00+00:00",
+   "seen": "2026-12-06T17:54:02+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://www.utilitydive.com/spons/podcast-the-grid-resilience-exchange-conversations-on-utilities-challen/825650/",
+   "title": "[Podcast] The Grid Resilience Exchange: Conversations on Utilities’ Challenges Today",
+   "source": "Utility Dive",
+   "desk": "news",
+   "published": "2026-12-06T11:10:41+00:00",
+   "seen": "2026-12-06T17:54:02+00:00",
+   "description": "This podcast explores practical strategies for building a more resilient, flexible, and future-ready electric grid amid today's evolving utility challenges.",
+   "ftries": 1,
+   "lede": "This podcast explores practical strategies for building a more resilient, flexible, and future-ready electric grid amid today's evolving utility challenges.",
+   "tags": [
+    "power"
+   ]
+  },
   {
    "url": "https://electrek.co/2026/12/05/xpeng-puts-a-bullish-price-on-its-consumer-humanoid-robots/",
    "title": "Xpeng puts a bullish price on its consumer humanoid robots",
@@ -219,6 +275,20 @@
    "lede": "WattEV celebrated the grand opening of its eighth heavy-duty electric truck charging depot with a ribbon cutting this week at the Port of Oakland.",
    "tags": [
     "transport"
+   ]
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9lR1ZUSjM3T01jcUxyTG8wVlZXbWlBVXBrS1JMZnNxWFlrbDRfU3BXZ1dIdDROM3lVNDUybl90WEV4VTNLYUo5dDlfc2djZVlvWldKMk9JSi1VcXl3amtBQ0hMN0pWVUJGVThhbmE5Vmp4d18tRmVRNWEzbHRQUQ?oc=5",
+   "title": "Why New York State Suddenly Has So Many Solar Restrictions",
+   "source": "Heatmap",
+   "desk": "news",
+   "published": "2026-12-05T14:00:44+00:00",
+   "seen": "2026-12-06T17:54:02+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true,
+   "tags": [
+    "power"
    ]
   },
   {
@@ -526,6 +596,17 @@
     "industry",
     "power"
    ]
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOZWY5am9ZcXo0aUhmcjVpY0haa0E3eVNHN3MtT0RFX2VjYVBaWUdZZjJvZjhwWF9Pa3hHYUxnREY4QjhZcnhDeExldlVCZzhMMnhhQXFLd01rMFI5REtFbTJBSmpqZ0VROXpVM3hCSy14NVcxd3NrLUlxRWtUZ2pHNlMtQXhUTDBXLU5IcUJabW56Y0ZNdDl3bVNDRQ?oc=5",
+   "title": "OpenAI Revenue Slowdown Report Fuels Global AI Selloff",
+   "source": "Bloomberg",
+   "desk": "news",
+   "published": "2026-12-05T00:08:03+00:00",
+   "seen": "2026-12-06T17:54:02+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
   },
   {
    "url": "https://electrek.co/2026/12/04/samsung-sdi-ships-its-first-us-made-lfp-batteries-from-its-stellantis-plant/",
@@ -1244,6 +1325,20 @@
    ]
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQeW43UGhkVVA0cER2NU80RnNCcm0tNUZPb1hFMzNXY3Q5MEt0WlVWNm8zSy1VT2dtN1dCNnZqWFRyV1lzejI2VFFHZF9qZGp3UkIwSW9PdUI4VnFlS05fN3ZYamFRZzhwRllGWndWOHZtaU1qZmVBcVYwdDBFOWtGdThoaUhSOFhxUTFpZTl4eXVDSDFuLUxFa1RhT0lZS3JYNGRKQnZ2UlFYU2hkTkM0RUdUZG54bVV4Zmc?oc=5",
+   "title": "Trump’s New Energy Law Will Give US Renewables a Major Boost",
+   "source": "Bloomberg",
+   "desk": "news",
+   "published": "2026-12-04T12:59:01+00:00",
+   "seen": "2026-12-06T17:54:02+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true,
+   "tags": [
+    "policy"
+   ]
+  },
+  {
    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBqb0h1ZkkzMU9QR2dBbmFCVE5UQWcxczJQd0JkdG54RUhtQVhWM2gwcUhjMHRpOGUxTzN0S2c0SmNJaEZNOU96c0RuNHpMaC1CVU16RQ?oc=5",
    "title": "Elon Musk Wants to Merge SpaceX and Tesla by Christmas",
    "source": "Heatmap",
@@ -1581,6 +1676,17 @@
     "policy",
     "power"
    ]
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQbEJyZVhybjlCejJ5azFsdGxtLTJORWtKcnVNZXFnSlFsbS1MSXB5bnhsR3ZxUkRQbXhvTkdPeElaYTJndkdOMWx1eVptdW5aX1Y4b29tM3VxZzJHQ3lYSl9HMHZyVUQ1bWhjMlBjVXN6dldVd3h3T1hHdWJFdU9lekhvNktqZWl3TVNHNXZLSEdVLWM2R3Mtd0U5Y0QxZ2trSnpDZUhlWUZIbUVuVTZTZVROaw?oc=5",
+   "title": "UK Backs Giant Batteries and First New Pumped Hydro in Decades",
+   "source": "Bloomberg",
+   "desk": "news",
+   "published": "2026-12-04T10:30:03+00:00",
+   "seen": "2026-12-06T17:54:02+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
   },
   {
    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNVlVnUVBzdVkzMlhnVHUxUGJVZFZBcGZzdGVNMm5jVTRYaDZTdzdabWJJSEZBWGxGbkM1LXJHSTFzODZ2V1FEbGtVQXQwNkxhSFlzQUJRQTJnTXlwR1JEdVI0SGNOUkVIM3ByNWtLMF9kR0JUUTRNdHl2bUNRRGJLallTY1BNdkZaeDRMLXlscXc1clloZnNjUllORk82OXVZNnplTU02b1BieG5DRHI5MEpaSU1GZw?oc=5",
@@ -3155,6 +3261,17 @@
    ]
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPRGpLQ3R1bkNmaU9rS3BITXBKa05NRi1wbUZBazlpZnJoQkROdHE1NV9HR3VlZEgyVS1naTZMZDdtQVVEMGpPM3p1bUlzSVViaGVzY3hCS0V0c01lUE9SU0NXNDBjT01KSkJXYlFkbUhDbmpJdm0yMWYwUlcydEdWTGplYksxc2RPR21OZ0RQVW1ZSTlEeU5TUFZibk9jQUo1SzhJS0dUUHFMaHhWdTkzNA?oc=5",
+   "title": "OpenAI Has a New Challenge Over Its Climate Change Impact",
+   "source": "Bloomberg",
+   "desk": "news",
+   "published": "2026-12-03T12:54:33+00:00",
+   "seen": "2026-12-06T17:54:02+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://www.pv-magazine.com/2026/12/03/vietnam-targets-5-6-gw-of-new-rooftop-solar-by-end-of-2027/",
    "title": "Vietnam targets 5.6 GW of new rooftop solar by end of 2027",
    "source": "pv magazine",
@@ -3486,6 +3603,21 @@
    "lede": "Electric motorcycles have come a long way in recent years, but sometimes the most exciting designs are the ones that look backward instead of forward."
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQSkREbWZ3c1pCaV9sbUtsRGxpUnRvcDQ0emxMc0QzYnJ1anBISDMzWWhEOWlOaUZqYkRIQ0RIS05Gc2NkNHZHV1k4ZW01YUJuSVZ1ajNHaDU3dHU3ellOSDFvNWRsWDlPX0t5LXJPZXg0blpIb3JmaFhsNF9mbnAtNTJvZ3dqaHl0WFZGUm1MbjZWX1NicHQ1b2hBQjhydzZmOVdhS3dKZTUtOFppNUZpNk5saWZoSXgw?oc=5",
+   "title": "InCommodities, MaxSolar sign PPA for hybrid solar, battery park in Germany",
+   "source": "Reuters",
+   "desk": "news",
+   "published": "2026-12-03T09:06:31+00:00",
+   "seen": "2026-12-06T17:54:02+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true,
+   "tags": [
+    "power",
+    "transport"
+   ]
+  },
+  {
    "url": "https://www.canarymedia.com/articles/heat-pumps/washington-will-push-homeowners-to-install-heat-pumps-when-acs-break",
    "title": "Washington will push homeowners to install heat pumps when ACs break",
    "source": "Canary Media",
@@ -3642,6 +3774,20 @@
    "fetched": true,
    "tags": [
     "policy"
+   ]
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNRE5KRzNJOS1RMjhuZHFYX21uc1M0QW1SMlZxRVJNR0lMbWlZN0NYSGF1a2dDdkZqT2J2ZmtFWFpzTGtoQnlMZjBnZGc1dHdtMTRERHJ0dGRmcDJYenk3eWF1SzQ0eW5rUjA0U3ZyQXEzN3B6TVlPcFdnZXhWZ1R4UmU3aGg?oc=5",
+   "title": "Cold weather sends European power prices to four-year high",
+   "source": "Financial Times",
+   "desk": "news",
+   "published": "2026-12-03T05:02:25+00:00",
+   "seen": "2026-12-06T17:54:02+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true,
+   "tags": [
+    "power"
    ]
   },
   {
@@ -4114,6 +4260,17 @@
    "tags": [
     "policy"
    ]
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMikgRBVV95cUxNODd4Sk9nWWc0QUtMdUlic1VoV0JNdHZONE8zY0pPUkdUaFRXRWg3ZFZ1Z2ZVVkdrVlNxTTN1NXZPbjFBSFZIM2FBN2Y4TnRJR1Y2NWlfQkNFa1BlSlhRTlVEbnpyalAwcjJCckI0U040SWNxYktBWk90TEZoUW15WHp0N215a0tWU1AteDREdk9ZUkRNV3l4dXg2QUtpOUY4cWJFdEZPbFNiSzJnWEtCbTdlcWdTeWFjTE53cjF5cVRlMDdVZTV4R1ZVTWcxdGJiY3hJT25tZU4wRV93SWVJNTIwV1NYUGxLMDF0RlBpaVVaUHRaVlB3LUZoVzdoYmVNc0YwUkRnaDliajd6RDF1NFR6ZmtySDczNWRxaS1qZVlMY3FPcXNRSWhsd1Rka0NXSVc5NGxweWFXVlVPaUdrSlBtUUZNYXVuc291emt4LVY2VzdJdDFHNlBKMXN6d0ZSVUFUTFhnWGV4QnBaY2tiQUpDMTY0eDJmaVFMNk9UbE5LU1VuM0Y4eEV6WnZWaG5YSUFRRnV5QngyLTE2VGpzdF9USWFVWEpsbHFLSzl3UDFVZHppaFJhRnRibDRoR3V4cS1RbTRHc3hHUmFxSHVFclJzQ3dYTnYzcmNWYnlVV2plZjRBVWVYQldfN0V0Q1N2YVlBVGladGotR0tBSmUxWVpjZlJSd2JibkcwN1JaaEV6Zw?oc=5",
+   "title": "Search",
+   "source": "IRENA",
+   "desk": "analysis",
+   "published": "2026-12-02T15:46:51+00:00",
+   "seen": "2026-12-06T17:54:02+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
   },
   {
    "url": "https://www.utilitydive.com/news/permitting-bill-heads-to-trumps-desk-as-democrats-eye-additional-reforms/876143/",
@@ -5425,6 +5582,17 @@
    "tags": [
     "transport"
    ]
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOS3A2eTJrd1E0eWtFTl82YjYzWFZkVE9FZ01uZ3BmMkVZX1loRVFGNFBqZHRaSHhBMnA5dTg1aW8xeS03bTZQR0FYTUZXZGpGUmxNYWZjdk5nWXpKc01CQjZPRVZLd3E3QXQya19teDhfOGxQY1lnMUVZc0RjbG5HV05oN3hDdXdnMG1idElnQi04Y2tOX0JGNlRPb0NWNndlamNTeGhBWG1qemszVnNPaQ?oc=5",
+   "title": "Landmark Energy Permit Bill Clears Key House Procedural Vote",
+   "source": "Bloomberg",
+   "desk": "news",
+   "published": "2026-12-01T21:57:02+00:00",
+   "seen": "2026-12-06T17:54:02+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
   },
   {
    "url": "https://www.latitudemedia.com/news/open-circuit-are-utilities-ready-for-a-cyberpocalypse/",
@@ -10601,291 +10769,6 @@
    "via_google": true,
    "ftries": 1,
    "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOa1gzSXlXN2dSWEg1NEdYbl96VVZ4Q1A0RjFybm5Kc2VKSnZfSlN5MGwyUFM0dDVOZklQWXlQMnA4alQxZVRBMnZVRkpSdzZZY0VaS3U5amUtdThwMlVhTDc0aW9MN1d3NWRaTnZqYTByNWJOY3ZyZk5wckJQR0JIVUI5akRGenhxaVNDNmhDT3M3Q3lBd19Nd2x2QmY3R1hrNW1mLTU4akhtbUYxc1RQa2dKVFcwd3l4?oc=5",
-   "title": "Stored solar and wind power could cost up to 49% less than gas power in Italy",
-   "source": "Ember",
-   "desk": "analysis",
-   "published": "2026-11-26T15:17:13+00:00",
-   "seen": "2026-11-26T19:01:56+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true,
-   "tags": [
-    "power"
-   ]
-  },
-  {
-   "url": "https://www.energy-storage.news/zelestra-statkraft-8-year-italy-bess-toll-bilateral-market-develops-parallel-macse/",
-   "title": "Zelestra and Statkraft agree 8-year Italy BESS toll as ‘bilateral market develops in parallel to MACSE’",
-   "source": "Energy-Storage.news",
-   "desk": "news",
-   "published": "2026-11-26T15:03:14+00:00",
-   "seen": "2026-11-26T19:01:56+00:00",
-   "cats": [
-    "News",
-    "BatteryManagementEurope",
-    "italy",
-    "macse",
-    "statkraft",
-    "toll",
-    "zelestra"
-   ],
-   "description": "IPP Zelestra and Norwegian state-owned power group Statkraft have agreed a BESS toll in Italy, a few days after the country’s second MACSE auction concluded.",
-   "ftries": 3,
-   "lede": "IPP Zelestra and Norwegian state-owned power group Statkraft have agreed a BESS toll in Italy, a few days after the country’s second MACSE auction concluded.",
-   "tags": [
-    "policy",
-    "power"
-   ]
-  },
-  {
-   "url": "https://electrek.co/2026/11/26/denver-man-cones-eggs-waymo-robotaxis/",
-   "title": "Denver man traps Waymo robotaxis with cones, eggs them at least 30 times",
-   "source": "Electrek",
-   "desk": "news",
-   "published": "2026-11-26T14:36:17+00:00",
-   "seen": "2026-11-26T19:01:56+00:00",
-   "cats": [
-    "News",
-    "autonomous driving",
-    "robotaxi",
-    "Self-driving",
-    "Waymo"
-   ],
-   "description": "A Denver man has egged Waymo robotaxis at least 30 times after boxing them in with traffic cones, and prosecutors say it's a civil matter.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://electrek.co/wp-content/uploads/sites/3/2026/08/waymo-ojai-exterior.jpg?quality=82&strip=all&resize=1200,628",
-   "lede": "A Denver man has egged Waymo robotaxis at least 30 times after boxing them in with traffic cones, and prosecutors say it's a civil matter."
-  },
-  {
-   "url": "https://www.energy-storage.news/energy-storage-awards-2026-fluence-quinbrook-nhoa-win-again-cmblu-contourglobal-among-first-timers/",
-   "title": "Energy Storage Awards 2026: Fluence, Quinbrook & NHOA win again, CMBlu & ContourGlobal among first-timers",
-   "source": "Energy-Storage.news",
-   "desk": "news",
-   "published": "2026-11-26T14:20:22+00:00",
-   "seen": "2026-11-26T19:01:56+00:00",
-   "cats": [
-    "News",
-    "Energy Storage Awards",
-    "ESAwards"
-   ],
-   "description": "Last week’s Energy Storage Awards (ESAs) 2026 ceremony saw some repeat winners return, while plenty of newcomers took home trophies, too.",
-   "ftries": 3,
-   "lede": "Last week’s Energy Storage Awards (ESAs) 2026 ceremony saw some repeat winners return, while plenty of newcomers took home trophies, too.",
-   "tags": [
-    "power"
-   ]
-  },
-  {
-   "url": "https://www.pv-magazine.com/2026/11/26/gambia-signs-four-solar-ppas-totalling-232-mw/",
-   "title": "Gambia signs four solar PPAs totalling 232 MW",
-   "source": "pv magazine",
-   "desk": "news",
-   "published": "2026-11-26T14:15:00+00:00",
-   "seen": "2026-11-26T19:01:56+00:00",
-   "cats": [
-    "Markets & Policy",
-    "Africa",
-    "Batteries",
-    "Commercial & industrial",
-    "Energy Storage",
-    "Utility-scale"
-   ],
-   "description": "The Gambia’s state-owned utility has inked four large-scale solar power purchase agreements (PPAs) since late October, with battery storage included in each project.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://www.pv-magazine.com/wp-content/uploads/2026/11/Screenshot-2026-11-26-at-14.20.53.png",
-   "paragraphs": [
-    "The Gambia’s state-owned National Water and Electricity Company (NAWEC) has entered into four solar power purchase agreements (PPAs) within the last month, with battery storage included in each project.",
-    "The largest agreement, signed in late October, covers a planned 148.44 MW solar project with a 50 MW/200 MWh battery energy storage system (BESS). The project will be built in Soma, in the country’s Lower River Region.",
-    "Under the 25-year PPA, NAWEC will act as the sole offtaker. The project is being developed by Gambian-based renewable energy company Solaris Africa Ltd.",
-    "NAWEC signed a second PPA last week with the AEE-HGR consortium, a clean-energy partnership between pan-African contractor AEE Power and independent power producer HGR Energy. The agreement covers a 52 MW solar power plant, also in Soma, alongside 40.9 MWh of battery storage.",
-    "A separate government implementation agreement was signed during the ceremony. The project will connect to the 225 kV regional transmission infrastructure near Soma, allowing electricity to be fed directly into the national grid.",
-    "Last Friday, NAWEC signed a PPA with Türkiye-based developer Agata Energy for a 21.33 MW solar plant paired with 20 MWh of battery storage, according to details published by local media. The duration of the agreement has not yet been disclosed.",
-    "The project is planned for Farafenni, in the Gambia’s North Bank Region, where it is expected to strengthen electricity supply and grid stability.",
-    "The most recent agreement is between NAWEC and Gambian solar energy company SolarTech, covering a 10.4 MW solar project with 4 MWh of battery storage in Gunjur, in the country’s West Coast Region. The developer says the PPA has a 25-year term.",
-    "Together, these four agreements cover 232.17 MW of proposed solar capacity and 264.9 MWh of battery storage. Further project details, including indicative construction and commissioning timeframes, have yet to be released.",
-    "Once operational, the projects will considerably increase The Gambia’s installed solar capacity. According to the Africa Solar Industry Association’s (AFSIA) project database, the country’s largest operational solar project is the 23 MW Jambur solar plant, tied to 20 MW/8 MWh of battery storage. The plant was commissioned in March 2024."
-   ],
-   "lede": "The Gambia’s state-owned utility has inked four large-scale solar power purchase agreements (PPAs) since late October, with battery storage included in each project.",
-   "tags": [
-    "policy",
-    "power"
-   ]
-  },
-  {
-   "url": "https://www.pv-magazine.com/2026/11/26/norwegian-ipp-shifts-south-african-solar-project-to-corporate-buyers/",
-   "title": "Norwegian IPP shifts South African solar project to corporate buyers",
-   "source": "pv magazine",
-   "desk": "news",
-   "published": "2026-11-26T13:45:00+00:00",
-   "seen": "2026-11-26T19:01:56+00:00",
-   "cats": [
-    "Markets & Policy",
-    "Finance",
-    "Utility-scale"
-   ],
-   "description": "Norwegian independent power producer (IPP) Scatec said it plans to withdraw a 288 MW solar project from South Africa’s public renewables procurement program and sell it into the country’s growing corporate power market instead.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://www.pv-magazine.com/wp-content/uploads/2026/08/Scatec-generic-batteries-Scatec-LinkedIn-page.jpg",
-   "paragraphs": [
-    "Scatec said on Nov. 26 that it has decided to withdraw its 288 MW Mercury solar project from South Africa’s Renewable Energy Independent Power Producer Procurement Programme (REIPPPP) and sell it to Lyra Energy, its joint venture supplying commercial and industrial customers under multi-year power purchase agreements (PPAs).",
-    "The Norwegian company cited “growing demand for corporate offtake agreements at attractive returns.” Lyra expects to start construction on Mercury in the first half of 2027. Scatec did not disclose the sale price.",
-    "South Africa’s Department of Electricity and Energy listed Mercury Solar PV 2, developed by Scatec Solar Africa, as a preferred bidder in REIPPPP Bid Window 7, with a contracted capacity of 240 MW at a tariff of ZAR 486.86/MWh in Free State province. Scatec did not explain the difference between that figure and the 288 MW cited in its announcement, and it did not say whether the withdrawal has been finalized with the government.",
-    "Lyra, now owned 50/50 by Scatec and STANLIB Infrastructure Investments, buys Scatec-developed projects and moves them to construction once it has secured enough corporate offtake. It has 381 MW under construction across Noko and the 255 MW Thakadu project, which reached financial close in March, plus Mercury in its backlog.",
-    "Scatec CEO Terje Pilskog said Noko is “the second project being realized through the Lyra platform,” adding that Scatec is “creating value in a highly capital efficient way through our integrated business model in this deregulating market.”",
-    "South Africa’s private power market has expanded alongside public procurement. In February, SOLA Group closed financing on Naos-1, described as the country’s largest private utility-scale solar and battery project, which pairs 300 MW of PV with 660 MWh of storage to wheel power to industrial customers across the national grid. On the public side, solar approved under Bid Window 7, including three additional allocations, stood close to 5 GW as of July, and the country’s cumulative solar capacity exceeds 10 GW.",
-    "This content is protected by copyright and may not be reused. If you want to cooperate with us and would like to reuse some of our content, please contact: [email protected]."
-   ],
-   "lede": "Norwegian independent power producer (IPP) Scatec said it plans to withdraw a 288 MW solar project from South Africa’s public renewables procurement program and sell it into the country’s growing corporate power market instead.",
-   "tags": [
-    "policy",
-    "power"
-   ]
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOX1JrakZ5S0RzTHJ5QlhJaWJmaWY4Wi1kMldwTm10b2tLV01Zd0JYTGlsMXNlSl9icU9yRnBYSDZiZ2dPcE1wbFpEcm5kVGREUnhxRFA5LXhQZkJIXzRiMDJrZjNhd2t5S1ZPN1pXcXdBR0I4TllyeFB1Y1VSQjBiRjJiLWF4UjBwc25zN0pDYVVHbkJBZTNBWTVPOU84U3BzV2JpNHFXaktBNUxza2FsYW5oYjVfUms?oc=5",
-   "title": "Stored solar and wind power could cost up to 49% less than gas power in Italy",
-   "source": "Ember",
-   "desk": "analysis",
-   "published": "2026-11-26T13:35:32+00:00",
-   "seen": "2026-11-28T02:43:12+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true,
-   "tags": [
-    "power"
-   ]
-  },
-  {
-   "url": "https://electrek.co/2026/11/26/these-are-the-e-bike-sales-you-should-really-care-about-this-black-friday/",
-   "title": "These are the e-bike sales you should really care about this Black Friday",
-   "source": "Electrek",
-   "desk": "news",
-   "published": "2026-11-26T13:31:29+00:00",
-   "seen": "2026-11-26T19:01:56+00:00",
-   "cats": [
-    "News"
-   ],
-   "description": "It’s that time of year again; Black Friday approaches! And while the e-bike sales have been pretty good all month,...",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://electrek.co/wp-content/uploads/sites/3/2026/11/lectric-xp4-special-edition-header-e-bike.jpg?quality=82&strip=all&resize=1200,628",
-   "lede": "It’s that time of year again; Black Friday approaches! And while the e-bike sales have been pretty good all month,...",
-   "tags": [
-    "transport"
-   ]
-  },
-  {
-   "url": "https://www.pv-magazine.com/2026/11/26/rare-periods-of-low-pv-generation-can-be-managed-with-storage/",
-   "title": "Rare periods of low PV generation can be managed with storage",
-   "source": "pv magazine",
-   "desk": "news",
-   "published": "2026-11-26T13:15:00+00:00",
-   "seen": "2026-11-26T19:01:56+00:00",
-   "cats": [
-    "Research & Development",
-    "BESS",
-    "Energy Storage"
-   ],
-   "description": "The German Institute for Economic Research (DIW Berlin) says that batteries could help manage shortfalls in solar and wind generation, while underground storage of green hydrogen could provide backup during prolonged periods of low renewable output.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://www.pv-magazine.com/wp-content/uploads/2026/11/analogicus-fog-4666170-1.jpg",
-   "paragraphs": [
-    "DIW Berlin researchers have examined how often periods of very low wind and solar generation have occurred and how electricity systems based entirely on renewable energy could manage them.",
-    "Claudia Kemfert, head of DIW Berlin’s Energy, Transport and Environment department, said at the opening of the Forum Solar Plus event in Berlin that the study proposes a definition of prolonged periods of low renewable generation for the first time. She added that such periods could last longer than previously assumed.",
-    "Kemfert also said Germany would need sustainable biomass to help cover these periods, alongside a significantly faster expansion of solar and wind power.",
-    "The DIW analysis shows that short periods of low renewable generation occur relatively frequently. An assessment of conditions between 1982 and 2019 found that combined solar, onshore wind and offshore wind generation in Germany fell to half of installed capacity an average of 112 times per year for 12-hour periods and 24 times per year for 24-hour periods. Batteries can help manage these shorter periods.",
-    "The DIW researchers consider prolonged periods of low renewable generation more challenging, although they occur very rarely. Complementary generation from solar and wind installations ensures that some renewable capacity remains available. The geographic distribution of generation also helps mitigate the effects, as fluctuations in renewable power output can partly offset one another across larger areas and national borders. Electricity trading with neighboring countries can therefore help manage periods of low generation, provided sufficient cross-border transmission capacity is available.",
-    "However, long-duration electricity storage is also needed to cover extreme periods of low renewable generation. The DIW researchers propose building storage facilities for green hydrogen that can be converted back into electricity when needed. Such facilities could store large quantities of energy over extended periods and shift renewable electricity generated in summer to winter.",
-    "Germany currently has initial small-scale demonstration and research facilities for underground hydrogen storage in salt caverns, with capacities in the gigawatt-hour range, either operating or under construction. Other European countries, particularly the United Kingdom and Austria, are further advanced. Across the countries examined by DIW Berlin, planned underground storage facilities have a combined capacity of almost 90 TWh.",
-    "That would not be sufficient, however. In a medium scenario that accounts for planned expansion of Europe’s electricity and hydrogen networks, the analysis estimates that 170 TWh of storage capacity would be needed across the countries studied. Under an extreme weather scenario comparable to the 55-day period of low renewable generation in the winter of 1996–1997, the most severe such event since 1982, the requirement would rise to 350 TWh.",
-    "The DIW researchers consider hydrogen storage infrastructure on this scale technically and practically feasible. They point out that Europe already stores a comparable volume of natural gas underground."
-   ],
-   "lede": "The German Institute for Economic Research (DIW Berlin) says that batteries could help manage shortfalls in solar and wind generation, while underground storage of green hydrogen could provide backup during prolonged…",
-   "tags": [
-    "industry",
-    "power"
-   ]
-  },
-  {
-   "url": "https://www.energy-storage.news/energy-vault-backlog-hits-us2-3-billion-as-it-closes-financing-for-150mw-texas-bess/",
-   "title": "Energy Vault backlog hits US$2.3 billion as it closes financing for 150MW Texas BESS",
-   "source": "Energy-Storage.news",
-   "desk": "news",
-   "published": "2026-11-26T13:03:53+00:00",
-   "seen": "2026-11-26T19:01:56+00:00",
-   "cats": [
-    "News",
-    "ai",
-    "backlog",
-    "battery",
-    "bess",
-    "data centre",
-    "data centres",
-    "energy vault"
-   ],
-   "description": "NYSE-listed energy infrastructure company Energy Vault has reported its Q3 2026 financial results and the close of non-recourse project financing for its 150MW/300MWh SOSA Energy Centre in Texas, US.",
-   "ftries": 3,
-   "lede": "listed energy infrastructure company Energy Vault has reported its Q3 2026 financial results and the close of non-recourse project financing for its 150MW/300MWh SOSA Energy Centre in Texas, US.",
-   "tags": [
-    "power"
-   ]
-  },
-  {
-   "url": "https://www.pv-magazine.com/2026/11/26/spain-could-reach-10-gw-of-batteries-by-2030-but-bankability-remains-the-major-challenge/",
-   "title": "Spain could reach 10 GW of batteries by 2030, but bankability remains the major challenge",
-   "source": "pv magazine",
-   "desk": "news",
-   "published": "2026-11-26T13:00:59+00:00",
-   "seen": "2026-11-26T19:01:56+00:00",
-   "cats": [
-    "Markets & Policy",
-    "Batteries",
-    "Energy Storage",
-    "Spain"
-   ],
-   "description": "The hybridization of solar PV plants, the evolution of arbitrage and ancillary services revenues, the future capacity market, and the financing of energy storage projects were the focus of a roundtable organized by pv magazine at Genera 2026. Experts anticipate strong growth in the Spanish market, though they warn of administrative hurdles, the lack of a revenue track record, and the complexity of managing these new assets.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://www.pv-magazine.com/wp-content/uploads/2026/11/pv-magazine-spain-genera-roundtable-2026.jpg",
-   "paragraphs": [
-    "Spain could have between 6 GW and 10 GW of battery energy storage by the end of 2030, according to estimates presented during the roundtable “How can Spain make its batteries bankable?” organized by pv magazine on Nov. 25 at the Genera 2026 trade fair at IFEMA Madrid.",
-    "Participants included Luis Marquina, president of the Spanish Energy Storage Business Association (AEPIBAL); Carlos Jerez, head of structured finance at BNZ; Iker Labiano, head of energy storage systems (ESS) for Spain and Portugal at Sungrow; and Javier Revuelta, vice president of power and renewables consulting at Wood Mackenzie.",
-    "“We estimate between 6 and 8 GW, and we lean more toward 8 than 6,” Marquina said of the installation outlook through the end of the decade.",
-    "For his part, Jerez said of the projects Sungrow has under development in Spain, all of them hybridization projects, will be installed within that timeframe.",
-    "Labiano noted that in 2027 alone, storage equipment with a capacity exceeding 10 GWh could arrive in Spain, noting that another six to eight months can pass between battery delivery and grid connection.",
-    "Revuelta raised the forecast to 10 GW by 2030, equivalent to slightly under 40 GWh, given that not all projects will have a four-hour duration.",
-    "“I think nobody in Spain builds a PV plant without hybridizing it, or at least without trying,” said the consultant, who believes the combination of hybridizations of existing installations, new solar plants, and standalone storage projects will make it possible to reach that figure.",
-    "The evolution of electricity demand, data center deployment, the future of nuclear power plants, gas prices, and self-consumption will be among the variables determining the sector’s pace of growth, alongside reductions in the levelized cost of storage (LCOS).",
-    "Revuelta highlighted in particular the potential for extending battery lifespans, which could increase from roughly 8,000 cycles today to 15,000 in the coming years. “At the same CAPEX, 15,000 cycles is practically half the LCOS,” he explained.",
-    "The entry of new storage capacity will create a scenario of growing competition for specific revenue streams."
-   ],
-   "lede": "The hybridization of solar PV plants, the evolution of arbitrage and ancillary services revenues, the future capacity market, and the financing of energy storage projects were the focus of a roundtable organized by pv…",
-   "tags": [
-    "policy",
-    "power",
-    "transport"
-   ]
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNcjdrdXkzMTJzV0tFTFplZm9MX0pmSmJYVUVVc1l5OC04TVJDUlRHMVd5eFlHNmhSdUI0cGpvZjc0aEpLLWRBeV9EeDc1aEV3MVNJVEcwSnVMU3VVYnFSTThFbkFJMW9mbFo4OEVqaWoyaGdkdzRnRE4tSlZPZnZ4MTZNXy1vT3pDVFQtMEZpMkdRZjdLRkE0Tmw5N2Y1eHJCXzdNdnVGQm85bkdzVDBB?oc=5",
-   "title": "ENG Report: Energy storage can help cut Italy’s power prices",
-   "source": "Ember",
-   "desk": "analysis",
-   "published": "2026-11-26T12:56:43+00:00",
-   "seen": "2026-12-01T19:20:43+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true,
-   "tags": [
-    "power"
-   ]
   }
  ],
  "dropped": []
