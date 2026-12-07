@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T17:54:02+00:00",
+ "updated": "2026-12-07T00:16:03+00:00",
  "briefing": {
   "headline": "The grid, clean-energy finance and AI’s power demand",
   "period": "Nov 30–Dec 6",
@@ -44,6 +44,26 @@
   ]
  },
  "articles": [
+  {
+   "url": "https://electrek.co/2026/12/06/e-quipment-highlight-einride-reveals-level-4-autonomous-snow-tank/",
+   "title": "E-quipment highlight: Einride reveals Level 4 autonomous snow tank",
+   "source": "Electrek",
+   "desk": "news",
+   "published": "2026-12-06T23:02:56+00:00",
+   "seen": "2026-12-07T00:16:03+00:00",
+   "cats": [
+    "News",
+    "autonomous",
+    "einride",
+    "heavy equipment",
+    "snow"
+   ],
+   "description": "Not content to show up its rivals with its full self driving semi trucks, the Swedish autonomy experts at Einride...",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://electrek.co/wp-content/uploads/sites/3/2026/12/einride_snow_MAIN.jpg?quality=82&strip=all&resize=1200,628",
+   "lede": "Not content to show up its rivals with its full self driving semi trucks, the Swedish autonomy experts at Einride..."
+  },
   {
    "url": "https://electrek.co/2026/12/06/why-id-rather-have-a-45-lb-e-bike-than-a-100-mile-e-bike/",
    "title": "Why I’d rather have a 45 lb e-bike than a 100-mile e-bike",
@@ -94,7 +114,7 @@
    "published": "2026-12-06T11:10:41+00:00",
    "seen": "2026-12-06T17:54:02+00:00",
    "description": "This podcast explores practical strategies for building a more resilient, flexible, and future-ready electric grid amid today's evolving utility challenges.",
-   "ftries": 1,
+   "ftries": 2,
    "lede": "This podcast explores practical strategies for building a more resilient, flexible, and future-ready electric grid amid today's evolving utility challenges.",
    "tags": [
     "power"
@@ -298,6 +318,17 @@
    "desk": "news",
    "published": "2026-12-05T10:59:54+00:00",
    "seen": "2026-12-06T01:00:23+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOYjNrOE1XWVB2VDBmYWtoLVVjS0RsNVRLa1ZtS0s3T2QzaXNHMktnT3FSeFk2by1JMTlQMmtuRUJEVGtvNGViVEpnd3NJUDFPeXpYRWdWdkFQbFk5UkRFd1V1R2xRSUhFaVlZQ1dWak5hT3RIbXVCU0xqRklfR0JPTU5aLVpXV1g1MFd6MUxGaUdKbEZuaDJEcTY1XzJTdWtnRHNuTGRlWVJ3QzBqdkRZQkxqOU1ZbmtFUWc?oc=5",
+   "title": "Charting the Global Economy: US Employers Reduce Payrolls",
+   "source": "Bloomberg",
+   "desk": "news",
+   "published": "2026-12-05T10:00:00+00:00",
+   "seen": "2026-12-07T00:16:03+00:00",
    "via_google": true,
    "ftries": 1,
    "fetched": true
@@ -881,6 +912,20 @@
    "fetched": true,
    "tags": [
     "power"
+   ]
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPOWNyQUxIU0VpSHM5V0d2dGV6Ry1ELVhGeXRiQmhhenBVNko4Q3F6bGJuNFZOVmp5OE1UUWRmcDk1dFRwZDktVDVYTTFzOEVnT2V2N1JLaGtkclFEV195LU13a3NYcldyY3NXVFNUSkoxb0pEZmFmNHpGMG1Fa2FEYURFaUdUcnFuX3NtbldLS2JEcmRCejhIS2pTWmgyeTBlLVlwX3pNei1WeDFZMmxUREEzQ0VlbG9pVFpxam1R?oc=5",
+   "title": "EXCLUSIVE: China fired satellite weapon at missile in unprecedented space test, sources say",
+   "source": "Reuters",
+   "desk": "news",
+   "published": "2026-12-04T18:00:37+00:00",
+   "seen": "2026-12-07T00:16:03+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true,
+   "tags": [
+    "china"
    ]
   },
   {
@@ -1581,6 +1626,17 @@
    ]
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQSzJtZ3RLRU5IS29qVlNNMWZHb3AyQl90dnZqN0hkQ09taHdOYXFnMExDYkpqcFg2b09Pd052UzV2VTJPY0xJaV9WbnBsLTJqeG1wTjhTV1hHY2stRGdVbjBoZ3lhRExRU0lxUFYtX3NQUlFrNTFINXlXRGJDVGlTMDJnUU9yUkRoY1FPNjVOWkJvdWtKWGI3T3hDYXFOUnluSjBjRWk1X19NR0NZcG52R2F2QQ?oc=5",
+   "title": "Indonesia Proposes High Price Tag for Green Power to Singapore",
+   "source": "Bloomberg",
+   "desk": "news",
+   "published": "2026-12-04T11:39:35+00:00",
+   "seen": "2026-12-07T00:16:03+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://www.pv-magazine.com/2026/12/04/distributed-solar-gains-traction-in-bangladesh-amid-attractive-incentives/",
    "title": "Distributed solar gains traction in Bangladesh amid attractive incentives",
    "source": "pv magazine",
@@ -2113,6 +2169,20 @@
    ]
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQWXUtbUZ4NUhvbnZXUi11cnBocnBDMmRQUGxMSlo2UmdQM1RMVUdLQ3BiNzRIemtWR0E2SHRwRk1rd2drakdJNjAxT1lnSnJwQUszbTNGWjRaM2ZUa1J2aHZGWmJjUmdZUGhJaHc3cW1PNWtsaVZfTTlXeFRWNlNVb1VUeWY0OFZab1F5NVRrSVFnYWVIRmNLMG5kLUktWl9vaWViSV9tUF9TcElWRlJyeDNBN3E?oc=5",
+   "title": "Investors See Bottom for European Autos After Rout",
+   "source": "Bloomberg",
+   "desk": "news",
+   "published": "2026-12-04T07:16:00+00:00",
+   "seen": "2026-12-07T00:16:03+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true,
+   "tags": [
+    "transport"
+   ]
+  },
+  {
    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPOWFMWkdiUVdFYlVHTVNmeHB1RTdvSXp6emRvRU93US15SU1HcWtVNFdHNWR0bGVUd0pUR0czclZlaXpIRWZIZlJJNWYtRU5lQ0lXTTdGNml6c0F4X3lGbV9LOFhkS1NkRW9FREVCUk1LQ013VWJ2clUzeWdPWDBxV0ZGMXk5VllIeF9IM2hTZ3NfaE00QkFFTUIwUjk1Zm5na3NCZzduZlRlRDFneVZWME9RZFE?oc=5",
    "title": "Copper Falls as Wider Market Selloff Ends Bright Start to Month",
    "source": "Bloomberg",
@@ -2124,6 +2194,20 @@
    "fetched": true,
    "tags": [
     "industry"
+   ]
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPNkx0SDVhTTdlY0VmSURwQ3JrUURDVVJoNjNNWGtqRG5jVzNlN0lwS0hGZklRazg1NktWemJwdWtJQ3hsMGpUWGp0WW5TODlGT1ZWcllqSERyV3Rhd18yR0d5aXc3bG1Temx3dzIwZnZscWhpZWw5NXRPWEFmVlplb2h5NEw?oc=5",
+   "title": "Plastic producer accused of ‘price-gouging’ in the UK ahead of expected tariffs",
+   "source": "Financial Times",
+   "desk": "news",
+   "published": "2026-12-04T05:02:30+00:00",
+   "seen": "2026-12-07T00:16:03+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true,
+   "tags": [
+    "policy"
    ]
   },
   {
@@ -2858,6 +2942,17 @@
    "tags": [
     "power"
    ]
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNNDRZX1AtMDdIY0xXazdDQUZjTGZvb3ZCaEl6Q2dvc0k1ekxfaV9FcXhsTXE5Xy1wRENkNnBJNEVyQ3dSOUlJUWZXc0JOeG9jN1hXTkU5WlBubGpoRnFhSHlQem1CRXB1TjB3eXl2VWtPT3QxMndoZ2Z6YU93OXNicjEzaVI?oc=5",
+   "title": "Extreme weather to cost European regions €300bn in 2030, study shows",
+   "source": "Financial Times",
+   "desk": "news",
+   "published": "2026-12-03T15:37:20+00:00",
+   "seen": "2026-12-07T00:16:03+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
   },
   {
    "url": "https://www.energy-storage.news/us-roundup-enphase-franklinwh-vpps-evos-domestic-content-midsize-bess-and-ormats-us340-million-acquisition/",
@@ -3894,6 +3989,20 @@
    "tags": [
     "power",
     "transport"
+   ]
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxONHFFSkZiTFRDT0NvMnFhWVl5MnFHNm9lMnNPZWkzeV9ka1R1UEw3VzRlVklpREhPZmJOMFBQOVI4bzVQSmJPMUFWVHhGWlVXbUg3TTRSbFM2ZEZlVDRlRjRjZnQ3NzRBREM4QzhReloxb291MVo2eVV2Tk9pZlVqMk5FallBTDhkNks4NXdYTTM5eDFDUklRd1c4a3FDSmNWQ2lRczFYY3JhVHFkY1ZyNFdHMjRZekVIZXVxNm1n?oc=5",
+   "title": "China’s Oil Industry Turns to Plastics, and Global Rivals Feel the Heat",
+   "source": "Bloomberg",
+   "desk": "news",
+   "published": "2026-12-02T23:00:10+00:00",
+   "seen": "2026-12-07T00:16:03+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true,
+   "tags": [
+    "china"
    ]
   },
   {
@@ -5189,6 +5298,17 @@
     "industry",
     "transport"
    ]
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNRDBubEkxYlo1dUNwdXlISWQyc3ZGdFNZS2xVV1J6RFg4NVlYMTFrMXhwWTBUaXV6RGNLRFprX09xeVZsdTMwMmRuZzRpWUd3VGFzWE96YXZJdkhEUXY3X3p1c09LelBROWV5Y2RiOGdqVHFOVndhM0hEY3hOVnVnTUotN1l6ZndrTURjanFjYTU5UXJJZnR1SkJwanI3ZUxTaV90WENnQjdWZw?oc=5",
+   "title": "Gaia telescope data offers most extensive survey yet of the Milky Way",
+   "source": "Reuters",
+   "desk": "news",
+   "published": "2026-12-02T09:05:47+00:00",
+   "seen": "2026-12-07T00:16:03+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
   },
   {
    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPeEJBSGlHbXFOcTQ0a2JuYzdNY3hkUmVIYURqd29YRXp1Yk1OcGdZTVBDRExFZVN3Vk5vSk5WbVc4MmFHYmZFWVlCRmZ5SWFlV3BwUzFWQURfMER4aTRTbGxoUFJ0Nmt3OTQyZzdCYXFiUGxjNVNMbF9USXVOcGExX19DTXY?oc=5",
@@ -10596,176 +10716,6 @@
    "desk": "news",
    "published": "2026-11-26T22:54:35+00:00",
    "seen": "2026-11-27T19:58:38+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPUUpCVmZTdFlpRHVKQUMtR3VjUXRxUXprOFlFanpJa0xrY1FqRGVnMjlnOG00TkhVdmt1elBLUmJ5dUZGMVNnV0FsUlJnS3lHdlFkYWROWGktUjVTT19fZVV1NFp5eEhXdlU0NWtOLXpQakdnYXlyRXlMUWVwMTFFX0laeVl1MXNyaUJSU0VKaFdVcVpNTHVUWHB1T3RrTURDN3JmelRYTHR6cXc?oc=5",
-   "title": "Why Trump’s Trade War May Benefit Canada in the Long Run",
-   "source": "Bloomberg",
-   "desk": "news",
-   "published": "2026-11-26T22:22:43+00:00",
-   "seen": "2026-11-29T01:18:22+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true,
-   "tags": [
-    "policy"
-   ]
-  },
-  {
-   "url": "https://www.pv-magazine.com/2026/11/26/ireland-could-allow-plug-in-solar-by-mid-2027/",
-   "title": "Ireland could allow plug-in solar by mid-2027",
-   "source": "pv magazine",
-   "desk": "news",
-   "published": "2026-11-26T21:30:00+00:00",
-   "seen": "2026-11-27T02:12:27+00:00",
-   "cats": [
-    "Applications & Installations",
-    "Modules",
-    "Plug in solar"
-   ],
-   "description": "Plug-in solar systems could be allowed in Ireland from June or July 2027 according to a proposal by a government-commissioned working group asked to look into safety, regulatory, and product standards for 800 W (AC) plug-in solar systems. This would mean Ireland follows other markets like the UK and Germany which also have similar frameworks.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://www.pv-magazine.com/wp-content/uploads/2026/11/Screenshot-2026-11-25-174315.png",
-   "paragraphs": [
-    "Ireland is making progress on plans to introduce plug-in solar to the market, and householders could start having legal access to these systems by the summer of 2027, provided that safety, product and regulatory reviews needed for implementation go to plan.",
-    "The Irish distribution operator, ESB Networks, has given its support to “the safe and proportionate deployment of compliant plug-in solar systems” as long as network visibility is maintained via a customer registration process.",
-    "This comes from the pages of a report by a working group set up to identify and assess the technical, standards, safety, regulatory and implementation considerations associated with facilitating plug-in solar technologies of up to 800 W (AC).",
-    "The report’s publication was welcomed by Minister for Energy, Climate and the Environment Darragh O’Brien, who commissioned it. Its authors include representatives from the utilities regulator, the national standards authority, ESB Networks and O’Brien’s own department.",
-    "The group recommends that plug-and-play solar systems should be supported by an Ireland-specific safety assessment and the establishment of appropriate product requirements, customer guidance, registration requirements and supporting safeguards.",
-    "It warned that product compliance and network compliance are two separate but complementary requirements. Its report considered several different installation approaches, but ultimately plug-and-play emerged as the preferred choice, with the authors noting its similarity to the UK and other European markets.",
-    "As well as plug-in solar, the group considered plug-in batteries. But it concluded that the international safety, regulatory and product standards around these are less developed than those for plug-in solar. The group recommended that the initial rollout program focus mainly on plug-in solar.",
-    "Remuneration for the export of electricity from plug-in solar systems is being developed alongside the rest of the rollout plan. O’Brien said the government is committed to enabling plug-in solar in a way that protects consumers and supports a safe, efficient and reliable electricity system.",
-    "“Plug-in solar has the potential to offer real benefits for Irish households, particularly those unable to install traditional rooftop solar. By lowering barriers to participation, this technology can help more people reduce their electricity bills and play an active role in Ireland’s energy transition,” he said.",
-    "The working group’s rollout plan shows plug-in solar could be ready for the market by mid-2027."
-   ],
-   "lede": "Plug-in solar systems could be allowed in Ireland from June or July 2027 according to a proposal by a government-commissioned working group asked to look into safety, regulatory, and product standards for 800 W (AC)…",
-   "tags": [
-    "policy",
-    "power",
-    "transport"
-   ]
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOVUx0VnQtMktySjRnREJFSjhwSjl0Mk9kNXVFQ1FqV1hwZmM5WUJwdmNITDZpaHU1WER2akJ3b1FWbVRtSnpqQTU0MGRpQWNYMTl0aW54YlpQdl9NcVEzR19Fc1cxLXlQamJ6VFBzNVY2Mnozd29JRDQwX1pna25XREFMa25YSHNyTHNVVjlBZk5IcUd3LUo4dnRRWlVIcXNnOEpONzc3dlBzdlBSTWZGcA?oc=5",
-   "title": "From Cassette Tapes to Humanoids: TDK Chases Demand for Sensors in Data Centers, Robots",
-   "source": "Bloomberg",
-   "desk": "news",
-   "published": "2026-11-26T21:00:00+00:00",
-   "seen": "2026-11-28T11:49:19+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true,
-   "tags": [
-    "power"
-   ]
-  },
-  {
-   "url": "https://electrek.co/2026/11/26/roborock-rockmow-robot-mowers-yozma-in-10-pro-electric-dirt-bike-more/",
-   "title": "Roborock RockMow robot mowers up to $2,249 off at best prices, Yozma IN 10 Pro e-dirt bike exclusive new $1,519 low, more",
-   "source": "Electrek",
-   "desk": "news",
-   "published": "2026-11-26T19:00:00+00:00",
-   "seen": "2026-11-26T19:01:56+00:00",
-   "cats": [
-    "News"
-   ],
-   "description": "The Amazon Black Friday Sale is still going for a while longer, and we’ve got a mix of new appearances...",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://electrek.co/wp-content/uploads/sites/3/2026/11/roborock-Yozma-Govee-EGO-GDs-FI.jpg?quality=82&strip=all&resize=1200,628",
-   "lede": "The Amazon Black Friday Sale is still going for a while longer, and we’ve got a mix of new appearances..."
-  },
-  {
-   "url": "https://electrek.co/2026/11/26/tesla-deploys-mobile-superchargers-thanksgiving-travel/",
-   "title": "Tesla deploys 29 mobile Supercharger stalls for Thanksgiving travel rush",
-   "source": "Electrek",
-   "desk": "news",
-   "published": "2026-11-26T17:33:21+00:00",
-   "seen": "2026-11-26T19:01:56+00:00",
-   "cats": [
-    "News",
-    "ev charging",
-    "Tesla",
-    "Tesla Supercharger"
-   ],
-   "description": "Tesla deployed 29 mobile Supercharger stalls in California and Arizona for Thanksgiving, after opening 1,027 new US stalls in just 56 days.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://electrek.co/wp-content/uploads/sites/3/2026/11/tesla-mobile-supercharger-firebaugh.jpg?quality=82&strip=all&resize=1200,628",
-   "lede": "Tesla deployed 29 mobile Supercharger stalls in California and Arizona for Thanksgiving, after opening 1,027 new US stalls in just 56 days.",
-   "tags": [
-    "transport"
-   ]
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQTTJEY0Z4a0lZRlEyVVhxSVhIeElySkdGYlEwWTUyRkpBaTRILTRGN2JxdGdGR1pmOVUwRWVVTXBIRmx5SXR6ekxGQlFzR3BkeElFaTBBcUNWLWRMUVZ5S2NHUDNtdWRrZFp2aDQ1b1hVcUZXOWw1cHV2SlF0aEg1dmFFNF9LSFpNbmozODJmUE1sci1wMkk3S0Rrc3VhZTRDQ0JpYjZDRk12WXFYMlVoVGxJbmhybzhFMW1ycDF3cVFzSlhWZW4ydnV1X005eTQ?oc=5",
-   "title": "As COP31 stalls, countries and companies rally around electrification",
-   "source": "Reuters",
-   "desk": "news",
-   "published": "2026-11-26T16:29:33+00:00",
-   "seen": "2026-11-27T02:12:27+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true,
-   "tags": [
-    "policy"
-   ]
-  },
-  {
-   "url": "https://www.pv-magazine.com/2026/11/26/france-triples-planned-renewable-energy-auction-volume-to-1-5-gw/",
-   "title": "France triples planned renewable energy auction volume to 1.5 GW",
-   "source": "pv magazine",
-   "desk": "news",
-   "published": "2026-11-26T16:23:59+00:00",
-   "seen": "2026-11-26T19:01:56+00:00",
-   "cats": [
-    "Markets & Policy",
-    "Modules",
-    "Utility-scale"
-   ],
-   "description": "France will increase the capacity of its upcoming technology-neutral renewable energy auction from 500 MW to 1.5 GW, opening the tender to all renewable power technologies and introducing a common baseload reference price for calculating payments to generators.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://www.pv-magazine.com/wp-content/uploads/2026/11/Windpark_Solarpark_GP_Joule-.jpg",
-   "paragraphs": [
-    "The French government plans to increase the volume of its upcoming technology-neutral renewable energy auction to 1.5 GW, up from the 500 MW initially proposed in draft tender rules submitted to the Energy Regulatory Commission (CRE). The auction is expected to launch in the coming days.",
-    "The government announced the increase on Nov. 25 during a press briefing. It follows concerns raised by industry associations, which had called for the mechanism to be open to all renewable energy technologies. The auction will therefore include different technologies for renewable electricity generation.",
-    "The other major change is the introduction of a single baseload reference price, known as M0 baseload, for all technologies. Until now, the reference price was calculated according to each technology’s generation profile. For solar, for example, the solar M0 reflected the average electricity price during the hours when solar installations generate power, mainly around midday, following a characteristic bell-shaped curve.",
-    "Under the M0 baseload approach, the calculation will instead use the national monthly average of wholesale spot electricity prices across all hours of the day, regardless of the generation profile of each technology.",
-    "The change would alter the remuneration conditions for renewable energy producers by exposing them more directly to fluctuations in wholesale electricity prices and reducing the influence of their generation profiles on the reference-price calculation.",
-    "This content is protected by copyright and may not be reused. If you want to cooperate with us and would like to reuse some of our content, please contact: [email protected]."
-   ],
-   "lede": "France will increase the capacity of its upcoming technology-neutral renewable energy auction from 500 MW to 1.5 GW, opening the tender to all renewable power technologies and introducing a common baseload reference…",
-   "tags": [
-    "policy",
-    "power"
-   ]
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNeVBoVExWNXJYRDNCemIwOFpDeS1tYnUtR1BWcFQ5QUJiVHFUMkx2UlJ4SzBLTUFSRnJsWUxuLVFDeTdIbnlEZHhBVmZzR3g1bVgwd24zWnpVd2tLa2ZzQzVQVkVuZDJna2h0TXN0SHVXVWVmMlVVbkhneWdXZEVXSlNUZzM?oc=5",
-   "title": "Britain’s electricity grid operator makes record number of calls for extra power",
-   "source": "Financial Times",
-   "desk": "news",
-   "published": "2026-11-26T15:29:43+00:00",
-   "seen": "2026-11-29T10:26:21+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true,
-   "tags": [
-    "power"
-   ]
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxORVBGS2puSmZCM3FBOERGOGN2RnZQTnluU1JpbDBiSUhoYVpOMWVkNlRfQjBVNW0tdmZpejNTVDhhYXd5S3B6SDYtcUVmM0ZSemF4dVlMMnE0ZjNiMXhqUHZwTkZZNVFXcnBqNkFjZWxnS2tHbXZoOHZWaFE5UTY1SzZHX1k?oc=5",
-   "title": "Bringing data to the Thanksgiving table",
-   "source": "Financial Times",
-   "desk": "news",
-   "published": "2026-11-26T15:26:58+00:00",
-   "seen": "2026-11-29T19:15:27+00:00",
    "via_google": true,
    "ftries": 1,
    "fetched": true
