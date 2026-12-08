@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T22:53:54+00:00",
+ "updated": "2026-12-08T08:13:42+00:00",
  "briefing": {
   "headline": "The grid, clean-energy finance and AI’s power demand",
   "period": "Dec 1–7",
@@ -45,6 +45,435 @@
  },
  "articles": [
   {
+   "url": "https://www.pv-magazine.com/2026/12/08/european-commission-opens-e500-million-hydrogen-auction/",
+   "title": "European Commission opens €500 million hydrogen auction",
+   "source": "pv magazine",
+   "desk": "news",
+   "published": "2026-12-08T08:00:46+00:00",
+   "seen": "2026-12-08T08:13:42+00:00",
+   "cats": [
+    "Markets & Policy",
+    "Energy Storage",
+    "Europe",
+    "Finance",
+    "Hydrogen"
+   ],
+   "description": "The auction is one of five funding opportunities recently opened by the European Commission aimed at developing net-zero and low-carbon technologies in Europe. Applications must be submitted by Feb. 18, 2027.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://www.pv-magazine.com/wp-content/uploads/2026/01/alexandre-lallemand-Pcs3mOL14Sk-unsplash-scaled-1.jpg",
+   "paragraphs": [
+    "They include the fourth auction under the European Hydrogen Bank, which has a designated budget of €500 million.",
+    "The auction is open to projects producing renewable fuels of non-biological origin (RFNBO) hydrogen and low-carbon electrolytic hydrogen. The deadline for bids is Feb. 18, 2027.",
+    "Last week, the European Climate, Infrastructure and Environment Executive Agency (CINEA) announced signing grant agreements with five projects selected under the fund’s 2025 hydrogen auction, totaling €271 million. It had originally allocated €1.09 billion across 11 projects earlier in the year before a number of projects were withdrawn.",
+    "The largest share of funding under the 2026 innovation fund, at €3.3 billion, has been earmarked for the IF26 net-zero technologies call.",
+    "The call supports projects of different scales across renewable energy, energy storage, hydrogen production and carbon capture and storage. It is also geared towards clean manufacturing projects that ensure European critical raw material (CRM) supply security and reduce economic dependencies, providing the projects source critical raw materials through domestic agreements with European CRM producers or from reliable partner countries. Applications can be submitted until Apr. 22, 2027.",
+    "The commission has also announced its second auction for industrial heat decarbonisation, following a pilot auction last year. The scheme has a budget of €1 billion and will support electrified and direct renewable heat production, including the deployment of heat pumps, electric boilers and induction heating, as well as geothermal and solar thermal solutions to replace fossil fuels in industrial processes. The deadline for bids is Feb. 18, 2027.",
+    "CINEA recently signed grant agreements with 44 projects across nine countries under the IF25 Heat funding round, receiving a combined €272 million in support.",
+    "A further two funding opportunities have been introduced under the Innovation Fund this year.",
+    "The first, IF26 SME, is a €200 million call aimed at small and medium-sized enterprises developing innovative clean technologies. It will support small-scale projects in areas including low-carbon technologies and processes, carbon capture, utilisation and storage, clean tech component manufacturing, hydrogen projects and aviation.",
+    "The call has two application cut-off dates, at the end of March 2027 and the end of September 2027."
+   ],
+   "lede": "The auction is one of five funding opportunities recently opened by the European Commission aimed at developing net-zero and low-carbon technologies in Europe. Applications must be submitted by Feb. 18, 2027.",
+   "tags": [
+    "industry",
+    "policy",
+    "power"
+   ]
+  },
+  {
+   "url": "https://www.pv-magazine.com/2026/12/08/storing-renewables-with-iron-powder/",
+   "title": "Storing renewables with iron powder",
+   "source": "pv magazine",
+   "desk": "news",
+   "published": "2026-12-08T08:00:00+00:00",
+   "seen": "2026-12-08T08:13:42+00:00",
+   "cats": [
+    "Research & Development",
+    "Energy Storage",
+    "Utility-scale"
+   ],
+   "description": "German researchers have found that using iron powder as an energy carrier could reduce European energy system costs by up to 14% while facilitating seasonal storage of renewable electricity. The proposed technology has a round-trip efficiency of 29% to 33% and could leverage existing coal-fired power plants and bulk storage infrastructure.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://www.pv-magazine.com/wp-content/uploads/2026/12/Screenshot-2026-12-07-141049.v1.jpg",
+   "paragraphs": [
+    "Researchers from the Institute of Energy Economics (EWI) at the University of Cologne (EWI) and the Karlsruhe Institute of Technology (KIT) in Germany have investigated the potential of iron powder as an energy carrier for long-duration energy storage and dispatchable electricity and heat generation in Europe.",
+    "Their analysis suggests that iron could provide a cost-competitive alternative to hydrogen-fired power generation and natural gas power plants equipped with carbon capture and storage (CCS), particularly in countries with large coal-fired power plant fleets.",
+    "The proposed concept relies on a circular process in which renewable electricity is initially used to produce hydrogen via electrolysis. The hydrogen is then used to reduce iron oxide to metallic iron powder, which can be stored in silos or transported using conventional bulk logistics infrastructure.",
+    "When electricity or heat is needed, the iron powder is combusted with ambient air, releasing high-temperature heat that can be used to generate steam and drive turbines. The resulting iron oxide is collected and returned to a reduction facility, where it is converted back into metallic iron. No CO2 is directly emitted during combustion.",
+    "“The round-trip efficiency starting and ending with electricity, including hydrogen production, iron production and combustion, lies between 29-33%,” research co-author Christoph Mehler told pv magazine. “This does not include potential losses from transport, as these are location-specific and do not occur in the case of domestic production.”",
+    "According to Mehler, storage losses are negligible, while the largest energy losses occur during iron combustion. The overall production and combustion efficiency is slightly lower than that of green hydrogen-based power generation, which he said typically ranges from 35% to 40%.",
+    "“However, due to iron’s solid aggregate state at ambient pressure, it does not require compression or liquefaction for handling,” he explained. The resulting reduction in transportation and storage losses could potentially offset the technology’s lower conversion efficiency.",
+    "As hydrogen production represents the most energy-intensive step of the iron value chain, the economics of the proposed storage technology are closely linked to renewable electricity prices and electrolyzer utilization rates.",
+    "“Given that hydrogen production is the most energy intensive step of the iron process chain, similar economics regarding a required electricity price, full load hours or electrolyser utilization rates for cost competitiveness apply,” Mehler said.",
+    "The scientists conducted their analysis using the Hyebrid linear optimization model, which minimizes energy system costs by optimizing investments in and the operation of electricity generation, hydrogen production, energy storage and district heating technologies."
+   ],
+   "lede": "German researchers have found that using iron powder as an energy carrier could reduce European energy system costs by up to 14% while facilitating seasonal storage of renewable electricity.",
+   "tags": [
+    "power"
+   ]
+  },
+  {
+   "url": "https://www.pv-magazine.com/2026/12/08/whes-launches-integrated-battery-storage-system-for-solar-powered-computing/",
+   "title": "WHES launches integrated battery storage system for solar-powered computing",
+   "source": "pv magazine",
+   "desk": "news",
+   "published": "2026-12-08T07:56:53+00:00",
+   "seen": "2026-12-08T08:13:42+00:00",
+   "cats": [
+    "Technology & Products",
+    "Batteries",
+    "Energy Storage",
+    "Utility-scale"
+   ],
+   "description": "The outdoor solution supports up to 32 graphics processing units (GPUs) for industrial artificial intelligence applications. Its eight- and 16-GPU configurations feature 261 kWh of battery storage, a 125 kW hybrid inverter and up to 250 kW of PV input capacity.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://www.pv-magazine.com/wp-content/uploads/2026/12/WHES-Edge-Serverschrank-auf-Weis.png",
+   "paragraphs": [
+    "Chinese energy storage specialist WHES has developed an integrated edge computing and energy storage system for industrial artificial intelligence (AI) applications, with support for direct solar PV integration.",
+    "Dubbed WHES Edge, the system is available in eight-, 16-, 24- and 32-graphics processing unit (GPU) configurations. It combines servers, battery storage, power conversion and cooling equipment, as well as an uninterruptible power supply (UPS), in a factory-assembled outdoor enclosure.",
+    "The eight- and 16-GPU versions feature a 261 kWh lithium iron phosphate (LFP) battery and a 125 kW hybrid inverter. The inverter supports up to 250 kW of PV input capacity across 10 maximum power point trackers (MPPTs).",
+    "The battery system uses 314 Ah cells and comprises five 52.25 kWh battery packs. It has a nominal DC voltage of 832 V and an operating voltage range of 702 V to 936 V.",
+    "The system can draw power from solar PV, battery storage, diesel generators and the grid. The battery can supplement grid electricity during periods of high computing demand, potentially reducing peak power requirements.",
+    "According to the manufacturer, the integrated energy management system (EMS) adjusts battery charging and discharging strategies based on computing load forecasts, while computing tasks can be scheduled according to energy availability and power constraints.",
+    "The eight- and 16-GPU models support maximum continuous IT loads of 15 kW and 30 kW, respectively. Both configurations feature a 30 kVA online UPS with a dedicated battery bank and a 30 kW air-cooled thermal management unit for the computing equipment.",
+    "The battery storage system features liquid cooling, multi-sensor fire detection and an aerosol fire suppression system. WHES specifies a backup switching time of less than 10 milliseconds.",
+    "The units measure 4,750 mm x 2,000 mm x 2,700 mm and weigh approximately 7.6 metric tons. They feature an IP55 protection rating and an operating temperature range of -20 C to 45 C, with a maximum installation altitude of 2,000 meters.",
+    "The computing infrastructure supports Nvidia B200, B300 and H200 GPUs, with up to two Intel Xeon 6 processors and 8 TB of memory per server."
+   ],
+   "lede": "The outdoor solution supports up to 32 graphics processing units (GPUs) for industrial artificial intelligence applications.",
+   "tags": [
+    "china",
+    "power",
+    "transport"
+   ]
+  },
+  {
+   "url": "https://www.pv-magazine.com/2026/12/08/corona-unveils-co2-heat-pump-water-heaters-for-apartments/",
+   "title": "Corona unveils CO2 heat pump water heaters for apartments",
+   "source": "pv magazine",
+   "desk": "news",
+   "published": "2026-12-08T07:33:32+00:00",
+   "seen": "2026-12-08T08:13:42+00:00",
+   "cats": [
+    "Technology & Products",
+    "Heat pumps",
+    "Residential"
+   ],
+   "description": "The new systems feature increased hot water supply pressure, rooftop solar integration and demand response capabilities.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://www.pv-magazine.com/wp-content/uploads/2026/12/CORONA-Klimagerate-im-Studio.png",
+   "paragraphs": [
+    "Japanese heating equipment manufacturer Corona is launching five new air-source heat pump water heaters for multifamily residential buildings in Japan this month.",
+    "The new CHP-XE37AZ2K heat pump systems are part of the company’s EcoCute portfolio, which comprises heat pumps that use CO2 (R744) as a refrigerant.",
+    "The manufacturer has increased the hot water supply pressure from 170 kPa to 180 kPa compared to the previous generation of products. The figures refer to the pressure-reducing valve settings.",
+    "The new systems support several electricity tariff schemes offered by Japanese utilities and enable homeowners to schedule water heating during daytime hours to increase the self-consumption of solar power generated by rooftop PV systems.",
+    "They also feature cloud connectivity and support the ECHONET Lite Web API communication protocol. The devices are compatible with a demand response service offered by Tokyo Electric Power Company (Tepco) Energy Partner.",
+    "The Sanjo-based manufacturer is also planning to launch two new heat pump water heaters for cold climates under its Advance product series in January 2027.",
+    "The two systems have a cold-climate annual water heating and heat retention efficiency rating of 3.1, measured in accordance with the JIS C 9220:2018 Japanese industrial standard. They can produce high-temperature water at ambient temperatures as low as -25 C and feature a hot water supply pressure of 300 kPa.",
+    "Established in 1937, Corona is headquartered in Sanjo, in Japan’s Niigata prefecture, and operates three main manufacturing facilities in the country. The company commercialized what it describes as the world’s first residential CO2 heat pump water heater in April 2001. It also manufactures air conditioners, space heating equipment and geothermal heat pumps.",
+    "This content is protected by copyright and may not be reused. If you want to cooperate with us and would like to reuse some of our content, please contact: [email protected]."
+   ],
+   "lede": "The new systems feature increased hot water supply pressure, rooftop solar integration and demand response capabilities.",
+   "tags": [
+    "industry",
+    "power"
+   ]
+  },
+  {
+   "url": "https://www.pv-magazine.com/2026/12/08/ireland-hits-2-gw-of-grid-scale-solar-nears-3-5-gw-total/",
+   "title": "Ireland hits 2 GW of grid-scale solar, nears 3.5 GW total",
+   "source": "pv magazine",
+   "desk": "news",
+   "published": "2026-12-08T07:30:00+00:00",
+   "seen": "2026-12-08T08:13:42+00:00",
+   "cats": [
+    "Applications & Installations",
+    "Ireland",
+    "Utility-scale"
+   ],
+   "description": "Despite reaching 9 GW of installed renewable electricity capacity, including 2 GW of grid-scale solar, Ireland will likely fail to meet its 2030 climate targets.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://www.pv-magazine.com/wp-content/uploads/2026/12/Solar_farm_and_opencast_-_geograph.org_.uk_-_6912339.jpg",
+   "paragraphs": [
+    "With existing policy measures in place, the Sustainable Energy Authority of Ireland (SEAI) projects that Irish solar capacity will reach between 6.3 GW to 7.1 GW by 2030. Even the more optimistic 7.1 GW projection, which depends on additional solar-friendly policies being put in place, falls short of the 8 GW 2030 target.",
+    "The SEAI’s projections for 2040 solar capacity range from 9.1 GW with existing measures or 11.6 GW with additional policies.",
+    "The state’s most recent renewables auction, RESS 6, secured a further 1.5 GW of renewable electricity, mostly solar PV, or enough power for more than 450,000 households. The provisional results of RESS 6 were announced on November 25.",
+    "“Reaching 9 GW of renewable electricity capacity, including 2 GW of grid-scale solar, is a major achievement for Ireland and a clear demonstration of the progress we are making in our energy transition,” said Minister for Climate Energy and the Environment, Darragh O’Brien.",
+    "This brings Ireland’s total cumulative installed solar capacity to just under 3.5 GW, up from 3 GW in August 2026.",
+    "“The delivery of new wind and solar farms across Ireland is core to addressing the longer-term affordability and security of energy supply,” O’Brien said, adding that RESS has played “a pivotal role in delivering this progress, providing the support and certainty needed to bring projects forward.”",
+    "The Minister addressed some concerns about how ineffectively Ireland uses the renewable energy it produces shared by Irish energy market watchers, including Solar Ireland, Energy Storage Ireland, and Aurora Energy Research. A lack of defined market participation for energy storage, plus high volumes of solar and wind curtailment coupled with high fossil fuel imports from the UK as well as ongoing grid update costs mean Irish consumers are paying high electricity prices.",
+    "“We need renewable generation at every scale, if we are to reduce our reliance on imported fossil fuels, protect households and business from volatile energy prices, and meet our renewable energy targets. We need to continue accelerating the delivery of wind and solar farms alongside investment in our grid, storage and flexibility, so that we can make the most of Ireland’s abundant renewable electricity resources,” O’Brien said.",
+    "Across the board, Ireland is projected to miss its agreed 2030 targets for renewable energy share, greenhouse gas emissions reductions, and energy efficiency. Final energy consumption is expected to overshoot the 2030 target by 23-29%.",
+    "Fossil fuels are expected remain roughly half of energy use out to 2040 based on current policies and measures, according to the SEAI’s data. Overall renewable energy share is projected to fall short of the Renewable Energy Directive (RED III) 2030 target by 14-18%."
+   ],
+   "lede": "Despite reaching 9 GW of installed renewable electricity capacity, including 2 GW of grid-scale solar, Ireland will likely fail to meet its 2030 climate targets.",
+   "tags": [
+    "policy",
+    "power"
+   ]
+  },
+  {
+   "url": "https://www.energy-storage.news/the-rise-of-sodium-ion-for-bess-applications-technology-market-and-bankability-outlook/",
+   "title": "The rise of sodium-ion for BESS applications: technology, market and bankability outlook",
+   "source": "Energy-Storage.news",
+   "desk": "news",
+   "published": "2026-12-08T07:29:48+00:00",
+   "seen": "2026-12-08T08:13:42+00:00",
+   "cats": [
+    "Analysis",
+    "Features",
+    "bankability",
+    "cycle life",
+    "degradation",
+    "manufacturing",
+    "market research",
+    "na-ion"
+   ],
+   "description": "Sodium-ion is considered the next-most commercially-ready battery chemistry, but there are still gaps to close, writes market analyst Charlotte Gisbourne of PV Tech Research.",
+   "ftries": 1,
+   "lede": "Sodium-ion is considered the next-most commercially-ready battery chemistry, but there are still gaps to close, writes market analyst Charlotte Gisbourne of PV Tech Research.",
+   "tags": [
+    "industry",
+    "power"
+   ]
+  },
+  {
+   "url": "https://www.pv-magazine.com/2026/12/08/ja-launches-25-5-efficient-back-contact-solar-modules-in-europe/",
+   "title": "JA launches 25.5%-efficient back-contact solar modules in Europe",
+   "source": "pv magazine",
+   "desk": "news",
+   "published": "2026-12-08T07:11:03+00:00",
+   "seen": "2026-12-08T08:13:42+00:00",
+   "cats": [
+    "Technology & Products",
+    "Commercial & industrial",
+    "Modules",
+    "Residential"
+   ],
+   "description": "The Chinese manufacturer has opened European orders for its HyperGen Pro solar panels, which offer efficiencies of up to 25.5%. The modules are available in glass-glass and glass-backsheet configurations, with initial deliveries scheduled for January 2027.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://www.pv-magazine.com/wp-content/uploads/2026/12/JA_Solarmodule_HyperGen_Pro-1536x851-1.jpg",
+   "paragraphs": [
+    "Chinese solar module manufacturer JA has announced the commercial launch of its HyperGen Pro back-contact (BC) solar module series in Europe.",
+    "The company first presented the modules to the Australian market at the All Energy Australia trade show in November. The European offering comprises two module variants designed for residential rooftop applications. Both have a length of 1,762 mm.",
+    "The all-black, dual-glass module achieves a power output of up to 505 W and a power conversion efficiency of 25.3%. It features 1.6 mm glass on either side and is available with HW3 or HW4 hail resistance ratings.",
+    "The glass-backsheet version delivers up to 510 W with an efficiency of 25.5%. It features 2.8 mm front glass and meets HW4 hail resistance requirements.",
+    "JA said the single-glass panel weighs 12% to 14% less than comparable dual-glass products, although it did not disclose its exact weight. Both versions can be supplied with acid-etched, low-glare glass for installations in locations where reflected sunlight may pose a problem, such as near airports and highways.",
+    "The modules combine rear-side electrical contacts with busbar-free cell interconnection to increase the active surface area. They also incorporate microdiode technology, which the manufacturer says enables individual cells to operate independently under partial shading conditions.",
+    "Both products come with a 30-year product warranty and a 30-year linear power output warranty. First-year degradation is capped at 1%, while annual degradation over the subsequent 29 years is limited to 0.35%. The guaranteed power output after 30 years is 88.85% of the nominal value.",
+    "JA said production of the dual-glass modules is already underway, with the first European shipments expected in January 2027. Manufacturing of the glass-backsheet panels is scheduled to begin in the first quarter of 2027, with deliveries expected shortly thereafter.",
+    "In May, JA Solar and Chinese PV equipment supplier Gold Stone Energy announced a power conversion efficiency of 28.2% for a hybrid back-contact (HBC) solar cell developed as part of their joint HBC industrialization project.",
+    "This content is protected by copyright and may not be reused. If you want to cooperate with us and would like to reuse some of our content, please contact: [email protected]."
+   ],
+   "lede": "The Chinese manufacturer has opened European orders for its HyperGen Pro solar panels, which offer efficiencies of up to 25.5%.",
+   "tags": [
+    "china",
+    "industry",
+    "power"
+   ]
+  },
+  {
+   "url": "https://www.pv-magazine.com/2026/12/08/canadian-solar-unveils-rooftop-module-series-with-24-5-efficiency/",
+   "title": "Canadian Solar unveils 490 W rooftop solar module with 24.5% efficiency",
+   "source": "pv magazine",
+   "desk": "news",
+   "published": "2026-12-08T07:00:26+00:00",
+   "seen": "2026-12-08T08:13:42+00:00",
+   "cats": [
+    "Technology & Products",
+    "Modules"
+   ],
+   "description": "Canadian Solar’s new TOPCon solar panels offer power outputs of 470 W to 490 W and efficiencies of up to 24.5%. The dual-glass modules feature a temperature coefficient of −0.26% per C and a 30-year linear power output warranty.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://www.pv-magazine.com/wp-content/uploads/2026/12/canadian-module-vert.png",
+   "paragraphs": [
+    "Chinese-Canadian solar module manufacturer Canadian Solar has introduced a new series of n-type tunnel oxide passivated contact (TOPCon) solar modules for residential and commercial and industrial (C&I) rooftop installations.",
+    "The TOPHiKu6 CS6.3-48TD series utilizes the company’s third-generation TOPCon technology and is available in five power classes – 470 W, 475 W, 480 W, 485 W and 490 W – with corresponding power conversion efficiencies of 23.5%, 23.8%, 24.0%, 24.3% and 24.5%.",
+    "The monofacial modules incorporate 192 cut cells distributed across two 6 × 16 sections. Each panel measures 1,762 mm × 1,134 mm × 30 mm, with the highest-power version achieving a power density of approximately 245 W/m².",
+    "The modules designed for the Australian market weigh 21.6 kg and feature 1.6 mm heat-strengthened glass on both sides, an anodized aluminum frame and an IP68-rated junction box.",
+    "According to a preliminary technical datasheet published by the manufacturer, the series has an open-circuit voltage ranging from 36.1 V to 36.9 V and a short-circuit current of 16.13 A to 16.36 A. The maximum power point voltage ranges from 30.8 V to 31.5 V, while the maximum power point current is between 15.27 A and 15.56 A.",
+    "The datasheet specifies a maximum system voltage of 1,500 V, a maximum series fuse rating of 30 A and a positive power tolerance of up to 10 W. The operating temperature range is −40 C to 85 C, with a nominal module operating temperature of 41 C ± 3 C.",
+    "The temperature coefficient of power is −0.26% per C, while the temperature coefficients of open-circuit voltage and short-circuit current are −0.22% per C and 0.045% per C, respectively.",
+    "Canadian Solar’s preliminary datasheet also describes a 24.6 kg version featuring 2 mm heat-strengthened glass on both sides and an anti-reflective coating on the front glass. This configuration is rated for snow and wind loads of up to 5,400 Pa and 2,400 Pa, respectively, and has been tested against hailstones measuring 35 mm in diameter in accordance with the IEC 61215 standard.",
+    "The heavier variant also features three bypass diodes, 4 mm² cables with a length of 1,100 mm, and either T6 or MC4-EVO2A connectors.",
+    "Canadian Solar provides a 25-year product warranty and a 30-year linear performance warranty. First-year degradation is capped at 1%, with subsequent annual degradation limited to 0.35%. The guaranteed residual power output at the end of the warranty period is 88.85%."
+   ],
+   "lede": "Canadian Solar’s new TOPCon solar panels offer power outputs of 470 W to 490 W and efficiencies of up to 24.5%. The dual-glass modules feature a temperature coefficient of −0.26% per C and a 30-year linear power output warranty.",
+   "tags": [
+    "china",
+    "industry",
+    "power"
+   ]
+  },
+  {
+   "url": "https://www.pv-magazine.com/2026/12/08/byd-sodium-ion-battery-storage-system-passes-ul-9540a-large-scale-fire-test/",
+   "title": "BYD sodium-ion battery storage system passes UL 9540A large-scale fire test",
+   "source": "pv magazine",
+   "desk": "news",
+   "published": "2026-12-08T07:00:00+00:00",
+   "seen": "2026-12-08T08:13:42+00:00",
+   "cats": [
+    "Technology & Products",
+    "Energy Storage",
+    "Highlights",
+    "Utility-scale"
+   ],
+   "description": "The system prevented fire propagation between adjacent battery cabinets during a 22-hour test under extreme conditions.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://www.pv-magazine.com/wp-content/uploads/2026/12/BYD_Anti_Fire_Institute.jpg",
+   "paragraphs": [
+    "Chinese battery and energy storage manufacturer BYD has announced that its sodium-ion battery energy storage system (BESS) has passed a large-scale fire test conducted under the sixth edition of UL 9540A, published in 2026.",
+    "The company claims to be the world’s first manufacturer to successfully complete the latest version of the large-scale fire test with a sodium-ion battery storage system.",
+    "The test was conducted on November 26 at BYD’s Fire Research Institute and witnessed by representatives of CSA Group and China’s Certification General Center (CGC). BYD announced the results on December 4.",
+    "The testing configuration was designed to replicate densely arranged commercial energy storage installations. Battery cabinets were positioned with zero separation on their sides and rear, while opposing cabinets were separated by 2.5 meters.",
+    "All battery cabinets were charged to a 100% state of charge (SOC), with active fire suppression systems disabled and the front doors and ventilation panels opened to assess the system’s passive fire protection capabilities.",
+    "During the 22-hour test, temperatures inside the initiating cabinet exceeded 1,300 C. According to BYD, the fire remained confined to the initiating cabinet throughout the test, without spreading to adjacent units.",
+    "Cell temperatures inside neighboring cabinets remained below their venting thresholds, preventing secondary thermal runaway and ignition.",
+    "The system uses polyanion-type sodium-ion battery cells, combined with a modular cabinet architecture, active gas venting and fire-resistant barriers between cabinets. The design aims to limit heat transfer and prevent fire propagation at multiple levels of the storage system.",
+    "The sixth edition of UL 9540A introduces more stringent installation-level fire testing requirements. Unlike the previous edition, meeting cell- or module-level performance criteria does not eliminate the requirement for large-scale installation-level fire testing for nonresidential BESS.",
+    "The updated methodology places greater emphasis on fire propagation between storage units, enclosure design and installation separation distances, providing more representative data for project developers and fire safety authorities."
+   ],
+   "lede": "The system prevented fire propagation between adjacent battery cabinets during a 22-hour test under extreme conditions.",
+   "tags": [
+    "china",
+    "industry",
+    "power",
+    "transport"
+   ]
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9hQldZc3J4ZGg0LS1hRWh2ay1ZMHlzT2hjdWFaRDZFSTZpdmhXb3dMVjlqY3VUUkNCU2pCN3JsUU1zV2lwZDhjN21aSWJkWDNNTFVPM2JxSkFoa0E?oc=5",
+   "title": "Big Green Machine",
+   "source": "Heatmap",
+   "desk": "news",
+   "published": "2026-12-08T05:42:40+00:00",
+   "seen": "2026-12-08T08:13:42+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://electrek.co/2026/12/07/us-solar-just-hit-300-gw-it-could-double-in-five-years/",
+   "title": "US solar just hit 300 GW. It could double in five years.",
+   "source": "Electrek",
+   "desk": "news",
+   "published": "2026-12-08T05:01:00+00:00",
+   "seen": "2026-12-08T08:13:42+00:00",
+   "cats": [
+    "News"
+   ],
+   "description": "Solar and storage accounted for 76% of new US grid capacity through September 2026, as Texas overtook California in total solar capacity.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://electrek.co/wp-content/uploads/sites/3/2026/10/Cold-Creek-solar-park-Roncelli.jpg?quality=82&strip=all&resize=1200,628",
+   "paragraphs": [
+    "The US topped 300 gigawatts (GW) of installed solar capacity in Q3 2026, and Texas passed California to become the US’s largest solar state by total capacity.",
+    "Solar and energy storage together made up 76% of the new power capacity added to the US grid in the first nine months of the year, according to the latest US Solar Market Insight report from the Solar Energy Industries Association (SEIA) and Wood Mackenzie.",
+    "Texas installed 6.6 GW of solar through September, the most of any state. Arizona had its biggest quarter ever, adding 1.5 GW and moving into second place for utility-scale solar additions through the first nine months of 2026.",
+    "By the end of September, eight states had already installed more solar than they did in all of 2025 – Arizona, Illinois, Michigan, Oklahoma, Oregon, Alabama, Washington, and Tennessee.",
+    "The US added 10.4 GW of solar in Q3. Those installation figures and the 300 GW milestone are measured on the direct-current (DC) side, using the panels’ rated capacity.",
+    "With more large solar projects in the works, Wood Mackenzie raised its near-term installation forecast by 5.4% from Q2. The report projects that total US solar capacity will double over the next five years. It expects strong demand for new power through 2028, then a modest dip in annual solar installations starting in 2029 as developers contend with tariffs, permitting delays, and expiring federal tax credits.",
+    "Residential solar had its weakest quarter in six years. However, the report expects home installations to return to modest growth in 2027 and 2028.",
+    "The Bipartisan American Affordability and Jobs Act (BAAJA), signed into law on December 3, aims to speed up federal permitting and make it easier to connect new power projects to the grid. It also supports simpler local permitting for rooftop solar and home batteries and opens more opportunities for those batteries to earn money through virtual power plants.",
+    "Developers have taken steps to preserve federal tax credit eligibility for roughly 250 GW of planned solar projects, according to Wood Mackenzie. How quickly that solar comes online still comes down to getting permits and securing grid connections.",
+    "“If implemented as intended, BAAJA could improve project certainty and shorten development timelines, supporting faster deployment of the solar and storage needed to meet growing electricity demand,” said Caitlin Connelly, senior analyst at Wood Mackenzie and the report’s lead author."
+   ],
+   "lede": "Solar and storage accounted for 76% of new US grid capacity through September 2026, as Texas overtook California in total solar capacity.",
+   "tags": [
+    "power"
+   ]
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQQmw5QXloRHl1VjBoZ3A0TlNCd1pnM1dQa0lpbFNYd3hkblNxemlhVHNWWUNHelNYQ0h3bm9EU00wQkM1Q1VnSXdUWmRpck15aF94cUdPamhRZFRKWEtwUmJaQ2hZSTJ2Unl3eG56NmREdnBfT191QmljaF9BRHZjZkVUQ3dhUkQyVDZnQ3ZaaW1zQU9WWFhfeTIzcUJhVFBiM09pc1MwRzJidVlEaklCYg?oc=5",
+   "title": "China’s Cold North and Unusually Warm South Boost Power Demand",
+   "source": "Bloomberg",
+   "desk": "news",
+   "published": "2026-12-08T03:32:00+00:00",
+   "seen": "2026-12-08T08:13:42+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true,
+   "tags": [
+    "china",
+    "power"
+   ]
+  },
+  {
+   "url": "https://electrek.co/2026/12/07/britain-backs-12-big-batteries-and-a-pumped-hydro-comeback/",
+   "title": "Britain backs 12 big batteries and a pumped hydro comeback",
+   "source": "Electrek",
+   "desk": "news",
+   "published": "2026-12-07T23:35:49+00:00",
+   "seen": "2026-12-08T08:13:42+00:00",
+   "cats": [
+    "News"
+   ],
+   "description": "Britain is backing 16 energy storage projects, including its first new pumped hydro in 40 years, to make better use of wind power.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://electrek.co/wp-content/uploads/sites/3/2026/12/coireglasweb.jpg?quality=82&strip=all&resize=1200,628",
+   "paragraphs": [
+    "Britain is backing its first new pumped hydro storage projects since 1984, along with a dozen big batteries and a project to store compressed air in underground salt caverns. Together, the 16 projects could deliver up to 7.6 gigawatts (GW) of power when the grid needs it.",
+    "When Britain’s wind farms generate more electricity than power lines can carry, the grid ends up paying those wind farms to cut output and paying gas plants elsewhere to ramp up. Battery storage can soak up some of that surplus wind power and send it back to the grid later, when demand rises or the wind drops.",
+    "All three pumped hydro projects – Coire Glas (pictured above), Loch Kemp, and Earba – are in the Scottish Highlands. They’d use surplus electricity to pump water uphill, then send it back down through turbines to generate power. Perth, Scotland-based electric company SSE’s 1.44 GW Coire Glas project could run at full power for 32 hours, according to Ofgem’s assessment. The UK government says the three projects could support around 3,000 construction jobs, based on developers’ estimates.",
+    "The 12 battery projects are designed to deliver power for eight to 18 hours at a time. In Teesside, Storelectric’s 50-megawatt (MW) project would use surplus electricity to compress air in salt caverns, then release it to generate power for up to 30 hours.",
+    "Ofgem (the Office of Gas and Electricity Markets) approved all 16 projects for its new “cap and floor” program. It sets a minimum revenue level to make projects easier to finance and caps how much they can keep when revenues run high. Britain’s National Energy System Operator estimates the projects could cut electricity system costs by more than £10 billion between 2031 and 2050. Ofgem expects the program’s overall impact on household bills to be broadly neutral over time.",
+    "Developers still need to make their final investment decisions. SSE said it was “disappointing” that Ofgem’s final decision appeared to leave key issues unresolved for Coire Glas, given the hydro storage project’s size, construction timeline, and risks. The company said it is “determining its next steps for the project.”",
+    "If you’re looking to replace your old HVAC equipment, it’s always a good idea to get quotes from a few installers. To make sure you’re finding a trusted, reliable HVAC installer near you that offers competitive pricing on heat pumps, check out EnergySage. EnergySage is a free service that makes it easy for you to get a heat pump. They have pre-vetted heat pump installers competing for your business, ensuring you get high quality solutions. Plus, it’s free to use!",
+    "Your personalized heat pump quotes are easy to compare online and you’ll get access to unbiased Energy Advisors to help you every step of the way. Get started here. – *ad",
+    "Michelle Lewis is a writer and editor on Electrek and an editor on DroneDJ, 9to5Mac, and 9to5Google. She lives in White River Junction, Vermont. She has previously worked for Fast Company, the Guardian, News Deeply, Time, and others. Message Michelle on Twitter or at michelle@9to5mac.com. Check out her personal blog."
+   ],
+   "lede": "Britain is backing 16 energy storage projects, including its first new pumped hydro in 40 years, to make better use of wind power.",
+   "tags": [
+    "power"
+   ]
+  },
+  {
+   "url": "https://www.latitudemedia.com/news/how-will-the-nvidia-investigations-affect-energy/",
+   "title": "How will the Nvidia investigations affect energy?",
+   "source": "Latitude Media",
+   "desk": "news",
+   "published": "2026-12-07T22:22:02+00:00",
+   "seen": "2026-12-08T08:13:42+00:00",
+   "cats": [
+    "Corporates",
+    "Data centers",
+    "AI",
+    "infrastructure",
+    "NVentures",
+    "Nvidia",
+    "venture capital"
+   ],
+   "description": "A securities lawyer on what’s at risk for the AI power buildout, and beyond.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://www.latitudemedia.com/wp-content/uploads/2026/12/Latitude-1920px-32-Image-2026-12-07T172140.666.jpg",
+   "paragraphs": [
+    "In recent years, Nvidia has become a financial backstop for AI infrastructure, as its charismatic CEO Jensen Huang used the company’s enormous pocketbook to create a “bank of Huang” that brokered deals supporting everything from data center developers to grid infrastructure companies.",
+    "But if Nvidia’s own finances are called into question, what does that mean for those companies that have relied on its investments?",
+    "That question became more than theoretical on Friday, when Nvidia informed the Securities and Exchange Commission that it would not be able to file its quarterly report because it had “identified material weaknesses in its internal control over financial reporting.”",
+    "The company is conducting an independent investigation of Huang’s now-infamous affair with a businesswoman suspected of being a spy for the Chinese government, and lawmakers at Huang’s congressional hearings last week indicated more investigations and possible criminal referrals are in store.",
+    "As Latitude Media has reported, companies in Nvidia’s orbit had already been whipsawed by the weeks of Nvidia chaos. Last week’s developments add to the heartburn. We asked Scott Sherman, a partner and co-chair of securities and corporate governance litigation at the law firm Nelson Mullins, just how concerned companies that have partnered with Nvidia should be.",
+    "“It’s obviously never great to say that you are delaying your filing,” said Sherman. “It’s like a rolling rock that turns into an avalanche. At some point, that other third-party company could be affected.”",
+    "For the majority of companies, the risks come down to two questions: Can they depend on Nvidia to deliver what was promised? And even if they can, will Nvidia’s reputational problems have a knock-on effect on them?",
+    "Because Nvidia was backing so much AI infrastructure, Sherman said, “there could be concerns about future capital allocations that may or may not be able to take place.”",
+    "Both of those investments also came with commitments to build using Nvidia’s DSX platform.",
+    "Learn how virtual power plants can cut expected residential rate increases in half, with new research from The Brattle Group."
+   ],
+   "lede": "A securities lawyer on what’s at risk for the AI power buildout, and beyond.",
+   "tags": [
+    "power"
+   ]
+  },
+  {
    "url": "https://electrek.co/2026/12/07/bmw-ditching-ix-for-something-much-better/",
    "title": "BMW is ditching the iX for something much better",
    "source": "Electrek",
@@ -72,6 +501,20 @@
    "lede": "After announcing earlier this year that the iX would be discontinued after the 2026 model year in the US, BMW has now confirmed the electric SUV will no longer be offered globally.",
    "tags": [
     "industry"
+   ]
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQV284dWZUNlo1dW1tNWhfcTBxRDc4czFyVzVHdnRFa19uMXRDa1ptWkFOOVl3dFhsQm5yZ092TkI1YXZRbnNfWjJLbWNVR3ZkZmtxS2JkVWxxalViTURfRnhFbTF6UXAyN19aSGNJX2dRTGZDWVJLeGZEM2tVUUU5S2FGa2EwV0NvUkxFR2x2a3JPd3M2NGdHd3pqMHB3RDQ2cmE5djFHM29JLUJtTUZZYXlkZUptQQ?oc=5",
+   "title": "Tesla’s Battery Production Chief Exits Amid Push to Boost Output",
+   "source": "Bloomberg",
+   "desk": "news",
+   "published": "2026-12-07T20:52:25+00:00",
+   "seen": "2026-12-08T08:13:42+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true,
+   "tags": [
+    "transport"
    ]
   },
   {
@@ -375,7 +818,7 @@
    "published": "2026-12-07T16:15:05+00:00",
    "seen": "2026-12-07T22:53:54+00:00",
    "description": "The Texas Advanced Nuclear Energy Office has $350M in grant funding for advanced nuclear developers, and received 78 applications requesting a total of $1.66 billion, it said.",
-   "ftries": 1,
+   "ftries": 2,
    "lede": "The Texas Advanced Nuclear Energy Office has $350M in grant funding for advanced nuclear developers, and received 78 applications requesting a total of $1.66 billion, it said.",
    "tags": [
     "power"
@@ -487,12 +930,104 @@
    "published": "2026-12-07T14:40:40+00:00",
    "seen": "2026-12-07T22:53:54+00:00",
    "description": "LG&E and KU now put the estimated price of a 645-MW, gas-fired unit at $1.68 billion, citing market “volatility” and competition for equipment and contractors. Analysts said the price increase could trigger regulatory scrutiny.",
-   "ftries": 1,
+   "ftries": 2,
    "lede": "LG&E and KU now put the estimated price of a 645-MW, gas-fired unit at $1.68 billion, citing market “volatility” and competition for equipment and contractors. Analysts said the price increase could trigger regulatory scrutiny.",
    "tags": [
     "policy",
     "power"
    ]
+  },
+  {
+   "url": "https://electrek.co/2026/12/07/tesla-tsla-stock-crashes-spacex-merger-talks-end/",
+   "title": "Tesla (TSLA) stock crashes 10% as SpaceX merger talks collapse",
+   "source": "Electrek",
+   "desk": "news",
+   "published": "2026-12-07T14:27:36+00:00",
+   "seen": "2026-12-08T08:13:42+00:00",
+   "cats": [
+    "News",
+    "elon musk",
+    "SpaceX",
+    "Tesla",
+    "tsla"
+   ],
+   "description": "Tesla (TSLA) stock fell about 10% premarket after Tesla and SpaceX ended merger talks, saying their committees couldn't agree on valuation.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://electrek.co/wp-content/uploads/sites/3/2026/01/Elon-Musk-self-dealing-Tesla-Spa.jpg?quality=82&strip=all&resize=1200,628",
+   "paragraphs": [
+    "Tesla (TSLA) stock is down roughly 10% in premarket trading after the automaker disclosed that its SpaceX merger talks are dead. The two companies’ special committees couldn’t agree on terms, including valuation.",
+    "Tesla announced the end of talks in an 8-K filed under Item 8.01 this morning. It’s a single paragraph with no exhibit and no press release.",
+    "According to the filing, the board’s special committee had been set up to explore “deepening Tesla’s relationship with SpaceX,” which could have included a business combination. Both sides’ committees negotiated, but they “have been unable to reach agreement on the terms, including among other things, with respect to valuation.”",
+    "So discussions are terminated. The Tesla committee is dissolved and its advisers, which included Evercore, are off the job.",
+    "The timing is odd. At Tesla’s annual meeting on Thursday, chair Robyn Denholm, who led the special committee, told shareholders the talks were progressing but added that “we cannot guarantee that we will” reach a deal. She didn’t take questions on it.",
+    "Shareholders re-elected her anyway, though close to a quarter of votes cast went against her. As we noted in our preview of the Tesla annual meeting, investors were voting on the board’s chief negotiator before seeing any terms. Now there are no terms to see.",
+    "That’s a big gap to bridge in an all-stock deal, especially when SpaceX’s own stock is about 41% below its post-IPO high and its growth leans on renting GPUs at spot-market prices.",
+    "Elon Musk is CEO of both companies. He owns about 20% of Tesla, but he controls roughly 85% of SpaceX’s voting power through super-voting shares, as we covered when the merger was first floated as Musk’s fourth billion-dollar self-deal.",
+    "SpaceX said in its filings that any transaction would need approval from its special committee, its board, and its controlling shareholder. That’s Musk.",
+    "On SpaceX’s October 20 earnings call, Musk said a merger would be a good idea, but that he couldn’t take part in the talks as a “conflicted party.” He called the process “an odd kabuki dance.”"
+   ],
+   "lede": "Tesla (TSLA) stock fell about 10% premarket after Tesla and SpaceX ended merger talks, saying their committees couldn't agree on valuation.",
+   "tags": [
+    "transport"
+   ]
+  },
+  {
+   "url": "https://electrek.co/2026/12/07/dont-miss-out-on-climate-xchanges-huge-ev-giveaway-in-its-11th-annual-raffle/",
+   "title": "Don’t miss out on Climate XChange’s huge EV giveaway in its 11th Annual Raffle",
+   "source": "Electrek",
+   "desk": "news",
+   "published": "2026-12-07T14:12:42+00:00",
+   "seen": "2026-12-08T08:13:42+00:00",
+   "cats": [
+    "News"
+   ],
+   "description": "If you had up to $120,000 to spend on a fully customized EV, what would you choose? A Lucid Air...",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://electrek.co/wp-content/uploads/sites/3/2026/09/11th-annual-Climate-Xchange-main.jpg?quality=82&strip=all&resize=1200,628",
+   "paragraphs": [
+    "Climate XChange’s 11th Annual EV Raffle is still open, but not for much longer, so don’t miss this amazing opportunity! There are two separate raffles to be drawn in December. Ticket sales end on Monday, December 7, at 11:59 pm ET, and the drawing is on December 11.",
+    "The grand prize winner can choose any fully electric make and model on the market. Climate XChange will cover the taxes, too.",
+    "The Luxury and Mini Raffles are separate, so you can enter either one or buy tickets for both.",
+    "Climate XChange is offering a fantastic Black Friday Bundle: For every three Luxury tickets purchased, one Mini ticket is included. That gives you seven chances to win an EV!",
+    "Head to CarbonRaffle.org/Electrek, select whatever combination of Luxury Raffle and Mini Raffle tickets you want, and purchase your tickets online.",
+    "Sales end on Monday, December 7, at 11:59 pm ET, and the number of tickets is capped at 5,000 for the Luxury Raffle and 4,000 for the Mini Raffle.",
+    "Check out the raffle website for actual ticket sales figures to see your odds, full eligibility requirements, and official raffle rules.",
+    "Climate XChange is a nonprofit that helps states protect communities from pollution and rising energy costs. It’s a small, passionate team that works to move practical climate policies forward at the state level, where decisions can directly affect household energy bills, public health, transportation, and access to clean energy.",
+    "Proceeds from the annual raffle support that work, so every ticket also helps Climate XChange push for cleaner, more affordable energy."
+   ],
+   "lede": "Climate XChange’s 11th Annual EV Raffle is still open, but not for much longer, so don’t miss this amazing opportunity! There are two separate raffles to be drawn in December.",
+   "tags": [
+    "transport"
+   ]
+  },
+  {
+   "url": "https://electrek.co/2026/12/07/first-drive-lucids-1070hp-gravity-gt-s-is-a-gorgeous-supercar-family-hauler/",
+   "title": "First Drive: Lucid’s 1070hp Gravity GT-S is a gorgeous supercar family hauler",
+   "source": "Electrek",
+   "desk": "news",
+   "published": "2026-12-07T14:00:13+00:00",
+   "seen": "2026-12-08T08:13:42+00:00",
+   "cats": [
+    "News"
+   ],
+   "description": "Lucid flew us out to Silicon Valley to brief us on some upcoming developments and then put us into their...",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://electrek.co/wp-content/uploads/sites/3/2026/12/Lucid-Gravity-GT-S.jpg?quality=82&strip=all&resize=1200,628",
+   "paragraphs": [
+    "Lucid flew us out to Silicon Valley to brief us on some upcoming developments and then put us into their new flagship SUV: The Gravity Grand Touring S, or GT-S. The new Supercar/SuperSUV/SuperMiniVan/SuperStationWagon has a silly amount of speed, an impressive amount of room, and a unique look that turns heads while at the same time being relatively understated for a 1000+ horsepower monster. But how did it perform?",
+    "The background is important here: The GT-S is mostly just a GT with accouterments…very, very nice nice ones. But this isn’t a whole car transplant like what Lucid did with its Air Sapphire supercar.",
+    "Anytime the base model of a car has 560 horsepower, you are in many ways just getting silly from there. The amount of time that you go beyond needing 560hp in a seven-seat SUV is minimal. But that’s where Lucid starts with its Gravity line Touring model.",
+    "The Grand Touring (GT) model, I think, is the sweet spot with 450 miles of range, 828 horsepower and a 3.4-second 0-60 ( read our full review ). Then today’s news is that Lucid optimized the rear motor, added some windings and power to the front motor, and somehow squeezed out 1070 horsepower. Then it added blue brake pads onto the huge wheels, blue stitching to the interior including seat belts, and vioila! GT-S!",
+    "The real extra speed you can genuinely feel on the road. Overtaking a slower car on a back-country road had me almost up to 100mph in just seconds. The 3.1-second 0-60 is going to beat all but the highest-end supercars off the line. But is that something you will want to do in this 7-seater?",
+    "Being a startup, it also has issues like a more limited dealer network and more software issues. While I’ve heard some anecdotal horror stories of deliveries, my personal experience has been overwhelmingly good with Lucid vehicles, and the software gremlins have been relegated to navigation, CarPlay and phantom frunk openings. Software updates will continue to improve reliability and features.",
+    "I love the form factor now more than ever. I’ve not had much time with Gravity until now and I just love the form factor. While we’ve joked about the minivan look, in person, it defies description. It looks more like a “speed wagon” more than anything. Most people will be able to see over the top of the vehicle, unlike in a taller, bulkier minivan.",
+    "But somehow it is incredibly roomy inside with much more room than the recently discontinued Tesla Model X. Seating 7 adults here is more than reasonable. As a driver, I love the screen layout and the ride is comfortable even when hitting the high Gs of this very sporty vehicle.",
+    "That said, if the extra money isn’t a concern, and you want to get more speed and punch out of your 7-seat superwagon, then by all means, Lucid has the GT-S just for you."
+   ],
+   "lede": "Lucid flew us out to Silicon Valley to brief us on some upcoming developments and then put us into their new flagship SUV: The Gravity Grand Touring S, or GT-S."
   },
   {
    "url": "https://www.utilitydive.com/news/iran-linked-hackers-renew-targeting-of-water-energy-utilities/876574/",
@@ -502,7 +1037,7 @@
    "published": "2026-12-07T14:00:00+00:00",
    "seen": "2026-12-07T22:53:54+00:00",
    "description": "The group CyberAv3ngers, which experts say was behind earlier attacks on U.S. water utilities, is growing bolder and more destructive as it launches a new campaign targeting the energy sector, Palo Alto Networks said.",
-   "ftries": 1,
+   "ftries": 2,
    "lede": "The group CyberAv3ngers, which experts say was behind earlier attacks on U.S. water utilities, is growing bolder and more destructive as it launches a new campaign targeting the energy sector, Palo Alto Networks said.",
    "tags": [
     "power"
@@ -564,7 +1099,7 @@
     "usa"
    ],
    "description": "Utility Ameren Missouri has filed a request with the Missouri Public Service Commission (MoPSC) to develop four battery energy storage system (BESS) projects and two solar generation projects across the US state.",
-   "ftries": 1,
+   "ftries": 2,
    "lede": "Utility Ameren Missouri has filed a request with the Missouri Public Service Commission (MoPSC) to develop four battery energy storage system (BESS) projects and two solar generation projects across the US state.",
    "tags": [
     "power"
@@ -759,6 +1294,20 @@
    ]
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOaWREQkdfSEZVTDRqSXBMZ2gySFJ3NkVnQ3FxMENLYXdsaVV1ZS04ZlNSZG9FMjE2N3JzZ3BwY1VhRFpLYjdObjRmT2lLZnVEeFp2eVVRSUJOOTl5UzFITUtfS1NUVlBIWHZ3MDZUcl82c3hfOGZxMnc3TVI5eW96MnlYVmpEeTJneTlnSm1CWjd4ZThoMHlSVHh0SjN6UEZnd1JHdkFEWFI3ZHgxb1l4WQ?oc=5",
+   "title": "Vestas Shares Plunge After Another Wind Turbine Blade Breaks",
+   "source": "Bloomberg",
+   "desk": "news",
+   "published": "2026-12-07T11:50:22+00:00",
+   "seen": "2026-12-08T08:13:42+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true,
+   "tags": [
+    "power"
+   ]
+  },
+  {
    "url": "https://hannahritchie.substack.com/p/ai-transparency-compute",
    "title": "AI leaders say they want to be transparent. Here's a crucial metric they could publish today.",
    "source": "Sustainability by Numbers",
@@ -783,6 +1332,21 @@
     "First, the amount of compute used to train models. Compute is the number of calculations a computer performs when it’s training a model. This has grown because companies are training larger models on much more data; this means more calculations, which means more chips and data centres needed to run them."
    ],
    "lede": "We need to know how much compute the leading models are being trained on. AI companies know this, and could share it right away."
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNajV0VDdrRDlLeDFVWGFieXpHM0FHeGxSVDh0ZGNiU3ViX2w4S3JKeEtDM3BzbDZvZTExYmtpYjBoTWt3dFJqbWQ5bmN4OWkwVklwUmw0dHQ1b3FMalZ0QjVXYmpHV3VYek90MTM1Q0JUVGk1Qi1GME8xcVIxMmV5RldTVzQ?oc=5",
+   "title": "China signals loose fiscal policy for 2027",
+   "source": "Financial Times",
+   "desk": "news",
+   "published": "2026-12-07T11:12:21+00:00",
+   "seen": "2026-12-08T08:13:42+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true,
+   "tags": [
+    "china",
+    "policy"
+   ]
   },
   {
    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNNmV1dnRrb1hneEFXWGpRWElzcVNnTkhUZ0hoVnJkS2R5NjloLTI1N2pnbGVoU29jZ0pCRjRiQ3pyYmlNVHl3RHBpd19OSEF4N1hZOTBqR3lNR1I0ZDVSYzh2cFFPMXBUdXp3dURyNnh4TEs3eVZfOUQ2dXNxUFRxTWdMMDNpekxPNTFERGdtN0VPTWt0MUFrcFllTXhCMW1laVhkRXdTZVY0SXBUcklnaDdhY3RsanFBZ2c?oc=5",
@@ -900,7 +1464,7 @@
    "published": "2026-12-07T10:00:00+00:00",
    "seen": "2026-12-07T22:53:54+00:00",
    "description": "Speed to power has emerged as shorthand to describe one of the most pressing challenges facing utilities today. How can utilities accelerate planning responsibly?",
-   "ftries": 1,
+   "ftries": 2,
    "lede": "Speed to power has emerged as shorthand to describe one of the most pressing challenges facing utilities today. How can utilities accelerate planning responsibly?",
    "tags": [
     "power"
@@ -914,7 +1478,7 @@
    "published": "2026-12-07T10:00:00+00:00",
    "seen": "2026-12-07T22:53:54+00:00",
    "description": "Grid resilience starts with planning for failure. Discover how DERMS fail-safes protect the grid.",
-   "ftries": 1,
+   "ftries": 2,
    "lede": "Grid resilience starts with planning for failure. Discover how DERMS fail-safes protect the grid.",
    "tags": [
     "power"
@@ -948,6 +1512,17 @@
    "tags": [
     "power"
    ]
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNZW84M21TaDA3amJyMU5hV21vU3A1WW44aFVNcnJQNS1idzdfbEpvd2ZCUDAzZDMzdTJOTDNjdjF6RG5UQWo2LU5HRE5zNGE4XzN3cURMS0J0WHpndDYzYUhsSXFDbnh6bm15VU5WYXpfU3M5SDIxeE5lVWlRQ3ZrcUlJQ1NURzhiODRXU1ppTUtsQWFhT2xjSXlxXzZVUjJpVE9MTzllUzNlSjVqYzNfVm53Nm5SOWF5VUdnUWJFLW9aTnhVbjJBRE80Ry1ZQmM?oc=5",
+   "title": "Honda shares gain 2.3% after report veteran engineer Shikama to become president",
+   "source": "Reuters",
+   "desk": "news",
+   "published": "2026-12-07T08:31:19+00:00",
+   "seen": "2026-12-08T08:13:42+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
   },
   {
    "url": "https://www.canarymedia.com/articles/nuclear/terrapower-novel-reactor-nuclear-revival",
@@ -1058,7 +1633,7 @@
     "share price"
    ],
    "description": "LG Energy Solution (LG ES) suspended production activities “at all global manufacturing sites” today, following a cyberattack.",
-   "ftries": 2,
+   "ftries": 3,
    "lede": "LG Energy Solution (LG ES) suspended production activities “at all global manufacturing sites” today, following a cyberattack.",
    "tags": [
     "industry"
@@ -1365,7 +1940,7 @@
     "nem"
    ],
    "description": "Global battery storage system integrators Energy Vault and NHOA Energy have celebrated progress at their respective project sites in Australia.",
-   "ftries": 2,
+   "ftries": 3,
    "lede": "Global battery storage system integrators Energy Vault and NHOA Energy have celebrated progress at their respective project sites in Australia.",
    "tags": [
     "power"
@@ -1520,6 +2095,17 @@
    "tags": [
     "power"
    ]
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNc3BMeWIyQm9fOHJCb1VEbm1tdUdaVFh5QUdqWnhJMHc0UENuWktGSk5Ec1hBRFNYd1ZzYldENjdVbkdCRVdocHdfVEVMdTRUZG5GWXNBYWduZmpxVGxaaFJiT1d6VnVseHBWdmc2Q3JKSl9seWtCTlFFeVJQUzRVcTNiWmV2VnRFTUpWeklzWjZyRC1mcG5ydVU1YVZ0UnZkWFo2MG9TMlRLRng5UjFrOEJRSQ?oc=5",
+   "title": "CIA’s Ratcliffe Warns Cuba It Could See Maduro-Style Operation",
+   "source": "Bloomberg",
+   "desk": "news",
+   "published": "2026-12-06T01:00:00+00:00",
+   "seen": "2026-12-08T08:13:42+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
   },
   {
    "url": "https://electrek.co/2026/12/05/xpeng-puts-a-bullish-price-on-its-consumer-humanoid-robots/",
@@ -2252,6 +2838,20 @@
    "fetched": true
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOR2s5SlFDY3lFbWU1Skd4UjUxTG1JZFc1X3V6dmNkVlZxN1lYR3o4SkZLQ2xpOVNDckZ2TzcwUEVOYjhmQXRqc0N1clZ2RXd5Z05QWlZsdzl6MXJDblpHNlIyUUNkLUpfYWdIMzVLWVJPYy1ja05qaVJsZXVFdlk1Tkw3SFBWUDR5WExUNDgxTlRlWjBnbkxNYUdzQ2RuY3preC04RlhyWGpwWXBYRlZhcllZNHU4YkFvS0Zv?oc=5",
+   "title": "Trump Signs Energy-Permitting Bill to Mark Rare Bipartisan Moment",
+   "source": "Bloomberg",
+   "desk": "news",
+   "published": "2026-12-04T21:49:36+00:00",
+   "seen": "2026-12-08T08:13:42+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true,
+   "tags": [
+    "policy"
+   ]
+  },
+  {
    "url": "https://www.latitudemedia.com/news/why-training-ai-models-takes-much-more-energy-than-once-thought/",
    "title": "Why training AI models takes much more energy than once thought",
    "source": "Latitude Media",
@@ -2397,6 +2997,20 @@
    "lede": "FERC now has the massive task of turning the reforms into regulation, while Democrats are still looking to make some edits.",
    "tags": [
     "policy"
+   ]
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQSlJZOE13TTN6SksydlNjZENkcXZNdkhHN2R1am9mSFdzSGZ2YVQ3T05zcWhNLWxoR2U1THNobS1OT1lUUFlIZ0JLTzZMUTBzMkxPeFVDRkJtaFpqNDVZc1VmX2RUVVRmUkdTa01MS3BZa043TDBDRS00OG5ZT1JwaXBpY3p3NzVMTnhlTUhIdlRYLTZPQS1CU0dKN0VlQTVMNGJPWlctdm5wTnFUYmgwcVFXLTJpZw?oc=5",
+   "title": "German econ minister rejects further power grid nationalisation",
+   "source": "Reuters",
+   "desk": "news",
+   "published": "2026-12-04T17:12:16+00:00",
+   "seen": "2026-12-08T08:13:42+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true,
+   "tags": [
+    "power"
    ]
   },
   {
@@ -10399,519 +11013,6 @@
    "tags": [
     "power"
    ]
-  },
-  {
-   "url": "https://www.pv-magazine.com/2026/11/28/romanian-solar-and-storage-what-gets-financed-and-built/",
-   "title": "Romanian solar and storage: What gets financed and built?",
-   "source": "pv magazine",
-   "desk": "news",
-   "published": "2026-11-28T09:30:00+00:00",
-   "seen": "2026-11-28T11:49:19+00:00",
-   "cats": [
-    "Markets & Policy",
-    "Europe",
-    "Opinion",
-    "Utility-scale"
-   ],
-   "description": "Romania’s growing solar and storage market offers significant investment opportunities, but ready-to-build status alone does not guarantee bankability. Investors must assess grid connection conditions, outstanding development obligations and revenue assumptions to determine which projects can secure financing and enter operation.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://www.pv-magazine.com/wp-content/uploads/2017/04/rec_romania_izvoru_1.jpg",
-   "paragraphs": [
-    "A Romanian solar project is offered for sale as “ready to build.” It has land rights, grid connection approval and a building permit. But what, exactly, is the buyer ready to build, when can the project export electricity, and which costs remain unresolved?",
-    "These questions deserve more attention as Romania attracts capital for solar and storage. The opportunity is real, but a project’s development status tells investors relatively little about the work still required to finance and deliver it.",
-    "The scale of development is striking. In its October 2026 update, Romania’s energy regulator, ANRE, reported 1,625 projects with valid grid connection approvals. Of those, 749 had both connection contracts and building permits. The figures cover renewable energy and storage projects with approved export capacity of at least 1 MW. They do not represent the number of solar plants under construction.",
-    "The financing structure is more informative than the headline amount. According to the European Bank for Reconstruction and Development (EBRD), 125 MWac of solar capacity secured a 15-year contract for difference (CfD) at €49.40/MWh, while the remaining solar capacity has merchant exposure. An InvestEU first-loss guarantee of up to €115 million supports the EBRD’s A/B loan structure. The transaction therefore combines long-term price support, exposure to market revenues and public risk-sharing.",
-    "For other developers, the question is which elements of that structure their own projects can support.",
-    "For international buyers, the first distinction to understand is between grid connection approval, known locally as an ATR, and the ability to operate under the conditions assumed in the financial model.",
-    "The ATR needs to be read alongside the connection contract, technical studies and delivery schedule. Which network upgrades are required? Who will carry them out? What must happen before the plant can export its intended output? Are there operating restrictions, and how are they reflected in revenue projections?",
-    "Consider a project whose generating equipment can be installed before the network reinforcements required for full export capacity are completed. The construction schedule may be credible, while the date at which the project starts generating its anticipated revenue remains uncertain. Investors need to understand that distinction before agreeing on an acquisition price or committing to equipment orders.",
-    "The financial impact can be substantial. Consider an illustrative 100 MWp project with annual generation of 140 GWh and a captured electricity price of €60/MWh. These assumptions yield annual gross revenue of €8.4 million. If export delays prevent the delivery of 35 GWh, €2.1 million in expected gross revenue falls outside the original schedule, before accounting for additional financing and holding costs. This is a sensitivity analysis, rather than a Romanian market forecast. The volume of generation affected depends on the season and any interim export arrangements.",
-    "Romania’s grid connection framework is also evolving. Transmission system operator Transelectrica now publishes available capacity by network area and allocation year as part of its capacity allocation process, alongside auction procedures and financial security requirements. Separately, ANRE’s May 2026 grid connection amendments address guarantees and authorization deadlines. Their application depends on the project’s procedural history and relevant transitional provisions."
-   ],
-   "lede": "Romania’s growing solar and storage market offers significant investment opportunities, but ready-to-build status alone does not guarantee bankability.",
-   "tags": [
-    "policy",
-    "power"
-   ]
-  },
-  {
-   "url": "https://www.pv-magazine.com/2026/11/28/chinese-inverter-maker-bundles-dc-coupled-storage-for-commercial-sites/",
-   "title": "Chinese inverter maker bundles DC-coupled storage for commercial sites",
-   "source": "pv magazine",
-   "desk": "news",
-   "published": "2026-11-28T08:50:00+00:00",
-   "seen": "2026-11-28T11:49:19+00:00",
-   "cats": [
-    "Technology & Products",
-    "BESS",
-    "Energy Storage"
-   ],
-   "description": "GoodWe now links up to four liquid-cooled 261 kWh battery cabinets to a hybrid inverter and static transfer switch in a DC-coupled system that gives commercial and industrial (C&I) sites just over 1 MWh of storage.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://www.pv-magazine.com/wp-content/uploads/2026/11/Screenshot-2026-11-27-at-15.21.41.jpg",
-   "paragraphs": [
-    "GoodWe launched a DC-coupled solar and storage solution this week for C&I applications. The solution combines its ETR 75 kW to 125 kW three-phase hybrid inverter, its BAT-C 261 kWh battery cabinet, and its STS 375/750 kW static transfer switch, all of which were already in its product range. GoodWe introduced the BAT-C Series at Intersolar Europe in June.",
-    "The Chinese company said that connecting PV and batteries on the DC side reduces conversion steps, so more solar output can be stored and used on site. It is targeting manufacturing facilities, commercial buildings, and industrial parks.",
-    "Each BAT-C cabinet stores 261 kWh, and up to four can operate in parallel for a total of 1,044 kWh. According to GoodWe’s datasheet, the cabinet uses 314 Ah lithium iron phosphate (LFP) cells arranged in five 52.24 kWh packs, with a nominal voltage of 832 V. It is liquid-cooled, rated IP55, and operates from -25 C to 55 C.",
-    "GoodWe rates the cabinet for at least 10,000 cycles, and its warranty specifies a minimum throughput of 844.42 MWh for the 261 kWh model. The company said the cabinet has three-hour fire resistance, along with aerosol fire suppression at pack and cabinet level, but it did not name the standard behind the fire-resistance rating. The cabinet is serviced from the front, so it can be installed close to a wall.",
-    "The ETR inverter supports up to 10 maximum power point trackers (MPPTs) and up to 200% PV oversizing. Its standard models accept battery voltages from 700 V to 1,000 V. It includes arc-fault detection (AFCI 3.0), rapid shutdown (RSD 2.0), and insulation, over-temperature, and reverse-polarity protection.",
-    "The STS switches between on-grid and off-grid operation in as little as 20 ms to maintain supply to critical loads. GoodWe lists it as compatible with its ET 75–100 kW and ETR 50–125 kW inverters.",
-    "Jiangsu-based GoodWe did not disclose round-trip efficiency, C-rate, certifications, cell supplier, pricing, or market availability.",
-    "Earlier this year, Risen Energy launched a 131 kW/261 kWh all-in-one C&I storage unit with a silicon carbide converter. Unlike GoodWe’s new solution, the Risen unit builds power conversion into the cabinet. GoodWe also sells AC-coupled all-in-one systems through its ESA Series, which it extended with a three-phase model for rooftop PV in March.",
-    "This content is protected by copyright and may not be reused. If you want to cooperate with us and would like to reuse some of our content, please contact: [email protected]."
-   ],
-   "lede": "GoodWe now links up to four liquid-cooled 261 kWh battery cabinets to a hybrid inverter and static transfer switch in a DC-coupled system that gives commercial and industrial (C&I) sites just over 1 MWh of storage.",
-   "tags": [
-    "china",
-    "power",
-    "transport"
-   ]
-  },
-  {
-   "url": "https://www.pv-magazine.com/2026/11/28/leading-the-energy-transition-stereotypes-ai-and-what-stays-human/",
-   "title": "Leading the energy transition: stereotypes, AI and what stays human",
-   "source": "pv magazine",
-   "desk": "news",
-   "published": "2026-11-28T08:45:00+00:00",
-   "seen": "2026-11-28T11:49:19+00:00",
-   "cats": [
-    "Markets & Policy",
-    "Opinion"
-   ],
-   "description": "This week, Women in Solar+ Europe (WiSEu) and Solar+ Leaders reflect on two workshops held in Madrid during Genera that examined how bias shapes everyday leadership decisions in the energy transition. The WiSEu breakfast workshop explored who gets heard in meetings, who receives credit for their work and who gets the chance to progress. The Solar+ Leaders workshop asked what happens when AI agents join a team, and how leaders decide what to delegate and who is accountable for the outcome. Both discussions came back to a question that matters for the sector’s ability to deliver: how can leaders recognise the assumptions behind their decisions before those assumptions shape the way their teams work?",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://www.pv-magazine.com/wp-content/uploads/2026/11/IMG_2174-scaled.jpg",
-   "paragraphs": [
-    "A colleague puts forward an idea in a client meeting. Who gets the credit? An AI agent prepares a recommendation. Who checks it and makes the final call? During Genera in Madrid, Women in Solar+ Europe (WiSEu) and Solar+ Leaders organised two signature workshops that used scenarios like these to explore how bias shapes everyday leadership decisions, from whose work gets recognised to who takes responsibility for decisions informed by AI. Leading Beyond Stereotypes At the WiSEu breakfast workshop, “Leading Beyond Stereotypes: Strategies for Participation, Recognition and Career Progression”, participants began by reflecting on why overcoming stereotypes in leadership mattered to them personally. “Equal opportunities” was the most common answer, followed by growth, fairness and the conviction that talent has no gender.Participants then followed Noelia, a fictional professional, through a client meeting, an internal announcement celebrating a project’s success and a promotion decision. Across the three scenarios, they considered how leaders could make sure people received credit for their contributions and had a fair chance to progress.",
-    "Four insights stood out: Credit where it is due: recognition starts in the room, by clarifying roles and naming the person behind each idea. It quotes “The client has to know who does what” and the suggestion to use phrases like “as she pointed out”. Facts, not adjectives: recognise what someone did, not their personality. It quotes “Pay close attention to adjectives. They have to match the reality of what was done.” Criteria before decisions: agree promotion criteria in advance and ask people whether they want to apply. It quotes “Offer everyone the same chance to put themselves forward. No anticipated bias. Freedom and opportunity.” Visibility takes practice: “speak up” and the other commitments for the next month, closing on “Let me finish my point” and “Assertiveness is not ego.”",
-    "This content is protected by copyright and may not be reused. If you want to cooperate with us and would like to reuse some of our content, please contact: [email protected]."
-   ],
-   "lede": "This week, Women in Solar+ Europe (WiSEu) and Solar+ Leaders reflect on two workshops held in Madrid during Genera that examined how bias shapes everyday leadership decisions in the energy transition.",
-   "tags": [
-    "industry",
-    "policy",
-    "power",
-    "transport"
-   ]
-  },
-  {
-   "url": "https://www.pv-magazine.com/2026/11/28/peru-hits-1-24-gw-of-installed-solar-capacity-across-22-plants/",
-   "title": "Peru hits 1.24 GW of installed solar capacity across 22 plants",
-   "source": "pv magazine",
-   "desk": "news",
-   "published": "2026-11-28T08:40:00+00:00",
-   "seen": "2026-11-28T11:49:19+00:00",
-   "cats": [
-    "Markets & Policy",
-    "Energy Storage",
-    "Utility-scale"
-   ],
-   "description": "Peru has 1,241 MW of installed PV capacity across 22 operational installations, with three southern regions accounting for 97.3% of the total.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://www.pv-magazine.com/wp-content/uploads/2026/11/Matarani_2024_crop.jpg",
-   "paragraphs": [
-    "Peru has 22 solar power plants in operation with a combined installed capacity of 1,241 MW, according to Luis Santillán, vice minister of electricity at the Ministry of Energy and Mines (Minem). Seventeen plants are connected to the National Interconnected Electric System (SEIN), while five operate in isolated power systems.",
-    "Most of the country’s solar capacity is concentrated in southern Peru. Arequipa leads with 710 MW, followed by Moquegua with 392 MW and Ica with 105 MW. Together, the three regions account for 1,207 MW, or 97.3% of the country’s installed solar capacity.",
-    "Solar installations are also operating in Tacna, Lima, Cajamarca, Loreto, Ucayali and Puno. Among the largest plants, Minem highlights the 144.48 MW Rubí and 115 MW Clemesí projects in Moquegua, and the 97 MW Matarani plant in Arequipa.",
-    "In isolated power systems, the ministry cites the Purús plant in Ucayali and the Amantaní plant in Puno as examples of solar power supplying communities far from the national grid.",
-    "Santillán said solar generation has grown steadily over the past decade. In the first eight months of 2026, solar power accounted for 4.3% of Peru’s total electricity generation.",
-    "He also pointed to the high solar irradiation levels in southern Peru as an opportunity for further investment in photovoltaic generation. The ministry is promoting battery energy storage systems (BESS) to improve the use of renewable electricity and strengthen the reliability of the national power system.",
-    "This content is protected by copyright and may not be reused. If you want to cooperate with us and would like to reuse some of our content, please contact: [email protected]."
-   ],
-   "lede": "Peru has 1,241 MW of installed PV capacity across 22 operational installations, with three southern regions accounting for 97.3% of the total.",
-   "tags": [
-    "policy",
-    "power"
-   ]
-  },
-  {
-   "url": "https://www.pv-magazine.com/2026/11/28/how-cellular-base-stations-may-affect-solar-module-performance/",
-   "title": "How cellular base stations may affect solar module performance",
-   "source": "pv magazine",
-   "desk": "news",
-   "published": "2026-11-28T08:30:00+00:00",
-   "seen": "2026-11-28T11:49:19+00:00",
-   "cats": [
-    "Research & Development",
-    "Cells & modules",
-    "Modules"
-   ],
-   "description": "Researchers in Burkina Faso have found that radio-frequency electromagnetic fields may alter the internal electrical parameters and power output of solar modules. Their outdoor experiments revealed nonlinear effects depending on field intensity and antenna radiation patterns.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://www.pv-magazine.com/wp-content/uploads/2026/11/1-s2.0-S2352484726008218-gr1_lrg.jpg",
-   "paragraphs": [
-    "A research team in Burkina Faso has investigated how exposure to electromagnetic fields near a base transceiver station (BTS) affects the electrical behavior and power conversion efficiency of PV modules. A BTS connects mobile devices to cellular networks via radio signals.",
-    "“Particular attention is given to the evolution of the series resistance (Rs) and shunt resistance (Rsh), which are key parameters governing PV efficiency and carrier transport mechanisms,” the group explained. “An in-situ experimental campaign was conducted near a multi-technology BTS installation, and the measurement setup and extraction procedures are detailed.”",
-    "The researchers conducted an outdoor experiment at Joseph Ki-Zerbo University in Ouagadougou, Burkina Faso, using a 50 W monocrystalline silicon PV module. They tested the panel at five positions along a single direction from a BTS supporting multiple radio technologies, with horizontal distances ranging from approximately 7.9 m to 50.8 m.",
-    "The measurements were performed at around 12:55 p.m. on Nov. 18, 2025, under clear skies and at an ambient temperature of approximately 27.5 C. At each position, the scientists used a triaxial PCE-EM29 meter to characterize the radio-frequency electromagnetic field and recorded the module’s current-voltage (I-V) curve.",
-    "They used the voltage and current at the maximum power point (MPP) to determine the optimal load resistance and calculated the differential resistance based on voltage and current variations between consecutive points on each I-V curve.",
-    "The academics then estimated the series and shunt resistances by averaging five differential resistance values near open-circuit and short-circuit conditions, respectively.",
-    "The results showed that the electric field peaked at 15.76 V/m at a distance of 27.64 m, where the radio-frequency power density reached 659 mW/m². The module’s series and shunt resistances also reached their lowest values at this position, at 1.33 Ω and 146.9 Ω, respectively, before increasing to 2.78 Ω and 593.4 Ω at 50.78 m.",
-    "The researchers observed pronounced fluctuations in differential resistance at low voltages at distances of 7.89 m and 15.64 m, with the curves converging at voltages above approximately 10 V. The module achieved its highest measured power output of 30.1 W at 14.24 m, compared to 28.0 W at the point of maximum electromagnetic exposure.",
-    "“The results demonstrate that electromagnetic exposure can significantly modify the internal electrical parameters of PV modules. Strong fluctuations in differential resistance were observed at short distances from the BTS, particularly in the low-voltage operating region where carrier transport mechanisms are more sensitive to external perturbations,” the group noted. “The experimental findings further indicate that the effects of electromagnetic exposure are nonlinear and strongly dependent on both the field intensity and the spatial distribution of the antenna radiation pattern.”",
-    "The scientists stressed that the study highlights the complexity of real-world operating conditions, where the coexistence of multiple BTS technologies, variations in solar irradiance, wind effects, and temperature fluctuations may affect measurement stability."
-   ],
-   "lede": "Researchers in Burkina Faso have found that radio-frequency electromagnetic fields may alter the internal electrical parameters and power output of solar modules.",
-   "tags": [
-    "power"
-   ]
-  },
-  {
-   "url": "https://www.pv-magazine.com/2026/11/28/germanys-solar-generation-tops-100-twh-in-2026/",
-   "title": "Germany’s solar generation tops 100 TWh in 2026",
-   "source": "pv magazine",
-   "desk": "news",
-   "published": "2026-11-28T08:00:00+00:00",
-   "seen": "2026-11-28T11:49:19+00:00",
-   "cats": [
-    "Markets & Policy",
-    "Commercial & industrial",
-    "Modules",
-    "Utility-scale"
-   ],
-   "description": "PV systems in Germany have generated more than 100 TWh of electricity in 2026, nearly tripling output over the past decade, according to data from Fraunhofer ISE.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://www.pv-magazine.com/wp-content/uploads/2026/11/Energy_Charts_100TWh-e1795772164181.png",
-   "paragraphs": [
-    "Germany’s solar power generation has exceeded 100 TWh for the first time on an annual basis, according to data from the Fraunhofer Institute for Solar Energy Systems (Fraunhofer ISE).",
-    "Bundesverband Solar- & Batteriewirtschaft (BSB), the German solar and battery trade group formerly known as Bundesverband Solarwirtschaft (BSW), said in mid-November that the country was approaching the milestone, citing figures from Fraunhofer ISE’s Energy-Charts platform. The institute’s data showed 100.2 TWh of solar generation by the morning of Nov. 27.",
-    "Of that total, 80.6 TWh came from grid feed-in by photovoltaic systems covered by Germany’s Renewable Energy Sources Act (EEG), while other PV systems supplied 2.6 TWh to the grid. Self-consumption accounted for a further 16.9 TWh.",
-    "Solar was Germany’s second-largest source of net electricity generation so far this year, behind wind power. Onshore and offshore wind farms generated 124.4 TWh. Gas-fired power plants produced 82.1 TWh, followed by lignite plants at 63 TWh and hard coal plants at 27.2 TWh. Combined, coal-fired generation remained below solar output.",
-    "Solar generation has increased by 10 TWh compared with 2025. Energy-Charts recorded 90 TWh of solar generation last year, comprising 67.9 TWh of feed-in from EEG-supported PV systems, 2.2 TWh from other systems and 19.8 TWh of self-consumption.",
-    "A decade ago, in 2016, solar generation totaled 36.8 TWh, almost one-third of this year’s output. Of that amount, 34.5 TWh was fed into the grid and 2.3 TWh was consumed directly.",
-    "The generation mix was also markedly different in 2016. Lignite plants produced 138.4 TWh and hard coal plants generated 102.7 TWh. Wind power contributed 78.4 TWh, slightly more than gas-fired generation, while biomass plants supplied 44.7 TWh to the grid – also more than solar.",
-    "This content is protected by copyright and may not be reused. If you want to cooperate with us and would like to reuse some of our content, please contact: [email protected]."
-   ],
-   "lede": "PV systems in Germany have generated more than 100 TWh of electricity in 2026, nearly tripling output over the past decade, according to data from Fraunhofer ISE.",
-   "tags": [
-    "policy",
-    "power"
-   ]
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5Cd3M2UXVDOVhjaFNackczTnVQcVd3MU5KaW96ZVJOZzBJcHh0TjF4dUhsU2ZrVFJnRmtibW1xcDBZRGtZT3ZLTkhwdVdMZk5Wb0xDU1NUdjE2aW8?oc=5",
-   "title": "with Facebook",
-   "source": "Heatmap",
-   "desk": "news",
-   "published": "2026-11-28T06:25:46+00:00",
-   "seen": "2026-12-05T10:43:59+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQbnYwUE4zSDdyVl8tV1cwN0hhcEtWT0ExcGFCVTFDM0FSb20tYmpxRlctSHlHN3Y4YzFaNVZoMG1COVRMc0VsT3hkXzZaM1d2NElEaVRFb3hiOURaNlBNdC05T2ZJdGNxZzhzTzZDVTdkMHVVRWNaLVp6QWpLcFhSejBtN2w?oc=5",
-   "title": "US military repelled drones at RAF base",
-   "source": "Financial Times",
-   "desk": "news",
-   "published": "2026-11-28T05:00:41+00:00",
-   "seen": "2026-11-29T01:18:22+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://www.pv-magazine.com/2026/11/28/walking-the-walk-is-more-important-than-the-climate-talk/",
-   "title": "Walking the walk is more important than the climate talk",
-   "source": "pv magazine",
-   "desk": "news",
-   "published": "2026-11-28T05:00:00+00:00",
-   "seen": "2026-11-28T20:06:02+00:00",
-   "cats": [
-    "Markets & Policy",
-    "Opinion"
-   ],
-   "description": "Nearly a quarter of countries have breached the Paris Agreement by not submitting new nationally determined contributions to the United Nations. This isn’t a one-off, or just exclusive to governments. Recent research found nearly 40% of companies missed or abandoned 2020 climate targets with no consequences.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://www.pv-magazine.com/wp-content/uploads/2026/10/kowhai-solar-farm.jpg",
-   "paragraphs": [
-    "We’ve seen thousands of organisations, institutions and even countries pledge their sustainability commitments. Yet little is known of what has actually been achieved, because setting a credible sustainability target is the first, and easiest, hurdle to jump.",
-    "Thankfully Australia is on track in its commitment to net-zero by 2050 – but that’s not to say the road to meeting commitments is simple.",
-    "For years, sustainability progress was measured through loud commitments – credible targets, clear roadmaps and reported progress, all of which were treated as signs of real momentum. This work built an important initial layer, but when it came to legitimate transitions, it has become a little murky.",
-    "The hard truth is that execution isn’t always the next step. It should be, but instead it is often where trade-offs start to surface.",
-    "First, there needs to be capital investments because electrification, cleaner energy and supply lines aren’t free. But this is a tough trade-off for executives.",
-    "It is often the executive team that must make trade-off decisions about assets, energy, suppliers and capital every day, and whether each decision aligns with a business’ bottom line.",
-    "Companies willing to invest in clean energy aren’t just reaching sustainability goals; they’re working towards operational security, resilience, cost control and competitiveness.",
-    "Energy efficiency is no longer an aloof target or a ‘nice to have’. It is part of a broader resilience strategy helping businesses manage volatile pricing, supply chain uncertainty and operational risk, and from a business standpoint, there’s no better time to say goodbye to a reliance on fossil fuels.",
-    "Organisations with strong emissions visibility are seeing just how beneficial the transition can be when data shows you how to navigate regulatory pressures and market risk. Data allows leaders to embed sustainability into core business decisions, so that they can make better decisions.",
-    "For many organisations, the answer to these questions is still too fragmented to answer them with confidence. That’s a major business and sustainability barrier."
-   ],
-   "lede": "Nearly a quarter of countries have breached the Paris Agreement by not submitting new nationally determined contributions to the United Nations. This isn’t a one-off, or just exclusive to governments.",
-   "tags": [
-    "policy"
-   ]
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNOE5majR1REx0Vmx0anZoaHdQV3JIOVBveTJNMnYtYWZueHBvVkR1Vmc5elVNQkRsNjliUF9MTGFmRG1tRWgxMk5LcnJlQVU0N3B5SGVjc0FVeC1zOVJNU0lHM2RIZnBoV2F6VVZrc2dzbVhISzJlWlhkYlRhRjBOeHJjZEM?oc=5",
-   "title": "The Chinese car champion turning to police and nurse robots",
-   "source": "Financial Times",
-   "desk": "news",
-   "published": "2026-11-28T01:05:24+00:00",
-   "seen": "2026-11-28T11:49:19+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true,
-   "tags": [
-    "china",
-    "policy"
-   ]
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNMjFJRzRyOXFrcE9nbEdXZkxDRkNvTWhvR3lLcG4takJoRXh2MUJCTmUwZFczZTFQOUJNREtyZU53c3JOM21mM2t0WktqS2RtRkxwc0k1RUVWSkpmYi05SDhOODRCRVE4Rmx2MEktazVwZzYybkthUXZQWjJXQUl1aDdGN2s?oc=5",
-   "title": "Copper thieves prey on Japan’s ancient shrines in AI frenzy",
-   "source": "Financial Times",
-   "desk": "news",
-   "published": "2026-11-28T01:02:44+00:00",
-   "seen": "2026-11-29T01:18:22+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true,
-   "tags": [
-    "industry"
-   ]
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMi3ARBVV95cUxQZ2NYVDh5NG4tWm52ZEs1RHlNc1hOYkdRSnFWWi1STXkyY2NvU2dKYy1NMzdmQ2R3ZnhoZTljQVlCQmFhQ3IwWkRXNHEwWHA0V1FPWEtyZXBxTXBmZVE4cG9ybWFBU3FvSDFUelhkMjVGZzN2YzhCNXJpYUFER25ub0lRczlWXzIyTWdSVmVfVFdQeU1KaXJlNGZHWm1jTHlwRlpxWkxJbVBhcGFod1JsRDRINkhHbm1aS1cxNWVLbG9aZHlsZjYwUXI1c2RRaGxkdXV5Qk5naWJSSms0U19FSWc4RGJFV2Q2b21QWXdaMThYaG03TUVLLU1FLU11OFNYWjVHVTBSQkpRd3h2SnoxT0xJVFFadXJGdkc2V2R3dFBscG90WXpCVXdoZGwwOHRmZHhJWkNBeEpsMHd3T241b3VxYllRY2E4MnVrWHNyWFpYdTVlZ2tnUHlheGpiTzZINFpLeElobWFXZjFNZzc4TlRsQURxRktfNDZfbktUY09VS204MFctcWx0WDRoZm4xVDY2Q0dkRVFveDRFS3RSUlJudkhuQm11amw2QjExVDZHZEZ2d01lQTJwdy1iUU5GZ0hqbTVITzNPZlZzTUd3OTBVcnpPeEdhUVh3MEFkblp2bElEaFc5TVhqSWVGZ3Q3WFl5UVl2VktvYWNucm1fa2lGd3AyOVl2VlktcUMtaFdsemNUR3BIU3pSTExiTnk3OUFpVUl0OXpFTGNkcHltX080dUMzdEtoRG9aTFVVWHo0SEowMHg1d2hfOXFnQ1dJWkdQdXJDR2ZjZzlo?oc=5",
-   "title": "Search",
-   "source": "IRENA",
-   "desk": "analysis",
-   "published": "2026-11-27T22:53:06+00:00",
-   "seen": "2026-11-28T20:06:02+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBHLThaSHV6bWtHWlpqX1c1WGhfVUhCRFg1WUtnQVJtd3JvVWRpSkxVTC1ZMlJHUXk5a2FEaDlhSVFudjgzUTRoX2JHT3IzZzhhcTQ2VEFrRi1VcE1BdjdmNl9GTXMxS1l0YjNnZg?oc=5",
-   "title": "Elon Musk",
-   "source": "Bloomberg",
-   "desk": "news",
-   "published": "2026-11-27T22:02:48+00:00",
-   "seen": "2026-11-29T19:15:27+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://electrek.co/2026/11/27/volvo-a40-electric-articulated-haul-trucks-get-to-work-in-the-uk/",
-   "title": "Volvo A40 Electric articulated haul trucks get to work in the UK",
-   "source": "Electrek",
-   "desk": "news",
-   "published": "2026-11-27T20:51:59+00:00",
-   "seen": "2026-11-28T02:43:12+00:00",
-   "cats": [
-    "News",
-    "heavy equipment",
-    "lego",
-    "uk",
-    "volvo"
-   ],
-   "description": "After becoming the world’s first all-electric 40 ton class articulated haul truck into regular series production earlier this year, the...",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://electrek.co/wp-content/uploads/sites/3/2026/11/volvo-ce-and-lower-thames-crossing-03-2324x1200-1.jpg?quality=82&strip=all&resize=1200,628",
-   "lede": "After becoming the world’s first all-electric 40 ton class articulated haul truck into regular series production earlier this year, the..."
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPT0ZyaHo3UzFZZU1XYmpSdnlUc2paM3lIdmZMNUFVejdJYW5UU0pLTFFGVFVHek1hTlo0UGdRWnJiTEw3Tll6T2NhTWQwOUJNbHcxOUZzZmg0ZVBjTEVUbnp6WGRkZkd6VjV4UW04WklYR3B6c2ZXdHFVY1A1dTRRV2N2MVNmbXRvaDFFM3FabUhJM2E0eFRzWFlSdlVfcnd3ZjZuNUtYX2tjWFhpdVpZZkxn?oc=5",
-   "title": "Pedro Sánchez Seeks Unlikely Win With Plea for Spaniards to Go Vote",
-   "source": "Bloomberg",
-   "desk": "news",
-   "published": "2026-11-27T20:24:01+00:00",
-   "seen": "2026-11-28T20:06:02+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOSFh2LUJucUJyYlo4Rm9lcDdNT3NNekFUbGdnRV9lMzhDSGdUREpxLThuTi1SbU52LWtNT0lMVjFmaGFkN0hkaG1UVlRaZEo4QU1DUlhOQVZ0OURGc3BEdFJfRF9JSHNVWnh1ZzY5ZG1IUDMyOFBjbFZubEY0aXc4QlFMb0prOU9nOTljMlJ0czhfRWg4VlVTRE5yNHFyX3psR0tRWGRmeTk2RWlWdWtJd3FB?oc=5",
-   "title": "Thailand moves to pin down source of Myanmar mine river pollution",
-   "source": "Reuters",
-   "desk": "news",
-   "published": "2026-11-27T20:23:05+00:00",
-   "seen": "2026-11-29T01:18:22+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://electrek.co/2026/11/27/zoomlion-shows-off-sixty-electrified-ai-equipment-assets-at-bauma-2026/",
-   "title": "Zoomlion shows off SIXTY electrified, AI equipment assets at bauma 2026",
-   "source": "Electrek",
-   "desk": "news",
-   "published": "2026-11-27T20:13:56+00:00",
-   "seen": "2026-11-28T02:43:12+00:00",
-   "cats": [
-    "News",
-    "autonomous",
-    "china",
-    "heavy equipment",
-    "zoomlion"
-   ],
-   "description": "Wit more than sixty (60!) new-energy models spanning everything from driverless excavators to cabless loaders and hybrid-electric mining trucks, the...",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://electrek.co/wp-content/uploads/sites/3/2026/11/zoomlion_MAIN.jpg?quality=82&strip=all&resize=1200,628",
-   "lede": "Wit more than sixty (60!) new-energy models spanning everything from driverless excavators to cabless loaders and hybrid-electric mining trucks, the...",
-   "tags": [
-    "china",
-    "industry",
-    "transport"
-   ]
-  },
-  {
-   "url": "https://electrek.co/2026/11/27/worlds-largest-electric-bulk-cargo-shop-packs-massive-23-5-mwh-battery/",
-   "title": "World’s largest electric bulk cargo shop packs MASSIVE 23.5 MWh battery",
-   "source": "Electrek",
-   "desk": "news",
-   "published": "2026-11-27T19:22:01+00:00",
-   "seen": "2026-11-27T19:58:38+00:00",
-   "cats": [
-    "News",
-    "electric boats",
-    "logistics",
-    "ports"
-   ],
-   "description": "Moving millions of tons of coal, sugar, and other bulk cargo is serious business, and decarbonizing that business presents a...",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://electrek.co/wp-content/uploads/sites/3/2026/11/brf-froan-rotores-MAIN.jpg?quality=82&strip=all&resize=1200,628",
-   "lede": "Moving millions of tons of coal, sugar, and other bulk cargo is serious business, and decarbonizing that business presents a..."
-  },
-  {
-   "url": "https://www.carbonbrief.org/sinking-african-megacities-will-expose-seven-million-people-to-flooding-by-2050",
-   "title": "‘Sinking’ African megacities will expose seven million people to flooding by 2050",
-   "source": "Carbon Brief",
-   "desk": "news",
-   "published": "2026-11-27T19:00:00+00:00",
-   "seen": "2026-11-27T19:58:38+00:00",
-   "cats": [
-    "Uncategorized",
-    "Africa",
-    "chart",
-    "Coastal flooding",
-    "coasts",
-    "Flooding",
-    "Sea level rise",
-    "sea levels"
-   ],
-   "description": "Sinking land and rising seas could expose more than seven million people living in Africa’s coastal “megacities” to flooding by…",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://www.carbonbrief.org/wp-content/uploads/2026/11/3DT7NER.jpg",
-   "paragraphs": [
-    "Sinking land and rising seas could expose more than seven million people living in Africa’s coastal “megacities” to flooding by the middle of the century, according to new research.",
-    "The analysis, published in Science Advances, combines satellite data with projections of sea level rise to assess the risk of flooding in 20 of Africa’s most populous coastal cities.",
-    "Lagos, the capital of Nigeria, and Alexandria in Egypt are the most vulnerable cities in the analysis.",
-    "Human activity, such as pumping groundwater or drilling for fossil fuels, can cause the ground to sink, in a process called “ subsidence ”.",
-    "Seismic or volcanic activity can also drive changes in the height of the land, causing it to either rise or fall. This “vertical land movement” can either alleviate or exacerbate the effects of sea level rise.",
-    "The researchers combined more than 4,000 satellite images of Africa’s coastline to determine how quickly different regions are rising or sinking.",
-    "They identified Lagos and Alexandria as “subsidence hotspots”, finding that the two cities are sinking at rates of 5.2mm and 6.3mm per year, respectively.",
-    "This is “comparable to rates reported for south-east Asian megacities such as Jakarta, Manila and Ho Chi Minh City”, which have recorded “some of the highest subsidence rates yet observed”, according to the study.",
-    "The authors combined these estimates with sea level rise projections from the Intergovernmental Panel on Climate Change’s sixth assessment report under three different emissions scenarios, to assess the regional sea level rise across the African coastline.",
-    "They used 2020 population data, building footprints and GDP per capita to estimate how much of each city would be exposed to these flooding events over the 21st century, if the city itself stays the same."
-   ],
-   "lede": "Sinking land and rising seas could expose more than seven million people living in Africa’s coastal “megacities” to flooding by the middle of the century, according to new research."
-  },
-  {
-   "url": "https://electrek.co/2026/11/27/byd-whale-flagship-electric-minivan-debuts-559-miles-range/",
-   "title": "BYD’s flagship electric minivan debuts with a new style and 559 miles of range",
-   "source": "Electrek",
-   "desk": "news",
-   "published": "2026-11-27T18:40:39+00:00",
-   "seen": "2026-11-27T19:58:38+00:00",
-   "cats": [
-    "News"
-   ],
-   "description": "BYD’s new flagship MPV is not your average minivan. The Whale can drive over 559 miles (900 km) on a...",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://electrek.co/wp-content/uploads/sites/3/2026/11/BYD-Whale-electric-minivan-side.jpeg?quality=82&strip=all&resize=1200,628",
-   "lede": "BYD’s new flagship MPV is not your average minivan. The Whale can drive over 559 miles (900 km) on a...",
-   "tags": [
-    "china",
-    "transport"
-   ]
-  },
-  {
-   "url": "https://electrek.co/2026/11/27/prevost-h3-45-electric-coach-540-kwh-mcs/",
-   "title": "Prevost unveils Electric coach bus: 600 hp, 540 kWh, 250-mile range",
-   "source": "Electrek",
-   "desk": "news",
-   "published": "2026-11-27T17:23:17+00:00",
-   "seen": "2026-11-27T19:58:38+00:00",
-   "cats": [
-    "News",
-    "electric buses",
-    "Prevost",
-    "volvo"
-   ],
-   "description": "Prevost unveiled the H3-45 Electric, its first electric motorcoach, with a 540 kWh Volvo battery, 450 kW dual motors, and CCS1 and MCS charging.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://electrek.co/wp-content/uploads/sites/3/2026/11/prevost-h3-45-electric-terminal.jpg?quality=82&strip=all&resize=1200,628",
-   "lede": "Prevost unveiled the H3-45 Electric, its first electric motorcoach, with a 540 kWh Volvo battery, 450 kW dual motors, and CCS1 and MCS charging.",
-   "tags": [
-    "transport"
-   ]
-  },
-  {
-   "url": "https://electrek.co/2026/11/27/toyota-confirms-highlander-9x-first-erev-top-tier-tech/",
-   "title": "Toyota confirms the Highlander 9X will launch as its first EREV with top-tier tech in early 2027",
-   "source": "Electrek",
-   "desk": "news",
-   "published": "2026-11-27T17:18:59+00:00",
-   "seen": "2026-11-27T19:58:38+00:00",
-   "cats": [
-    "News"
-   ],
-   "description": "The Toyota Highlander 9X will go on sale in early 2027 as the brand’s first extended-range electric vehicle with advanced...",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://electrek.co/wp-content/uploads/sites/3/2026/11/Toyota-Highlander-9X-EREV.jpeg?quality=82&strip=all&resize=1200,628",
-   "lede": "The Toyota Highlander 9X will go on sale in early 2027 as the brand’s first extended-range electric vehicle with advanced...",
-   "tags": [
-    "transport"
-   ]
-  },
-  {
-   "url": "https://electrek.co/2026/11/27/used-cybertruck-prices-jump-after-tesla-kills-it/",
-   "title": "Used Tesla Cybertruck prices jump after Musk kills it, one asks $150K",
-   "source": "Electrek",
-   "desk": "news",
-   "published": "2026-11-27T17:06:53+00:00",
-   "seen": "2026-11-27T19:58:38+00:00",
-   "cats": [
-    "News",
-    "Tesla",
-    "Tesla Cybertruck"
-   ],
-   "description": "Used Cybertruck prices are up 10-15% since Tesla announced the end of production, and one dealer now wants $150,790 for a used Cyberbeast.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://electrek.co/wp-content/uploads/sites/3/2026/11/used-cybertruck-cyberbeast-150790-listing.jpg?quality=82&strip=all&resize=1200,628",
-   "lede": "Used Cybertruck prices are up 10-15% since Tesla announced the end of production, and one dealer now wants $150,790 for a used Cyberbeast.",
-   "tags": [
-    "transport"
-   ]
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQMXAyWFQ2TG1jemtwS2dmdzVZREh1Mi1mbFpqMWhyRk5qN3RFS2ZBdHlGZWotT0IzYjNYOUxERF9DS08xQldaTWdITUVhN0M1QUtoNzVQbjdveGk5VkQyTFVBUHJBVUp1Y0pHMDliM2RqZWhCTl9veEpMZkd6b2l1dU1ObDJORDk4NUhXa0tPQm50QkFuLUIwOEpmbmN3MkF3VEtLUEJlZ0Fad1B3dllZ?oc=5",
-   "title": "France Joins the Dutch in Opposing Proposed US Export Curbs",
-   "source": "Bloomberg",
-   "desk": "news",
-   "published": "2026-11-27T17:06:00+00:00",
-   "seen": "2026-11-30T01:26:10+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
   }
  ],
  "dropped": []
