@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T20:30:21+00:00",
+ "updated": "2026-12-09T05:49:18+00:00",
  "briefing": {
   "headline": "AI’s power demand, the grid and solar",
   "period": "Dec 2–8",
@@ -45,6 +45,337 @@
  },
  "articles": [
   {
+   "url": "https://www.pv-magazine.com/2026/12/09/puerto-rico-to-see-increased-demand-for-on-site-solar-and-storage-in-2027/",
+   "title": "Puerto Rico’s PV capacity tops 1.82 GW",
+   "source": "pv magazine",
+   "desk": "news",
+   "published": "2026-12-09T05:30:57+00:00",
+   "seen": "2026-12-09T05:49:18+00:00",
+   "cats": [
+    "Applications & Installations",
+    "Markets & Policy",
+    "Commercial & industrial",
+    "Residential"
+   ],
+   "description": "High electricity prices and uncertainty over which entity will operate Puerto Rico’s distribution grid a year from now will increase demand for on-site solar and storage, the leader of Puerto Rico’s solar trade group predicts.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://www.pv-magazine.com/wp-content/uploads/2023/04/Equipamiento-solar-donado-por-Soltec-siendo-instalado-en-Puerto-Rico-1024x768-1.jpeg",
+   "paragraphs": [
+    "Solar and storage demand in Puerto Rico will increase in 2027, according to PJ Wilson, president and executive director of the Solar and Energy Storage Association of Puerto Rico.",
+    "Wilson made his remarks on a SESA-PR webinar that focused on a court decision that has created uncertainty over which distribution utility will serve Puerto Rico starting a year from now.",
+    "That uncertainty, alongside high electricity prices that are expected to rise further, will lead to “much stronger demand” for onsite generation with solar and storage, he said.",
+    "Last month the Puerto Rico Supreme Court issued a decision affecting the Puerto Rico electric distribution utility LUMA. SESA-PR Chief Policy Officer Javier Rúa-Jovet explained that the court set a 12-month timeline for a new RFP process to choose Puerto Rico’s next distribution grid operator, and noted that LUMA may submit a proposal to continue in its current role.",
+    "“The court did not rule on the merits of whether LUMA is doing a good job or a bad job,” Wilson said. “The only thing the court ruled on” is an earlier indefinite extension of LUMA’s contract, which the court shortened to the next 12 months.",
+    "Next year is also expected to bring faster interconnection for mid-sized solar and storage projects, and better financing for those projects.",
+    "A regulation now nearing completion would require interconnection approval within 90 days for solar and storage projects with a capacity between 25 kW and 5 MW. Projects up to 25kW must already be interconnected within 30 days.",
+    "To address financing for mid-scale solar and storage, a barrier that Wilson said is even greater than interconnection delays, legislators have advanced to a conference committee a bill to enable commercial property-assessed clean energy (C-PACE) financing.",
+    "Wilson emphasized that under LUMA “interconnection has been good” for residential solar and solar-plus storage projects.",
+    "Wilson also described a design process underway to build upon Puerto Rico’s 100 MW battery virtual power plant, which is powered by 115,000 residential batteries and used for emergencies. The goal would be to reach about 300 MW of batteries used as a consistent resource."
+   ],
+   "lede": "High electricity prices and uncertainty over which entity will operate Puerto Rico’s distribution grid a year from now will increase demand for on-site solar and storage, the leader of Puerto Rico’s solar trade group predicts.",
+   "tags": [
+    "policy",
+    "power"
+   ]
+  },
+  {
+   "url": "https://www.pv-magazine.com/2026/12/09/how-ai-turns-utility-scale-solar-drone-imagery-into-field-action/",
+   "title": "How AI turns utility-scale solar drone imagery into field action",
+   "source": "pv magazine",
+   "desk": "news",
+   "published": "2026-12-09T05:27:49+00:00",
+   "seen": "2026-12-09T05:49:18+00:00",
+   "cats": [
+    "Technology & Products",
+    "Utility-scale"
+   ],
+   "description": "Buzz Solutions focuses on managing the vast expansion of data from proliferating sensors.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://www.pv-magazine.com/wp-content/uploads/2026/12/Ameren-panel-hot-spot-1.png",
+   "paragraphs": [
+    "Drones have opened up the skies to developers and owner/operators of solar arrays for designing and maintaining PV projects, from cluttered urban rooftops to far-flung rural fields. The quadcopters carry cameras and other sensors more cheaply and in greater numbers than manned helicopters and airplanes. Brooklyn-based Drone Drafting, for example, says it has completed over 5,000 project surveys across the U.S. representing about 3 GW of proposed solar capacity and about 1 GW of infrared inspections of working projects.",
+    "If drones have made aerial reconnaissance economical for essentially anybody in the solar industry who might have need of it, the proliferation of data flowing from their sensors easily can become unmanageable. Visual cameras, thermal imagers and laser mapping systems each bring a unique perspective on – and a different data stream from – a PV project.",
+    "Vikhyat Chaudhry, chief technology officer and co-founder of California-based Buzz Solutions, told pv magazine USA that he and his partners saw in 2017 that utilities and energy infrastructure companies were awakening to drones as a coming technology. Moreover, the burgeoning industry would need more than just skilled hands on joysticks.",
+    "“We don’t want to fly drones, but we want to help integrate all the inspection data captured from drones and other aerial vehicles into an AI-based platform,” Chaudhry said.",
+    "Managing data and using it for actionable work are often more complex than collecting it. According to Chaudhry, this is definitely the case since drones have arrived on the scene available for widescale use. In founding Buzz Solutions, he says the team regarded drones as highly mobile sensors that can easily collect more data than people know what to do with.",
+    "The company’s Power AI system processes incoming visual and thermal imagery along with LiDAR and other sensors at a declared rate of 5.8 images per second and uses its trainable pattern recognition system to identify defects, hotspots, damage, encroaching vegetation and other anomalies that affect operational performance. Like many AI companies, Buzz Solutions has developed its models over time and with the experience built from its relationship with clients.",
+    "Buzz Solution works with some of the largest utilities in North America, including Dominion Energy, American Electric Power, Southern Company, Ameren and the New York Power Authority, among others. Early on, its focus was on supporting grid infrastructure inspections and monitoring of transmission lines and substations, where drones were enabling a persistence of coverage unavailable previously. It was also producing tremendous amounts of imagery that needed to be analyzed.",
+    "The same utilities were also rapidly expanding their solar assets to keep up with financial incentives and the perceived growing demand for generating capacity. Chaudhry says solar remains a rapidly increasing sector of his company’s business because solar farms are faster to deploy compared to conventional gas turbine power plants."
+   ],
+   "lede": "Buzz Solutions focuses on managing the vast expansion of data from proliferating sensors.",
+   "tags": [
+    "power"
+   ]
+  },
+  {
+   "url": "https://www.pv-magazine.com/2026/12/09/manufacturing-framing-an-industry-need/",
+   "title": "Manufacturing: Framing an industry need",
+   "source": "pv magazine",
+   "desk": "news",
+   "published": "2026-12-09T05:00:00+00:00",
+   "seen": "2026-12-09T05:49:18+00:00",
+   "cats": [
+    "Technology & Products",
+    "Manufacturing",
+    "Modules",
+    "pv magazine Awards"
+   ],
+   "description": "After announcing our 2026 pv magazine Award winners on Friday, we're taking a closer look at the winners and runners up in each category. Today the manufacturing category is up. Keep an eye out for the other categories being shared this week.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://www.pv-magazine.com/wp-content/uploads/2026/12/23522.jpeg",
+   "paragraphs": [
+    "Discussions in the manufacturing category focused on balancing innovative approaches with those that address a genuine industry need. The jury ultimately recognized a route that, while not yet widely adopted, promises to address PV manufacturing’s carbon footprint and emerging challenges around performance, reliability and module weight. Winner: Xilia Group, GF-PU Composite Frame Xilia offers its …"
+   ],
+   "lede": "After announcing our 2026 pv magazine Award winners on Friday, we're taking a closer look at the winners and runners up in each category. Today the manufacturing category is up.",
+   "tags": [
+    "industry"
+   ]
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPYnhkd25YWnFYdWVkeWt6dTMwS3NoYklXRVpvRXdnUTdINmYzR1c4SUhGLW92R3lBV2d0Smk1aTFzNjBfRVhLME5rVjJvbnI2U0hlbERmaDY0VUVaalVTMTVOdkFFN3U2alYyNDNOeGthX1Q0U2pkanBSOUk2OFhQZGl4eHRlSWpqSzl0ekE2czcyck1hZUt6YTJIdmZlVmV0cm1xMXJwel9aZ3RfMFVKaklEejYzbWJtYk15cWNKeW9fWFNnaUpV?oc=5",
+   "title": "EU lawmakers consider British EVs and Asian auto parts as 'Made in Europe'",
+   "source": "Reuters",
+   "desk": "news",
+   "published": "2026-12-09T03:38:45+00:00",
+   "seen": "2026-12-09T05:49:18+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true,
+   "tags": [
+    "policy",
+    "transport"
+   ]
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPM2JpVTdvNWpLNmlTZENnOGpVc2FJQ2VUVEcxanVOSUx5NjRjZDBUZ0F1eVJoMWU2Yk9rXzMxR054Q3VDanQ2WU1QbFBUUm1lR3MtTmFuQy1iVXBwSlN4cHBjQ21CWjJVcGNsTkQxSlNMWUFKVDBiMkNfYWRzelFoZXNFR0QzZk44c1c3WVhSY2p1YXRCUElXTF95LUVyYVp1MmtkTVhEZFN6bjlsYTIwNUVWWXF3VGUxcm5rck1JYUJDdw?oc=5",
+   "title": "French startup Alatyr targets first data centre in space by 2030",
+   "source": "Reuters",
+   "desk": "news",
+   "published": "2026-12-09T03:37:58+00:00",
+   "seen": "2026-12-09T05:49:18+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true,
+   "tags": [
+    "power"
+   ]
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiP0FVX3lxTFB0WkN4V0EyQVlleE9RZk1rRVV3MzRhdEoxU1ZKOS03bThjUlNrR3ZGanhKb2FpSlRMQmFJTlNucw?oc=5",
+   "title": "- Heatmap News",
+   "source": "Heatmap",
+   "desk": "news",
+   "published": "2026-12-09T03:12:15+00:00",
+   "seen": "2026-12-09T05:49:18+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://electrek.co/2026/12/08/tesla-4680-battery-chief-bonne-eggleston-leaves/",
+   "title": "Tesla’s 4680 battery chief exits as cells hold back vehicle production",
+   "source": "Electrek",
+   "desk": "news",
+   "published": "2026-12-09T00:34:13+00:00",
+   "seen": "2026-12-09T05:49:18+00:00",
+   "cats": [
+    "News",
+    "4680",
+    "battery technology",
+    "Tesla",
+    "Tesla Cybertruck"
+   ],
+   "description": "Tesla's 4680 battery cell chief Bonne Eggleston has left the company, even as Tesla says battery supply is what limits how many cars it can build.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://electrek.co/wp-content/uploads/sites/3/2016/03/img_1665-e1457955946161.jpg?quality=82&strip=all&resize=1200,628",
+   "paragraphs": [
+    "Tesla has lost the executive in charge of its in-house 4680 battery cells, the same cells the company says it needs more of to build more cars.",
+    "Bloomberg reported Monday that Bonne Eggleston, Tesla’s vice president of 4680 batteries, quietly left roughly a month ago, citing people familiar with the matter. Neither Eggleston nor Tesla commented on the report.",
+    "Eggleston came up through Tesla’s powertrain group. He started in 2017 as a senior manager for new product introduction, became senior director of the 4680 program in September 2022, and took over the whole cell division in May 2024.",
+    "That promotion came just weeks after Drew Baglino, the engineering SVP who unveiled the 4680 with Elon Musk at Battery Day in 2020, resigned.",
+    "He became the public face of the program after that. In an April 2025 interview with Munro Live, he said Tesla had “not yet found the fundamental process speed limit” of its dry electrode process and claimed the 4680 was now Tesla’s cheapest cell per kWh.",
+    "And when Tesla said early this year that it was dry-coating both the anode and cathode in Austin, Eggleston, by then a VP, wrote that getting dry electrode technology to scale was “just the beginning.”",
+    "The departure lands at a bad time for Tesla’s car business. When it reported Q3 results in October, Tesla told investors that battery availability remained the limiting factor on its vehicle production ramp. Its own list of highlights for the quarter included “Increasing 4680 output to support ramp of Cybercab, Semi & Model Y.”",
+    "Tesla delivered 486,532 vehicles in Q3, down 2% year-over-year. So the company’s own explanation for flat sales is that it can’t get enough cells.",
+    "That’s despite a 4680 factory in Texas that Tesla rates at more than 40 GWh a year. On paper, that’s enough for roughly 500,000 Model Y packs of the 79 kWh “8L” size Tesla now builds with 4680 cells, and Tesla delivered fewer than 500,000 vehicles of every kind last quarter. Most of its cars still run on cells bought from Panasonic, LG and CATL.",
+    "The 4680 was supposed to be Tesla’s big battery advantage. At Battery Day in September 2020, Musk promised five times the energy, six times the power, 16% more range and a path to halving battery costs."
+   ],
+   "lede": "Tesla's 4680 battery cell chief Bonne Eggleston has left the company, even as Tesla says battery supply is what limits how many cars it can build.",
+   "tags": [
+    "transport"
+   ]
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNN1FQdUpSU0dtaUNwRDU3SmowREcxTDV3LWduRDRYanNDRGo1NkNBSmFDSGliX1dhWDFkY2tCSl9wSGhIZHRiaTR1OTVDT1BnWlVlMzBpTDBpWWFJaTk4UC1GZGlfMDdCQnB4dVRGNnNzLWtLdExUXzlhVFVMdmtMV1FlamIzbk1VU0N4bw?oc=5",
+   "title": "Data Center Non-Disclosure Agreements Might Be Going Away",
+   "source": "Heatmap",
+   "desk": "news",
+   "published": "2026-12-09T00:05:51+00:00",
+   "seen": "2026-12-09T05:49:18+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true,
+   "tags": [
+    "power"
+   ]
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQZ1gwX2Z5ZVhVWUdxdlJHWDZfSWtXYWRGRjVCMEVsNEY1bW9lVVlhX1FuYmczbEE2QnAtdUdjMHFGbVZONi00c0RwaGg1MHpfdUt5Ump6ZmVPQlZ5TWs2WnpzVXVFSHNyN1pMVnl2MWJvc2ZSYlB0ejB4anFLRW1fSUJIbm1vcExBVDN6emZkVTVLWjRrbFNINWVNbTZieWI0aGpLVlhsb3RYNWdjQlVrQU5ETk9QaTFncEE?oc=5",
+   "title": "Beyond emission factors꞉ Advancing coal mine methane measurement in Indonesia",
+   "source": "Ember",
+   "desk": "analysis",
+   "published": "2026-12-08T23:04:16+00:00",
+   "seen": "2026-12-09T05:49:18+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://electrek.co/2026/12/08/mitsubishis-new-ev-more-expensive-lease-than-tesla-model-y/",
+   "title": "Mitsubishi’s new EV is even more expensive to lease than a Tesla Model Y",
+   "source": "Electrek",
+   "desk": "news",
+   "published": "2026-12-08T22:20:22+00:00",
+   "seen": "2026-12-09T05:49:18+00:00",
+   "cats": [
+    "News"
+   ],
+   "description": "The 2027 Mitsubishi Eclipse Sportback EV starts at around $40,000, about the same as a Tesla Model Y, but leasing...",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://electrek.co/wp-content/uploads/sites/3/2026/12/Mitsubishi-Eclipse-Sportback-EV-lease-offer.jpeg?quality=82&strip=all&resize=1200,628",
+   "paragraphs": [
+    "Nearly a decade after it stopped selling the i-MiEV in 2017, Mitsubishi is taking another swing at the US electric vehicle market.",
+    "How do the two stack up? Mitsubishi’s electric SUV shares a platform with the Nissan LEAF and uses the same 75 kWh battery that provides an EPA-estimated range of up to 282 miles.",
+    "The standard Tesla Model Y RWD (shown below on the right) offers an EPA range of up to 348 miles. Like the LEAF, Mitsubishi’s Sportback Eclipse EV (shown below on the left) has a built-in NACS port so that you can use Tesla Superchargers without a separate adaptor.",
+    "With DC fast charging of up to 150 kW, it can charge from 10% to 80% in around 35 minutes. The Model Y supports up to 225 kW and can add around 166 miles in 15 minutes.",
+    "The Mitsubishi Eclipse Sportback EV measures 173.8″ long, 82.6″ wide, and 61.3″ tall, with a 105.9″ wheelbase, which is slightly shorter and lower than the Model Y, which measures 188″ long, 63.8″ tall, and 83.8″ wide.",
+    "The Model Y offers more interior space, with up to 74 cubic feet, compared to the Eclipse Sportback EV’s up to 55.5 cubic feet.",
+    "Inside, Mitsubishi’s EV (shown above on the left) features a dual 14.3″ digital driver and infotainment display with wireless Apple CarPlay and Android Auto. The Model Y (shown above on the right) has a larger 16″ center touchscreen, and Tesla runs its own software.",
+    "This car (NOT an SUV like they want to say) is certainly not a serious attempt by Mitsubishi. Period.",
+    "I've always had an interest in Mitsubishi. Probably because they are and have been the underdog forever and they've had some nice products over the years. So when I first read that they would be offering this car, I had a slight interest. Then they introduced the price and I just laughed. Come on, who in their right mind would buy this instead of a Bolt or Equinox EV or Model 3/Y or Hyundai Ioniq 5? And I'm not even a fan of the Tesla \"brand\" or the Ioniq 5. And now this joke of a lease? That's terrible.",
+    "On another note, something that needs to be changed is the way comparisons are made with EV's on range and adding range and then how it's reported. There's zero consistency in any of it. Electrek should be a leader here and begin reporting every EV's ability based on a standardized measure. Stop comparing EV's where you say one adds XYZ miles in XYZ minutes and the next one can go from 10 to 80% in XYZ time and then the next one says 20 to 80% in XYZ time. We need a standard of reporting using 150 KW charging where the cars add (fill in the blank) miles in 20 minutes. This would give the reader and possible buyers the consistent information that's important. Or if not that, then at least something that is consistent from one EV to the next."
+   ],
+   "lede": "Nearly a decade after it stopped selling the i-MiEV in 2017, Mitsubishi is taking another swing at the US electric vehicle market.",
+   "tags": [
+    "transport"
+   ]
+  },
+  {
+   "url": "https://www.latitudemedia.com/news/can-dg-matrix-scale-before-the-sst-crowd-catches-up/",
+   "title": "Can DG Matrix scale before the SST crowd catches up?",
+   "source": "Latitude Media",
+   "desk": "news",
+   "published": "2026-12-08T22:01:13+00:00",
+   "seen": "2026-12-09T05:49:18+00:00",
+   "cats": [
+    "Data centers",
+    "Grid edge",
+    "DG Matrix",
+    "SSTs",
+    "transformers"
+   ],
+   "description": "CEO Haroon Inam says “investor interest is very strong” — which means it’s time to build.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://www.latitudemedia.com/wp-content/uploads/2026/12/Latitude-1920px-32-Image-2026-12-08T163217.305.jpg",
+   "paragraphs": [
+    "Running a typical data center requires a huge amount of supporting equipment: from DC/AC converters to isolation transformers, and uninterruptible power supply systems to batteries. But Haroon Inam, CEO of the solid state transformer company DG Matrix, says his company has shrunk much of that down to a single box.",
+    "“That’s a massive collapse of the existing system,” Inam said in an interview with Latitude Media. “When people see this, they used to say in the beginning, ‘Does this really work, or is this just slides [selling an unproven technology]?’”",
+    "But indeed, the equipment is already in the field, albeit at a small scale so far. As of this writing DG Matrix has built about 20 units, with 11 of them installed and running for about a year and half. Inam says they’ve logged over 100,000 operating hours so far, and are attracting interest from a wide variety of customers. The main issue, Inam says, is whether they can produce enough of them.",
+    "This is a change: In the past, the challenge for solid state transformers has been how to bring costs down. But according to Jefferies analysts, data center developers in the age of the AI boom are willing to pay a premium to bring reliable power online quickly.",
+    "“You have this massive interest in a game changing technology,” said Inam. ”And the reality is that we don’t have a balance sheet to take a billion dollar order right now, so we have to partner with the right folks.”",
+    "The scale of interest DG Matrix is fielding reflects the market opportunity, especially as load growth surges: Traditional transformers work passively, using electromagnetics to convert the unbridled electricity produced by power plants into something controlled enough to use.",
+    "They’re made using grain-oriented electrical steel, a specialized alloy needed for their magnetic cores. Cleveland-Cliffs’ steel mills in Butler, Pennsylvania and Zanesville, Ohio are the only mills producing GOES in the United States. Although the Butler plant is spending millions of dollars on an expansion, clean energy and data center developers still face a long wait to secure transformers.",
+    "SSTs, which convert voltages using computer-controlled electronics, allow for better control over voltages. They’re able to quickly step down medium-voltage electricity as it comes into data centers — and if the growing number of companies building them can scale up quickly enough, they could loosen that bottleneck.",
+    "But meeting the demand is going to require a huge jump in capacity. The SST market has taken off over the past year and DG Matrix’s competition includes Heron Power, which has a larger, higher-voltage system and aims to produce 10,000 units a year starting in 2027. Heron currently has a capacity reservation with the clean energy developer Intersect and the data center developer Crusoe.",
+    "Larger companies like GE Vernova and Hitachi Energy have also gotten in on the game, and Enphase and SolarEdge have also begun to develop SSTs to diversify revenue away from the residential solar market."
+   ],
+   "lede": "CEO Haroon Inam says “investor interest is very strong” — which means it’s time to build.",
+   "tags": [
+    "power"
+   ]
+  },
+  {
+   "url": "https://electrek.co/2026/12/08/tesla-2026-holiday-update-fsd-v15-grok-intel/",
+   "title": "Tesla’s 2026 Holiday Update bundles FSD v15, Grok for older Model 3/Y",
+   "source": "Electrek",
+   "desk": "news",
+   "published": "2026-12-08T21:07:06+00:00",
+   "seen": "2026-12-09T05:49:18+00:00",
+   "cats": [
+    "News",
+    "Full Self-Driving",
+    "Grok",
+    "Tesla",
+    "Tesla FSD",
+    "Tesla Model 3",
+    "Tesla Model Y",
+    "Tesla software update"
+   ],
+   "description": "Tesla's 2026 Holiday Update brings FSD v15 to more owners, Grok to Intel Model 3/Y, Santa Mode, an XL font and a Roadster game. Here's what's in it.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://electrek.co/wp-content/uploads/sites/3/2026/12/tesla-holiday-update-2026-featured.jpg?quality=82&strip=all&resize=1200,628",
+   "paragraphs": [
+    "Tesla has unveiled its 2026 Holiday Update, and “Full Self-Driving” v15 sits at the top of the list. Older Model 3 and Model Y vehicles with Intel chips also finally get Grok.",
+    "The package is bigger than last year’s. Beyond the games and Santa Mode, it adds an XL font, touchscreen seat and mirror controls, and a rear display you can switch off entirely.",
+    "Every December, Tesla bundles features it has been working on into one bigger software update to give owners something new over the break. Last year’s 2025 Holiday Update only had a few cool features, mostly navigation tweaks, a photobooth and a docking game.",
+    "This time, Tesla posted the full list as an article on X, titled “2026 Holiday Release,” and says it’s “rolling out shortly.” Here’s what’s in it, in the order Tesla listed it.",
+    "FSD v15 leads the release. Tesla started sending v15 to a first wave of owners on November 21, and Elon Musk said then that the wide release would come “next month.” This is that release.",
+    "The notes haven’t changed. Tesla claims “25x better handling of safety critical cases,” and adds Tesla Reality View, a live rendering of the drive that shows what FSD plans to do and lets you change it. Route choice at the beginning and end of a trip is now learned from what the fleet prefers, with the rest of the route to follow in later v15 releases.",
+    "On the driving side, Tesla promises it spots signs, animals, debris, potholes and standing water better, and handles speed more naturally in school zones and bad weather. FSD also slows for speed cameras now, and Bike Rack Mode lets you use it with a hitch accessory installed.",
+    "Tesla still hasn’t given a baseline for that 25x figure. Without one, you can’t compare it to v14 or to anything else.",
+    "The post also says nothing about hardware. Tesla has told investors its AI4 computer can run v15, and Musk explained last month that Reality View alone runs on half of one of AI4’s accelerators. HW3 cars run a separate, stripped-down FSD v14 “Lite” branch, and Tesla hasn’t announced any v15 build for them.",
+    "Each Grok Bot can now be spoken to directly, with a quick status view for all of them. Grok will also write and send texts on your behalf, emojis and all."
+   ],
+   "lede": "Tesla's 2026 Holiday Update brings FSD v15 to more owners, Grok to Intel Model 3/Y, Santa Mode, an XL font and a Roadster game.",
+   "tags": [
+    "transport"
+   ]
+  },
+  {
+   "url": "https://www.latitudemedia.com/news/open-circuit-was-the-permitting-bill-a-start-of-a-new-political-era/",
+   "title": "Was the permitting bill a start of a new political era?",
+   "source": "Latitude Media",
+   "desk": "news",
+   "published": "2026-12-08T21:05:00+00:00",
+   "seen": "2026-12-09T05:49:18+00:00",
+   "cats": [
+    "Policy",
+    "U.S. market",
+    "BAAJA",
+    "Congress",
+    "permitting bill",
+    "permitting reform",
+    "Trump administration"
+   ],
+   "description": "After the midterms and passage of the permitting bill, there’s hope for a true shift in results-based politics.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://www.latitudemedia.com/wp-content/uploads/2026/12/Latitude-1920px-32-Image-2026-12-08T121645.293.jpg",
+   "paragraphs": [
+    "Congress just passed the biggest overhaul for federal permitting in decades. It’s a big deal for clean energy, and it’s also the first real reading of the political temperature after the elections.",
+    "Debate over the bill cracked open fault lines between environmental groups and the clean energy industry, moderate Democrats and progressives, and the abundance movement and growth skeptics. Those cracks are only widening.",
+    "After the Democratic midterm election sweep, everyone is claiming a mandate. Green groups say the data center ban is proof that Americans didn’t want the bipartisan permitting bill. Supporters of the bill say that Americans want a government that can actually build things and deliver results.",
+    "The fight reveals a much bigger question: What kind of politics do Americans want right now? And what does that mean for energy and climate policy?",
+    "This week, Pier LaFarge joins Stephen and Jigar for a wide ranging conversation about what the midterms and permitting bill mean for a new kind of politics.",
+    "We dig into the on-the-ground impact of the bill, detail the split between industry and activists, and ask whether results-based politics are truly making a comeback.",
+    "Open Circuit is brought to you by EnergyHub. EnergyHub works with more than 230 utilities to coordinate over 2.6 million DERs and more than 3.6 gigawatts of dispatchable flexibility through a single platform designed to perform when it counts most. See what that looks like at EnergyHub.com.",
+    "Open Circuit is brought to you by Everyday Electric. Everyday Electric simplifies savings at home, helping support a more reliable, affordable grid. Operating the country’s largest residential VPP, it coordinates 6+ GW of capacity across connected products. Learn more at everydayelectric.com.",
+    "Stephen Lacey: Last week, Congress passed the biggest overhaul of federal permitting in decades. It’s a big deal for clean energy, and it’s our first big reading of the political temperature after the elections. And boy, oh boy, did it open up some fault lines. There is now a giant chasm between environmental groups and the clean energy industry, between moderate Dems and progressives, and between the abundance movement and let’s call them growth skeptics. Those splits have always been there, but they’re particularly consequential after the midterm election wave. Everyone is claiming the same mandate. Green groups say the data center ban is proof that Americans rejected Big Tech’s buildout. Permitting supporters say that Americans want a government that actually builds things and delivers results. And so the permitting fight reveals a much bigger question. What kind of politics do Americans want right now, and what does that mean for energy and climate policy?",
+    "So this week on Open Circuit, with the election and permitting bill behind us, we explore an opening for something new. Hey everybody, welcome. I’m Stephen Lacey. I’m the executive editor at Latitude Media. Jigar Shah is the co-founder of Deploy Action and the co-host of Energy Empire. Hi, Jigar."
+   ],
+   "lede": "After the midterms and passage of the permitting bill, there’s hope for a true shift in results-based politics.",
+   "tags": [
+    "policy"
+   ]
+  },
+  {
    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE93NlYxYURFZlR1WExZVThDSTdBeVlfR1hrbURneDZnNGVKWU9ZcExUOV8yQ0hEWjdyLTdpRnhRalJhakVDcHNiNDVsZUs3Tmh1SHJFaW12RkplTE1rNHl1MUpTd1FzbEs0SDdj?oc=5",
    "title": "BAAJA Is Now Law. Here’s What Happens Next.",
    "source": "Heatmap",
@@ -74,8 +405,22 @@
    "published": "2026-12-08T17:57:28+00:00",
    "seen": "2026-12-08T20:30:21+00:00",
    "description": "The pilot-scale partnership could expand to other retail choice states, the companies said last week. Enphase’s CEO sees a durable VPP opportunity.",
-   "ftries": 1,
+   "ftries": 2,
    "lede": "The pilot-scale partnership could expand to other retail choice states, the companies said last week. Enphase’s CEO sees a durable VPP opportunity."
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOZ3hOM0s3N1l0dnNwRXQ2VkJhR1ZIYjNlWWpxdGFQNmh2eG5NZGV5eWh1a0VvVFNyNXBJbmxhSXl1T1pLX1otSVV3T1o4ZTFBX0dqa3J2WjNGX3lob2lzQV9kWjNNY2VuN2JZV1doN0cyZmJnSGlpM2dsakt3c285U3p3Z2Z6SC1Sd2VGakF2dy1jT2RaaG5RSnpRZGlROVlFdzNPdnJBZ2IzMWxVTE1fQ0gyNWNYbzQ?oc=5",
+   "title": "US data center builders lured by Midwest land and speed to power",
+   "source": "Reuters",
+   "desk": "news",
+   "published": "2026-12-08T17:33:02+00:00",
+   "seen": "2026-12-09T05:49:18+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true,
+   "tags": [
+    "power"
+   ]
   },
   {
    "url": "https://www.pv-magazine.com/2026/12/08/sustainability-promising-potential/",
@@ -190,7 +535,7 @@
    "published": "2026-12-08T15:59:59+00:00",
    "seen": "2026-12-08T20:30:21+00:00",
    "description": "Accomplishing our clean energy goals will require financing emerging technologies, rather than solely scaling up technologies that are already bankable, writes Abigail Kaufman at CleanCapital.",
-   "ftries": 1,
+   "ftries": 2,
    "lede": "Accomplishing our clean energy goals will require financing emerging technologies, rather than solely scaling up technologies that are already bankable, writes Abigail Kaufman at CleanCapital.",
    "tags": [
     "power"
@@ -281,7 +626,7 @@
     "shell"
    ],
    "description": "Blake Richetta, chairman and CEO of sonnen Inc. USA, describes the insolvency filing by sonnen GmbH in Germany as \"quite tragic\" but insists the company's US operations remain completely independent of the restructuring and are performing well.",
-   "ftries": 1,
+   "ftries": 2,
    "lede": "Blake Richetta, chairman and CEO of sonnen Inc. USA, describes the insolvency filing by sonnen GmbH in Germany as \"quite tragic\" but insists the company's US operations remain completely independent of the restructuring…",
    "tags": [
     "power"
@@ -360,7 +705,7 @@
     "revenue forecasts"
    ],
    "description": "The Maine Department of Energy Resources (DOER) has launched its first competitive solicitation for battery energy storage system (BESS) projects in the US state.",
-   "ftries": 1,
+   "ftries": 2,
    "lede": "The Maine Department of Energy Resources (DOER) has launched its first competitive solicitation for battery energy storage system (BESS) projects in the US state.",
    "tags": [
     "power"
@@ -374,7 +719,7 @@
    "published": "2026-12-08T14:38:58+00:00",
    "seen": "2026-12-08T20:30:21+00:00",
    "description": "The appeals court’s decision affects the Department of Energy practice of issuing “emergency” orders to keep seven power plants from retiring as scheduled.",
-   "ftries": 1,
+   "ftries": 2,
    "lede": "The appeals court’s decision affects the Department of Energy practice of issuing “emergency” orders to keep seven power plants from retiring as scheduled.",
    "tags": [
     "power"
@@ -682,11 +1027,25 @@
     "lrcap"
    ],
    "description": "Brazil’s long-awaited first competitive solicitations for battery storage resources have awarded contracts for 2,997MW of grid-connected output across 93 projects.",
-   "ftries": 1,
+   "ftries": 2,
    "lede": "Brazil’s long-awaited first competitive solicitations for battery storage resources have awarded contracts for 2,997MW of grid-connected output across 93 projects.",
    "tags": [
     "policy",
     "power"
+   ]
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNa2xOM0hPaUR0ZGJyd2prUGo1ZWx6U1RaSm5wMW9zNndQX1c4cFVwWWs1eFdJM25pZktfZ09Tbksyb1hFNE40eHZ2SmFaRmJZY1ZEdmhOUmlSTElzaFk4bGppdGRIc3RqMTdPdS14aEo0LXp4X21qaGJQRThNLWh2UG1ienJlR21RXzN4LXZFdjdqa3gtYmJWRjd2Y1lGTlI0SGR2OVJqRzVpWkRKZXdVc0Rn?oc=5",
+   "title": "China's Li to visit Britain in latest step towards improved ties",
+   "source": "Reuters",
+   "desk": "news",
+   "published": "2026-12-08T10:59:32+00:00",
+   "seen": "2026-12-09T05:49:18+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true,
+   "tags": [
+    "china"
    ]
   },
   {
@@ -792,7 +1151,7 @@
     "revenue guidance"
    ],
    "description": "Finland-headquartered Merus Power announced its biggest project deal to date and raised its 2026 revenue guidance last week.",
-   "ftries": 1,
+   "ftries": 2,
    "lede": "Finland-headquartered Merus Power announced its biggest project deal to date and raised its 2026 revenue guidance last week.",
    "tags": [
     "china",
@@ -815,7 +1174,7 @@
     "uk"
    ],
    "description": "UK energy regulator Ofgem has confirmed its Final Decision to award 16 long-duration energy storage (LDES) projects with long-term cap-and-floor support.",
-   "ftries": 1,
+   "ftries": 2,
    "lede": "UK energy regulator Ofgem has confirmed its Final Decision to award 16 long-duration energy storage (LDES) projects with long-term cap-and-floor support.",
    "tags": [
     "policy",
@@ -1113,7 +1472,7 @@
     "na-ion"
    ],
    "description": "Sodium-ion is considered the next-most commercially-ready battery chemistry, but there are still gaps to close, writes market analyst Charlotte Gisbourne of PV Tech Research.",
-   "ftries": 2,
+   "ftries": 3,
    "lede": "Sodium-ion is considered the next-most commercially-ready battery chemistry, but there are still gaps to close, writes market analyst Charlotte Gisbourne of PV Tech Research.",
    "tags": [
     "industry",
@@ -1250,6 +1609,20 @@
    "fetched": true
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNNzBPY2l6SThQcm5PWlNrUVNHbUkzWGxaZjVFVkpHT1hDWk80a2F2Ry1lTEtVT2tSOGE5b1E1U0F0SFAtWVpwX0VlV2V4RC1lRFRiYWw1U0RIa01DM2hGZmxkMzVxWGg5UGV4MkVtanlJeFo2cVhjLVl3ZGdDN2FxY05BSzFBVXlLR05zc0FhMExpQjlwYl95Z3dhY2JjUnlIS2RQQS1Ed2FFTE1PTW1taQ?oc=5",
+   "title": "US Home Solar Installs Hit Six-Year Low, Industry Report Says",
+   "source": "Bloomberg",
+   "desk": "news",
+   "published": "2026-12-08T05:01:00+00:00",
+   "seen": "2026-12-09T05:49:18+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true,
+   "tags": [
+    "power"
+   ]
+  },
+  {
    "url": "https://electrek.co/2026/12/07/us-solar-just-hit-300-gw-it-could-double-in-five-years/",
    "title": "US solar just hit 300 GW. It could double in five years.",
    "source": "Electrek",
@@ -1315,6 +1688,32 @@
    "tags": [
     "china",
     "power"
+   ]
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQRnFlRV9Ya2p2d3VBZWd2N1FoaUVqUzZhb3dTcXVQYVpvemlrWTQ3d0JQZ2RUZms2NlduUVdxZkZMSUkwaVdOVU1sVjRCVVB2WnVVbmFyUlVPYmZXZ0xxM1dKamlndS11NFd1YmladlI2RmN6SFNWYWxOWUxCUmxKT2VkX0ktdDNleWx6RzB1dk5DQkxsZHlsdE1HalRyRFdNTWpFRVhGV05qR2pfbmE4VkduOA?oc=5",
+   "title": "Albemarle Takes $2.6 Billion Hit After Australia Plant Shutdown",
+   "source": "Bloomberg",
+   "desk": "news",
+   "published": "2026-12-08T02:42:00+00:00",
+   "seen": "2026-12-09T05:49:18+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQNWJ0MFpGOW41azF3RUN3T19lN2FDaFp4LTJucXRoOVVnbTJTN3Vsd0FRbGhSQkpKZkh0SlpTRDNWaFQ1T2xDOE1xQ1NKd19URDdqSFkxLXdrVUI4LVdFT0Fka0FhOXJld3dOdlMyRkhpbnA5RjBJQ0dsbjhSbnVlVnJPd1FpUFQ2S1FhVlJMVmJtTmQyMmJvSEMzY3RpSmhPMENWYUt6UWl2RGZjd1Q0RHloZGM?oc=5",
+   "title": "Malaysia’s $2 Billion Hydrogen Plant Scrapped After Subsidy Miss",
+   "source": "Bloomberg",
+   "desk": "news",
+   "published": "2026-12-08T00:00:00+00:00",
+   "seen": "2026-12-09T05:49:18+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true,
+   "tags": [
+    "industry",
+    "policy"
    ]
   },
   {
@@ -2950,6 +3349,17 @@
    "fetched": true,
    "image": "https://electrek.co/wp-content/uploads/sites/3/2026/12/einride_snow_MAIN.jpg?quality=82&strip=all&resize=1200,628",
    "lede": "Not content to show up its rivals with its full self driving semi trucks, the Swedish autonomy experts at Einride..."
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNWW80TzlMVkhaVE04SllacEQ5RW1wYUVEbzZUSWhWVVo4eWQyQVI2TXMycEkyWldwQllGa3kxMVRZblU1WTZjTS1BQzNTSVoyQlluazBINXBDUlI5UldIakUxTWNzaU1SYW5lNklDeldDcjJKajhmNDVVTXIwSy1BYUZHeU9sTnpicTh4UkNBcnVOQnhycHpzRWxteTR4QnUtSVY2bWNfaFkyelp3WFBrUkRNdw?oc=5",
+   "title": "Peter Thiel-Backed $2 Billion Startup Bets AI Collars Can Rule Cattle",
+   "source": "Bloomberg",
+   "desk": "news",
+   "published": "2026-12-06T18:00:32+00:00",
+   "seen": "2026-12-09T05:49:18+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
   },
   {
    "url": "https://electrek.co/2026/12/06/why-id-rather-have-a-45-lb-e-bike-than-a-100-mile-e-bike/",
@@ -6988,6 +7398,20 @@
    ]
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPa3NMYzlpRVgxZXBLWHlCT0NOZktldm1aRVI0MHp4NTZ1dXJZN2l5dFhscU1yajVGNjlVRlpSaUswWGFRaHl6YTVoQkcwVmdJWWQ4eDJ6cEZWRFBBbG1IbzN1Vk1Ud2R0TEZCMER2M25yc1FjSmRnNnRKODY1WkVMVFNqOTlMTW4wemdYU2o2MzNkVF90ZE1DX3RBa3NRd2QwQk4wZlZ0NWpZU2NIVkpfNXZXRXFjZjJzeHlieFppWTZ0UW50VXFXUUM3NVdJLVpNSFRrV3JtZWl0VU1u?oc=5",
+   "title": "From coal to batteries: Britain is utilising a third of its retired coal power sites for battery storage",
+   "source": "Ember",
+   "desk": "analysis",
+   "published": "2026-12-03T00:39:15+00:00",
+   "seen": "2026-12-09T05:49:18+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true,
+   "tags": [
+    "power"
+   ]
+  },
+  {
    "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNaDlqQUw2WUVJT0tKZmNVSWsydWhGWE5pY05IcVRuUlpJR0ZXN2Q3bkhIOEIxanpNT2ctbndadndHSTJrV1RhSldsZXJRUGJMREZPQzNxOHVBX3VLVHBEVWxvd3MxbTRtanVUekZ2N1l3dVZXQ2NCU0tOaTJrc3JLV1RnWnRhdjRCU1NuSm50eUFBdEdBTWo3dy0yVThIU2xpbW50OGlUTHVpQ3Rlcm1UaFpSN09zcjZjTnk0ZFhxeGpidElPMXRhbVB5UjF0TEc1WEVKeHNUbTZxQzg?oc=5",
    "title": "From coal to batteries: Britain is utilising a third of its retired coal power sites for battery storage",
    "source": "Ember",
@@ -10772,6 +11196,17 @@
    ]
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNUkI2bVNuMkIyVEhYV0M5UWxDS1V4SUo5ejNTQVNCdC00LVUtQmRkVXhFWXE3T0paVXZzQ3ZMT1dLbWhqazEwcHpWRVduN0xOdFpuQjExdWRVQ1JYLVpjbXlZNEtKcFIzMGx4YWRjbzZEQzVXMmppVXYtOTl5VllLbHdPUnBuRnBaOUd5c1BLZTZXc1VtNElSS2UtVlJpeHpVeFhCcVc5SU5WMHhQcXJjamNuM0lLTjJxZVBsVEotUU02dzQ?oc=5",
+   "title": "Investor certainty and community support are key to Indonesia- Singapore power trade",
+   "source": "Ember",
+   "desk": "analysis",
+   "published": "2026-11-30T11:18:20+00:00",
+   "seen": "2026-12-09T05:49:18+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://www.energy-storage.news/the-wave-is-about-to-breach-us-bess-deployments-top-500mwh-in-more-than-12-states-in-2026/",
    "title": "‘The wave is about to breach’: US BESS deployments top 500MWh in more than 12 states in 2026",
    "source": "Energy-Storage.news",
@@ -10841,491 +11276,6 @@
    "tags": [
     "power"
    ]
-  },
-  {
-   "url": "https://www.pv-magazine.com/2026/11/30/pacific-hydro-puts-2-3-gw-australian-renewables-portfolio-up-for-sale/",
-   "title": "Pacific Hydro puts 2.3 GW Australian renewables portfolio up for sale",
-   "source": "pv magazine",
-   "desk": "news",
-   "published": "2026-11-30T10:15:00+00:00",
-   "seen": "2026-11-30T11:38:15+00:00",
-   "cats": [
-    "Markets & Policy",
-    "Energy Storage",
-    "Utility-scale"
-   ],
-   "description": "Pacific Hydro, an Australian renewables company owned by China's State Power Investment Corp. (SPIC), has launched a sale process for a 2.3 GW portfolio of solar, wind and energy storage projects.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://www.pv-magazine.com/wp-content/uploads/2026/11/Haughton-Solar-Farm.jpeg",
-   "paragraphs": [
-    "Pacific Hydro, a subsidiary of China’s SPIC, has commenced a structured sale process for its Australian renewable energy development portfolio as part of plans to maximize the performance of its existing generation and storage assets.",
-    "The portfolio comprises solar, wind, battery energy storage and pumped hydro projects under development across Queensland and Victoria, representing approximately 2.3 GW of potential capacity.",
-    "Included in the portfolio is the proposed 300 MW Haughton Solar Farm Stage 2 and a co-located 200 MW/400 MWh battery energy storage system (BESS) near Townsville in northern Queensland. It also includes the 201 MW/866 MWh Bendigo and Lang Lang BESS projects in Victoria, along with wind development and a pumped hydro project.",
-    "Pacific Hydro Chief Operating Officer Simon Maan said the decision to sell the projects follows a review of the company’s long-term strategic priorities and reflects a realignment of its investment priorities rather than a change in the company’s assessment of the commercial potential of the development portfolio.",
-    "“Our focus is on maximizing the performance of our existing generation assets and pursuing investment opportunities that offer a clearer pathway to construction and operation,” he said.",
-    "Pacific Hydro owns and operates wind, solar and hydropower assets totaling more than 660 MW and 130 MWh of battery energy storage in Victoria, Queensland, Western Australia, South Australia and New South Wales. It also owns retailer Tango Energy, which has more than 150,000 customers.",
-    "The company said the sale of the development portfolio is part of a strategic shift away from long-term, early-stage project development toward renewable energy generation, asset operations, energy retail and investment in more advanced projects.",
-    "“This is a change in our strategic focus, not a change in our long-term commitment to Australia,” Maan said. “We remain open to opportunities to expand our generation portfolio through investment in, acquisition of, or construction of more advanced renewable energy projects.”",
-    "Pacific Hydro is now looking to identify suitable buyers and said it will consider partnerships and alternative commercial arrangements that could support the progression and delivery of projects within the development portfolio.",
-    "The company also confirmed it will retain full ownership of its local retail electricity business, Tango Energy."
-   ],
-   "lede": "Pacific Hydro, an Australian renewables company owned by China's State Power Investment Corp. (SPIC), has launched a sale process for a 2.3 GW portfolio of solar, wind and energy storage projects.",
-   "tags": [
-    "china",
-    "policy",
-    "power"
-   ]
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxON04xQzczNXhMSTdiaTlvdWs1RVJHT3JKRzV6ZUdKR0hybk1LVV9OVEhIVjRpXy1zM0FBU3hWQUFTQ0lmaThvUkstZEFEWi1obnFYME10ZkxEMHN5ckRsSTBkUXhoMTU5WFlIME1ibDJ1UUxfWVNTV0lWUXdYbHlCWlJ0TXVuaTIxb2hnVnhUOHU3MERTMzQzbThmTjh0aVRZaU1BWWl3NnVBUXZTclgxVU53ajk?oc=5",
-   "title": "Spanish Conservatives Win, Look to Govern With Far-Right Vox",
-   "source": "Bloomberg",
-   "desk": "news",
-   "published": "2026-11-30T10:13:21+00:00",
-   "seen": "2026-11-30T11:38:15+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://www.pv-magazine.com/2026/11/30/romania-targets-70-smart-meter-coverage-by-2028/",
-   "title": "Romania targets 70% smart meter coverage by 2028",
-   "source": "pv magazine",
-   "desk": "news",
-   "published": "2026-11-30T10:13:20+00:00",
-   "seen": "2026-11-30T11:38:15+00:00",
-   "cats": [
-    "Markets & Policy",
-    "Commercial & industrial",
-    "Europe",
-    "Residential"
-   ],
-   "description": "Romania's distribution operators plan to integrate more than 3.35 million additional consumption points into smart metering systems over the next two years, according to the country's energy regulator.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://www.pv-magazine.com/wp-content/uploads/2026/05/amadeus-moga-hUChQE8I4z8-unsplash-scaled-e1779097857676.jpg",
-   "paragraphs": [
-    "Romania’s energy regulator ANRE has updated its national smart meter rollout schedule with a national target of 70% smart meter coverage across the country’s electricity consumption points by Dec. 31, 2028.",
-    "The updated schedule, approved by ANRE’s Regulatory Committee last week, sees distribution operators committing to integrate more than 3.35 million additional consumption points into smart metering systems by the end of 2028.",
-    "The target comprises the integration of around 1.36 million consumption points next year and almost 2 million the year after.",
-    "ANRE data states that over 3.57 million consumption points were integrated into smart metering systems by the end of last year, equivalent to around 34.5% of the national total. The cumulative implementation rate by the end of last year was approximately 98% of the target set under ANRE’s previous rollout schedule.",
-    "Progress varies across Romania’s eight distribution areas, with four concession areas exceeding their cumulative targets at the end of 2025. Under the 2028 target, coverage targets for the eight areas range from 52% to 86%.",
-    "ANRE’s latest statement says it has reviewed the technical documentation, proposed investments and cost-benefit analyses submitted for all eight concession areas, with the updated plans taking into account network modernisation needs and available European funding.",
-    "The regulator also highlighted funding opportunities through the EU’s Modernisation Fund, which it said could help accelerate investments in smart metering infrastructure and narrow implementation gaps between different regions.",
-    "The rollout of smart meters helps to enable billing based on actual electricity consumption without the need for periodic meter readings or consumer-submitted readings, allowing customers to monitor consumption in greater detail. Smart meters can also help distribution operators identify supply interruptions more quickly.",
-    "ANRE says it will monitor implementation of the revised schedule and verify that distribution operators meet their commitments. Failure to comply with regulatory obligations could result in sanctions, the regulator warned.",
-    "Figures published by ANRE last month put Romania’s renewable project pipeline at in excess of 114 GW, including 16.2 GW of projects backed by connection contracts, building permits and establishment authorisations."
-   ],
-   "lede": "Romania's distribution operators plan to integrate more than 3.35 million additional consumption points into smart metering systems over the next two years, according to the country's energy regulator.",
-   "tags": [
-    "policy"
-   ]
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBzenFXOGxVQnU2alpyTDhxRXBGNmdqN0I2NXNHbm1TRHNNdkZpeGJBUEgwNThvd25jcWM1QkxyMExORHlvRGcwVV9MUlhYVFVVQWYxb3FXVGlqb0c0VXZVMWFTRHNZdnQ1NlZvZmt2a3ZfSjNp?oc=5",
-   "title": "Transcript: How to Think About Climate Giving in 2026",
-   "source": "Heatmap",
-   "desk": "news",
-   "published": "2026-11-30T10:00:33+00:00",
-   "seen": "2026-11-30T11:38:15+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://www.utilitydive.com/spons/from-pipeline-to-power-what-will-determine-which-data-center-projects-get/875432/",
-   "title": "From pipeline to power: What will determine which data center projects get built?",
-   "source": "Utility Dive",
-   "desk": "news",
-   "published": "2026-11-30T10:00:00+00:00",
-   "seen": "2026-11-30T11:38:15+00:00",
-   "description": "Proposed capacity is only part of the picture. Understand which projects can secure power and what that means for utilities and large-load consumers.",
-   "ftries": 3,
-   "lede": "Proposed capacity is only part of the picture. Understand which projects can secure power and what that means for utilities and large-load consumers.",
-   "tags": [
-    "power"
-   ]
-  },
-  {
-   "url": "https://www.utilitydive.com/spons/why-ferc-order-1920-demands-a-common-language-for-transmission-planning/874842/",
-   "title": "Why FERC Order 1920 demands a common language for transmission planning",
-   "source": "Utility Dive",
-   "desk": "news",
-   "published": "2026-11-30T10:00:00+00:00",
-   "seen": "2026-11-30T11:38:15+00:00",
-   "description": "FERC Order 1920 has officially moved transmission planning from a technical exercise to a high-stakes regulatory requirement affecting transmission planning.",
-   "ftries": 3,
-   "lede": "FERC Order 1920 has officially moved transmission planning from a technical exercise to a high-stakes regulatory requirement affecting transmission planning.",
-   "tags": [
-    "policy",
-    "power"
-   ]
-  },
-  {
-   "url": "https://www.utilitydive.com/spons/why-most-mro-rfps-miss-the-point/874859/",
-   "title": "Why most MRO RFPs miss the point",
-   "source": "Utility Dive",
-   "desk": "news",
-   "published": "2026-11-30T10:00:00+00:00",
-   "seen": "2026-11-30T11:38:15+00:00",
-   "description": "Your MRO RFP isn't a pricing problem. It's a process problem. Here's how to fix it.",
-   "ftries": 3,
-   "lede": "Your MRO RFP isn't a pricing problem."
-  },
-  {
-   "url": "https://www.energy-storage.news/2-5gwh-kerang-bess-leads-week-of-storage-backed-epbc-act-referrals-in-australia/",
-   "title": "2.5GWh Kerang BESS leads week of storage-backed EPBC Act referrals in Australia",
-   "source": "Energy-Storage.news",
-   "desk": "news",
-   "published": "2026-11-30T09:53:48+00:00",
-   "seen": "2026-11-30T11:38:15+00:00",
-   "cats": [
-    "News",
-    "australia",
-    "battery energy storage",
-    "battery storage",
-    "bess",
-    "co-location",
-    "energystorageaus",
-    "epbc"
-   ],
-   "description": "Seven renewable energy projects, each including BESS, entered Australia's EPBC Act process over the past week.",
-   "ftries": 3,
-   "lede": "Seven renewable energy projects, each including BESS, entered Australia's EPBC Act process over the past week.",
-   "tags": [
-    "power"
-   ]
-  },
-  {
-   "url": "https://www.energy-storage.news/the-best-battery-site-in-spain-already-has-a-solar-plant-on-it/",
-   "title": "The best battery site in Spain already has a solar plant on it",
-   "source": "Energy-Storage.news",
-   "desk": "news",
-   "published": "2026-11-30T09:40:49+00:00",
-   "seen": "2026-11-30T11:38:15+00:00",
-   "cats": [
-    "Features",
-    "Guest blog",
-    "co-location",
-    "grid",
-    "grid connection",
-    "solar-plus-storage",
-    "spain"
-   ],
-   "description": "Already-connected solar PV plants are a great opportunity for deploying BESS in Spain, writes Ignacio López Martín from developer Capflex Energía.",
-   "ftries": 3,
-   "lede": "Already-connected solar PV plants are a great opportunity for deploying BESS in Spain, writes Ignacio López Martín from developer Capflex Energía.",
-   "tags": [
-    "power"
-   ]
-  },
-  {
-   "url": "https://www.pv-magazine.com/2026/11/30/european-power-suppliers-call-for-lower-taxes-on-electricity-bills/",
-   "title": "European power suppliers call for lower taxes on electricity bills",
-   "source": "pv magazine",
-   "desk": "news",
-   "published": "2026-11-30T09:30:00+00:00",
-   "seen": "2026-11-30T11:38:15+00:00",
-   "cats": [
-    "Markets & Policy",
-    "Commercial & industrial",
-    "Utility-scale"
-   ],
-   "description": "European governments should strip non-energy costs from electricity bills and focus support on energy-poor households instead of intervening broadly in power markets, says Brussels-based industry association Eurelectric.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://www.pv-magazine.com/wp-content/uploads/2026/11/dimitry-anikin-Nd-iUw6DtGY-unsplash-scaled.jpg",
-   "paragraphs": [
-    "European governments should cut electricity taxes and levies to the minimum permitted levels where fiscal space allows, according to new analysis by Eurelectric. The power industry association made the call in a freshly released paper setting out how suppliers can support customers through the transition and where government action is needed.",
-    "The group published the paper as its retail committee met in Dublin to discuss measures to address energy prices. It said energy affordability and electrification feature prominently on the agenda of Ireland’s rotating presidency of the Council of the European Union.",
-    "Eurelectric said the shift to a secure, decarbonized energy system will require investment in clean generation, grids, flexibility, and storage. It said households also face upfront electrification costs, including electric vehicles, heat pumps, and batteries.",
-    "“Europe needs to massively invest in electrification to achieve energy independence and a more efficient energy system over time,” said Kristian Ruby, secretary general of Eurelectric. “As we move forward with this transition, we have to make sure consumers can benefit along the way.”",
-    "The paper sets out three areas for government action. First, Eurelectric called for non-energy-related costs to be removed from electricity bills and for taxes and levies to be rebalanced away from electricity. The group said electricity is disproportionately taxed in many member states despite being the cleanest and most efficient form of final energy. Alongside lower taxes, it called for targeted exemptions for consumers in energy poverty where necessary.",
-    "Second, the group said governments should tackle energy poverty through targeted social policies and structural measures aimed at the households that need them most, rather than through broad intervention in electricity markets. It cited Ireland’s Energy Engage Code as an example of a national approach designed to support a fair and equitable market for consumers and suppliers.",
-    "Third, Eurelectric said policymakers should remove barriers to market-based supply prices, arguing that competitive prices and effective price signals are needed to reward flexibility, encourage efficient consumption, and let consumers participate more actively in the electricity system.",
-    "Eurelectric said Europe’s electricity suppliers are committing to help consumers manage electricity costs and reap the benefits of electrification. Its release did not set out specific commitments or targets.",
-    "“As the main interface between millions of households and the electricity market, we are committed to helping consumers navigate the transition,” said John MacNamara, chief executive officer of the Electricity Association of Ireland, ahead of the Dublin meeting. “Support can take many forms, from providing clear information and supporting energy efficiency to making electrification easier and enabling customers to participate more actively in the electricity system.”",
-    "The European Commission’s Electrification Action Plan, published in July, aims to raise electricity’s share of final energy demand from 23% to 46% by 2040 and to narrow the price gap between electricity and fossil fuels. The commission published it alongside a proposal that would let EU countries reduce network charges for certain consumer groups and taxes for energy-intensive businesses."
-   ],
-   "lede": "European governments should strip non-energy costs from electricity bills and focus support on energy-poor households instead of intervening broadly in power markets, says Brussels-based industry association Eurelectric.",
-   "tags": [
-    "policy",
-    "power",
-    "transport"
-   ]
-  },
-  {
-   "url": "https://www.energymonitor.ai/news/hsbc-am-unveils-vantura-energy/",
-   "title": "HSBC AM unveils Vantura Energy renewables platform in Australia",
-   "source": "Energy Monitor",
-   "desk": "news",
-   "published": "2026-11-30T09:17:08+00:00",
-   "seen": "2026-11-30T11:38:15+00:00",
-   "cats": [
-    "News"
-   ],
-   "description": "HSBC AM has launched a new platform, Vantura Energy, following its acquisition of ib vogt’s Australian renewable energy business.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://www.energymonitor.ai/wp-content/uploads/sites/2/2026/11/Solar-and-BESS-EM-30-11-26.jpg",
-   "paragraphs": [
-    "HSBC Asset Management (AM) has launched a new platform, Vantura Energy, following its acquisition of ib vogt’s Australian renewable energy business.",
-    "The new entity will take on a seed portfolio exceeding 2GW of hybrid solar and battery energy storage projects under development.",
-    "Combine business intelligence and editorial excellence to reach engaged professionals across 36 leading media platforms.",
-    "Vantura Energy will operate as a developer and independent power producer focused on scaling up renewable generation and storage.",
-    "According to HSBC AM, the platform’s strategy will include delivering its current pipeline, pursuing additional acquisitions, and developing new projects across Australia.",
-    "The team leading Vantura Energy has managed more than 15GW of renewable energy developments in the past.",
-    "The investment in Vantura Energy forms part of HSBC AM’s Energy Transition Infrastructure (ETI) team’s approach, which is concentrated on mid-market, value-added energy transition infrastructure in the Asia Pacific region.",
-    "Other investments by the ETI team include Tekoma Energy, which develops renewables in South Korea and Japan, and SP Mobility, a charge point operator in Singapore.",
-    "HSBC AM Asia Pacific ETI managing principal Rowan te Kloot said: “Vantura Energy offers an attractive opportunity to invest in Australia’s energy transition through an established platform, an experienced team, and a diversified seed portfolio of renewable generation and storage projects.",
-    "“We look forward to supporting its transition into an integrated independent power producer that delivers clean energy solutions to Australian consumers and long-term value for our investors.”"
-   ],
-   "lede": "HSBC AM has launched a new platform, Vantura Energy, following its acquisition of ib vogt’s Australian renewable energy business."
-  },
-  {
-   "url": "https://www.pv-magazine.com/2026/11/30/sinko-launches-r32-heat-pump-system-for-commercial-buildings/",
-   "title": "Sinko launches R32 heat pump system for commercial buildings",
-   "source": "pv magazine",
-   "desk": "news",
-   "published": "2026-11-30T09:08:20+00:00",
-   "seen": "2026-11-30T11:38:15+00:00",
-   "cats": [
-    "Technology & Products",
-    "Commercial & industrial",
-    "Heat pumps"
-   ],
-   "description": "The Japanese manufacturer has developed a heat pump system combining outdoor units with direct expansion air handling units. The new product reportedly reduces refrigerant charge by an average of 21% compared to conventional R410A-based systems.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://www.pv-magazine.com/wp-content/uploads/2026/11/upscaled_2x.png",
-   "paragraphs": [
-    "Japanese air conditioning equipment manufacturer Sinko Industries has launched a new heat pump air conditioning system based on difluoromethane (R32) refrigerant.",
-    "Dubbed Heat Pump Air Conditioner II A, the new product combines outdoor heat pump units with direct expansion (DX) air handling units (AHUs) and is designed for commercial and industrial air conditioning applications.",
-    "The system is available with outdoor unit configurations ranging from 8 HP to 54 HP, equivalent to approximately 22 kW to 150 kW of cooling capacity based on conventional industry ratings. Multiple units can be combined to achieve a total capacity of up to 756 kW.",
-    "The system supports airflow rates ranging from 1,500 m³/h to 40,000 m³/h and can be customized depending on building requirements and installation conditions.",
-    "According to the manufacturer, the new heat pump system can supply air at temperatures of up to 40 C in heating mode and as low as 10 C in cooling mode, with the latter intended to meet high latent cooling loads.",
-    "The company also claims the new system requires, on average, 21% less refrigerant than its R410A-based counterparts.",
-    "The heat pump relies on a sequential defrosting mechanism that enables multiple outdoor units to perform defrosting operations at different times, reportedly minimizing fluctuations in supply air temperature during winter operation.",
-    "The system features separate refrigerant circuits and divided heat exchanger coil sections, which reduce the amount of refrigerant charged into each circuit.",
-    "The AHUs are available in two configurations for indoor and outdoor installation, respectively. Both feature direct-drive plug fans and corrosion-resistant stainless steel frames.",
-    "The manufacturer said the system is suitable for applications in offices, hospitals, factories, warehouses, hotels, schools and large commercial facilities."
-   ],
-   "lede": "The Japanese manufacturer has developed a heat pump system combining outdoor units with direct expansion air handling units.",
-   "tags": [
-    "industry"
-   ]
-  },
-  {
-   "url": "https://www.pv-magazine.com/2026/11/30/denmark-proposes-large-scale-solar-park/",
-   "title": "Denmark proposes large-scale solar park",
-   "source": "pv magazine",
-   "desk": "news",
-   "published": "2026-11-30T09:01:44+00:00",
-   "seen": "2026-11-30T11:38:15+00:00",
-   "cats": [
-    "Applications & Installations",
-    "Batteries",
-    "Denmark",
-    "Energy Storage",
-    "Utility-scale"
-   ],
-   "description": "A 757-hectare area in northern Denmark could accommodate solar PV and battery storage installations with annual electricity generation of up to 757 GWh.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://www.pv-magazine.com/wp-content/uploads/2026/08/detait-Rfj1CfjbnDY-unsplash-scaled-e1788164329588.jpg",
-   "paragraphs": [
-    "Denmark’s Plan and Rural Development Agency (PLST) has put forward plans for a state energy park covering 757 hectares in the northern Jammerbugt municipality.",
-    "The agency published a draft designation and environmental report that backs the development of a state energy park comprising a solar installation with accompanying battery storage.",
-    "“The purpose is to promote solar cell plants with technical facilities, including batteries, as part of the goal of quadrupling solar and wind production on land by 2030,” PLST’s listing says.",
-    "The area was originally submitted for designation covering both solar and wind power in 2022 but the proposal has since been revised to focus exclusively on solar installations. Jammerbugt municipal council approved the revised designation on Aug. 27, 2026.",
-    "The environmental report estimates the area could accommodate installations producing between 568 GWh and 757 GWh of electricity annually, based on an assumed yield of 750 MWh to 1,000 MWh per hectare per year. On this basis, it says the climate effect of the project is “significantly positive”.",
-    "The assessment also concludes that all negative impacts of the proposed park are “non-significant”. The land designated for the plant is a sparsely populated, flat, low-lying area, according to the report, 91.8% of which is registered as cultivated fields. There are 22 existing wind turbines within the landscape, 19 of which are located within the proposed boundary.",
-    "The draft designation also establishes minimum distances for solar installations to nearby settlements and residential properties. These limits include 150 metres to villages, holiday-home areas and allotment-garden areas, while minimum distances to individual residences vary according to the number of sides surrounded by solar installations.",
-    "PLST’s proposal is being developed under Denmark’s law governing state-designated energy parks, which entered into force on Jul. 1, 2024. The legislation is intended to facilitate renewable energy development through designated areas with improved conditions for the deployment of solar and wind power, while taking into account other societal interests in land use.",
-    "Denmark deployed 337 MW of solar over the first half of the year, taking cumulative capacity to around 5.4 GW.",
-    "This content is protected by copyright and may not be reused. If you want to cooperate with us and would like to reuse some of our content, please contact: [email protected]."
-   ],
-   "lede": "A 757-hectare area in northern Denmark could accommodate solar PV and battery storage installations with annual electricity generation of up to 757 GWh.",
-   "tags": [
-    "power"
-   ]
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNQWh3Q1dPSXBKeWRoSk81MlY5MzN1RzRMRmxSVHZ0alFVVWFTN3A5VzVKa3hzZGtTMU00RE5QNGttWFcwY2NZTXZzMFhpQlowbUhtdWZINVBGakNraTdDMFpmQWh6ZUZiUzU5V1pGUWtEd2Y5ZHVQQWtyUXZSeXQ2Y2ZyaGtDVVlidTZsSEtSYVpkQ2JPeVFiVC1qNFNjN1BrakZibTlpRGVmRVhmbEU4Yw?oc=5",
-   "title": "National Grid reveals $15.7 billion UK energy investment plan",
-   "source": "Reuters",
-   "desk": "news",
-   "published": "2026-11-30T08:39:43+00:00",
-   "seen": "2026-11-30T11:38:15+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true,
-   "tags": [
-    "power"
-   ]
-  },
-  {
-   "url": "https://www.energymonitor.ai/news/australia-launches-5gw-cis-tender/",
-   "title": "Australia launches 5GW renewable energy tender for NEM regions",
-   "source": "Energy Monitor",
-   "desk": "news",
-   "published": "2026-11-30T08:33:44+00:00",
-   "seen": "2026-12-01T02:08:33+00:00",
-   "cats": [
-    "News"
-   ],
-   "description": "Australia opens a CIS tender seeking up to 5GW of additional renewable power generation across NEM regions, excluding New South Wales.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://www.energymonitor.ai/wp-content/uploads/sites/2/2026/11/High-voltage-lines.jpg",
-   "paragraphs": [
-    "The Australian government has opened a new tender under its Capacity Investment Scheme (CIS), seeking up to 5GW of additional renewable energy generation across regions covered by the National Electricity Market (NEM), with the exception of New South Wales.",
-    "The application window for this round, known as CIS Tender 12, opened on 27 November and will remain available for approximately ten weeks to accommodate the holiday period and allow for comprehensive submissions.",
-    "Combine business intelligence and editorial excellence to reach engaged professionals across 36 leading media platforms.",
-    "It aims to expand the nation’s supply of clean energy, with the government indicating that the selected projects will contribute to a more reliable and affordable electricity system for both households and businesses.",
-    "Projects in New South Wales are excluded from this round, as developers in that state are being directed to participate in forthcoming NSW-specific tenders.",
-    "For the first time in a NEM generation tender, the government is requiring applicants to begin the assessment process under the new Developer Rating Scheme (DRS).",
-    "The DRS, which operates independently, is intended to provide greater transparency regarding renewable energy developers’ conduct and track record.",
-    "Bidders must show they have initiated the DRS process by submitting a signed letter of engagement with the scheme provider before lodging their applications.",
-    "A dedicated allocation within the tender, the First Nations Set Aside, has also been introduced.",
-    "This reserves capacity for projects that include at least 5% First Nations equity participation or an equivalent revenue-sharing arrangement."
-   ],
-   "lede": "Australia opens a CIS tender seeking up to 5GW of additional renewable power generation across NEM regions, excluding New South Wales.",
-   "tags": [
-    "policy",
-    "power"
-   ]
-  },
-  {
-   "url": "https://www.canarymedia.com/articles/utilities/public-power-ballot-measures-challenges",
-   "title": "Americans are mad at utilities, but public-power measures keep failing",
-   "source": "Canary Media",
-   "desk": "news",
-   "published": "2026-11-30T08:30:00+00:00",
-   "seen": "2026-11-30T11:38:15+00:00",
-   "description": "Communities in Michigan and Washington voted against taking over their local grids — showing how hard it is to create a public power utility in the 21st…",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://img.canarymedia.com/content/uploads/FranKorten.jpg?auto=compress%2Cformat&crop=focalpoint&fit=crop&fp-x=0.5&fp-y=0.5&h=630&q=82&w=1200&s=284f1aa68c43b2c1449270bb6f9ce97a",
-   "paragraphs": [
-    "Climate activists around the country saw this month’s midterm elections as a win. From congressional seats to governors’ mansions to local offices, progressive candidates leveraged voters’ frustration with the rising cost of living, especially high power bills, to defeat fossil fuel-friendly challengers.",
-    "But voters in two communities — Ann Arbor, Michigan, and Kitsap County, Washington — also rejected an idea that some say can address both climate change and affordability: replacing for-profit utilities with publicly owned ones.",
-    "On average, public utilities in the country charge lower electric rates and offer more reliable service than for-profit providers. Advocates contend that by being accountable to communities, they could transition to cleaner forms of energy faster than their counterparts beholden to shareholders and bottom lines.",
-    "Despite being in different regions of the country, the two community efforts unfolded in eerily similar ways. In each, private utilities spent roughly $ 2 million on local opposition campaigns, even using identical terms, like ​ “ too costly” and ​ “ too risky.” In the end, both initiatives failed, sharing the same fate as the vast majority of recent public power efforts around the country.",
-    "These results highlight the unique challenges of creating a new public power utility in the 21 st century. A century ago, building a new public utility meant building a new grid. Today, it means buying out the poles and wires already owned by a for-profit utility, a process that more closely resembles a hostile takeover.",
-    "Public power has been an important part of Washington’s history for almost as long as Washington has been a state. But the movement really took off in the 1930 s, triggered by two major events. First, a citizen-led state ballot initiative gave every community the right to form its own public utility district, or PUD. These new public agencies, run by elected commissioners, were empowered to provide power, water, and eventually internet to their constituents without taking a profit. Soon after, Congress created the Bonneville Power Administration, a New Deal-era agency that sold hydropower from the Columbia River. The new agency was required to give public utilities first dibs on its cheap hydropower, causing dozens of power districts to pop up around the state in the following decades.",
-    "It was in this golden age that Kitsap County — a community on the small peninsula across the Puget Sound from Seattle — formed its own public utility district intended to provide electricity. But the outbreak of World War II a few years later delayed that effort for long enough that its authorization expired. Today, the utility district oversees water and internet infrastructure but allows a private utility called Puget Sound Energy to provide power.",
-    "By the 1950 s, the red-scare movement took aim at public power. Private utility groups ran ads in national magazines. ​ “ It was ​ ‘ creeping communism,’ and had pictures of Russian dictators,” said Steve Johnson, the former executive director of the Washington Public Utility Districts Association. Since then, public power has been in a dry spell, with most community efforts failing in Washington and across the U.S."
-   ],
-   "lede": "Climate activists around the country saw this month’s midterm elections as a win.",
-   "tags": [
-    "policy",
-    "power"
-   ]
-  },
-  {
-   "url": "https://www.canarymedia.com/articles/heat-pumps/record-oil-prices-heat-pumps-new-england",
-   "title": "Record oil prices boost heat pumps in New England",
-   "source": "Canary Media",
-   "desk": "news",
-   "published": "2026-11-30T08:30:00+00:00",
-   "seen": "2026-11-30T11:38:15+00:00",
-   "description": "Unlike in most of the U.S., lots of homes in the Northeast rely on heating oil to endure the winter. Now, soaring prices have more people considering heat…",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://img.canarymedia.com/content/uploads/Heat-pump-on-yellow-wall-Seattle_Flickr.jpg?auto=compress%2Cformat&crop=focalpoint&fit=crop&fp-x=0.5&fp-y=0.5&h=630&q=82&w=1200&s=2ec387434bd079d4a99183ade3535bf3",
-   "paragraphs": [
-    "Four years ago, Kevin Malone and his wife bought a 100 -year-old home in Attleboro, Massachusetts. It came with an oil-burning heating system that had years of life left in it. After paying last winter’s skyrocketing heating oil prices, however, the couple decided the oil system was simply too expensive to rely on. So they relegated the fossil-fueled appliance to backup status and purchased a new, superefficient heat pump to handle most of their heating needs.",
-    "“ Every month we’d get slammed with an additional $ 300 to $ 400 oil bill,” he said of the economics behind his decision. Now, ​ “ I feel pretty good about going into the winter.”",
-    "Malone’s family is not the only one turning to heat pumps as the war in the Middle East drives heating oil prices to nearly $ 6 per gallon, up from about $ 3. 70 at this time last year. Even though New England electricity prices are among the highest in the country, making the switch to an air-source heat pump can save many households hundreds of dollars each winter — especially at today’s oil prices.",
-    "Though it’s too early for official numbers, heat pump installers report an influx of business they say is directly connected to the very high costs of warming homes with oil.",
-    "“ Unfortunately, the price of oil is really driving adoption,” said Nate Bowie, regional vice president at ReVision Energy, which installs heap pumps and solar systems in Maine, Massachusetts, and New Hampshire. ​ “ There’s no doubt about it.”",
-    "Heating oil is used widely in homes throughout the Northeast, but it’s rare in any other region aside from Alaska. Roughly half the households in Maine depend on oil for winter warmth, and in New Hampshire and Vermont oil is a more common heating fuel than natural gas. Together, some 1. 8 million New England households will have to figure out how to pay for multiple oil deliveries that could easily top $ 1, 000 each this year.",
-    "Heating oil is also the most emissions-intensive home heating fuel in common use, putting out 29 % more carbon dioxide per British thermal unit than natural gas. Getting more households to ditch oil in favor of air-source heat pumps — whose only emissions come from the electricity used to power them — has therefore been a climate priority in the region for years.",
-    "Maine’s first heat pump incentives were introduced in 2012. They expanded over the years, helping the state reach its goal of installing 100, 000 heat pumps by 2025 — a full two years ahead of schedule. Massachusetts is on pace to meet the same target, and the state has implemented seasonal electricity rates for heat pump owners to help it get there. A five-state accelerator program aimed at making cold-climate heat pumps the default choice for New England residents just hit its first anniversary, reporting encouraging progress.",
-    "“ We’re busier than we’ve ever been,” said Mark Kasdorf, founder and CEO of Massachusetts-based heat pump installer Forge.",
-    "At ReVision, interest in heat pumps started picking up a few months ago, Bowie said, and he expects the company’s installers to stay busy throughout the winter, typically a slower time for that work. And customers are committing to a purchase a lot faster than they were in the past, he said."
-   ],
-   "lede": "Four years ago, Kevin Malone and his wife bought a 100 -year-old home in Attleboro, Massachusetts. It came with an oil-burning heating system that had years of life left in it.",
-   "tags": [
-    "industry"
-   ]
-  },
-  {
-   "url": "https://www.energy-storage.news/maharashtra-approves-tariffs-for-2gw-4gwh-bess-procurement/",
-   "title": "Maharashtra approves tariffs for 2GW/4GWh BESS procurement",
-   "source": "Energy-Storage.news",
-   "desk": "news",
-   "published": "2026-11-30T08:30:00+00:00",
-   "seen": "2026-11-30T11:38:15+00:00",
-   "cats": [
-    "News",
-    "battery",
-    "india",
-    "maharashtra",
-    "Maharashtra Electricity Regulatory Commission",
-    "tariff"
-   ],
-   "description": "MERC has approved tariffs for MSEDCL’s procurement of 2,000MW/4,000MWh of standalone battery storage capacity.",
-   "ftries": 3,
-   "lede": "MERC has approved tariffs for MSEDCL’s procurement of 2,000MW/4,000MWh of standalone battery storage capacity.",
-   "tags": [
-    "policy",
-    "power"
-   ]
-  },
-  {
-   "url": "https://www.pv-magazine.com/2026/11/30/study-shows-catastrophic-structural-failure-of-hdpe-floats-at-brazilian-floating-pv-plants/",
-   "title": "Study shows ‘catastrophic structural failure’ of HDPE floats at Brazilian floating PV plants",
-   "source": "pv magazine",
-   "desk": "news",
-   "published": "2026-11-30T08:28:00+00:00",
-   "seen": "2026-11-30T11:38:15+00:00",
-   "cats": [
-    "Research & Development",
-    "BoS",
-    "Utility-scale"
-   ],
-   "description": "Brazilian researchers have analyzed HDPE floats from two floating solar plants after five years of operation, identifying significant differences in molecular architecture, oxidative stability, and mechanical performance. Their findings could help improve material selection and long-term reliability assessments for floating PV systems.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://www.pv-magazine.com/wp-content/uploads/2026/11/1-s2.0-S135063072601201X-gr4_lrg-scaled.jpg",
-   "paragraphs": [
-    "Researchers from the Federal University of Rio de Janeiro (UFRJ) and Brazil’s Electric Energy Research Center (Cepel) have conducted an extensive analysis of the high-density polyethylene (HDPE) floats used at the Sobradinho and Itumbiara floating PV plants in Brazil to assess material degradation after five years of operation, finding that the floating structures suffered a “catastrophic structural failure.”",
-    "Brazilian hydropower producer Companhia Hidroelétrica do São Francisco (Chesf) completed the 1 MW floating solar plant in November 2018 at the Sobradinho reservoir on the São Francisco River, in the northeastern state of Bahia. The pilot facility was developed as part of a broader research and development program aimed at diversifying electricity generation at Brazil’s hydropower reservoirs. The project was initially conceived as part of a 10 MW floating solar initiative encompassing the Sobradinho and Balbina hydropower facilities, with each site initially expected to host 5 MW of floating PV capacity.",
-    "The Itumbiara floating PV plant was developed by Brazilian power utility Eletrobras Furnas at the reservoir of the Itumbiara hydropower station on the Paranaíba River, on the border between the states of Goiás and Minas Gerais. The 200 kW floating array was deployed alongside an 800 kW ground-mounted PV system as part of a research and development project combining hydropower, solar power generation, battery storage, and green hydrogen production.",
-    "The researchers explained that, although HDPE offers high chemical resistance, mechanical strength, and relatively low costs, prolonged exposure to UV radiation, temperature fluctuations, wind, waves, and water can compromise its structural integrity. These combined stressors may trigger oxidative degradation, molecular chain scission, surface embrittlement, and crack propagation. Conventional accelerated laboratory aging tests, however, may not fully reproduce the complex interactions between environmental and mechanical stressors under actual operating conditions.",
-    "Against this backdrop, the scientists conducted an analysis combining molecular, chemical, thermal, morphological, rheological, and mechanical characterization to identify potential indicators of material degradation and structural failure. They analyzed HDPE floats installed in 2020 and retrieved in 2025 after five years of operation.",
-    "At Sobradinho, they compared an unaged reference component with the sun-exposed and permanently submerged surfaces of an aged float. At Itumbiara, they examined flat and concave components recovered following a structural failure that resulted in the partial submersion of the installation. Reported damage included perforations, fractured floats, and failures of mechanical connections and anchoring elements.",
-    "The scientists used gel permeation chromatography and melt flow index measurements to assess molecular weight distribution and polymer flow behavior. They also conducted thermal analysis, infrared spectroscopy, X-ray diffraction, and scanning electron microscopy to investigate oxidative stability, crystallinity, and surface degradation. Rheological measurements, tensile tests, hardness measurements, and heat deflection tests complemented the material characterization."
-   ],
-   "lede": "Brazilian researchers have analyzed HDPE floats from two floating solar plants after five years of operation, identifying significant differences in molecular architecture, oxidative stability, and mechanical performance.",
-   "tags": [
-    "power"
-   ]
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQYkJISUtYeGZiTnR3alEzUlo0MS1ZYXFFbmpBWnBJek5aSWd6clhYdzdlUEo2THFxMmFQajM1TVdXT203UFR6SWpJd1BtbXpDVDk3WUI2Z1lzMmpYZ1ZNclRTSlh5MG92Z29TWTJYejl1b3BhSFFzRWhpVG9kYUFJNV9TN243UlZNWmF5RF9qcF9ya1hjWkJQYUFxVXlTR1ZWam1j?oc=5",
-   "title": "Request for Information for Power and Energy System Modelling for the IRENA Office in Bonn, Germany",
-   "source": "IRENA",
-   "desk": "analysis",
-   "published": "2026-11-30T08:00:00+00:00",
-   "seen": "2026-12-04T09:41:45+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQcS01c0JEcG0tQkp4MkYwaGZyRll3WVN1SXZxMnNDcDVFQWlqY0RyR2ZXOEVuZlJFVS16X2JlXzV6WlUweUxGRVltM29aX0JOblB1TWxBWnByNy05NGxJT2JSOVBMaTdrZ2lrS3F5QlFyd1FfYkZ2RUtlM0VPSndtYW9HOVJkLUM3ZzhPaGQ5UUFwOTlQYVdVc3pLWlAxM3QwR2JMZmxPVWNzZ2RnSk96ekRB?oc=5",
-   "title": "Request for Information for Power and Energy System Modelling for the IRENA Office in Bonn, Germany",
-   "source": "IRENA",
-   "desk": "analysis",
-   "published": "2026-11-30T08:00:00+00:00",
-   "seen": "2026-12-02T16:08:47+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
   }
  ],
  "dropped": []
