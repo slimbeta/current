@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-11T20:56:05+00:00",
+ "updated": "2026-12-12T11:09:10+00:00",
  "briefing": {
   "headline": "The grid, clean-energy finance and solar",
-  "period": "Dec 5–11",
-  "made": "2026-12-11T20:56:05+00:00",
+  "period": "Dec 6–12",
+  "made": "2026-12-12T11:09:10+00:00",
   "bullets": [
    {
-    "text": "The Texas grid operator’s much-anticipated audit of data center projects paints a picture of a speculative buildout that will largely depend on grid-supplied power.",
-    "source": "Utility Dive",
-    "url": "https://www.utilitydive.com/news/most-data-centers-planned-texas-no-end-use-customer-under-contract-ercot/877057/",
+    "text": "France's energy regulator has backed a proposal to raise the connection threshold for hybrid solar and battery projects on medium-voltage distribution networks to 25 MW, while retaining a 17 MW limit on grid injections.",
+    "source": "pv magazine",
+    "url": "https://www.pv-magazine.com/2026/12/12/france-considers-25-mw-grid-connections-for-hybrid-solar-and-storage/",
     "theme": "the grid"
    },
    {
@@ -30,20 +30,368 @@
     "theme": "battery storage"
    },
    {
-    "text": "The third round of the EU’s cross-border renewable energy program is investing €31.2 million ($33.8 million) across seven solar projects in Finland and one solar-plus-storage project in Bulgaria with a combined PV…",
-    "source": "pv magazine",
-    "url": "https://www.pv-magazine.com/2026/12/11/eu-cross-border-tender-backs-eight-solar-projects-in-finland-bulgaria/",
-    "theme": "Europe"
+    "text": "For years, the energy impact of Big Tech, and especially of AI, has been a black box.",
+    "source": "Latitude Media",
+    "url": "https://www.latitudemedia.com/news/is-the-transparency-tide-turning-on-techs-energy-use/",
+    "theme": "AI’s power demand"
    },
    {
-    "text": "AI researchers say it’s a step toward transparency but still lacks crucial information to assess the lab's total footprint.",
-    "source": "Latitude Media",
-    "url": "https://www.latitudemedia.com/news/openais-energy-disclosure-is-a-mixed-bag/",
-    "theme": "AI’s power demand"
+    "text": "The European Investment Bank (EIB) is lending €210m ($227m) towards the first phase of the Zeevonk offshore wind farm in the Netherlands.",
+    "source": "Energy Monitor",
+    "url": "https://www.energymonitor.ai/news/zeevonk-receives-227m-eib-support/",
+    "theme": "Europe"
    }
   ]
  },
  "articles": [
+  {
+   "url": "https://www.pv-magazine.com/2026/12/12/the-hydrogen-stream-reolum-selects-eh2-for-200-mw-electrolyzer-in-spain/",
+   "title": "The Hydrogen Stream: Reolum selects EH2 for 200 MW electrolyzer in Spain",
+   "source": "pv magazine",
+   "desk": "news",
+   "published": "2026-12-12T10:00:00+00:00",
+   "seen": "2026-12-12T11:09:10+00:00",
+   "cats": [
+    "Markets & Policy",
+    "Hydrogen",
+    "Utility-scale"
+   ],
+   "description": "According to the companies, the higher-power PEM stacks could halve costs. Meanwhile, the fire in Rotterdam raises questions about safety and security.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://www.pv-magazine.com/wp-content/uploads/2026/05/Hydrogen_4-1200x877-1.jpg",
+   "paragraphs": [
+    "Germany’s Thyssenkrupp Nucera and Spain’s Repsol, in partnership with Enagás Renovable, have signed an engineering, procurement, fabrication, and supply contract for Thyssenkrupp Nucera’s electrolyzer modules based on alkaline water electrolysis technology with a total capacity of 150 MW at Repsol’s industrial complex in Tarragona, Spain. Repsol and Enagás Renovable, which reached the Final Investment Decision (FID) in mid-November 2026, said that the facility should produce more than 22,000 tonnes of renewable hydrogen per year once fully operational.",
+    "A fire triggered by a leak in a Gasunie hydrogen pipeline at the Port of Rotterdam on the evening of December 6, 2026 shut down terminals and transport links before responders contained it using controlled flaring and liquid nitrogen injection. Ben Jones, head of product at gas detection specialist Crowcon, said there are three main hydrogen-related detection risks: existing infrared detectors cannot detect hydrogen, poor detector placement could allow dangerous hydrogen build-ups to go unnoticed, choosing the wrong sensor technology could leave gaps in long-term protection. “Many natural gas facilities rely on infrared detectors to monitor methane and other hydrocarbons. However, conventional hydrocarbon infrared detectors cannot detect hydrogen because the hydrogen molecules don’t absorb infrared light at the wavelengths these sensors measure,” said Jones.",
+    "Pulsenics completed the stack quality rollout at Europe’s largest SOEC manufacturing facility, saying that 100% of SOEC stacks produced at Topsoe’s 500 MW Herning factory, Denmark, are now Pulsenics-tested. Topsoe and Pulsenics began work on this quality control (QC) regime in 2022. “During production, Pulsenics identified a number of stacks that did not meet our quality standards and would not have been identified using our traditional DC-based quality procedure, and subsequent results supported that assessment,” said Daniel Drasbæk, lead QC engineer at Topsoe.",
+    "L&T Energy Green Tech and Torrent Power have entered into a collaboration agreement to develop green hydrogen and green ammonia projects and associated hybrid renewable energy (RE) plants in India. “The collaboration aims to develop competitive, utility-scale projects, including a joint venture for 10 KTPA Green Hydrogen Project at Indian Oil Corporation Limited’s Panipat Refinery,” said the two companies, adding that the produced green hydrogen should be used in sectors such as refineries, fertilisers, chemicals, steel and mobility.",
+    "HIF Chile, a subsidiary of HIF Global, and Japanese energy company Idemitsu Kosan have signed a commercial agreement for the supply of synthetic gasoline (e-gasoline) produced at the Haru Oni demonstration plant in Punta Arenas, in Chile’s southern Magallanes region. The fuel will be used for testing and demonstration activities in Japan. The facility features a 1.2 MW electrolyzer and a 3.4 MW wind turbine.",
+    "This content is protected by copyright and may not be reused. If you want to cooperate with us and would like to reuse some of our content, please contact: [email protected]."
+   ],
+   "lede": "According to the companies, the higher-power PEM stacks could halve costs. Meanwhile, the fire in Rotterdam raises questions about safety and security.",
+   "tags": [
+    "industry",
+    "policy",
+    "power"
+   ]
+  },
+  {
+   "url": "https://www.pv-magazine.com/2026/12/12/greece-passes-law-letting-households-businesses-share-renewable-power/",
+   "title": "Greece passes law letting households, businesses share renewable power",
+   "source": "pv magazine",
+   "desk": "news",
+   "published": "2026-12-12T09:00:00+00:00",
+   "seen": "2026-12-12T11:09:10+00:00",
+   "cats": [
+    "Markets & Policy",
+    "Commercial & industrial",
+    "Policy",
+    "Residential"
+   ],
+   "description": "Greece has transposed EU energy sharing rules that let households, small and medium-sized enterprises (SMEs), and public bodies jointly use up to 6 MW of renewable energy or storage capacity.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://www.pv-magazine.com/wp-content/uploads/2026/07/sander-crombach-OQr38nR9DDs-unsplash.jpg",
+   "paragraphs": [
+    "Greece’s parliament has passed a bill that allows households, local councils, and businesses to share renewable energy.",
+    "Directive (EU) 2024/1711, an EU law adopted in 2024, promotes renewable energy sharing between certain entities, among other provisions. The new Greek law transposes the directive, allowing households, SMEs, and public entities to generate and share their own renewable electricity, as long as energy sharing is not the participants’ primary commercial or professional activity.",
+    "Participants can either sign a private agreement and manage the shared energy themselves, or hire a private company to manage the energy sharing scheme for them.",
+    "The law caps the installed capacity shared among a scheme’s members at 6 MW of renewable energy or energy storage. This capacity can be owned either by the participants or by the company that manages the scheme.",
+    "Members do not need to go to court to settle disputes. Instead, the energy regulator has two months to resolve them.",
+    "The scheme is mainly intended to encourage members to generate and share their own electricity, but the law also allows them to export surplus electricity to the grid. Electricity injected into the local grid is deducted from members’ energy consumption. Because the law applies to both the mainland grid and Greece’s smaller, independent island networks, metering periods vary by network.",
+    "The law makes special reference to local councils, which are encouraged to join energy sharing schemes and dedicate at least 10% of the shared energy to low-income households to tackle energy poverty.",
+    "The law also leaves many issues for the Ministry of Environment and Energy to resolve. The ministry must specify how much capacity individual households, apartment buildings, and businesses participating in the scheme can install. It must also decide how large enterprises can take part.",
+    "The directive also leaves member states to define the geographic scope of energy sharing schemes. Stelios Psomas, policy officer at the Hellenic Association of Photovoltaic Companies (Helapco), said Helapco has suggested to the ministry “a geographical area within a radius of two kilometers for systems connected to the Low Voltage network, five kilometers for systems connected to the Medium Voltage network, and twenty kilometers for systems connected to the High and Extra-High Voltage networks.” In the case of local government authorities, Psomas said, “the geographical area should correspond to the boundaries of the respective Municipality.”",
+    "One applies when wholesale electricity prices are negative. In that case, electricity exported to local grids by household self-consumption PV systems of up to 10.8 kW is counted at a price of zero, so households do not have to pay for the electricity they export."
+   ],
+   "lede": "Greece has transposed EU energy sharing rules that let households, small and medium-sized enterprises (SMEs), and public bodies jointly use up to 6 MW of renewable energy or storage capacity.",
+   "tags": [
+    "policy"
+   ]
+  },
+  {
+   "url": "https://www.pv-magazine.com/2026/12/12/agradiance-uses-ai-to-map-284-gw-of-global-agrivoltaics-capacity-launches-web-tool/",
+   "title": "AgRadiance uses AI to map 284 GW of global agrivoltaics capacity, launches web tool",
+   "source": "pv magazine",
+   "desk": "news",
+   "published": "2026-12-12T08:00:00+00:00",
+   "seen": "2026-12-12T11:09:10+00:00",
+   "cats": [
+    "Research & Development",
+    "Technology & Products",
+    "Commercial & industrial",
+    "Utility-scale"
+   ],
+   "description": "Agrivoltaics consultancy AgRadiance has expanded its global database, leading to a fourfold increase in estimated operational and planned agrivoltaics capacity mapped worldwide. The company announced the figure as it launched a free project-screening tool for agrivoltaics developers.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://www.pv-magazine.com/wp-content/uploads/2026/12/Agradiance-web-tool_web.jpg",
+   "paragraphs": [
+    "AgRadiance has identified 284.2 GW of operational and planned agrivoltaics capacity worldwide through an expanded database, up from its earlier estimate of approximately 62 GW. The consultancy has also launched a free web-based project assessment tool for agrivoltaics developers which draws on data from mapped projects and other sources.",
+    "The revised figure is the result of including additional data sources, registries and project information in the consultancy’s agrivoltaics world map. AgRadiance Atlas now contains around 6,700 agrivoltaics projects and is designed to provide a continuously updated global view of the agrivoltaics market.",
+    "AgRadiance uses AI-assisted data collection to identify projects from a range of sources such as newspaper reports and national registries. When viewed on AgRadiance’s map, each project includes links to one or more source documents.",
+    "“We have an agent running every night that looks at a different region or a couple of different regions,” Agradiance co-founder Constantin Klyk told pv magazine.",
+    "The AgRadiance Atlas was created to address a lack of regularly updated global agrivoltaics mapping resources, according to Klyk, who said that while there are some existing databases, they often lack frequent updates or focus only on specific regions.",
+    "The map lets users filter projects by agricultural application and explore historical development using a timeline function that shows where and when projects were built. The platform also includes operational, planned and cancelled projects, allowing users to review the reasons projects did not proceed.",
+    "Fellow co-founder Jorrit Becking told pv magazine that developers can use AgRadiance Atlas to see activity in potential new markets, review previous project experiences and identify local permitting or community concerns. Atlas contains information on operational, planned an canceled projects, allowing users to review the reasons projects did not success.",
+    "AgRadiance has also made its web tool free to access. The tool offers early-stage agrivoltaics assessments by allowing users to define a project area, select an agricultural site and generate indicative system layouts and performance estimates.",
+    "Users can test different system configurations, including tracker and vertical designs, adjust row spacing and import project layouts from other software tools. The platform also evaluates machine access requirements, crop impacts and indicative economic results.",
+    "Results generated by the tool draw on a database containing agrivoltaics studies and crop-shading research. Users receive estimates of agricultural yield impacts based on projected shading levels, together with confidence ranges reflecting the strength of the available data."
+   ],
+   "lede": "Agrivoltaics consultancy AgRadiance has expanded its global database, leading to a fourfold increase in estimated operational and planned agrivoltaics capacity mapped worldwide.",
+   "tags": [
+    "power"
+   ]
+  },
+  {
+   "url": "https://www.pv-magazine.com/2026/12/12/france-considers-25-mw-grid-connections-for-hybrid-solar-and-storage/",
+   "title": "France considers 25 MW grid connections for hybrid solar and storage",
+   "source": "pv magazine",
+   "desk": "news",
+   "published": "2026-12-12T07:00:00+00:00",
+   "seen": "2026-12-12T11:09:10+00:00",
+   "cats": [
+    "Markets & Policy",
+    "Energy Storage",
+    "Utility-scale"
+   ],
+   "description": "France's energy regulator has backed a proposal to raise the connection threshold for hybrid solar and battery projects on medium-voltage distribution networks to 25 MW, while retaining a 17 MW limit on grid injections.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://www.pv-magazine.com/wp-content/uploads/2026/12/Stromnetz_Pixabay-e1665067715121.jpg",
+   "paragraphs": [
+    "France’s Energy Regulatory Commission (CRE) has issued a favorable opinion on a draft decree that would increase the maximum capacity for connecting hybrid generation and storage installations to distribution networks.",
+    "If adopted, the measure would allow hybrid installations to connect at medium voltage (HTA) if their combined capacity remains below 25 MW and each component — generation and storage — is individually below 17 MW. The regulator had previously called for this change in its report on the regulatory sandbox.",
+    "The energy minister referred the draft to the CRE on Nov. 20. In its recently published opinion, the regulator gave two main reasons for supporting the proposal.",
+    "The first concerns grid infrastructure. The CRE said the measure would optimize grid connections and network sizing without affecting distribution system security or the scope of billing.",
+    "The second concerns technical connection requirements. The connection would be considered to have been made at a voltage below the reference level, meaning network extensions would not be restricted to the HTB1 voltage domain and could also include HTB2 infrastructure. The CRE said this would extend a rule already in place for installations between 12 MW and 17 MW.",
+    "The regulator also asked network operators to study whether the hybridization allowance could be extended to capacities above 25 MW, as well as to other voltage levels, non-interconnected areas and other types of hybrid installations.",
+    "The proposed framework would retain strict operating conditions. A control system would have to limit grid injections to 17 MW, and the network operator would only be required to approve a connection if the connection study confirms that it would not compromise grid operation.",
+    "This content is protected by copyright and may not be reused. If you want to cooperate with us and would like to reuse some of our content, please contact: [email protected]."
+   ],
+   "lede": "France's energy regulator has backed a proposal to raise the connection threshold for hybrid solar and battery projects on medium-voltage distribution networks to 25 MW, while retaining a 17 MW limit on grid injections.",
+   "tags": [
+    "policy",
+    "power",
+    "transport"
+   ]
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOV0hTLTBab1Y4QVZfdldBUDFiSXdEX1VSZVZaaTZwQURmeVZHRm9QNUpxNEZqVXJnbmhPanFNTzhhWWY5djgzc3lBZDl6bjNMVl9hQ0dJaUFuekFlN3JUY2diMTdNb1p0U2N0NTZXSUZneHVsNnBiYzQ3UGEyd29FSVZOTjZSeGJieGc?oc=5",
+   "title": "IEA total oil stocks, September 2026",
+   "source": "IEA",
+   "desk": "analysis",
+   "published": "2026-12-12T06:56:14+00:00",
+   "seen": "2026-12-12T11:09:10+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://www.pv-magazine.com/2026/12/12/spain-allocates-e581-million-to-722-renewable-energy-projects/",
+   "title": "Spain allocates €581 million to 722 renewable energy projects",
+   "source": "pv magazine",
+   "desk": "news",
+   "published": "2026-12-12T06:00:00+00:00",
+   "seen": "2026-12-12T11:09:10+00:00",
+   "cats": [
+    "Markets & Policy",
+    "Agrivoltaics",
+    "Finance",
+    "Policy"
+   ],
+   "description": "Spain's RENOINN program has awarded €581.2 million ($627.9 million) to 722 renewable energy and storage projects, supporting more than 1,500 MW of generation capacity and 2,600 MWh of storage. Agrivoltaics received more than half of the funding.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://www.pv-magazine.com/wp-content/uploads/2026/12/Screenshot-2026-11-25-at-09.06.05.jpeg",
+   "paragraphs": [
+    "Spain’s Ministry for the Ecological Transition and the Demographic Challenge (MITECO) has closed both funding rounds of its RENOINN program, with 722 active projects and €581.2 million in grants. The supported installations represent more than 1,500 MW of renewable energy capacity and 2,600 MWh of storage, with associated investment of nearly €1.5 billion. The Institute for Energy Diversification and Saving (IDAE) administers the program.",
+    "Funded by the European Union’s NextGenerationEU recovery funds through Spain’s Recovery, Transformation and Resilience Plan (PRTR), RENOINN formed part of the country’s Renewable Energy, Renewable Hydrogen and Storage Strategic Project for Economic Recovery and Transformation (PERTE ERHA). Funding covered five areas: agrivoltaics, floating photovoltaics, renewable energy on infrastructure and previously developed sites, collective self-consumption involving vulnerable consumers, and renewable heat pumps.",
+    "The first funding round, awarded in August 2025, granted €148.5 million to 199 projects, representing €302 million in investment, 299.6 MW of renewable capacity and 351.6 MWh of storage. The second round, awarded in August 2026, allocated €433.4 million to 524 projects, representing €1.186 billion in investment, 1,225.7 MW of renewable capacity and 2,320.7 MWh of storage.",
+    "The second round received 882 applications, compared with 308 in the first. Strong demand prompted an increase in the budget from an initial €202.5 million to €433.5 million. Across the two rounds, awarded funding nearly tripled, renewable capacity quadrupled and storage capacity increased more than sixfold.",
+    "Agrivoltaics received more than €300 million across the two rounds, accounting for more than half of RENOINN’s awarded funding. The first round supported 62 projects with €77.1 million, while the second funded 118 projects with €234 million.",
+    "The projects covered cereal crops, olive groves, vineyards, citrus and other fruit trees, aromatic plants, horticultural crops, forage crops and legumes, among others. A significant proportion involved tree crops, with photovoltaic modules installed more than 4 meters above the ground.",
+    "The program required five years of experimental monitoring for supported installations. The first round required sensors and control plots, while the second required annual reports on project performance and impacts.",
+    "In the second round, Catalonia led with 30 agrivoltaic projects, followed by the Valencian Community with 24 and Castile and León with 16.",
+    "The floating PV funding line awarded €10.1 million to 11 projects in the first round and €37.1 million to 29 projects in the second. Most installations involved self-consumption systems on irrigation reservoirs.",
+    "This funding line targeted sites that had lost their natural use, including wastewater treatment plants, landfills, highway service areas and former mining sites undergoing rehabilitation."
+   ],
+   "lede": "Spain's RENOINN program has awarded €581.2 million ($627.9 million) to 722 renewable energy and storage projects, supporting more than 1,500 MW of generation capacity and 2,600 MWh of storage.",
+   "tags": [
+    "policy",
+    "transport"
+   ]
+  },
+  {
+   "url": "https://www.pv-magazine.com/2026/12/12/tracker-evolution/",
+   "title": "Tracker evolution",
+   "source": "pv magazine",
+   "desk": "news",
+   "published": "2026-12-12T05:00:00+00:00",
+   "seen": "2026-12-12T11:09:10+00:00",
+   "cats": [
+    "Applications & Installations",
+    "Trackers",
+    "Utility-scale"
+   ],
+   "description": "Solar trackers are typically assembled in the field, but some tracker manufacturers have moved to what the industry calls “prefabricated” and “pre-assembled” approaches. Leading manufacturers argue their approach makes deployment simpler and faster by doing more of the assembly and manufacturing work in the factory.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://www.pv-magazine.com/wp-content/uploads/2026/12/23726.jpeg",
+   "paragraphs": [
+    "Prefabricated can mean two different things depending on who you talk to in the tracker industry. The first interpretation is that the tracker is built entirely in the factory before it is folded to fit into shipping containers, shipped off and then unfolded on site. The second is more of an ad hoc approach involving …"
+   ],
+   "lede": "Solar trackers are typically assembled in the field, but some tracker manufacturers have moved to what the industry calls “prefabricated” and “pre-assembled” approaches.",
+   "tags": [
+    "industry",
+    "power",
+    "transport"
+   ]
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE4zdTV4OGdITm1qRnBBcF8xczBfOHhZbFhGbTJoVldGWkx0SjNxVkNtUVpDWDdCbWJWbzdaM2J5SldpWmk0T2JwUWRzVmNuRTlReHJ2Wnl2VF92TzJ2Rmc?oc=5",
+   "title": "Dennis Hesseling",
+   "source": "IEA",
+   "desk": "analysis",
+   "published": "2026-12-12T04:33:43+00:00",
+   "seen": "2026-12-12T11:09:10+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOeXNXVXBORmVUbkhiX19MMDBuNmdwTTBXMFAzMWhSQV90YUE2allocjIwY05CdG5XSTU2UWw2R0Zyal8xVmFlT0VucmROVFo3bkExa2VUM3R1LWwxbTFLVFZlRDl3N3JRZWNnUWU0ZnJ0OEtkMWVtb2tfR2gtWWtYM2R2c1Q0UU5BQ3pFTjcyRHE3Z2U1Rkk4X1JqSlRZNzVvZU52UExTZXJqNlJ2VVltRzhkMkt1Zw?oc=5",
+   "title": "EU Member States Have Failed to Reach Agreement on Carbon Reform",
+   "source": "Bloomberg",
+   "desk": "news",
+   "published": "2026-12-12T00:24:00+00:00",
+   "seen": "2026-12-12T11:09:10+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true,
+   "tags": [
+    "policy"
+   ]
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxON0RGYnNjSFVONXlYc214OWo1cWhBT1pmTjZYVm0ySEQxSFFyTi1nclgxSjZXV0RId3VUVmRybVhSc1dsN3RYVnJOaDU5c2swd2p2NC1HaE5VN2hUTHVHRV83UU1VODF3RndHVWxRdUp6Qk1SUzZXbEtId0U4MEx6Tkx0TDByVElOR291cE9YNkFfY0Etc2dndEZ6eU9kQlQ2bGtnTC1Gam1jYVVGaDJmYWtR?oc=5",
+   "title": "Texas Survey Identifies $167 Billion of On-Site Power Projects",
+   "source": "Bloomberg",
+   "desk": "news",
+   "published": "2026-12-11T23:20:56+00:00",
+   "seen": "2026-12-12T11:09:10+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://electrek.co/2026/12/11/fully-electric-cars-just-outsold-ice-cars-in-china-over-12-months/",
+   "title": "Fully electric cars just outsold ICE cars in China over 12 months",
+   "source": "Electrek",
+   "desk": "news",
+   "published": "2026-12-11T22:48:30+00:00",
+   "seen": "2026-12-12T11:09:10+00:00",
+   "cats": [
+    "News"
+   ],
+   "description": "Fully electric cars outsold gas, diesel, and conventional hybrids in China over 12 months and took over half of November’s sales.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://electrek.co/wp-content/uploads/sites/3/2026/11/BYD-Tang-EV-launch.jpeg?quality=82&strip=all&resize=1200,628",
+   "lede": "Fully electric cars outsold gas, diesel, and conventional hybrids in China over 12 months and took over half of November’s sales.",
+   "tags": [
+    "china",
+    "transport"
+   ]
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOTlYxYVMwUm9rb0Z0V1doNjdja3FVZDhNTE1hRjV1NlJNSWlXRWNuWmt1cW9WY2dwVVVLRjcxUUdMNmNMSnZyQWNRMUdEZUswMnM2WUF3QmdpY1ltNDIxVDcwZGJVbGhubTlOTUh0REttRmUtMkNEeWNVWVpwQXRxR3ZKZnd1M05TRnEwYkVaaGhkYlN5Y1JNNjl2TFJsOVBQNGwzT19EVElERzhVVzRUc3dURQ?oc=5",
+   "title": "US Probes Battery Storage Imports on National Security Grounds",
+   "source": "Bloomberg",
+   "desk": "news",
+   "published": "2026-12-11T22:42:43+00:00",
+   "seen": "2026-12-12T11:09:10+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true,
+   "tags": [
+    "power"
+   ]
+  },
+  {
+   "url": "https://electrek.co/2026/12/11/toyotas-bigger-electric-suv-up-to-6500-off/",
+   "title": "Toyota’s bigger electric SUV gets up to $6,500 off in some places",
+   "source": "Electrek",
+   "desk": "news",
+   "published": "2026-12-11T21:55:49+00:00",
+   "seen": "2026-12-12T11:09:10+00:00",
+   "cats": [
+    "News"
+   ],
+   "description": "Toyota is sweetening the deal on its larger bZ Woodland, with discounts reaching up to $6,500 in some areas. Toyota...",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://electrek.co/wp-content/uploads/sites/3/2026/12/Toyota-bZ-Woodland-offers-December.jpeg?quality=82&strip=all&resize=1200,628",
+   "lede": "Toyota is sweetening the deal on its larger bZ Woodland, with discounts reaching up to $6,500 in some areas."
+  },
+  {
+   "url": "https://electrek.co/2026/12/11/idaho-turns-to-solar-storage-to-ease-a-looming-power-shortfall/",
+   "title": "Idaho turns to solar + storage to ease a looming power shortfall",
+   "source": "Electrek",
+   "desk": "news",
+   "published": "2026-12-11T21:48:01+00:00",
+   "seen": "2026-12-12T11:09:10+00:00",
+   "cats": [
+    "News"
+   ],
+   "description": "Idaho Power signed deals for 200 MW of solar and 100 MW of battery storage to help close a power shortfall the utility expects in 2028.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://electrek.co/wp-content/uploads/sites/3/2026/12/Blacks-Creek-Energy-Center-Pic-1.jpg?quality=82&strip=all&resize=1200,628",
+   "lede": "Idaho Power signed deals for 200 MW of solar and 100 MW of battery storage to help close a power shortfall the utility expects in 2028.",
+   "tags": [
+    "power"
+   ]
+  },
+  {
+   "url": "https://www.latitudemedia.com/news/is-the-transparency-tide-turning-on-techs-energy-use/",
+   "title": "Is the transparency tide turning on tech’s energy use?",
+   "source": "Latitude Media",
+   "desk": "news",
+   "published": "2026-12-11T20:29:29+00:00",
+   "seen": "2026-12-12T11:09:10+00:00",
+   "cats": [
+    "Artificial intelligence",
+    "Corporates",
+    "AI",
+    "big tech",
+    "disclosure",
+    "emissions",
+    "energy use",
+    "transparency"
+   ],
+   "description": "For years, the energy impact of Big Tech, and especially of AI, has been a black box.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://www.latitudemedia.com/wp-content/uploads/2026/12/Latitude-1920px-32-Image-2026-12-11T151858.269.jpg",
+   "paragraphs": [
+    "Researchers and policymakers have been probing into the proverbial black box of AI’s energy impact for years. Tech companies have withheld specifics on the electricity needed to train and operate the models, and data center deals often include non-disclosure agreements limiting public information.",
+    "All of the above have hidden a full view of AI’s enormous energy consumption. And while hyperscalers release annual sustainability reports that profess to offer transparency on their energy and resource footprint and on their progress toward net zero, each has historically taken a different approach to the data.",
+    "As my colleague Maeve Allsup wrote in 2024, “the wide range of reporting approaches allowed for by the Greenhouse Gas Protocol has meant that these reports are virtually impossible to directly compare and contrast. And in most cases, it’s unclear how much of a company’s energy consumption comes specifically from data centers.” The rise of AI labs has complicated things even further.",
+    "But both the federal government and tech companies themselves have taken some recent steps that could — maybe, finally — shed more light on the exact nature of Big Tech’s energy appetite.",
+    "This week, OpenAI opened up, at least a little, with a report on the energy and water used when people send prompts to its ChatGPT and Codex tools. Veteran AI researcher Sasha Luccioni told me the company had “set the bar” for greater disclosure.",
+    "“OpenAI went from one of the least transparent companies to one of the most detailed,” Luccioni said.",
+    "Luccioni worked on the issue at Hugging Face before launching her own research company, Sustainable AI Group, earlier this year. She said OpenAI’s measure of energy use per query is “a real improvement” over the status quo, although she identified several areas where users will still need more information to fully understand the energy costs, and other AI researchers had a less charitable take on OpenAI’s report (more on that in a moment).",
+    "To account for the differing demands from various types of queries, OpenAI reported numbers for the average, median, and 90th percentile use cases. One big takeaway: A small number of heavy-duty queries — from “power users,” as the company called them — requires much more juice, driving up the overall energy use metrics.",
+    "Luccioni said that skewed distribution of energy use is a big deal given the push for agentic AI tools that pursue objectives on their own with minimal human supervision. “Agentic AI makes those heavy, long-running queries common,” she said.",
+    "Luccioni and her colleagues also got a better understanding of Anthropic’s energy use thanks to the company’s recent IPO. Documents the company filed in the process of going public included audited energy data that allowed the researchers to determine how much electricity went into training and development of AI models. Turns out, it’s a lot more than once thought: Model development accounts for about 62% of the energy that went into any type of AI output."
+   ],
+   "lede": "For years, the energy impact of Big Tech, and especially of AI, has been a black box.",
+   "tags": [
+    "policy",
+    "power"
+   ]
+  },
   {
    "url": "https://electrek.co/2026/12/11/kalmar-electric-straddle-carriers-get-to-work-at-new-zealand-port/",
    "title": "Kalmar electric straddle carriers get to work at New Zealand port",
@@ -295,7 +643,7 @@
    "published": "2026-12-11T14:07:04+00:00",
    "seen": "2026-12-11T20:56:05+00:00",
    "description": "The Texas grid operator’s much-anticipated audit of data center projects paints a picture of a speculative buildout that will largely depend on grid-supplied power.",
-   "ftries": 1,
+   "ftries": 2,
    "lede": "The Texas grid operator’s much-anticipated audit of data center projects paints a picture of a speculative buildout that will largely depend on grid-supplied power.",
    "tags": [
     "power"
@@ -342,7 +690,7 @@
    "published": "2026-12-11T13:44:26+00:00",
    "seen": "2026-12-11T20:56:05+00:00",
    "description": "The new law requires FERC to take actions in the coming months on rulemaking, coordination with other federal agencies and collecting data from transmission providers.",
-   "ftries": 1,
+   "ftries": 2,
    "lede": "The new law requires FERC to take actions in the coming months on rulemaking, coordination with other federal agencies and collecting data from transmission providers.",
    "tags": [
     "policy",
@@ -522,6 +870,29 @@
    ]
   },
   {
+   "url": "https://electrek.co/2026/12/11/where-no-man-has-gone-before-sandvik-underground-drill-has-a-robot-captain/",
+   "title": "Where no man has gone before: Sandvik underground drill has a robot captain",
+   "source": "Electrek",
+   "desk": "news",
+   "published": "2026-12-11T12:11:08+00:00",
+   "seen": "2026-12-12T11:09:10+00:00",
+   "cats": [
+    "News",
+    "autonomous",
+    "heavy equipment",
+    "mining",
+    "sandvik"
+   ],
+   "description": "Built to showcases how AI, electrification, and digital connectivity can work together as part of an intelligent, mine-wide operating system...",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://electrek.co/wp-content/uploads/sites/3/2026/12/sandvik-drill-concept.jpg?quality=82&strip=all&resize=1200,628",
+   "lede": "Built to showcases how AI, electrification, and digital connectivity can work together as part of an intelligent, mine-wide operating system...",
+   "tags": [
+    "industry"
+   ]
+  },
+  {
    "url": "https://www.energy-storage.news/from-macse-to-merchant-how-italian-bess-industry-has-matured-through-the-cold-shower-of-state-backed-auctions/",
    "title": "From MACSE to merchant?: How Italian BESS industry has matured through the ‘cold shower’ of state-backed auctions",
    "source": "Energy-Storage.news",
@@ -538,7 +909,7 @@
     "tso"
    ],
    "description": "How has the BESS sector in Italy adapted through the two MACSE auctions last year and last month, and what is the picture looking forward?",
-   "ftries": 1,
+   "ftries": 2,
    "lede": "How has the BESS sector in Italy adapted through the two MACSE auctions last year and last month, and what is the picture looking forward?",
    "tags": [
     "policy",
@@ -691,7 +1062,7 @@
     "utility"
    ],
    "description": "The New York Power Authority (NYPA) has published a draft of its 2027-28 Renewables Strategic Plan for public consultation.",
-   "ftries": 1,
+   "ftries": 2,
    "lede": "The New York Power Authority (NYPA) has published a draft of its 2027-28 Renewables Strategic Plan for public consultation.",
    "tags": [
     "power"
@@ -738,6 +1109,17 @@
    "tags": [
     "policy"
    ]
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOUTE4UDQ2MjFaZ2xPUTB3Szh3bnhLRTJoZVJOZHBudk9FQldRTkhieXMyWUFicTlHTW9semJodkluVWNudGc4SGtQdkhCakxDYjF4SDJ3TFYtUHNScnVPcDA5Nmk0Ny1jOV81YzZzZkQ5X2Z6NVRtMmdvRTRHWmlLM2VwdmJtX29ESWdQd1J6ak5KMGlLbEZpYlNTd3NyVEhCd0lwNUFMZVFCbEYyVkt6YkNlb1pVQmR2YTZ3b2FkSjE?oc=5",
+   "title": "Turning energy security commitments into action can strengthen Southeast Asia’s resilience",
+   "source": "IEA",
+   "desk": "analysis",
+   "published": "2026-12-11T09:23:10+00:00",
+   "seen": "2026-12-12T11:09:10+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
   },
   {
    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4tQXowWXFuNVBmRWE2anY5QkZaZFNFb2E3UmhHRUZTNEpFUVBGZzNnVFV6YUluczd3NE9qZFNyMmFDNlhQQTZwRnZsd0JDQXVGM0tVVzFacFQtVXBFYURMS25NQTVFM1RRNUVn?oc=5",
@@ -809,6 +1191,21 @@
    ]
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNekVhdGE1dnNkeUNRVi1FR2dKUHJYR3h6eExENXAtaWJHV2lJLWl2dnJkbWt4Nm5Gd0dkWURZT0VRR0lVTWNVSDY2MlYwQmxUNXdFOWN4ei1XWGJKNVdRUkJSQ3RUSjlKWEhBbUFjMFFyMVFLQXpNT00yX0Jra096TTl4WVdCYVoyaWRaLXlCUEhnZnVrem00RWp4MUtYd0hvSmp4MnpoaF9pUG05RTNUcHVJWk1rVVlzQk4xLVhQV210RWFMTlFQQg?oc=5",
+   "title": "Sharp decline in China's oil consumption cements last year as demand peak, think tank says",
+   "source": "Reuters",
+   "desk": "news",
+   "published": "2026-12-11T08:25:56+00:00",
+   "seen": "2026-12-12T11:09:10+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true,
+   "tags": [
+    "china",
+    "industry"
+   ]
+  },
+  {
    "url": "https://www.energy-storage.news/saft-signs-200mwh-battery-storage-supply-deal-in-japan-with-rs-asset-advisors/",
    "title": "Saft signs 200MWh battery storage supply deal in Japan with RS Asset Advisors",
    "source": "Energy-Storage.news",
@@ -826,7 +1223,7 @@
     "supply deal"
    ],
    "description": "Battery manufacturer and system integrator Saft will supply battery energy storage system (BESS) equipment for two projects in Japan totalling 100MW/200MWh.",
-   "ftries": 1,
+   "ftries": 2,
    "lede": "Battery manufacturer and system integrator Saft will supply battery energy storage system (BESS) equipment for two projects in Japan totalling 100MW/200MWh.",
    "tags": [
     "industry",
@@ -851,7 +1248,7 @@
     "recycling"
    ],
    "description": "CATL has inaugurated a cell manufacturing plant in Indonesia, with a ceremony attended by the Southeast Asian country’s president, Prabowo Subianto.",
-   "ftries": 1,
+   "ftries": 2,
    "lede": "CATL has inaugurated a cell manufacturing plant in Indonesia, with a ceremony attended by the Southeast Asian country’s president, Prabowo Subianto.",
    "tags": [
     "china",
@@ -1248,6 +1645,20 @@
    ]
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1vbFN2d1NhR3FPeUs4bVNSZ3JfUnV4QV9jSURmcVZhd19RNlFqWUpnRVJXVHN6UXNjQWQxYVZ0dldlMEYxZTd6OWZsXzVKOFpka0FYZ01ONXhpYmp3MFJTMnkyWUhJMDZiNXloblpKQm4?oc=5",
+   "title": "Why Trump’s targeted tariffs are needed",
+   "source": "Financial Times",
+   "desk": "news",
+   "published": "2026-12-10T18:49:07+00:00",
+   "seen": "2026-12-12T11:09:10+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true,
+   "tags": [
+    "policy"
+   ]
+  },
+  {
    "url": "https://news.google.com/rss/articles/CBMiqwNBVV95cUxPTjFlNnVmYklVbGJvZ3U3dkFTRE9OaW9SUjRiOTNwaUJEZVhZcGxpYTAyM2tUa1BQcDhLNThYVjgxRmg4NDNmNjNvN1NsUDlxdkJXLWk4TWZpM2xWRHY0MFprenVsbTJqemN2aTVuTVFMWXh4V2hMVVRiTXkzaG10YXRYRTU2OTVXNU9icDhVNlZYNmdGcXF6aGFraHBPZUxLazRzWGh4X2k4ZEd1Yl9WeFZDdUVhb0UtMVF5dmI2WXNNOW5XbjRMaEZ5czZ4WFVOV3pSY3NUeTB4VTJLWjRDMWEwSkJfcHp0UkZJeWxQMDlXSDFlV2JONzRUNnN4bzM2Y01lNHBTNVZIWjFJRHNBRlp4N2NVaUhtaGt6UjFCdlUySnBROXdJTllfYU9yRVprMUhVVm9FVnd0ZHc1dVZrQkxiN2RfSWdjRkxfc2w0RU90RlhLQU94dGExa2ZVb1hJS285dTFJYlpuS2c5SUdEMkI0dmpFWlRnN3h0NWxuZXpKRnJKbl9BSmNsUU9lQW5hYkJ2N0d5VHRkSlFKeXQzcU5ZdnBCY1JNMFBZ?oc=5",
    "title": "Search",
    "source": "IRENA",
@@ -1376,7 +1787,7 @@
    "published": "2026-12-10T17:00:00+00:00",
    "seen": "2026-12-11T03:31:25+00:00",
    "description": "Virginia is the first state to require utilities to report detailed grid utilization data. Publishing such data could inform better decision-making by utilities, experts say, but it’s also a powerful tool of public scrutiny and potentially a threat to their profits.",
-   "ftries": 2,
+   "ftries": 3,
    "lede": "Virginia is the first state to require utilities to report detailed grid utilization data.",
    "tags": [
     "power"
@@ -1415,7 +1826,7 @@
    "published": "2026-12-10T16:59:31+00:00",
    "seen": "2026-12-11T20:56:05+00:00",
    "description": "Renewables development is facing “significant obstacles and financial challenges as crucial tax credits expire, competition for qualified labor grows stronger, and supply chain issues persist,” the power authority said.",
-   "ftries": 1,
+   "ftries": 2,
    "lede": "Renewables development is facing “significant obstacles and financial challenges as crucial tax credits expire, competition for qualified labor grows stronger, and supply chain issues persist,” the power authority said.",
    "tags": [
     "industry",
@@ -1457,6 +1868,33 @@
    ]
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5Cd3M2UXVDOVhjaFNackczTnVQcVd3MU5KaW96ZVJOZzBJcHh0TjF4dUhsU2ZrVFJnRmtibW1xcDBZRGtZT3ZLTkhwdVdMZk5Wb0xDU1NUdjE2aW8?oc=5",
+   "title": "with Facebook",
+   "source": "Heatmap",
+   "desk": "news",
+   "published": "2026-12-10T16:09:38+00:00",
+   "seen": "2026-12-12T11:09:10+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://electrek.co/2026/12/10/luxury-brand-isnt-giving-up-on-lower-priced-evs/",
+   "title": "This luxury brand isn’t giving up on its lower-priced models",
+   "source": "Electrek",
+   "desk": "news",
+   "published": "2026-12-10T15:58:10+00:00",
+   "seen": "2026-12-12T11:09:10+00:00",
+   "cats": [
+    "News"
+   ],
+   "description": "Porsche isn’t known for affordable vehicles, but the luxury brand isn’t giving up on the entry-level segment entirely. Porsche’s entry-level...",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://electrek.co/wp-content/uploads/sites/3/2026/12/Porsche-entry-level-EVs.jpeg?quality=82&strip=all&resize=1200,628",
+   "lede": "Porsche isn’t known for affordable vehicles, but the luxury brand isn’t giving up on the entry-level segment entirely."
+  },
+  {
    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5MVVRWaTdkaVJMeWRLZ21CeVdEczkyMnhXcjRXZ0JqbHduMkxzNFc1NDBZR01LRVYtaVJCbmtOdzdMU1lXSGlQN2w0N3d2LVF2MGpOMA?oc=5",
    "title": "Julian Brave NoiseCat",
    "source": "Heatmap",
@@ -1489,7 +1927,7 @@
    "published": "2026-12-10T15:47:45+00:00",
    "seen": "2026-12-11T03:31:25+00:00",
    "description": "The AP1000 is ready. No one wants to go first after Vogtle because the financial risk is lopsided, writes Joy Jiang, a nuclear energy innovation analyst at the Breakthrough Institute.",
-   "ftries": 2,
+   "ftries": 3,
    "lede": "No one wants to go first after Vogtle because the financial risk is lopsided, writes Joy Jiang, a nuclear energy innovation analyst at the Breakthrough Institute.",
    "tags": [
     "power"
@@ -1541,6 +1979,54 @@
    ]
   },
   {
+   "url": "https://electrek.co/2026/12/10/geely-e5-canada-2027-affordable-chinese-ev/",
+   "title": "Meet the Geely E5, the first affordable Chinese EV coming to Canada in 2027",
+   "source": "Electrek",
+   "desk": "news",
+   "published": "2026-12-10T15:06:02+00:00",
+   "seen": "2026-12-12T11:09:10+00:00",
+   "cats": [
+    "News",
+    "canada",
+    "china",
+    "Chinese EVs",
+    "electric SUV",
+    "geely"
+   ],
+   "description": "Geely confirmed the 2027 E5 electric SUV as its first model for Canada. Here are the specs, the global pricing, and the rebate it won't get.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://electrek.co/wp-content/uploads/sites/3/2026/12/geely-e5-canada-2027-exterior.jpg?quality=82&strip=all&resize=1200,628",
+   "lede": "Geely confirmed the 2027 E5 electric SUV as its first model for Canada. Here are the specs, the global pricing, and the rebate it won't get.",
+   "tags": [
+    "china",
+    "transport"
+   ]
+  },
+  {
+   "url": "https://electrek.co/2026/12/10/elon-musk-spacex-wouldnt-pay-up-tesla-tsla-stock/",
+   "title": "Even Elon Musk’s SpaceX wouldn’t pay up for Tesla (TSLA) stock",
+   "source": "Electrek",
+   "desk": "news",
+   "published": "2026-12-10T14:43:33+00:00",
+   "seen": "2026-12-12T11:09:10+00:00",
+   "cats": [
+    "News",
+    "elon musk",
+    "SpaceX",
+    "Tesla",
+    "tsla"
+   ],
+   "description": "Tesla stock is up just 2.6% in five years while the S&P 500 gained 54%, and Elon Musk's own SpaceX wouldn't pay much of a premium for it.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://electrek.co/wp-content/uploads/sites/3/2025/05/Elon-Musk-Tesla-Money-hero.png?resize=1200,628",
+   "lede": "Tesla stock is up just 2.6% in five years while the S&P 500 gained 54%, and Elon Musk's own SpaceX wouldn't pay much of a premium for it.",
+   "tags": [
+    "transport"
+   ]
+  },
+  {
    "url": "https://www.utilitydive.com/news/nuclear-developers-vying-to-build-in-new-york-outline-risk-mitigation-strat/876946/",
    "title": "Nuclear developers vying to build in New York outline risk mitigation strategies",
    "source": "Utility Dive",
@@ -1548,7 +2034,7 @@
    "published": "2026-12-10T14:42:49+00:00",
    "seen": "2026-12-11T03:31:25+00:00",
    "description": "Proven reactor designs, private capital and an emphasis on the role of developer-integrators can help ensure timely delivery and shield ratepayers from cost overruns, they say.",
-   "ftries": 2,
+   "ftries": 3,
    "lede": "Proven reactor designs, private capital and an emphasis on the role of developer-integrators can help ensure timely delivery and shield ratepayers from cost overruns, they say.",
    "tags": [
     "power"
@@ -1583,6 +2069,44 @@
    ]
   },
   {
+   "url": "https://electrek.co/2026/12/10/renault-geely-zeekr-lynk-co-distribution-brazil-korea-argentina/",
+   "title": "Renault to sell Geely, Zeekr, and Lynk & Co cars in Brazil, Korea, Argentina",
+   "source": "Electrek",
+   "desk": "news",
+   "published": "2026-12-10T13:34:52+00:00",
+   "seen": "2026-12-12T11:09:10+00:00",
+   "cats": [
+    "News",
+    "brazil",
+    "china",
+    "Chinese EVs",
+    "geely",
+    "renault",
+    "zeekr"
+   ],
+   "description": "Renault will sell Zeekr and Lynk & Co in Brazil, Geely cars in South Korea, and Geely hybrids and EVs in Argentina under new distribution deals.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://electrek.co/wp-content/uploads/sites/3/2026/12/Geely-hero.jpeg?quality=82&strip=all&resize=1200,628",
+   "paragraphs": [
+    "Renault Group is about to start selling three more Chinese car brands. Under new agreements with Geely Auto Group announced today, Renault’s operations will distribute Zeekr and Lynk & Co in Brazil, Geely-branded cars in South Korea, and Geely’s electrified lineup in Argentina.",
+    "It’s the latest step in a partnership that already has Renault building Geely cars in Brazil and selling Geely-platform SUVs in Korea. Outside Europe, the French automaker is starting to look a lot like Geely’s dealer network.",
+    "In Brazil, Renault Geely do Brasil, which already builds and sells the Geely brand, adds Zeekr and Lynk & Co to its portfolio, subject to antitrust approval. In South Korea, Renault Korea takes over distribution of the Geely brand. And Renault Argentina will handle Geely’s “new energy vehicles,” which Geely defines in a footnote as hybrids, plug-in hybrids, and EVs.",
+    "Fabrice Cambolive, Renault Group’s Chief Growth Officer, said the deals are about “strengthening our international presence” in the three countries.",
+    "That bet paid off for Renault. The Grand Koleos, built in Busan on Geely’s CMA platform, accounted for 40,877 of Renault Korea’s 52,271 domestic sales in 2025. The Filante crossover, which went on sale in Korea in March, uses the same Geely architecture.",
+    "The Brazilian part is a rescue of sorts. Zeekr launched in Brazil in 2024 through an independent local operator and had sold about 1,000 cars in total by May 2026. Zeekr’s headquarters took direct control in March. Nine months later, it’s handing Zeekr and the yet-to-launch Lynk & Co to Renault’s network.",
+    "Korea is going the other way. Zeekr entered the market on its own this year with the 7X SUV, while the mainstream Geely brand will go through Renault Korea. It’s getting crowded: BYD sold 6,107 cars in Korea in 2025 and 11,675 in just the first half of 2026, according to figures reported by the Korea Herald.",
+    "For US buyers, none of this matters directly. Geely, Zeekr, and Lynk & Co don’t sell cars here, and Congress is moving a bill that would ban Chinese cars from the US for 15 years. The closest Geely is getting is Canada, where it plans to launch its own brand in 2027.",
+    "Outside Europe, Renault is becoming the storefront while Geely supplies more and more of what’s on the shelf. Renault’s best-selling vehicle in Korea is a Geely underneath, its Brazilian plant builds Geely’s EX5, and now its dealers will carry Geely, Zeekr, and Lynk & Co badges too.",
+    "And it makes sense for Geely. Building dealers and after-sales service from scratch is the slowest, most expensive part of entering a new market, and Zeekr in Brazil proves it: about 1,000 cars in roughly two years on its own. BYD can afford to build everything itself and sell more than 11,000 cars in Korea in six months. Most Chinese brands can’t, and they’ll happily trade some margin for a dealer body that already services cars in São Paulo and Busan."
+   ],
+   "lede": "Renault will sell Zeekr and Lynk & Co in Brazil, Geely cars in South Korea, and Geely hybrids and EVs in Argentina under new distribution deals.",
+   "tags": [
+    "china",
+    "transport"
+   ]
+  },
+  {
    "url": "https://www.energy-storage.news/otero-county-approves-up-to-us468-million-in-bonds-for-two-nextera-bess-projects-in-new-mexico/",
    "title": "Otero County approves up to US$468 million in bonds for two NextEra BESS projects in New Mexico",
    "source": "Energy-Storage.news",
@@ -1600,7 +2124,7 @@
     "nextera energy"
    ],
    "description": "The Otero County Commission has approved industrial revenue bonds worth up to US$468 million to support construction of two energy storage projects south of Alamogordo, New Mexico, US, both developed by NextEra Energy.",
-   "ftries": 2,
+   "ftries": 3,
    "lede": "The Otero County Commission has approved industrial revenue bonds worth up to US$468 million to support construction of two energy storage projects south of Alamogordo, New Mexico, US, both developed by NextEra Energy.",
    "tags": [
     "power"
@@ -1670,7 +2194,7 @@
     "revenue stacking"
    ],
    "description": "Greece’s largest electric utility company has brought the southern European country’s first 4-hour duration large-scale battery energy storage system (BESS) into operation.",
-   "ftries": 2,
+   "ftries": 3,
    "lede": "Greece’s largest electric utility company has brought the southern European country’s first 4-hour duration large-scale battery energy storage system (BESS) into operation.",
    "tags": [
     "power"
@@ -1793,7 +2317,7 @@
     "storagegermany"
    ],
    "description": "IPPs Kyon Energy and Alight have launched construction on large-scale BESS projects in Germany and Finland.",
-   "ftries": 2,
+   "ftries": 3,
    "lede": "IPPs Kyon Energy and Alight have launched construction on large-scale BESS projects in Germany and Finland.",
    "tags": [
     "power"
@@ -1817,7 +2341,7 @@
     "renewables integration"
    ],
    "description": "Developer AMEA Power has secured US$326 million in financing for two large-scale battery projects in Egypt, the North African country’s first.",
-   "ftries": 2,
+   "ftries": 3,
    "lede": "Developer AMEA Power has secured US$326 million in financing for two large-scale battery projects in Egypt, the North African country’s first.",
    "tags": [
     "policy",
@@ -2269,6 +2793,20 @@
    ]
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNdzZRWl84SGZwRGZLdG1BTlR3Zm92U3A0VS1aZFE4dnNYTVQ5U1docGE5U3M3ZTBIVV9Wc0FHeVd0elBoSGF3NGRmQWJuTnBGYUp6ejFwWFo0dVVZU0JYcUVfdlNHNExWeGNKbVRZMGNKT0lwMWkta2NFeklJRFVaWXNvME83RWkzNERyb0NMVF9VdXJMMndLeG1qM1U3aThIaU91M0ZET0I1bmVEMUc5c0dkQ3U?oc=5",
+   "title": "EBRD Weighs Romania Bet on Energy Storage and AI Infrastructure",
+   "source": "Bloomberg",
+   "desk": "news",
+   "published": "2026-12-10T06:00:00+00:00",
+   "seen": "2026-12-12T11:09:10+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true,
+   "tags": [
+    "power"
+   ]
+  },
+  {
    "url": "https://www.carbonbrief.org/un-land-report-five-key-takeaways-for-climate-food-nature-and-people",
    "title": "UN land report: Five key takeaways for climate, food, nature and people",
    "source": "Carbon Brief",
@@ -2390,6 +2928,17 @@
    "tags": [
     "transport"
    ]
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNZU9PQUxWY1NmVGhPV2puT2xybktpTTdBWkNCcTFrLTFndHpybFdQOV92ZGJUSVVYREwzSXlIaHZrZzhBeDRkd3hvZzE3UmpkQ3ZBNTQ5Q0d0SnU4eHVzMF9DMjRXM1liT0hUZkFNSXJ1ZmF3T0NIYTlyWGRDUnQ5T3c4T2x4LXdTdlA4SVdKb01xbENGYmNVa2taSlVjSFBtbjRpbDM4dXFRZEdWLTB2WGY3aVY0VHBJdDR3?oc=5",
+   "title": "Australia Backs Record Wind Capacity in NSW Despite Investor Retreat",
+   "source": "Bloomberg",
+   "desk": "news",
+   "published": "2026-12-10T02:27:28+00:00",
+   "seen": "2026-12-12T11:09:10+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
   },
   {
    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPZWY1RVd6UmgwOEI0S1lFdDkyTzRuS2hEcHhRcjZfNGJIMVRNcWstZHZldzRCbld0S2R4enVrMkVDUkJtWnkwOGIxQVRyeVctZ29zUkk5c1JUUGh5SDJsTzlKZGNmT182YkVPNjNabVA3MnUyUEF4RzlYczl2T20xcGsyZTZINXFrdm1qajExblI1bGF5OE5TZzl3cmotemg0OG1fVEJlTEd6aW5oLU9QQ1JOVWhHdW9KUFNKRUZubG9YcXJpZElnMHNIMWUzZEk?oc=5",
@@ -3885,6 +4434,20 @@
    "lede": "In the vast desert valley that stretches between craggy mountain peaks in southern Utah, rows of glimmering solar panels multiply by the day beneath the blazing sun.",
    "tags": [
     "power"
+   ]
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQQkh4Ykw3UzBjaXE5Z0V5d0toQW1sWm9NNW43WTdnVXEtcmYwNmVuZEd1MDVRM05vMGItUmdXS3VsNURXOF9rS1JiSGJRall2UmdKRERnaXBRM3phRWd4Ym5IMlFwUE1jUFVkUGlRbW5DNVBlNW5iVzVRa0NYb1FNUG4tTmM?oc=5",
+   "title": "High energy costs weigh on British cement and chemicals manufacturers",
+   "source": "Financial Times",
+   "desk": "news",
+   "published": "2026-12-09T07:45:02+00:00",
+   "seen": "2026-12-12T11:09:10+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true,
+   "tags": [
+    "industry"
    ]
   },
   {
@@ -5705,6 +6268,17 @@
    "desk": "news",
    "published": "2026-12-08T02:42:00+00:00",
    "seen": "2026-12-09T05:49:18+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5senc5NkRjOWhrdUktOWtENXA5VW41UzVWQlkzR1R2T2lnVXh0bEU4U0NSTUxlVWh3VVl1R2hqcHhHTWRpR3lodjd2RFVfRjBaVDJLaUJ1YlJUN09pQzZ6dkFJMA?oc=5",
+   "title": "Big Green Machine",
+   "source": "Heatmap",
+   "desk": "news",
+   "published": "2026-12-08T02:10:58+00:00",
+   "seen": "2026-12-12T11:09:10+00:00",
    "via_google": true,
    "ftries": 1,
    "fetched": true
@@ -11224,453 +11798,6 @@
     "Lyric is initially releasing just ten individually numbered Vinyl motorcycles, borrowing the concept of a “test pressing” from the vinyl record industry."
    ],
    "lede": "Electric motorcycles have come a long way in recent years, but sometimes the most exciting designs are the ones that look backward instead of forward."
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQSkREbWZ3c1pCaV9sbUtsRGxpUnRvcDQ0emxMc0QzYnJ1anBISDMzWWhEOWlOaUZqYkRIQ0RIS05Gc2NkNHZHV1k4ZW01YUJuSVZ1ajNHaDU3dHU3ellOSDFvNWRsWDlPX0t5LXJPZXg0blpIb3JmaFhsNF9mbnAtNTJvZ3dqaHl0WFZGUm1MbjZWX1NicHQ1b2hBQjhydzZmOVdhS3dKZTUtOFppNUZpNk5saWZoSXgw?oc=5",
-   "title": "InCommodities, MaxSolar sign PPA for hybrid solar, battery park in Germany",
-   "source": "Reuters",
-   "desk": "news",
-   "published": "2026-12-03T09:06:31+00:00",
-   "seen": "2026-12-06T17:54:02+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true,
-   "tags": [
-    "power",
-    "transport"
-   ]
-  },
-  {
-   "url": "https://www.canarymedia.com/articles/heat-pumps/washington-will-push-homeowners-to-install-heat-pumps-when-acs-break",
-   "title": "Washington will push homeowners to install heat pumps when ACs break",
-   "source": "Canary Media",
-   "desk": "news",
-   "published": "2026-12-03T09:00:00+00:00",
-   "seen": "2026-12-03T18:11:38+00:00",
-   "description": "The state’s pioneering new rule will cut emissions from existing homes — and could be a model for other states looking to boost heat-pump adoption.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://img.canarymedia.com/content/uploads/GettyImages-2220805038-c.jpeg?auto=compress%2Cformat&crop=focalpoint&fit=crop&fp-x=0.5&fp-y=0.5&h=630&q=82&w=1200&s=e599a52aae2a9b3d64bfea42a737376e",
-   "paragraphs": [
-    "Washington just became the first state to push homeowners toward uber-efficient heat pumps when their central air conditioners conk out.",
-    "On Monday, the state building council greenlit a landmark provision that will encourage homeowners to replace ACs with heat pumps under its latest building energy standards, which are updated every three years. The new rules take effect in May 2027.",
-    "The heat pump–friendly provision is ​ “ awesome,” said Kjell Anderson of LMN Architects in Seattle, who was a member of the building council until April. Washington has encouraged electrification of new construction for years, but ​ “ this is the first real big decarbonization piece of the code for existing buildings.”",
-    "The AC-to-heat-pump policy, which advocates are calling a model for other states, will help Washington move closer to its 2050 target of net-zero emissions. While air conditioners only provide cooling, heat pumps provide both cooling and all-electric heating. Homeowners who use their heat pumps to warm their homes in winter can leave fossil-fuel furnaces and boilers as backup — or ditch them completely.",
-    "Passage of the measure comes as the Trump administration and Republican-led Congress have sought to prolong fossil-fuel reliance in U.S. homes. Last year, Congress tore up residential clean energy tax credits, including one for heat pumps. In January, the U.S. Department of Justice sued to block two California cities’ bans on gas hookups in new construction. And in June, the Department of Energy barred billions of dollars in rebates from being used to ditch gas appliances.",
-    "Under Washington state’s new policy, a homeowner won’t be required to buy a heat pump when their air conditioner dies. The code allows them the option of purchasing a new air conditioner and investing in two efficiency measures: air-sealing the home’s ductwork and the ceiling below the attic.",
-    "That escape valve was included in deference to a controversial federal appeals court decision in 2023 that a federal energy-efficiency law preempted a ban on gas hookups in new buildings in Berkeley, California. ​ “ We needed an out” because of that ruling, Anderson said.",
-    "On average, heat pumps cost about $ 2, 260 more upfront than central ACs, according to a 2026 economic analysis commissioned by Washington’s State Building Code Council. But heat pump owners could save money over the long term.",
-    "While a heat pump is not necessarily cheaper to run than a conventional air conditioner, it is often cheaper to run than a gas furnace. So if an owner uses it for heating as well as cooling, a heat pump can potentially save hundreds to more than a thousand dollars in heating costs over the lifetime of the appliance, according to clean energy think tank RMI. And if a new heat pump means a homeowner can skip the expense of replacing a furnace, then it could be a net cost savings.",
-    "Anderson expects that the new provision will drive consumer and contractor familiarity with heat pumps and ultimately push costs down. In the meantime, Washington has a number of heat-pump incentives available for low- and moderate-income households, thanks to funding from its cap-and-invest program, said Rachel Koller, managing director of Shift Zero, a Washington building-decarbonization alliance."
-   ],
-   "lede": "The state’s pioneering new rule will cut emissions from existing homes — and could be a model for other states looking to boost heat-pump adoption.",
-   "tags": [
-    "industry"
-   ]
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQT2xjcUtwT0pqUzRFd1lSTElNVDRJaHZXVDUyZlpMeEsyeGxpem9tUUpkbWZhNzhoRG9SS3RGVE04N0lGb2JtMWJjdmt3bWNZZHFhM013TEk3T3BDaVlRR0lqMXhFcENUV2xhVmZ0NjQ5azdqQ1FwOUFvX0hOclpHcklHQjM5OEtwbk1XV3JIZWotSHI1SUtVeks4YWFZaHAwWHFSeEZpUQ?oc=5",
-   "title": "New podcast episode examines the challenges facing the world’s electricity grids",
-   "source": "IEA",
-   "desk": "analysis",
-   "published": "2026-12-03T09:00:00+00:00",
-   "seen": "2026-12-03T18:11:38+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://www.energymonitor.ai/news/neso-announces-new-battery-stability-deals/",
-   "title": "NESO announces new battery and stability deals targeting $11bn saving",
-   "source": "Energy Monitor",
-   "desk": "news",
-   "published": "2026-12-03T08:21:31+00:00",
-   "seen": "2026-12-03T18:11:38+00:00",
-   "cats": [
-    "News"
-   ],
-   "description": "NESO agrees contracts for two grid-forming batteries and six synchronous condensers, helping stabilise Britain’s electricity system.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://www.energymonitor.ai/wp-content/uploads/sites/2/2026/12/BESS-Power-3-12-26.jpg",
-   "paragraphs": [
-    "The contracts form part of NESO’s wider stability programme, which is designed to prepare the national grid for the transition away from traditional coal and gas power stations towards a system increasingly reliant on renewable generation.",
-    "Combine business intelligence and editorial excellence to reach engaged professionals across 36 leading media platforms.",
-    "NESO expects that by securing these services in advance, it can reduce the need for more expensive measures to manage grid fluctuations in real time.",
-    "The new grid-forming batteries, to be operated by TagEnergy in North Yorkshire and EDF in Cornwall, are scheduled to be operational by 2027.",
-    "Once these projects are live, they will join five existing grid-forming batteries, bringing the total in Britain to seven by the end of that year.",
-    "According to NESO, this technology can provide the stabilising effect previously delivered by conventional power station turbines, acting almost instantly to changes in system frequency.",
-    "When combined with other measures, NESO reports that the stability programme will deliver nearly 45GVA.s of inertia, an engineering measure of energy system stability, comparable to that produced by 13 gas power stations.",
-    "NESO engineering director Matt Magill said: “These deals are critical to Britain’s energy security and cutting system costs. Last year NESO broke new ground by pioneering the addition of grid-forming batteries to its electricity network.",
-    "“Coupling batteries with other advanced clean technologies like synchronised condensers is helping us maintain one of the world’s cleanest, most secure and reliable electricity systems.”",
-    "The organisation has also renewed six synchronous condensers contracts. These rotating machines supply inertia to the network without generating power."
-   ],
-   "lede": "NESO agrees contracts for two grid-forming batteries and six synchronous condensers, helping stabilise Britain’s electricity system.",
-   "tags": [
-    "power",
-    "transport"
-   ]
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPU0pPX2FmdmNpdFdDNGgtMmEwaEw3YzhkUEhTLWVfNVV3anhCcV9tb3MzWS1xQXR3aVI5NzFOa0JndjJDbTBIblhiR09QeE9TWjVPTXNaanJGaG5hM1djQXFSQ3V4ODJwTnl4RjduUm1kM0EwZExmRDJ0TnlycGIyMGs5elZ1LVkwR3ctZl9EdTZ5VlM2MTRFOXAxalJnVXp5ZkNTN1ZtODQyRFZsNmJVZVE1WQ?oc=5",
-   "title": "Ford to end car production in Germany after nearly a century",
-   "source": "Reuters",
-   "desk": "news",
-   "published": "2026-12-03T08:00:00+00:00",
-   "seen": "2026-12-05T19:15:48+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://www.energy-storage.news/video-choosing-and-negotiating-with-your-bess-optimiser/",
-   "title": "VIDEO: Choosing and negotiating with your BESS optimiser",
-   "source": "Energy-Storage.news",
-   "desk": "news",
-   "published": "2026-12-03T07:48:51+00:00",
-   "seen": "2026-12-03T18:11:38+00:00",
-   "cats": [
-    "Analysis",
-    "Features",
-    "asset management",
-    "contract negotiation",
-    "europe",
-    "floor",
-    "merchant",
-    "optimisation"
-   ],
-   "description": "Energy-Storage.news proudly presents our sponsored webinar with Clean Horizon, 'Choosing and Negotiating with your BESS Optimiser'.",
-   "ftries": 3,
-   "lede": "Energy-Storage.news proudly presents our sponsored webinar with Clean Horizon, 'Choosing and Negotiating with your BESS Optimiser'.",
-   "tags": [
-    "power"
-   ]
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQcHh5Y0lmS25FZG5IUk1wekJ5TDRndnZjSWxVQW13MlJ1a1VINXYzenlQVW43cVBEYnVtbldGSXVaTWJKSVJ3OXJKUEwzd3ZwY3lTb3lwamZaSWVxMk45bXo4R3prVExkMTg2LXFxMWhncHpGZGJVMU5wX1pIVlA3U2pJSWx2ajdNS3NZLWFCM09RX2RJMUpWNmpPbVpFWUN5NjNoQWpyT0ZYZXRsLVNKWm1wV1pLeDQtdGRqcXJtdGNlWW8?oc=5",
-   "title": "Indonesia regulator working with police on share manipulation probe into Barito Renewables, Petrindo",
-   "source": "Reuters",
-   "desk": "news",
-   "published": "2026-12-03T07:45:06+00:00",
-   "seen": "2026-12-04T09:41:45+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true,
-   "tags": [
-    "policy"
-   ]
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiN0FVX3lxTE1GWFVCcGlrZjF3NERYTkx0LTNJbmZBOC14ZF96NmJYRWxWb3BmWVRqRTJrSlhCYjQ?oc=5",
-   "title": "iea.org",
-   "source": "IEA",
-   "desk": "analysis",
-   "published": "2026-12-03T07:33:16+00:00",
-   "seen": "2026-12-10T09:41:12+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQODdURi1GMU9mbmZlMURjQlJCbm1VNUVmV2lsZkVHYVIyUHdNSEdUVHNoUmRPTDJ2dDc2TVpnVDM3NWlxbU05elRjbVNjVmo5WTdqNkpEUV9wX2gtb0dONmdwbmgwY1RlMTZESk9UWWdROGswbWVlV1VuRGxodGhDWlgxc3l5QU1pVGJPSUxtTXNBN1kwQUVEdHlyQkhzWklZQ1JiU0ZpYkhUbmEzeWpKc1U3Vk0zSVRScV9JamIxcw?oc=5",
-   "title": "COMMENTARY: Gulf energy giants head overseas to hedge Iran war risks",
-   "source": "Reuters",
-   "desk": "news",
-   "published": "2026-12-03T07:30:59+00:00",
-   "seen": "2026-12-06T08:53:49+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxORVRZeU9KaG9WUS1hczQxWVR0NWRXVUFzLVpjOTdfQWRTR0JWcmd3UVVjeGg5Yk5VMlpndERqSkxmV3BNQmhiUVBlczJ2S2ppRUh2X2N0Mm9yTGpiTXRuYzlYM3JiVEktZXV5Z3ZnTG9oTU5EdUtuU1dQTFVNaGtEZzlqbDNVZFdoS0NTSG5LaGZVd2hTUjhab1UwU3c4Qlptb19RWVdyYlZUOU9iMkE4?oc=5",
-   "title": "Hyundai Opens $2 Billion EV Plant Into Tougher Global Market",
-   "source": "Bloomberg",
-   "desk": "news",
-   "published": "2026-12-03T05:49:00+00:00",
-   "seen": "2026-12-05T19:15:48+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true,
-   "tags": [
-    "transport"
-   ]
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQZjEwLVNNVTVDM1VrR09QelRDMnIxWEFmdVR1SF9uN0pZSE5ZOS00Zmp6ay1VY1I5dldyN0FVX2tTcUpqNkhYRFFrRlhBMUU2ZlB1RzFoWUZad1ZsbXpJWWdPUHRXMnNiNE1VSy03c3A5bUdBYVFGYkNpUVdYVDRLbG8ybDdaNVdLaC1HZkNJUjNyOHBaQVZWSkN6cU9KQQ?oc=5",
-   "title": "Watch EU's Top Diplomat on Standing Up to Russia",
-   "source": "Bloomberg",
-   "desk": "news",
-   "published": "2026-12-03T05:05:09+00:00",
-   "seen": "2026-12-05T01:49:22+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true,
-   "tags": [
-    "policy"
-   ]
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNRE5KRzNJOS1RMjhuZHFYX21uc1M0QW1SMlZxRVJNR0lMbWlZN0NYSGF1a2dDdkZqT2J2ZmtFWFpzTGtoQnlMZjBnZGc1dHdtMTRERHJ0dGRmcDJYenk3eWF1SzQ0eW5rUjA0U3ZyQXEzN3B6TVlPcFdnZXhWZ1R4UmU3aGg?oc=5",
-   "title": "Cold weather sends European power prices to four-year high",
-   "source": "Financial Times",
-   "desk": "news",
-   "published": "2026-12-03T05:02:25+00:00",
-   "seen": "2026-12-06T17:54:02+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true,
-   "tags": [
-    "power"
-   ]
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOMTJ6dTJqdk9LSjd4Q2t2Sy1VeHlkOHVPenpnS3UtNmNCNFQ5YjlOMTdCTldXMXl0OU9QbUliLVZFN0hYZFZyRExZem9IaXlBOHRGUEYwbzVhNVl2UWZsbDFpTUJvSWZOWUpQdlJCREdVSl9aTnVuZ1UwZklrd1VMS2RYYVVMcEthelF6NHB1elQ1djc5TFhVS0hEalc2MWFUY2pEdHEzbUJ3a09qd25rMmFmbw?oc=5",
-   "title": "Australia Power Prices May Rise 20% by 2036 If Renewables Stall",
-   "source": "Bloomberg",
-   "desk": "news",
-   "published": "2026-12-03T02:14:00+00:00",
-   "seen": "2026-12-03T18:11:38+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true,
-   "tags": [
-    "power"
-   ]
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPOXdranNPLWQ1REk4ZlFaTzhqdXVYbldBMEhmSFRwT0lMQlBubnBqR1E5RFlFd3k3Wk9TN2x2MnRYN3VIM29hdENOZnVBa0RFc1VqbHJfUVFXSjVlN3lFd1NMbGM0RDd2dWtZbDQ1R1huUXpIR3VlTW55TEE4M3hPeEozV0ZMd2tBbVR1a0V1UG5scGZrc09lWm1ob1dxS0htVUxCVmY2QjJBRlB3SGFPQTNGUW9lZw?oc=5",
-   "title": "VinFast’s Third-Quarter Loss Widens Amid Overseas Cost Pressures",
-   "source": "Bloomberg",
-   "desk": "news",
-   "published": "2026-12-03T01:24:00+00:00",
-   "seen": "2026-12-05T19:15:48+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBQOHN4RmpRa05WM1lPNWRWR2ZCS0FFYkFQajk3Y2FqVVNjSEQxYmhjMGZBelk2Y19NamJ5WVdRMFBRQWdIQU9BbzdfX2NuQ1FZaGhYT3lFNzRJdnZMM1UzRThhUQ?oc=5",
-   "title": "What Martin Heinrich Learned From the Permitting Reform Saga",
-   "source": "Heatmap",
-   "desk": "news",
-   "published": "2026-12-03T01:09:56+00:00",
-   "seen": "2026-12-04T09:41:45+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true,
-   "tags": [
-    "policy"
-   ]
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPQ3UzdktIMEtwSDEtMXNsaEtXLXFhVmpRS1hTdUgweFdCVm4tT2NDLXR5NHk2S3c4ang3RzhIOVNjczRqUkRYeXFnbF9tRy03SkF5VkpGVElUOUdUWEJSMENmN0FkT3NQVTNaQTh6TnhpR0wwUmZjdGtSbVAtNG84dGlHMnZ2eEwzbVhZVGZGaV9VQ1p0OWc1Wk16ZmNmUTYyd2g1ejBHX3BQd0ZRTWJ3LXMzRjg4NkptOGlwcw?oc=5",
-   "title": "Battery storage is plugging in at a third of Britain’s retired coal power sites",
-   "source": "Ember",
-   "desk": "analysis",
-   "published": "2026-12-03T00:50:57+00:00",
-   "seen": "2026-12-05T10:43:59+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true,
-   "tags": [
-    "power"
-   ]
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPa3NMYzlpRVgxZXBLWHlCT0NOZktldm1aRVI0MHp4NTZ1dXJZN2l5dFhscU1yajVGNjlVRlpSaUswWGFRaHl6YTVoQkcwVmdJWWQ4eDJ6cEZWRFBBbG1IbzN1Vk1Ud2R0TEZCMER2M25yc1FjSmRnNnRKODY1WkVMVFNqOTlMTW4wemdYU2o2MzNkVF90ZE1DX3RBa3NRd2QwQk4wZlZ0NWpZU2NIVkpfNXZXRXFjZjJzeHlieFppWTZ0UW50VXFXUUM3NVdJLVpNSFRrV3JtZWl0VU1u?oc=5",
-   "title": "From coal to batteries: Britain is utilising a third of its retired coal power sites for battery storage",
-   "source": "Ember",
-   "desk": "analysis",
-   "published": "2026-12-03T00:39:15+00:00",
-   "seen": "2026-12-09T05:49:18+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true,
-   "tags": [
-    "power"
-   ]
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNaDlqQUw2WUVJT0tKZmNVSWsydWhGWE5pY05IcVRuUlpJR0ZXN2Q3bkhIOEIxanpNT2ctbndadndHSTJrV1RhSldsZXJRUGJMREZPQzNxOHVBX3VLVHBEVWxvd3MxbTRtanVUekZ2N1l3dVZXQ2NCU0tOaTJrc3JLV1RnWnRhdjRCU1NuSm50eUFBdEdBTWo3dy0yVThIU2xpbW50OGlUTHVpQ3Rlcm1UaFpSN09zcjZjTnk0ZFhxeGpidElPMXRhbVB5UjF0TEc1WEVKeHNUbTZxQzg?oc=5",
-   "title": "From coal to batteries: Britain is utilising a third of its retired coal power sites for battery storage",
-   "source": "Ember",
-   "desk": "analysis",
-   "published": "2026-12-03T00:39:14+00:00",
-   "seen": "2026-12-03T18:11:38+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true,
-   "tags": [
-    "power"
-   ]
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNcHM3WktpeTd0UmJldXBnZGZITzBPUU4xaWQ4RU0tbDZLZlZsUk1MdHlIMmczVTdIcjUxdHhvcUNMby05SlV1VTFHVzAzc3RwdnpWeE1YTjhNd2wwQXFfRGtydFhvOTJOSUg5cmxTT1JyYjlaV1hJM2JORmVTNkNISGMwUDdnaExoRkJ1STl6d1dOd1hHVEV3NV84ak9ZcmFYVFhrX1I3VmJRUEV6cW4zaHliZFNwMUNWcERBTg?oc=5",
-   "title": "UK BEV sales surge to record high since ZEV Mandate launch, industry data shows",
-   "source": "Reuters",
-   "desk": "news",
-   "published": "2026-12-03T00:16:23+00:00",
-   "seen": "2026-12-05T10:43:59+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true,
-   "tags": [
-    "policy"
-   ]
-  },
-  {
-   "url": "https://www.energy-storage.news/origin-allegro-flow-battery-eraring/",
-   "title": "Origin switches on Allegro’s 800kWh, 8-hour microemulsion flow battery at Australia’s Eraring precinct",
-   "source": "Energy-Storage.news",
-   "desk": "news",
-   "published": "2026-12-02T23:12:44+00:00",
-   "seen": "2026-12-03T18:11:38+00:00",
-   "cats": [
-    "News",
-    "Allegro",
-    "allegro Energy",
-    "australia",
-    "battery energy storage",
-    "battery storage",
-    "energystorageaus",
-    "flow battery"
-   ],
-   "description": "Allegro Energy's 800kWh microemulsion flow battery starts operation at Origin's Eraring site in NSW, discharging for up to 8 hours.",
-   "ftries": 3,
-   "lede": "Allegro Energy's 800kWh microemulsion flow battery starts operation at Origin's Eraring site in NSW, discharging for up to 8 hours.",
-   "tags": [
-    "power",
-    "transport"
-   ]
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOeGxLQ2Yyb1FydDNYd0Y1ZDUxV3hVUkdtbUFNcHBfcDNhN3llbjdBekRiYUlyeTRMRDZzLUhncWx6dFVsV0ZLOVJPQU8xX1VFRkt2ak9vRzdvekNiODZJZ1pMMXcwaVJ6SG1saUczdUZ5UXBJVzQyM2FXQ1EwYkQ3RDVQclhRLW9hR1BoSy1XWVRpN2N1ZVREYnJOd3AxSTJpd1FIYWhn?oc=5",
-   "title": "Buffett Loved This Deal-Hungry Japanese Conglomerate",
-   "source": "Bloomberg",
-   "desk": "news",
-   "published": "2026-12-02T23:00:12+00:00",
-   "seen": "2026-12-07T08:31:48+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxONHFFSkZiTFRDT0NvMnFhWVl5MnFHNm9lMnNPZWkzeV9ka1R1UEw3VzRlVklpREhPZmJOMFBQOVI4bzVQSmJPMUFWVHhGWlVXbUg3TTRSbFM2ZEZlVDRlRjRjZnQ3NzRBREM4QzhReloxb291MVo2eVV2Tk9pZlVqMk5FallBTDhkNks4NXdYTTM5eDFDUklRd1c4a3FDSmNWQ2lRczFYY3JhVHFkY1ZyNFdHMjRZekVIZXVxNm1n?oc=5",
-   "title": "China’s Oil Industry Turns to Plastics, and Global Rivals Feel the Heat",
-   "source": "Bloomberg",
-   "desk": "news",
-   "published": "2026-12-02T23:00:10+00:00",
-   "seen": "2026-12-07T00:16:03+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true,
-   "tags": [
-    "china"
-   ]
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMi9wJBVV95cUxNRTlwUEZoS1dwV1daeVpaMnRGbk96UV9HbTd1MzhCWDJvOHJDRVlWaTV0bl93WE9tQnhOMzFsNFJPUWphS0tvOFpmTGhCQTdMQVc1SXhCSWhKZzU5eGlPbFhxQkRaUUdrSm9tOUt3N3JHR013eXNDYjlRdkh6TjJPRDVjQnlIQ0ZjMnpYRTc1bTNyUU1SR3JSVnBCZG90MU0wQWxxQzl0N09BeWRlMFN0a1V6SkNXb1kwNnBHSVJTYmJyeWtEY19kZ3lwanlETmhkcUlscVVtakUtbm5aUlgwWTRPQ25zcUFoLTdQdDlHak9FTHl5eTdVQVgwMDFsQk5RejRzQkJ3MUFFWlNERjBmYlgyeThzOS1zQlYxdHE0ajljRFFsY2dHdnMyUGxKSHNobENITDljYmlsSEo4OU55U0JBRTdNTnhUcUhZa2JSOHNnb2V3X1Jhenk0UTk0em1XcDNtb1hUN3A0SVd3dlgzRGNXNzQ3RHc?oc=5",
-   "title": "Search",
-   "source": "IRENA",
-   "desk": "analysis",
-   "published": "2026-12-02T22:16:49+00:00",
-   "seen": "2026-12-03T18:11:38+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://www.canarymedia.com/articles/clean-energy/idaho-county-overturns-clean-energy-ban",
-   "title": "In rare reversal, Idaho county overturns ban on clean energy",
-   "source": "Canary Media",
-   "desk": "news",
-   "published": "2026-12-02T22:00:00+00:00",
-   "seen": "2026-12-03T18:11:38+00:00",
-   "description": "Republican officials unanimously approve clean energy development in Bannock County, citing a need for economic development and the importance of property…",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://img.canarymedia.com/content/uploads/image_2026-12-02-215756_wcec.png?auto=compress%2Cformat&crop=focalpoint&fit=crop&fp-x=0.5&fp-y=0.5&h=630&q=80&w=1200&s=83f650136b07962318c3fcf06b49238b",
-   "paragraphs": [
-    "A trio of Republican commissioners voted unanimously to overturn a nearly three-year-old ban on utility-scale renewables in rural Bannock County, Idaho, marking a rare example of a community opening up to clean power after shunning it.",
-    "The Tuesday vote came after a fierce debate over the county’s future that has divided landowners, ranchers, farmers, and environmental advocates. Bannock County, nestled in a valley a few hours north of Salt Lake City, has grappled in recent decades with stagnant population growth, deindustrialization, and persistent drought worsened by climate change. As in other rural places, its residents are divided when it comes to clean energy. Some see it as a much-needed pathway for economic development. Others think such projects would be a blemish on southeast Idaho’s landscape.",
-    "County-level restrictions on solar and wind have proliferated in recent years. Nearly one-quarter of all U.S. counties had a ban or restriction in place as of last year, up from 15 % in 2023, per data from USA Today and the Sabin Center for Climate Change Law at Columbia University. The reversal was spearheaded by Jeff Hough, who chairs the county commission and is a staunch defender of property rights. He was the lone dissenter when the ban first passed in March 2024. Hough has spent most of his life in Bannock County and sees the reversal as key to projecting that the region is open for business.",
-    "“ We have to progress and we have to move forward, because we are not the same county that we were 20 years ago,” Hough said after this week’s vote.",
-    "Bannock County’s reversal paves the way for solar, wind, and nuclear development. A large substation in the rural southern part of the county makes it a prime location for new power plants. There, electrons have easy access to the grid, which extends across the rest of the state and into Wyoming, Utah, and the Pacific Northwest.",
-    "With the ban overturned, the developer of a 300 -megawatt solar facility with a 1, 200 -megawatt-hour on-site battery energy storage system is likely to move forward with the project, which would be the largest solar-and-storage installation in the state. Moab, Utah–based energy developer Balanced Rock Power has been sitting on leases with local landowners since 2023. Under the new ordinance, developers still need to apply for conditional use permits for projects. Balanced Rock intends to submit an application in the coming months.",
-    "“ We’ve been waiting three years to submit an application — we’re ready,” Katarina Bagri, Balanced Rock’s lead developer in Bannock County, told Canary Media. ​ “ We’ll ensure we’re complying with all the requirements in the new ordinance, so once we have all of the studies and plans complete, we’ll apply.”",
-    "Over the past two years, onetime proponents of the ban have changed their minds, including a county commissioner who initially voted against clean energy.",
-    "Wade Egan is one resident who has flipped his position. A large landowner in the county, Egan used to chair the volunteer planning and development council, which since authored the new ordinance allowing for clean energy development. When the ban first passed in 2024, Egan said he was ​ “ neutral” about it. But on Tuesday, Egan was one of around 20 people in the packed hearing to testify in favor of the new ordinance that would allow renewable energy development. Twenty people also testified against the ordinance."
-   ],
-   "lede": "A trio of Republican commissioners voted unanimously to overturn a nearly three-year-old ban on utility-scale renewables in rural Bannock County, Idaho, marking a rare example of a community opening up to clean power…",
-   "tags": [
-    "power"
-   ]
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1EYTFpZVl0SHBTYzRjOUtSeFZKZ3dGYnJYcDZUU0drcDR2aW9QWjFNQ0dfdVBRWU85c3JRanRCdGdTZUtZNTY4cjFwQkxvWEQxV0lIbzBWQ3JTYkxjYlVZeHdR?oc=5",
-   "title": "The Permitting Bill Contains a Little Treat for Uranium Enrichers",
-   "source": "Heatmap",
-   "desk": "news",
-   "published": "2026-12-02T21:34:42+00:00",
-   "seen": "2026-12-03T18:11:38+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true,
-   "tags": [
-    "policy"
-   ]
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNSGZVNEpyZDBRVXFrVFQ3X2RNWGx0ZjlNTFlOOFBEX3BMU3p4VU5nOGwzZXNCTHRqeFRpV09SQXFvREdua0RWTmdOV1N4ZTdEemlRNWFlYmFGV2J3X3ViVzJYOUhSUWx4QklVZThtSkd0R1FVbEJ0ZW4wb1NBUF96Y1dhS2g?oc=5",
-   "title": "Flock Safety to cut 28% of workforce as AI ‘surveillance state’ backlash takes toll",
-   "source": "Financial Times",
-   "desk": "news",
-   "published": "2026-12-02T21:15:23+00:00",
-   "seen": "2026-12-05T01:49:22+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://www.canarymedia.com/articles/transmission/transmission-lines-winner-permitting-reform-bill",
-   "title": "Transmission lines are the big winner of new permitting reform bill",
-   "source": "Canary Media",
-   "desk": "news",
-   "published": "2026-12-02T21:00:00+00:00",
-   "seen": "2026-12-03T18:11:38+00:00",
-   "description": "Even environmental groups fighting BAAJA say its transmission grid reforms are vital to meeting U.S. climate and clean energy goals. Here’s how they work.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://img.canarymedia.com/content/uploads/BAAJA_four-senators-and-sign_AP26273622276202.jpg?auto=compress%2Cformat&crop=focalpoint&fit=crop&fp-x=0.5&fp-y=0.5&h=630&q=82&w=1200&s=169325b2a4ca61c32b1340efa58841c4",
-   "paragraphs": [
-    "The massive energy permitting reform bill passed by Congress on Tuesday has driven a wedge between traditional allies in the environmental and clean energy fields. But both sides agree that a lack of high-voltage power lines is the chief barrier to unleashing solar, wind, and energy storage.",
-    "“ By making it easier to connect generation to the grid and move electricity to where it’s needed, those provisions will let clean energy win out,” said Nathaniel Keohane, president of the Center for Climate and Energy Solutions. The nonprofit research organization’s analysis of BAAJA’s transmission reforms found that they would reduce energy costs, improve reliability, and ultimately lower carbon emissions, as did similar studies from Rhodium Group and Resources for the Future.",
-    "The same logic inspired Sens. Martin Heinrich (D-N.M.) and Sheldon Whitehouse (D-R.I.), the two climate hawk co-sponsors of the bill, and brought along the country’s major clean energy trade groups and labor unions as well as a host of pro-growth supporters.",
-    "But these sweeping and broadly popular transmission reforms were not enough for major environmental groups like the Natural Resources Defense Council and the Sierra Club. They argue that the benefits to the transmission buildout aren’t worth the costs of weakening bedrock environmental laws and boosting fossil fuels as a result.",
-    "“ We support the strong and necessary transmission provisions in the bill. The country needs a modern grid,” Manish Bapna, NRDC’s president and CEO, said in a Tuesday statement. ​ “ But if those wires carry electricity generated by fossil fuels instead of clean energy, our affordability and climate crises will only get worse.” The organization’s analysis of BAAJA found its transmission reforms could have ​ “ real but modest” climate benefits.",
-    "BAAJA would streamline the process of seeking permits to build on federal land, and limit the scope and timeline of challenges to projects under federal laws. Those changes would apply to solar and wind farms, power plants, and other infrastructure as well as transmission lines.",
-    "But its potential to add transmission lines may be most valuable, given that they cross so many jurisdictional boundaries, which opens the door to far more challenges.",
-    "Heinrich has cited the SunZia transmission project, which fought through nearly two decades of permitting and legal challenges before being able to deliver power from a massive New Mexico wind farm to Arizona and California, as a key example of how existing rules and processes are holding back clean energy.",
-    "Beyond these broader reforms, BAAJA has scores of provisions targeted specifically at speeding up the buildout of transmission lines. Here’s a breakdown of some high-profile BAAJA transmission reforms.",
-    "Putting more power lines in existing rights of way. BAAJA offers exemptions from review under the National Environmental Policy Act for ​ “ reconductoring” projects that restring new cables along existing transmission rights-of-way. The logic is straightforward: The environmental impact of these corridors has already been studied. A 2024 report by the University of California, Berkeley, and think tank GridLab found that wide-scale reconductoring with advanced conductors could quadruple the pace of transmission grid capacity expansion by 2035."
-   ],
-   "lede": "Even environmental groups fighting BAAJA say its transmission grid reforms are vital to meeting U.S. climate and clean energy goals.",
-   "tags": [
-    "policy",
-    "power"
-   ]
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBMM1MxMGdZR1JsY3dtYVNzUllKYXdQNnpFbnNWTDJud0Rwc2tzdjlmaktQVWl1ZzVTejc2ZU50bTlhN3U5YzNWV2NjN0FSLUxx?oc=5",
-   "title": "The World Is on Track to Pass 2 Degrees of Warming by 2050",
-   "source": "Heatmap",
-   "desk": "news",
-   "published": "2026-12-02T20:54:42+00:00",
-   "seen": "2026-12-03T18:11:38+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
   }
  ],
  "dropped": []
