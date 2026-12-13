@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T11:09:10+00:00",
+ "updated": "2026-12-13T02:58:08+00:00",
  "briefing": {
   "headline": "The grid, clean-energy finance and solar",
   "period": "Dec 6–12",
@@ -44,6 +44,97 @@
   ]
  },
  "articles": [
+  {
+   "url": "https://electrek.co/2026/12/12/ferquiastur-goes-green-with-30-new-1142-hp-iveco-electric-semi-trucks/",
+   "title": "Ferquiastur goes green with 30 new 1,142 hp IVECO electric semi trucks",
+   "source": "Electrek",
+   "desk": "news",
+   "published": "2026-12-12T17:23:07+00:00",
+   "seen": "2026-12-13T02:58:08+00:00",
+   "cats": [
+    "News",
+    "electric trucks",
+    "heavy equipment",
+    "iveco",
+    "spain"
+   ],
+   "description": "Spanish logistics firm Ferquiastur is getting serious about electrifying its heavy truck fleet with the deployment of thirty new electric...",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://electrek.co/wp-content/uploads/sites/3/2026/12/IVECO_S_banner.jpg?quality=82&strip=all&resize=1200,628",
+   "lede": "Spanish logistics firm Ferquiastur is getting serious about electrifying its heavy truck fleet with the deployment of thirty new electric...",
+   "tags": [
+    "transport"
+   ]
+  },
+  {
+   "url": "https://electrek.co/2026/12/12/zeekr-celebrates-1-million-deliveries-as-it-plans-south-american-expansion/",
+   "title": "Zeekr celebrates 1 MILLION deliveries as it plans South American expansion",
+   "source": "Electrek",
+   "desk": "news",
+   "published": "2026-12-12T15:18:49+00:00",
+   "seen": "2026-12-13T02:58:08+00:00",
+   "cats": [
+    "News",
+    "brazil",
+    "geely",
+    "renault",
+    "zeekr"
+   ],
+   "description": "This week, the Geely-owned Zeekr brand surpassed 1 million global deliveries as YTD sales volume surges over 80% – and that...",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://electrek.co/wp-content/uploads/sites/3/2026/12/brazil_main.png?resize=1200,628",
+   "lede": "This week, the Geely-owned Zeekr brand surpassed 1 million global deliveries as YTD sales volume surges over 80% – and that..."
+  },
+  {
+   "url": "https://electrek.co/2026/12/12/this-windrose-electric-semi-drove-206760-miles-and-thats-just-this-year/",
+   "title": "This Windrose electric semi drove 206,760 miles",
+   "source": "Electrek",
+   "desk": "news",
+   "published": "2026-12-12T13:47:24+00:00",
+   "seen": "2026-12-13T02:58:08+00:00",
+   "cats": [
+    "News",
+    "electric trucks",
+    "heavy equipment",
+    "windrose"
+   ],
+   "description": "Three hundred and thirty-two thousand, seven hundred and forty-nine. That’s how many kilometers this Windrose E700 drove in 272 days...",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://electrek.co/wp-content/uploads/sites/3/2026/12/windrose_e700.jpg?quality=82&strip=all&resize=1200,628",
+   "lede": "Three hundred and thirty-two thousand, seven hundred and forty-nine. That’s how many kilometers this Windrose E700 drove in 272 days...",
+   "tags": [
+    "transport"
+   ]
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPaGVXMmVIeDJKbXBVMFpHTWROWlR6QWNpdWlIc1hJUjVjaXl0M3pQSnJwM3lKbDFicG9GU3I4aEZ5UE5QSWVzU3I2QUZjeVpnZGhUOFlNTG4wQW50MGExbm13d2g3SklvMXVFZ2NhVFBpSW9IT3VsNHR0T09WSDg1cDNkaW82cFlQdTYwYTVWRTlEdWxPQzJJNWQtbjBWZ0haeE5tSHh3?oc=5",
+   "title": "Financing Energy Efficiency",
+   "source": "IEA",
+   "desk": "analysis",
+   "published": "2026-12-12T11:53:21+00:00",
+   "seen": "2026-12-13T02:58:08+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOejd6WF9vSzJnSUtwdEFsM2RrM1FVVGdTSTdHUmFSUUZZS1lMUmVsSVBfOFB0ZVpRVndzdVVnSm9LeFN4TUlnNVh6aVhERGNzOWVMMVNFZWFXdlNSazh1dktfT19ESEZfbF80bVI4UXVEeDlMZTdrS3RnNHpTdVFwX1ozRE9XYklQeWZDMGlnOUNEOFMyWUx3STRaeExjbUlaQ3NkZnhmSUhHWDZZQ2x1NQ?oc=5",
+   "title": "China Warns US Automakers Including GM Over Proposed Car Ban",
+   "source": "Bloomberg",
+   "desk": "news",
+   "published": "2026-12-12T10:58:44+00:00",
+   "seen": "2026-12-13T02:58:08+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true,
+   "tags": [
+    "china",
+    "transport"
+   ]
+  },
   {
    "url": "https://www.pv-magazine.com/2026/12/12/the-hydrogen-stream-reolum-selects-eh2-for-200-mw-electrolyzer-in-spain/",
    "title": "The Hydrogen Stream: Reolum selects EH2 for 200 MW electrolyzer in Spain",
@@ -285,6 +376,20 @@
    "fetched": true
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRUJWRE5kYThhdzY2YmpwY09pTVZrdzAxejN3V20xVHl3NkdvdW5NcjE5Z09uUVR1UkJCaUMxUkZQMlNVTU5Va2N4QldEYWI4bzhGVHBrbnNuWnQzQjJ0ZHJPMXJOdHF2d2h0cDIyZXdRamxWblpyNkotUW5RZF9wNXNLNndUMUpGUFZrbGFmNndYV3hrRmc0NTBqaU92ZjFTM0pDZW96UGpYZlE?oc=5",
+   "title": "US opens tariff probes into imported batteries, storage systems",
+   "source": "Reuters",
+   "desk": "news",
+   "published": "2026-12-11T23:09:09+00:00",
+   "seen": "2026-12-13T02:58:08+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true,
+   "tags": [
+    "policy"
+   ]
+  },
+  {
    "url": "https://electrek.co/2026/12/11/fully-electric-cars-just-outsold-ice-cars-in-china-over-12-months/",
    "title": "Fully electric cars just outsold ICE cars in China over 12 months",
    "source": "Electrek",
@@ -316,6 +421,20 @@
    "fetched": true,
    "tags": [
     "power"
+   ]
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPV3p0U3Y5d1h0dE90ZVZrVl9fdDNSa3hrQ25HcTZLUmJpcThUTlF2Wm1xQWRCTmNYOWhkMDJxSldSU0U1T0llMWNSRV9HYUdGNkFhcnF0Mm1POTY5Y2dsWDJFdV9rS3Y1U01LSXQxSktKTlpNMThTZE5RcjM4TFFQeUtMbUhEZVI0Zmdjd19Hb2hWNVNpVEhhVmF4dW5pR0NJVFlPaVUySFQ1N1dNZHBacmJnd01ZTFZpR21F?oc=5",
+   "title": "Stellantis Deal Envisions Canada Assembling European EVs, Minister Says",
+   "source": "Bloomberg",
+   "desk": "news",
+   "published": "2026-12-11T22:14:07+00:00",
+   "seen": "2026-12-13T02:58:08+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true,
+   "tags": [
+    "transport"
    ]
   },
   {
@@ -536,6 +655,28 @@
    ]
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQUzRTTE1oWjFjOTFNS3lhTVpkaUxVVFVEQjFLZ01uMk5ISi0yVTUyNkVFZmRqdXl2WTNaVmRYWVl4TVhfQ3lVZ05Wc3pzWEN6ODlPVjV4d0MtNzhSUEl0UmQxeHJPcmFiZklXcUQ4bTR6djBMOWxyeG1QYzZQSjVDTVhadnZZNW1FV1A1NC1sVEV0Z19SSGtEWGFERWdJNm8ydWcxN20tV1dGb1puTUZxSzI1UGVzdw?oc=5",
+   "title": "US Seizes Plane Canadian Pilot Used to Drop Leaflets Over Havana",
+   "source": "Bloomberg",
+   "desk": "news",
+   "published": "2026-12-11T17:52:37+00:00",
+   "seen": "2026-12-13T02:58:08+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPbnpFM3VlcXZYRTk5WVk0Vnk5YWlBU3dWX2ZYQmdVdTJ4NDVkVWNJajZHdnVFcERHYldWamZCS3Q1VlhiY1laeEN1cEQzb2RmS3pjYUpFb0xMTXVLQ3JRZUFINHpxeTZGcURQLVd5M2tyZGMyamlBRDFEZnV2ZzhiT1hQLTZPbjZfaktXcGNQeEZubUhuSzZURE81VGdPZkpuVWZ2ZGo5ZFYxbTN6UUtqS1B5Zw?oc=5",
+   "title": "Stellantis to Keep Ontario Plant After Opposition to Sale Plan",
+   "source": "Bloomberg",
+   "desk": "news",
+   "published": "2026-12-11T17:20:54+00:00",
+   "seen": "2026-12-13T02:58:08+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://www.canarymedia.com/articles/solar/residential-solar-slump-rebound",
    "title": "Residential solar is down in the US, but a rebound could be coming",
    "source": "Canary Media",
@@ -636,6 +777,31 @@
    ]
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPUTV1WUltc3F6UHRneHZMbHFzM21FQmVSRTdEYlE2U3B0OWxEVFlfbXA5QnpPMjg2cmNkamtnVFNnaHlqTm00Z0oyRkMxWU94dXNQcXhuQnU0RUgyUDVIZ2Z4SWJURkhoQ2tUa1J2dGgtVHpKU1ZDWmxKNW1RS1k1X3JLaXZRTW45OTF5VnV3UzZlbEktQjlRcV9tNHlVdldOcEVJUE0wZWl6MkxIaG1pYWFB?oc=5",
+   "title": "The Energy Efficiency Policy Package",
+   "source": "IEA",
+   "desk": "analysis",
+   "published": "2026-12-11T15:01:14+00:00",
+   "seen": "2026-12-13T02:58:08+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true,
+   "tags": [
+    "policy"
+   ]
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNeEdyTEVJaFpFUVQwb3duZ3ZTSmZOVnpkZEYxcnE0ZTVGOGp3Wk5UUXc2akcwTllsY3o2b3REa3FPbS1SbmZzaURjS0JSa3dmbHIxT3kwZkl6NlIzVFBRS1ZkWFNYbVVCaGJXTWVFS0trSG1DS3RVQk5mcERXbHVXNENoMVZhQjRUeXY2cUtEOVNZcTVmTHFoTDBiYklFVElXeTlnTmhrUQ?oc=5",
+   "title": "Small and Medium Enterprises",
+   "source": "IEA",
+   "desk": "analysis",
+   "published": "2026-12-11T14:32:02+00:00",
+   "seen": "2026-12-13T02:58:08+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://www.utilitydive.com/news/most-data-centers-planned-texas-no-end-use-customer-under-contract-ercot/877057/",
    "title": "Most data centers planned in Texas ‘have no end-use customer under contract’",
    "source": "Utility Dive",
@@ -643,7 +809,7 @@
    "published": "2026-12-11T14:07:04+00:00",
    "seen": "2026-12-11T20:56:05+00:00",
    "description": "The Texas grid operator’s much-anticipated audit of data center projects paints a picture of a speculative buildout that will largely depend on grid-supplied power.",
-   "ftries": 2,
+   "ftries": 3,
    "lede": "The Texas grid operator’s much-anticipated audit of data center projects paints a picture of a speculative buildout that will largely depend on grid-supplied power.",
    "tags": [
     "power"
@@ -690,7 +856,7 @@
    "published": "2026-12-11T13:44:26+00:00",
    "seen": "2026-12-11T20:56:05+00:00",
    "description": "The new law requires FERC to take actions in the coming months on rulemaking, coordination with other federal agencies and collecting data from transmission providers.",
-   "ftries": 2,
+   "ftries": 3,
    "lede": "The new law requires FERC to take actions in the coming months on rulemaking, coordination with other federal agencies and collecting data from transmission providers.",
    "tags": [
     "policy",
@@ -909,7 +1075,7 @@
     "tso"
    ],
    "description": "How has the BESS sector in Italy adapted through the two MACSE auctions last year and last month, and what is the picture looking forward?",
-   "ftries": 2,
+   "ftries": 3,
    "lede": "How has the BESS sector in Italy adapted through the two MACSE auctions last year and last month, and what is the picture looking forward?",
    "tags": [
     "policy",
@@ -1062,7 +1228,7 @@
     "utility"
    ],
    "description": "The New York Power Authority (NYPA) has published a draft of its 2027-28 Renewables Strategic Plan for public consultation.",
-   "ftries": 2,
+   "ftries": 3,
    "lede": "The New York Power Authority (NYPA) has published a draft of its 2027-28 Renewables Strategic Plan for public consultation.",
    "tags": [
     "power"
@@ -1223,7 +1389,7 @@
     "supply deal"
    ],
    "description": "Battery manufacturer and system integrator Saft will supply battery energy storage system (BESS) equipment for two projects in Japan totalling 100MW/200MWh.",
-   "ftries": 2,
+   "ftries": 3,
    "lede": "Battery manufacturer and system integrator Saft will supply battery energy storage system (BESS) equipment for two projects in Japan totalling 100MW/200MWh.",
    "tags": [
     "industry",
@@ -1248,7 +1414,7 @@
     "recycling"
    ],
    "description": "CATL has inaugurated a cell manufacturing plant in Indonesia, with a ceremony attended by the Southeast Asian country’s president, Prabowo Subianto.",
-   "ftries": 2,
+   "ftries": 3,
    "lede": "CATL has inaugurated a cell manufacturing plant in Indonesia, with a ceremony attended by the Southeast Asian country’s president, Prabowo Subianto.",
    "tags": [
     "china",
@@ -1271,6 +1437,21 @@
     "china",
     "policy",
     "transport"
+   ]
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQWFc5NEFSRUp6a2ZBNFZzUlZyQmowTWVrSkxVZGFXcUdjUndvR3poN2lNSUF4SGc4d2hJWXdOQTRBeUcySUNwNDZtUEJCMlVER2FvSWlHQWNRNFFXbEF0U3lmZ1NGUkdCejBEODhUdWVMc3NwOUZFSDJlTlhvNk5tdUpucFpoR2dGbGUyTWozZXJJVUpPUXozWmsxb0xFRXpyX1pFdkFERlJtcGoyeTREVlRMdw?oc=5",
+   "title": "China Solar Chiefs Propose Energy Storage as Engine for Growth",
+   "source": "Bloomberg",
+   "desk": "news",
+   "published": "2026-12-11T02:37:00+00:00",
+   "seen": "2026-12-13T02:58:08+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true,
+   "tags": [
+    "china",
+    "power"
    ]
   },
   {
@@ -1826,12 +2007,23 @@
    "published": "2026-12-10T16:59:31+00:00",
    "seen": "2026-12-11T20:56:05+00:00",
    "description": "Renewables development is facing “significant obstacles and financial challenges as crucial tax credits expire, competition for qualified labor grows stronger, and supply chain issues persist,” the power authority said.",
-   "ftries": 2,
+   "ftries": 3,
    "lede": "Renewables development is facing “significant obstacles and financial challenges as crucial tax credits expire, competition for qualified labor grows stronger, and supply chain issues persist,” the power authority said.",
    "tags": [
     "industry",
     "policy"
    ]
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNWHljZlZlQkNwZ2R3RmFtckphaUlHT1JjOU94U2k0U3BsemVKTVFQX29sR1ZBbVZ5UldRc2NJOVp6bTI5ZEV6M2pqTU9wM0haaWVjZDVxYlpjTzcwNFRQalpEcVlRMGdqYzJZODJEaEpROElTQ0laQ2xiVURZRnNMdHhiZGVZYkNvenZ6a1RsX0k0ajVDWlFiRnFkdGI3blZFSmd5N2Y3ZDB0Q0laTGFwQ3JRRlNGTXpiZmZqeW9KRjRNdw?oc=5",
+   "title": "Harley-Davidson's electric motorcycle unit LiveWire files for bankruptcy",
+   "source": "Reuters",
+   "desk": "news",
+   "published": "2026-12-10T16:16:25+00:00",
+   "seen": "2026-12-13T02:58:08+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
   },
   {
    "url": "https://www.pv-magazine.com/2026/12/10/rystad-forecasts-159-gw-of-new-battery-storage-and-462-gw-of-solar-in-2027/",
@@ -2002,6 +2194,17 @@
     "china",
     "transport"
    ]
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQUEJ1UW5LWlN4QTBBS2hHa1c5UERIUmtVUjY5YlpWQmNXX01ZcGlpUTk0VWlobm1HT3BoM1RNY1lNbGVsMGpITk54elZwM24wWVdtaFNMYms5NGVJX0xGTG04QkMyYmlicGg1Y0I1cTk4QXZVNzVFYkRZdndNVXg4ZjlvWk80Y09qRjZMVUlneXhnX09HcG85eWNqQ0FVVGRsLVB0bTBUNjFjTEYzNzdCWXFxcGtyaE53NDNNX2JvU0NHS0U?oc=5",
+   "title": "Goldman Sachs hits green finance target four years early, eyes $1 trillion",
+   "source": "Reuters",
+   "desk": "news",
+   "published": "2026-12-10T15:02:49+00:00",
+   "seen": "2026-12-13T02:58:08+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
   },
   {
    "url": "https://electrek.co/2026/12/10/elon-musk-spacex-wouldnt-pay-up-tesla-tsla-stock/",
@@ -2176,6 +2379,41 @@
    "tags": [
     "policy",
     "power"
+   ]
+  },
+  {
+   "url": "https://electrek.co/2026/12/10/harley-davidsons-electric-motorcycle-company-livewire-just-filed-for-bankruptcy-but-theres-more/",
+   "title": "Harley-Davidson’s electric motorcycle company LiveWire just filed for bankruptcy, but there’s more",
+   "source": "Electrek",
+   "desk": "news",
+   "published": "2026-12-10T13:07:34+00:00",
+   "seen": "2026-12-13T02:58:08+00:00",
+   "cats": [
+    "News"
+   ],
+   "description": "LiveWire, the electric motorcycle company spun out of Harley-Davidson, has filed for Chapter 11 bankruptcy protection, marking a dramatic turn...",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://electrek.co/wp-content/uploads/sites/3/2024/08/livewire-header-image.jpg?quality=82&strip=all&resize=1200,628",
+   "lede": "LiveWire, the electric motorcycle company spun out of Harley-Davidson, has filed for Chapter 11 bankruptcy protection, marking a dramatic turn..."
+  },
+  {
+   "url": "https://electrek.co/2026/12/10/uber-ev-drivers-can-now-fast-charge-without-leaving-the-app/",
+   "title": "Uber EV drivers can now fast-charge without leaving the app",
+   "source": "Electrek",
+   "desk": "news",
+   "published": "2026-12-10T13:00:00+00:00",
+   "seen": "2026-12-13T02:58:08+00:00",
+   "cats": [
+    "News"
+   ],
+   "description": "Uber drivers can now find and pay for Electrify America fast charging in the Driver app at select stations in three California metros.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://electrek.co/wp-content/uploads/sites/3/2026/12/EAxUber-2.jpg?quality=82&strip=all&resize=1200,628",
+   "lede": "Uber drivers can now find and pay for Electrify America fast charging in the Driver app at select stations in three California metros.",
+   "tags": [
+    "transport"
    ]
   },
   {
@@ -11388,416 +11626,6 @@
     "power",
     "transport"
    ]
-  },
-  {
-   "url": "https://www.latitudemedia.com/news/catalyst-ais-looming-impact-on-grid-cybersecurity/",
-   "title": "AI’s looming impact on grid cybersecurity",
-   "source": "Latitude Media",
-   "desk": "news",
-   "published": "2026-12-03T13:05:00+00:00",
-   "seen": "2026-12-03T18:11:38+00:00",
-   "cats": [
-    "Artificial intelligence",
-    "Grid edge",
-    "AI",
-    "cyber risk",
-    "power grid"
-   ],
-   "description": "EIP’s Jason Christopher explains how AI threatens the power system but also makes it more resilient.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://i0.wp.com/www.latitudemedia.com/wp-content/uploads/2026/12/Latitude-1920px-32-Image-2026-12-02T151036.337.jpg?fit=1920%2C1280&ssl=1",
-   "paragraphs": [
-    "In recent years, hackers have brought down the electric grid in Ukraine and targeted wind and solar sites in Poland. But America’s grid has proven resilient to attack. So far…",
-    "AI is changing the cybersecurity game though. The same technology that is making the grid more resilient is also making it easier and faster for bad actors to uncover software vulnerabilities and build custom malware. So who wins?",
-    "In this episode, Shayle speaks with Jason Christopher, SVP of AI, cybersecurity, and resilience at Energy Impact Partners. Jason formerly worked as a technical lead on the Department of Energy’s cybersecurity team. Jason and Shayle dig into how the grid’s attack surface actually works, where AI is being utilized in both grid “offense” and “defense,” and why pre-digital infrastructure is often the most resilient to attack.",
-    "Credits: Hosted by Shayle Kann. Produced and edited by Max Savage Levenson. Original music and engineering by Sean Marquand. Stephen Lacey is our executive editor.",
-    "Catalyst is brought to you by EnergyHub. Peak season puts every grid to the test — and the utilities that pass are the ones that built flexible capacity before they needed it. EnergyHub works with more than 230 utilities to coordinate over 2.6 million DERs and more than 3.6 gigawatts of dispatchable flexibility through a single platform designed to perform when it counts most. See what that looks like at EnergyHub.com.",
-    "Catalyst is brought to you by GridBeyond. GridBeyond is the world’s leading technology platform for managing distributed and flexible energy resources. Learn more by visiting GridBeyond.com.",
-    "Catalyst is brought to you by Antenna Group, the strategic communications and marketing partner behind the biggest names in energy, climate, and infrastructure. For three decades, Antenna has helped breakout companies amplify their stories, build reputation, differentiate from the competition, define new categories and accelerate growth. Learn more at antennagroup.com.",
-    "Shayle Kann: I’m Shayle Kann. I lead early stage investments at Energy Impact Partners. Welcome to Catalyst.",
-    "So here’s something I find kind of remarkable. As far as we know, no major blackout in this country, the United States, has ever been caused by a cyberattack. It has in other countries. Ukraine, for example, has had two in 2015 and 2016, when hackers cut power to hundreds of thousands of people. But here so far, the lights have stayed on.",
-    "And yet, it does feel like it’s encroaching. We’ve all been watching what’s happening across the broader economy as defenders are racing to patch bugs that AI has been finding in software that underpins much of our modern technology stack. And not to fearmonger, but here are some statistics from this year’s Industrial Cybersecurity Survey of about 700 security professionals, authored by my guest today. First, over a third of respondents reported suffering a cyber incident this year, which is the largest annual jump in the survey’s nine-year history. And 72% of those incidents brought some amount of facility or system downtime."
-   ],
-   "lede": "EIP’s Jason Christopher explains how AI threatens the power system but also makes it more resilient.",
-   "tags": [
-    "power"
-   ]
-  },
-  {
-   "url": "https://www.latitudemedia.com/news/a-bigger-vpp-isnt-automatically-a-better-one/",
-   "title": "A bigger VPP isn’t automatically a better one",
-   "source": "Latitude Media",
-   "desk": "news",
-   "published": "2026-12-03T13:00:00+00:00",
-   "seen": "2026-12-03T18:11:38+00:00",
-   "cats": [
-    "Grid edge",
-    "demand response",
-    "grid edge",
-    "VPPs"
-   ],
-   "description": "Demand response was built to cut peaks. Now, customer flexibility can deliver even more to utilities.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://i0.wp.com/www.latitudemedia.com/wp-content/uploads/2026/12/Latitude-1920px-32-Image-2026-12-01T125712.427.jpg?fit=1920%2C1280&ssl=1",
-   "paragraphs": [
-    "This is partner content, brought to you by Uplight. Adam Farabaugh is the company’s director of market development.",
-    "For years, demand response has had one primary job: reduce demand during peak periods. It has done that job well. But as grid needs grow more complex, the value of customer flexibility can no longer be measured only by the megawatts it delivers during peak events.",
-    "Utilities don’t evaluate power plants on capacity alone. They consider when and where capacity is needed, how reliably it performs, and what it costs relative to other resources. Demand flexibility deserves the same approach.",
-    "That matters more as data centers and electrification drive rapid load growth alongside aging infrastructure, long interconnection timelines, and rising costs.",
-    "NERC’s 2025 Long-Term Reliability Assessment projects summer peak demand growing by more than 224 gigawatts over the next decade (up 69% over the prior forecast) and winter peak by roughly 245 GW (up 65%). Berkeley Lab found a median timeline of more than five years for generation projects completed in 2025. And rising distribution costs account for more than 30% of the national-average retail rate increase since 2014.",
-    "Peak reduction remains critical, but maximizing virtual power plant value means going further: understanding where and when flexibility is most valuable, and optimizing resources to meet those needs at the lowest reasonable overall cost.",
-    "Traditional demand response programs have largely succeeded at reducing peak demand, but they were designed around individual program objectives, not the broader economic value of flexibility. Three limitations stand out:",
-    "As a result, utilities may be capturing only a portion of the value their flexible resources can deliver.",
-    "The value of flexibility depends on the problem a utility is solving: when and where resources are needed, and what costs they can help avoid. Dependable capacity: Capacity needs call for predictable, sustained reductions during critical hours. For example, Alabama Power needed sustained load reduction rather than a large initial response followed by snapback. Using Uplight’s Predictive Capacity Dispatch, it delivered 36 MW across a three-hour event, within 3% of target. Evergy, meanwhile, tapped eligible ecobee thermostats outside existing demand response programs, increasing dispatchable capacity by 31% during its first grid resiliency event. Lower energy and transmission costs: Flexibility can also reduce exposure to high wholesale prices and transmission charges, including outside traditional system peaks. A Midwestern utility is incorporating MISO price forecasts into dispatch decisions to target high-cost hours. In ERCOT, forecasting four coincident peak periods and dispatching during those windows can help manage transmission costs. In both cases, timing matters as much as volume. Local constraints: Distribution constraints are highly localized, and reducing demand in one neighborhood does little for a constrained substation elsewhere. One Canadian utility has about 30 MW of flexible capacity across 35 locally constrained regions. Evaluating resources geographically lets it target flexibility where it’s most valuable, potentially deferring costly infrastructure upgrades."
-   ],
-   "lede": "Demand response was built to cut peaks. Now, customer flexibility can deliver even more to utilities.",
-   "tags": [
-    "power"
-   ]
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPRGpLQ3R1bkNmaU9rS3BITXBKa05NRi1wbUZBazlpZnJoQkROdHE1NV9HR3VlZEgyVS1naTZMZDdtQVVEMGpPM3p1bUlzSVViaGVzY3hCS0V0c01lUE9SU0NXNDBjT01KSkJXYlFkbUhDbmpJdm0yMWYwUlcydEdWTGplYksxc2RPR21OZ0RQVW1ZSTlEeU5TUFZibk9jQUo1SzhJS0dUUHFMaHhWdTkzNA?oc=5",
-   "title": "OpenAI Has a New Challenge Over Its Climate Change Impact",
-   "source": "Bloomberg",
-   "desk": "news",
-   "published": "2026-12-03T12:54:33+00:00",
-   "seen": "2026-12-06T17:54:02+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://www.pv-magazine.com/2026/12/03/vietnam-targets-5-6-gw-of-new-rooftop-solar-by-end-of-2027/",
-   "title": "Vietnam targets 5.6 GW of new rooftop solar by end of 2027",
-   "source": "pv magazine",
-   "desk": "news",
-   "published": "2026-12-03T12:45:00+00:00",
-   "seen": "2026-12-03T18:11:38+00:00",
-   "cats": [
-    "Markets & Policy",
-    "Asia-Pacific",
-    "Commercial & industrial",
-    "Highlights",
-    "Residential",
-    "Vietnam"
-   ],
-   "description": "The Ministry of Industry and Trade has proposed allocating specific rooftop solar capacity targets to Vietnam's 34 provinces and cities, with an aim to install 2,630 MW by the end of March 2027.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://www.pv-magazine.com/wp-content/uploads/2026/12/dang-cong-hgH21C7PhHo-unsplash.jpg",
-   "paragraphs": [
-    "Vietnam’s Ministry of Industry and Trade (MOIT) has proposed allocating specific targets for new rooftop solar capacity to each of the country’s provinces and cities.",
-    "The proposed allocations across Vietnam’s 34 provinces and cities add up to 5,630 MW of new rooftop solar capacity by the end of 2027, according to a government statement.",
-    "A plan submitted to the government for approval states that 2,630 MW of this capacity should be developed by the end of March 2027, with an additional 3,000 MW installed over the remaining nine months of the year. It suggests provinces and cities in the northern region should complete their entire allocations before the dry season in the second quarter of 2027.",
-    "Ho Chi Minh City has been given the largest proposed allocation, at 628 MW, followed by the capital Hanoi, at 510 MW, then the northern province of Phu Tho, at 421 MW.",
-    "The ministry is looking at assigning targets for the 2028-2030 period as Vietnam looks to rooftop solar as a way to alleviate pressure on the national grid and reduce transmission losses.",
-    "The proposed 2027 allocations are the latest in a series of efforts to accelerate rooftop solar deployment.",
-    "In April 2025, Vietnam’s Prime Minister approved a target of having 50% of public buildings and 50% of residential houses using rooftop solar power for self-production and self-consumption by 2030. This was followed by a directive in March 2026 calling for roughly 10% of government agencies and 10% of households to adopt self-consumption rooftop solar each year.",
-    "In September, MOIT ordered provinces to accelerate rooftop solar support. A month later, the national government ordered provincial and municipal authorities to introduce support policies for households installing rooftop solar systems for self-consumption by the end of 2026.",
-    "The government’s latest update says five of Vietnam’s 34 provinces and cities have so far issued policies to support households installing rooftop solar systems for self-production and self-consumption at the time MOIT prepared its proposal.",
-    "Data provided by local authorities puts the total projected capacity to be developed by the end of 2027 at 1,678 MW, although the government update adds that some localities are yet to report figures."
-   ],
-   "lede": "The Ministry of Industry and Trade has proposed allocating specific rooftop solar capacity targets to Vietnam's 34 provinces and cities, with an aim to install 2,630 MW by the end of March 2027.",
-   "tags": [
-    "policy",
-    "power"
-   ]
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1Gb1RpRXdISmVCRk5wZXFMeHBtdXE5VUpUZ3h3TGhrNjd2MEx4bDVUTnRyTy1CbVJ6NnY5TkRtS3ZtQlpCVE5ibXpnU0tZdG52UHZhUXBiNGtad3o1QjRZTFhQLTNDUUk?oc=5",
-   "title": "France Is Making Plans for 14 New Reactors",
-   "source": "Heatmap",
-   "desk": "news",
-   "published": "2026-12-03T12:19:05+00:00",
-   "seen": "2026-12-03T18:11:38+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true,
-   "tags": [
-    "power"
-   ]
-  },
-  {
-   "url": "https://www.pv-magazine.com/2026/12/03/floating-solar-could-generate-6-more-power-in-central-and-south-america/",
-   "title": "Floating solar could generate 6% more power in Central and South America",
-   "source": "pv magazine",
-   "desk": "news",
-   "published": "2026-12-03T12:15:00+00:00",
-   "seen": "2026-12-03T18:11:38+00:00",
-   "cats": [
-    "Applications & Installations",
-    "Markets & Policy",
-    "Research & Development",
-    "Floating PV",
-    "Utility-scale"
-   ],
-   "description": "A study of floating PV projects in Nicaragua, Honduras and Guyana finds that they could produce 5.6% to 6% more electricity than comparable land-based systems, with hydropower integration reducing investment costs in the Honduran case.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://www.pv-magazine.com/wp-content/uploads/2026/12/W020251219507024550064-2048x1476-1.jpeg",
-   "paragraphs": [
-    "Floating solar plants in Nicaragua, Honduras and Guyana could achieve first-year specific yields of 2,065 to 2,265 kWh/kW, capacity factors of 23.6% to 25.9%, and annual electricity generation 5.6% to 6% higher than equivalent ground-mounted systems under comparable climatic conditions, according to a new study published in Energy Nexus.",
-    "The report, “ Unlocking the potential of floating solar photovoltaics in Central and Southern America: Deployability and techno-economic assessment ,” uses the System Advisor Model (SAM) simulation software. It assesses Lake Xolotlán and Lake Cocibolca in Nicaragua, Lake Yojoa and the El Cajón hydropower reservoir in Honduras, and the Capoey-Mainstay-Tapakuma lake system in Guyana. The installations have performance ratios of 0.81 to 0.83.",
-    "In Guyana, the study identifies the potential to install 95 MW of floating solar capacity across the Capoey-Mainstay-Tapakuma lake system, with estimated first-year electricity production of 203.71 GWh. The researchers propose using the output to supply data centers directly, while noting that complementary storage or grid backup would be needed.",
-    "The study identifies several barriers to regional deployment, including material degradation caused by humidity, corrosion and ultraviolet radiation, as well as mechanical loads from wave action. Potential impacts on fishing, biodiversity and recreational activities are also concerns. The researchers caution that the economic results cannot be directly extrapolated to installations smaller than 5 MW and acknowledge that the study does not quantify reductions in evaporation or potential water savings at the sites assessed.",
-    "The integration of floating solar with hydropower is also being studied elsewhere in Latin America. Floating solar installations covering 1% of Brazil’s reservoir area could provide up to 38 GW of capacity, while another study has identified opportunities for the technology at 11 hydropower plants in Ecuador. Itaipu is also assessing an expansion of its floating solar plant to 10 MW, combined with battery storage.",
-    "This content is protected by copyright and may not be reused. If you want to cooperate with us and would like to reuse some of our content, please contact: [email protected]."
-   ],
-   "lede": "A study of floating PV projects in Nicaragua, Honduras and Guyana finds that they could produce 5.6% to 6% more electricity than comparable land-based systems, with hydropower integration reducing investment costs in…",
-   "tags": [
-    "policy",
-    "power"
-   ]
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOeUkxaFZJREQ2a09va1BOUUhpNUo1RlNXTE8wd3dQQnZZRC1GWXVmRFpZNjg1U3QtbnVwMzhpQVcxb0k4eXR2U2VUQ3FEcVpWSjhCU2JIekdwZW9tcGFCR2hscTNLTFVZeHZ2SjAzRzBKX1RqWHlmTE9WUF9ubmZ6TnJGbWM?oc=5",
-   "title": "How much of US power demand is actually real?",
-   "source": "Financial Times",
-   "desk": "news",
-   "published": "2026-12-03T12:00:07+00:00",
-   "seen": "2026-12-06T08:53:49+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true,
-   "tags": [
-    "power"
-   ]
-  },
-  {
-   "url": "https://electrek.co/2026/12/03/this-utility-will-pay-gm-ev-drivers-to-let-it-schedule-their-charging/",
-   "title": "This utility will pay GM EV drivers to let it schedule their charging",
-   "source": "Electrek",
-   "desk": "news",
-   "published": "2026-12-03T12:00:00+00:00",
-   "seen": "2026-12-03T18:11:38+00:00",
-   "cats": [
-    "News"
-   ],
-   "description": "Eligible GM EV drivers can earn up to $120 a year in BGE bill credits by letting the Maryland utility control their home charging.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://electrek.co/wp-content/uploads/sites/3/2026/12/general-motors-vehicle-to-home-v2h.jpg?quality=82&strip=all&resize=1200,628",
-   "paragraphs": [
-    "BGE and its grid orchestration software partner, WeaveGrid, are opening the utility’s Smart Charge Management program to eligible Chevrolet, GMC, and Cadillac EVs. More than 8,000 vehicles are already enrolled, WeaveGrid says.",
-    "WeaveGrid staggers when EVs charge, based on the driver’s departure time, desired battery level, pricing, and grid conditions. It shifts charging times to reduce strain on the local distribution system.",
-    "WeaveGrid says 97% of charging by participants in BGE’s smart charging and EV time-of-use programs happens off-peak. But even overnight charging can create a new spike if a whole neighborhood’s EVs start when the cheaper rate kicks in. In one constrained part of BGE’s grid, WeaveGrid says staggering charging cut that spike by 93% compared with a scenario in which all the EVs started charging at once.",
-    "I'm gonna guess my 2017 Bolt is too old to qualify. But no matter, I already bought an Emporia charger (EVSE), which does qualify! Between that and the solar panels on my roof, I've been paying 32 cents a month for electricity.",
-    "The article doesn't mention, but there's also a cheaper rate during those off-peak times (11 cents/kWh vs 24). It's not clear to me whether that applies to all my usage or just charging, but my bigger question is how it interacts with net metering for the solar. I'm assuming it only applies during months when I actually pay for electricity (usually Jan-Feb-Mar), so I don't really get that benefit the rest of the year. Guess I'll find out in a couple months! Though it would be nice if BG&E actually told us in advance.",
-    "WeaveGrid and GM Energy first announced their EV charging and home energy collaboration in July 2026.",
-    "If you’ve ever considered going solar, make it easy by finding a trusted, reliable solar installer near you that offers competitive pricing by checking out EnergySage. It has hundreds of pre-vetted solar installers competing for your business, ensuring you get high-quality solutions and save 20-30% compared to going it alone. Plus, it’s free to use, and you won’t get sales calls until you select an installer and share your phone number with them.",
-    "Your personalized solar quotes are easy to compare online, and you’ll get access to unbiased Energy Advisors to help you every step of the way. Get started here."
-   ],
-   "lede": "Eligible GM EV drivers can earn up to $120 a year in BGE bill credits by letting the Maryland utility control their home charging.",
-   "tags": [
-    "power",
-    "transport"
-   ]
-  },
-  {
-   "url": "https://www.energy-storage.news/verse-claims-industry-first-as-nvidia-grid-signal-triggers-dispatch-of-battery-storage-for-ai-data-centre-application/",
-   "title": "Verse claims industry first as NVIDIA grid signal triggers dispatch of battery storage for AI data centre application",
-   "source": "Energy-Storage.news",
-   "desk": "news",
-   "published": "2026-12-03T11:45:32+00:00",
-   "seen": "2026-12-03T18:11:38+00:00",
-   "cats": [
-    "News",
-    "battery",
-    "bess",
-    "data centre",
-    "data centres",
-    "fluence",
-    "modular design",
-    "nvidia"
-   ],
-   "description": "Verse, an energy intelligence platform focused on power provisioning for AI infrastructure, has reported dispatching a battery energy storage system (BESS) in response to a grid signal sent over NVIDIA DSX Exchange using the NVIDIA DSX Flex protocol.",
-   "ftries": 3,
-   "lede": "Verse, an energy intelligence platform focused on power provisioning for AI infrastructure, has reported dispatching a battery energy storage system (BESS) in response to a grid signal sent over NVIDIA DSX Exchange…",
-   "tags": [
-    "power"
-   ]
-  },
-  {
-   "url": "https://www.pv-magazine.com/2026/12/03/costa-rica-study-proposes-roadmap-for-energy-communities/",
-   "title": "Costa Rica study proposes roadmap for energy communities",
-   "source": "pv magazine",
-   "desk": "news",
-   "published": "2026-12-03T11:30:00+00:00",
-   "seen": "2026-12-03T18:11:38+00:00",
-   "cats": [
-    "Markets & Policy",
-    "Research & Development",
-    "Community Solar",
-    "Policy"
-   ],
-   "description": "A study by researchers at the University of Costa Rica and the Autonomous University of Barcelona identifies regulatory barriers to energy communities and proposes a three-stage reform plan covering collective self-consumption, shared storage and electricity flexibility services.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://www.pv-magazine.com/wp-content/uploads/2026/12/318203076_10160240250470569_4569340246994270565_n-1.jpg",
-   "paragraphs": [
-    "Research by the University of Costa Rica (UCR) and the Autonomous University of Barcelona (UAB) identifies key regulatory barriers to developing energy communities in Costa Rica and proposes a gradual reform process to move from individual self-consumption toward collective models of electricity generation, storage and management.",
-    "The study, “Building the collective layer: Regulatory pathways for energy communities in Costa Rica and Spain,” was published in the journal Energy Policy. Its authors, Sebastián Madrigal, Andrés Argüello, Orlando Arrieta and Ramon Vilanova, assessed 14 regulatory dimensions grouped into four areas, using a four-level ordinal maturity scale. Costa Rica received an overall score of 1.57, compared with 2.57 for Spain.",
-    "According to the researchers, Costa Rica has a relatively developed regulatory foundation for individual self-consumption, electricity grid access, tariff treatment of distributed energy resources and electric mobility. However, gaps remain in energy-sharing mechanisms, legal recognition of energy communities, shared storage and billing for multiple users. Costa Rica approved its Law for the Promotion and Regulation of Distributed Energy Resources from Renewable Sources in October 2021.",
-    "The study notes that Spain has made collective self-consumption operational through allocation coefficients for generated electricity, metering systems for multiple users, individualized billing and standardized administrative procedures. However, Spain’s framework still has limitations in energy community governance, shared storage, aggregation and flexibility. Its liberalized electricity market also differs substantially from Costa Rica’s public-service model.",
-    "The authors propose a first phase focused on implementing collective self-consumption through static allocation coefficients, standardized agreements between participants, appointment of a common representative and harmonized procedures for distribution companies. A second phase would introduce legal recognition of energy communities, governance rules, shared storage and institutional support measures to ensure equitable access.",
-    "The third phase would involve pilot projects for aggregating distributed energy resources, smart electric vehicle charging, bidirectional electricity exchange between vehicles and the grid (V2G), and local flexibility services. The researchers say this would require rules covering telemetry, verification, remuneration, cybersecurity and liability.",
-    "The study emphasizes that tariff reforms must ensure recovery of grid costs, territorial electricity supply obligations and the principle of solidarity underpinning Costa Rica’s electricity system. It also proposes facilitating participation by tenants, rural communities, vulnerable households, small and medium-sized businesses, and users with limited investment capacity.",
-    "The researchers acknowledge that the proposal requires further studies on tariff impacts, consultation with industry stakeholders and pilot projects to assess administrative costs, billing arrangements and effects on distribution networks."
-   ],
-   "lede": "A study by researchers at the University of Costa Rica and the Autonomous University of Barcelona identifies regulatory barriers to energy communities and proposes a three-stage reform plan covering collective…",
-   "tags": [
-    "policy",
-    "power"
-   ]
-  },
-  {
-   "url": "https://www.pv-magazine.com/2026/12/03/japans-aging-solar-fleet-should-add-batteries-before-fit-support-ends/",
-   "title": "Japan’s aging solar fleet should add batteries before FIT support ends",
-   "source": "pv magazine",
-   "desk": "news",
-   "published": "2026-12-03T10:30:00+00:00",
-   "seen": "2026-12-03T18:11:38+00:00",
-   "cats": [
-    "Applications & Installations",
-    "Energy Storage",
-    "Tariffs",
-    "Utility-scale"
-   ],
-   "description": "Japanese solar plants coming off their 20-year feed-in tariffs (FITs) can stay profitable if they sell power at JPY 12 ($0.075)/kWh or more, but adding batteries to lift returns will pay off only if owners act while subsidy payments still have years to run, says Tokyo-based think tank Mitsubishi Research Institute.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://www.pv-magazine.com/wp-content/uploads/2023/06/JapanInstallation-1200x512-1.jpg",
-   "paragraphs": [
-    "About 460,000 Japanese solar projects totaling 29 GW will lose their feed-in tariff (FIT) support between fiscal 2032 and fiscal 2036, and many could struggle to keep running without new revenue, according to a new study by Mitsubishi Research Institute.",
-    "The projects account for just under 40% of Japan’s current installed solar capacity and receive tariffs of JPY 30/kWh or more, Mitsubishi Research Institute’s New Business Development Center said this week. Japan introduced FIT support for commercial solar in fiscal 2012, and the first plants will soon reach the end of their 20-year terms.",
-    "Operation and maintenance (O&M) costs can barely be reduced once tariffs fall, Mitsubishi Research Institute said, and some plants will need further investment, such as replacing power conditioning systems and substation equipment. Land rents tend to be high for early FIT projects, and Mitsubishi Research Institute said owners will need landowners to agree to renegotiate.",
-    "Mitsubishi Research Institute modeled a 5 MW plant earning a FIT rate of JPY 36/kWh, with a capacity factor of 12%, module degradation of 0.5% a year, and unchanged operating costs after the FIT term. The project’s internal rate of return over the 20-year FIT period alone is 6.30%, it said.",
-    "If the plant sells power after the FIT period at JPY 12/kWh or more, it beats that original return, Mitsubishi Research Institute said, assuming a corporate power purchase agreement (PPA) at JPY 10/kWh to JPY 15/kWh. Those prices are what the generator receives; buyers pay more once retail and grid costs are added. Mitsubishi Research Institute said the level is consistent with recent corporate PPA deals, but that buyers may question whether power from post-FIT plants offers additionality, meaning it adds new renewable capacity to the grid.",
-    "Mitsubishi Research Institute said owners can improve returns by adding modules or repowering, cutting operating costs, or switching from FIT to the feed-in premium (FIP) scheme and adding batteries to shift output to higher-priced hours. FIP pays generators a premium on top of market prices.",
-    "Batteries are especially effective in areas with heavy output curtailment, such as Kyushu, Mitsubishi Research Institute said. It said that if a battery raises power sales revenue by about 30% to 40%, project economics tend to improve even after accounting for the battery’s cost. After the FIT period, plants no longer receive the FIP premium and must earn battery revenue from wholesale arbitrage and Japan’s balancing and capacity markets.",
-    "Mitsubishi Research Institute also modeled using batteries to match a buyer’s demand hour by hour, which it said could add value to the renewable power. It assumed this would raise the sale price by JPY 3/kWh, from JPY 12/kWh to JPY 15/kWh.",
-    "Because adding a battery after the FIT period ends makes it hard to recover the investment, Mitsubishi Research Institute modeled switching to FIP and adding storage during the FIT term. It found plants need at least five to seven years of remaining premium payments to match the base-case return, and said the present may be the last chance for many owners to make the change."
-   ],
-   "lede": "Japanese solar plants coming off their 20-year feed-in tariffs (FITs) can stay profitable if they sell power at JPY 12 ($0.075)/kWh or more, but adding batteries to lift returns will pay off only if owners act while…",
-   "tags": [
-    "policy",
-    "power"
-   ]
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOYnAzUUdEbk80QTIyRUhENTE3TGwtdjU4ZGtBZnIybW9uMmVWYUliQnhjNThEdHJCS1RJMUN2YmM3NDJkME0tcU96YnNsSTBCbi1SejFpbkw5SFlza0h6VDhTZV90WmhaekkxLWFWNzRqU0Z5cGRGZ2tGWWwtUW8zZDZVaEludVE3dHFJT01tdkcxMVdITEhvdDhENWtzUzhERjFGTlcwWW9OcTcydDF6bWpYYlRyZw?oc=5",
-   "title": "BYD CEO Meets Prime Minister Magyar After EV Backlash in Hungary",
-   "source": "Bloomberg",
-   "desk": "news",
-   "published": "2026-12-03T10:00:21+00:00",
-   "seen": "2026-12-05T10:43:59+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true,
-   "tags": [
-    "china",
-    "transport"
-   ]
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNUUtURGhmYmhLNHRySXJxeThSdTdYMGFFQWpxOEs2bk1RZUJVM0plR2ZBZTFEUk93dGpuSXRuWXJ4ZzhLc1lzLXVBOXVxMWMzcVdKekFkT0IxaVRoX0hqaUczUnNzUkd3ZVFSRnBEN21jdEx5WFZrNEk0SldJdjVzU1czV1llOUxteVk2WmhEdEY3TmdoWjhNN19yeklPUXZCak9TelpVcXpPYTJCako3VjNWcjF1eWM?oc=5",
-   "title": "Uber’s South African EV Partner Raises Funds to Expand Fleet",
-   "source": "Bloomberg",
-   "desk": "news",
-   "published": "2026-12-03T09:53:41+00:00",
-   "seen": "2026-12-05T01:49:22+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true,
-   "tags": [
-    "transport"
-   ]
-  },
-  {
-   "url": "https://www.energy-storage.news/dnv-bess-industry-evolution-makes-technical-due-diligence-more-important-than-ever/",
-   "title": "DNV: BESS industry evolution makes technical due diligence ‘more important than ever’",
-   "source": "Energy-Storage.news",
-   "desk": "news",
-   "published": "2026-12-03T09:52:00+00:00",
-   "seen": "2026-12-03T18:11:38+00:00",
-   "cats": [
-    "News",
-    "bess intelligence report",
-    "dnv",
-    "due diligence",
-    "ldes",
-    "lfp",
-    "quality assurance",
-    "safety"
-   ],
-   "description": "The rapid growth and evolution of the battery storage market demand a deep understanding of system-level performance and product quality, Energy-Storage.news has heard.",
-   "ftries": 3,
-   "lede": "The rapid growth and evolution of the battery storage market demand a deep understanding of system-level performance and product quality, Energy-Storage.news has heard.",
-   "tags": [
-    "power"
-   ]
-  },
-  {
-   "url": "https://www.energymonitor.ai/news/eu-innovation-fund-allocates-hydrogen/",
-   "title": "EU Innovation Fund allocates $587m to heat and hydrogen projects",
-   "source": "Energy Monitor",
-   "desk": "news",
-   "published": "2026-12-03T09:45:01+00:00",
-   "seen": "2026-12-03T18:11:38+00:00",
-   "cats": [
-    "News"
-   ],
-   "description": "The EU has awarded €543m ($587m) to 49 clean heat and hydrogen projects through its 2025 Innovation Fund auctions.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://www.energymonitor.ai/wp-content/uploads/sites/2/2026/12/Hydrogen-storage.jpg",
-   "paragraphs": [
-    "The auctions, launched in December 2025 and closed in February 2026, are part of EU efforts to support the decarbonisation of energy-intensive industries.",
-    "Combine business intelligence and editorial excellence to reach engaged professionals across 36 leading media platforms.",
-    "An additional six hydrogen projects are set to receive more than €1.7bn in national support through the Innovation Fund’s ‘Auctions-as-a-Service’ (AAAS) scheme.",
-    "The first dedicated Innovation Fund auction for industrial process heat has allocated €272m to 44 projects across nine European countries. These projects aim to help industrial plants move away from fossil-fuel-based heating.",
-    "Collectively, the funded initiatives are expected to install over 523MW of clean heat capacity and produce nearly 11TWh of low-carbon industrial heat in their first five years.",
-    "According to the European Commission, these activities are projected to avoid more than 4.9 million tonnes of carbon dioxide (CO 2) over a decade by replacing natural gas-based heating systems.",
-    "Among the supported sectors are pulp and paper, chemicals, glass, ceramics, construction materials, and iron and steel.",
-    "Most selected projects favour flexible electrification approaches, primarily using electric boilers, thermal energy storage, or hybrid glass furnaces.",
-    "The 2025 Hydrogen Auction awarded €271m to five projects in four countries, which had signed grant agreements with the European Climate, Infrastructure and Environment Executive Agency (CINEA) by November 2026.",
-    "The supported hydrogen projects are set to install more than 138MWe of electrolyser capacity and are expected to produce over 189 kilotonnes of renewable fuels of non-biological origin (RFNBO) hydrogen during the first ten years of operation."
-   ],
-   "lede": "The EU has awarded €543m ($587m) to 49 clean heat and hydrogen projects through its 2025 Innovation Fund auctions.",
-   "tags": [
-    "industry",
-    "policy"
-   ]
-  },
-  {
-   "url": "https://electrek.co/2026/12/03/this-retro-electric-motorcycle-packs-65-mph-performance-into-a-lightweight-affordable-package/",
-   "title": "This retro electric motorcycle packs 65 mph performance into a lightweight, affordable package",
-   "source": "Electrek",
-   "desk": "news",
-   "published": "2026-12-03T09:44:56+00:00",
-   "seen": "2026-12-03T18:11:38+00:00",
-   "cats": [
-    "News"
-   ],
-   "description": "Electric motorcycles have come a long way in recent years, but sometimes the most exciting designs are the ones that...",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://electrek.co/wp-content/uploads/sites/3/2026/12/lyric-vinyl-electric-motorcycle-header.jpg?quality=82&strip=all&resize=1200,628",
-   "paragraphs": [
-    "Electric motorcycles have come a long way in recent years, but sometimes the most exciting designs are the ones that look backward instead of forward. That’s certainly the approach taken by Lyric Cycles, which has just unveiled its new Vinyl electric motorcycle, a retro-inspired café racer packing some surprisingly impressive performance into a lightweight package.",
-    "And if the bike looks familiar, there’s a good reason for that. The Vinyl is actually the return of Lyric’s original Voodoo electric motorcycle, which first debuted back in 2022 before production was eventually paused.",
-    "Now it’s back, sporting a new name, a few updates, and a renewed push toward American manufacturing.",
-    "The Lyric Vinyl takes its inspiration from the café racer motorcycles of the 1960s and 1970s, complete with the minimalist styling and stripped-down appearance that defined the era.",
-    "The bike features a 6,000W mid-drive motor capable of producing 18,000W (24 hp) of peak power and an impressive 240 Nm of torque. That’s enough to propel the lightweight motorcycle to speeds exceeding 65 mph (105 km/h).",
-    "And when I say lightweight, I mean it. The Vinyl tips the scales at just 165 lb (75 kg), including its battery. That’s considerably lighter than most electric motorcycles capable of similar speeds, and should make for some seriously nimble handling.",
-    "Lyric claims a range of 55-70 miles (89-113 km) from a 3.5 kWh battery, though as usual, expect that figure to depend heavily on how enthusiastically you twist the throttle. If you’re sticking to city speeds at around half of the bike’s top speed, you may land in that window. If you’re pinning the needle at max, expect to be heading out for a good time, not a long time.",
-    "Other interesting features include regenerative braking, an extended two-person seat for carrying a pillion rider, and an onboard charger compatible with J1772 electric vehicle charging stations.",
-    "That last feature is particularly nice, especially considering how many lightweight electric motorcycles still rely on proprietary chargers or require riders to hunt down a conventional wall outlet. It’s rare to see an electric motorcycle of this size that can actually charge from a public charging station.",
-    "Lyric is initially releasing just ten individually numbered Vinyl motorcycles, borrowing the concept of a “test pressing” from the vinyl record industry."
-   ],
-   "lede": "Electric motorcycles have come a long way in recent years, but sometimes the most exciting designs are the ones that look backward instead of forward."
   }
  ],
  "dropped": []
