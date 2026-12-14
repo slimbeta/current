@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T17:47:27+00:00",
+ "updated": "2026-12-14T07:57:16+00:00",
  "briefing": {
   "headline": "The grid, clean-energy finance and solar",
   "period": "Dec 7–13",
@@ -44,6 +44,257 @@
   ]
  },
  "articles": [
+  {
+   "url": "https://www.pv-magazine.com/2026/12/14/uk-residential-batteries-are-on-a-charge/",
+   "title": "UK residential batteries are on a charge",
+   "source": "pv magazine",
+   "desk": "news",
+   "published": "2026-12-14T07:40:01+00:00",
+   "seen": "2026-12-14T07:57:16+00:00",
+   "cats": [
+    "Markets & Policy",
+    "Batteries",
+    "Storage",
+    "UK"
+   ],
+   "description": "Monthly records continue to tumble for UK small-scale battery installations. Leading distributors, manufacturers and utilities all expect further growth for a segment that may finally be taking flight, amid volatile energy prices, planned government policy support and a growing range of products.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://www.pv-magazine.com/wp-content/uploads/2026/12/Screenshot-2026-12-08-at-12.32.19.jpg",
+   "paragraphs": [
+    "Will people look back on 2026 as the year residential energy storage properly arrived in the United Kingdom? The numbers are starting to add up.",
+    "There were more small-scale battery installations by July 2026 than in the whole of 2025, according to data from certification body MCS. The residential battery storage market is on a steep growth trajectory, but why? Rooftop solar is enjoying a resurgence, but the Cotswolds are not California – at least not yet.",
+    "Robert Adamson, head of sales at Segen, told ESS News the United Kingdom’s largest renewables distributor has seen evidence of soaring battery attachment rates firsthand.",
+    "“If you actually take a step back, in the last 12 months we’ve seen 130% growth in battery sales or attachments to solar kits for residential,” Adamson said. Segen’s sales boss compared the uplift in battery investment to trends seen in the wake of the Covid-19 pandemic, when many UK consumers with cash to spend invested in household upgrades, while at the same time Russia’s invasion of Ukraine resulted in high energy bills. The result was a “massive uptick” in solar sales, Adamson said. Now, another conflict may be pushing UK consumers toward batteries.",
+    "“Obviously, you understand the situation in the Middle East where they went and blew up the gas field. That’s going to take five years to rebuild, let alone whether they can get the gas out through the Strait of Hormuz. It puts a huge amount of pressure on the UK energy market,” he said.",
+    "The US and Israel conflict with Iran isn’t the only growth driver – the UK market has been ahead of many European peers on time-of-use tariff rollout, and energy regulator Ofgem recently announced a price cap increase that will see consumer energy bills rise. However, MCS data at least shows correlation between the Gulf crisis and the storage surge.",
+    "In the first quarter of 2026, January installations were up 23% month-on-month (MoM), followed by 33% MoM in February and 36% MoM in March to reach a monthly record of 6,746. The trend continued, up to 8,788 monthly installations recorded in July.",
+    "“It’s been 30% increase month-on-month pretty much from the Iran conflict and when the government announced the changes for plug-in solar,” said Craig Bilboe, UK head of residential at EcoFlow. “Demand is as high as I’ve ever seen it.”",
+    "While plug-in solar might not directly support energy storage adoption – plug-in battery storage was not included in new regulations – Bilboe said the change may have focused consumers’ minds.",
+    "The government is also looking at plug-in batteries. The UK Department for Energy Security and Net Zero (DESNZ) has launched a tender for a safety and risk assessment of plug-in batteries with 800 W AC mains output. The study would evaluate plug-in, self-installed battery products already on the market worldwide, particularly in Germany, where they operate under strict regulations and technical standards."
+   ],
+   "lede": "Monthly records continue to tumble for UK small-scale battery installations.",
+   "tags": [
+    "industry",
+    "policy",
+    "power"
+   ]
+  },
+  {
+   "url": "https://www.pv-magazine.com/2026/12/14/us-heat-pump-startup-raises-320-million-in-funding-round/",
+   "title": "US heat pump startup raises $320 million in funding round",
+   "source": "pv magazine",
+   "desk": "news",
+   "published": "2026-12-14T07:33:52+00:00",
+   "seen": "2026-12-14T07:57:16+00:00",
+   "cats": [
+    "Technology & Products",
+    "Energy Storage",
+    "Heat pumps",
+    "Utility-scale"
+   ],
+   "description": "Karman Industries has raised $320 million to scale its heat pump-based cooling technology for data centers. Its system uses CO2 as a refrigerant and incorporates turbomachinery derived from rocket engineering.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://www.pv-magazine.com/wp-content/uploads/2026/12/Screenshot-2026-12-14-082848.png",
+   "paragraphs": [
+    "The California-based company counts Google, Microsoft, Vertiv and Jane Street among its investors.",
+    "The startup has developed heat processing units (HPUs) combining turbomachinery derived from aerospace engineering with technologies used in electric vehicles.",
+    "The system uses CO2 (R744) as a refrigerant, with a global warming potential (GWP) of 1. Its proprietary high-speed turbocompressor features 3D-printed components, non-contact bearings, an 800 V DC electrical architecture and silicon carbide power electronics.",
+    "Each containerized unit has a thermal capacity of 10 MW and can operate without consuming water for heat rejection. The system also enables waste heat recovery for additional cooling, power generation or district heating.",
+    "The company claims its technology can reduce energy consumption by more than 25% and the footprint of outdoor mechanical infrastructure by 60% to 80%.",
+    "Karman Industries said it has secured more than 3 GW of data center demand for its technology.",
+    "This content is protected by copyright and may not be reused. If you want to cooperate with us and would like to reuse some of our content, please contact: [email protected]."
+   ],
+   "lede": "Karman Industries has raised $320 million to scale its heat pump-based cooling technology for data centers. Its system uses CO2 as a refrigerant and incorporates turbomachinery derived from rocket engineering.",
+   "tags": [
+    "industry",
+    "power"
+   ]
+  },
+  {
+   "url": "https://www.pv-magazine.com/2026/12/14/gopin-semicon-to-expand-into-solar-ingot-and-wafer-manufacturing/",
+   "title": "Gopin Semicon to expand into solar ingot and wafer manufacturing",
+   "source": "pv magazine",
+   "desk": "news",
+   "published": "2026-12-14T07:19:34+00:00",
+   "seen": "2026-12-14T07:57:16+00:00",
+   "cats": [
+    "Markets & Policy",
+    "Cells",
+    "India",
+    "Silicon"
+   ],
+   "description": "The Indian solar cell manufacturer has signed a Memorandum of Understanding (MoU) with the Government of Gujarat for a proposed investment of INR 10,000 crore across advanced solar cell manufacturing, silicon ingot and wafer manufacturing, and energy storage systems.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://www.pv-magazine.com/wp-content/uploads/2026/12/Screenshot-2026-12-11-162752.png",
+   "paragraphs": [
+    "The company said the investment will focus on three areas: advanced solar cell manufacturing, backward integration into silicon ingot and wafer production, and energy storage systems.",
+    "Gopin Semicon’s n-type tunnel oxide passivated contact (TOPCon) solar cells are included in India’s Approved List of Models and Manufacturers (ALMM) List-II for solar cells.",
+    "India’s solar module nameplate manufacturing capacity stood at 233 GW at the end of June 2026, according to JMK Research. This was about seven times the country’s solar cell manufacturing capacity and 116 times its silicon ingot and wafer production capacity, highlighting a significant gap in upstream manufacturing.",
+    "India’s Ministry of New and Renewable Energy (MNRE) has proposed introducing ALMM List-III for solar ingots and wafers from June 2028 to support the gradual localization of the PV supply chain.",
+    "While domestic solar cell manufacturing capacity continues to expand under ALMM List-II, ingot and wafer production capacity is expected to increase ahead of the proposed introduction of List-III in 2028.",
+    "Gopin Semicon, established in 2024, operates a solar cell manufacturing facility in Surat, Gujarat. The company’s annual ALMM-listed solar cell manufacturing capacity recently increased from 402 MW to 2.42 GW. It aims to reach 8.2 GW of solar cell manufacturing capacity by July 2027.",
+    "This content is protected by copyright and may not be reused. If you want to cooperate with us and would like to reuse some of our content, please contact: [email protected]."
+   ],
+   "lede": "The Indian solar cell manufacturer has signed a Memorandum of Understanding (MoU) with the Government of Gujarat for a proposed investment of INR 10,000 crore across advanced solar cell manufacturing, silicon ingot and…",
+   "tags": [
+    "industry",
+    "policy",
+    "power"
+   ]
+  },
+  {
+   "url": "https://www.pv-magazine.com/2026/12/14/vertis-origin-australian-ci-energy-partnership/",
+   "title": "Vertis and Origin target AUD 400 million in Australian C&I energy projects",
+   "source": "pv magazine",
+   "desk": "news",
+   "published": "2026-12-14T07:00:00+00:00",
+   "seen": "2026-12-14T07:57:16+00:00",
+   "cats": [
+    "Applications & Installations",
+    "Commercial & industrial",
+    "Modules"
+   ],
+   "description": "Australian energy companies Vertis Energy and Origin Energy are targeting AUD 400 million ($261 million) of behind-the-meter solar, battery storage and electrification projects for commercial and industrial customers over five years, with initial projects expected from early 2027.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://www.pv-magazine.com/wp-content/uploads/2026/12/commercial-rooftop-solar.jpeg",
+   "paragraphs": [
+    "Vertis Energy, the distributed energy platform backed by UK-headquartered investment firm Igneo Infrastructure Partners, has announced a new channel capital partnership with Origin Energy that will provide eligible commercial and industrial (C&I) businesses with access to behind-the-meter energy infrastructure without needing to deploy capital.",
+    "The partnership will focus on behind-the-meter solar, battery energy storage and other electrification solutions, such as electric heat pumps and electric vehicle (EV) charging infrastructure. The projects will target C&I customers across energy-intensive sectors including manufacturing, retail, property, infrastructure and government, with the first projects expected to be progressively delivered from early 2027.",
+    "Vertis Chief Executive Officer Jason Willoughby said the partnership provides another way for businesses that have put a solar or battery project on hold because of the upfront cost to install the asset without deploying capital.",
+    "“Australian commercial and industrial businesses are increasingly looking at the energy infrastructure they control on their own sites as a way to improve cost certainty, resilience and long-term competitiveness,” he said.",
+    "“Our approach is to build a diverse pipeline of opportunities that allows Vertis to invest in that infrastructure at scale.”",
+    "Origin, one of Australia’s biggest energy gentailers with approximately 8,600 MW of power generation capacity and more than 4.9 million customer accounts, will design, operate and maintain the assets. Vertis, which already owns and operates a 46 MW solar portfolio across 240 sites in Australia, will provide the upfront funding and own and manage the portfolio.",
+    "Danny Latham, head of Australia and New Zealand and partner at Igneo, said the partnership with Origin will support Vertis’ next phase of growth, providing the business with “a significant pipeline” of behind-the-meter energy infrastructure opportunities.",
+    "“Since establishing Vertis, we have been focused on building a differentiated distributed energy platform that can deploy long-term infrastructure capital into a growing pipeline of opportunities across Australia,” he said.",
+    "“The Origin partnership is an important next step in that strategy. It brings together Origin’s extensive commercial and industrial customer relationships and development capability with Vertis’ long-term capital and asset ownership model, creating a scalable pathway for investment in high-quality distributed energy infrastructure.”",
+    "“Alongside the partnerships and opportunities already being developed across the Vertis platform, it strengthens our ability to deploy capital into high-quality distributed energy infrastructure and continue building the business over the long term.”"
+   ],
+   "lede": "Australian energy companies Vertis Energy and Origin Energy are targeting AUD 400 million ($261 million) of behind-the-meter solar, battery storage and electrification projects for commercial and industrial customers…",
+   "tags": [
+    "power"
+   ]
+  },
+  {
+   "url": "https://www.pv-magazine.com/2026/12/14/octopus-completes-panel-installation-at-australian-solar-storage-project/",
+   "title": "Octopus advances 243 MW/486 MWh BESS in Australia",
+   "source": "pv magazine",
+   "desk": "news",
+   "published": "2026-12-14T06:15:00+00:00",
+   "seen": "2026-12-14T07:57:16+00:00",
+   "cats": [
+    "Applications & Installations",
+    "Energy Storage",
+    "Utility-scale"
+   ],
+   "description": "Octopus Australia is building a 243 MW/486 MWh battery energy storage system (BESS) alongside its 300 MW Blind Creek solar farm in Australia, where installation of all 505,992 solar panels is now complete.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://www.pv-magazine.com/wp-content/uploads/2026/12/blind-creek-panel-install-1.jpg",
+   "paragraphs": [
+    "“Nearly 506,000 solar panels mounted by hand and 82,000 piles installed across 600 hectares – an impressive achievement and a testament to the expertise and collaboration behind a project of this scale,” the developer said on social media.",
+    "“With panel installation now complete, our focus turns to battery installation and commissioning of this market-leading hybrid solar farm.”",
+    "The Blind Creek project, being built near Bungendore, 32 km northeast of Canberra, combines a 300 MW solar farm with a 243 MW / 486 MWh DC-coupled battery energy storage system (BESS).",
+    "Octopus said the hybrid project will be one of the largest of its kind in the national grid, with the design and technology allowing the battery to charge directly from the solar farm, enabling energy to be dispatched when both demand and value are at their peak.",
+    "The Blind Creek facility, located between the major load centers of Sydney and Canberra, will connect to the grid via a new substation into the existing 330 kV transmission line that traverses the site. Once operational, the facility will have the capacity to produce 735 GWh of renewable energy annually.",
+    "Octopus said the project, developed in partnership with local landholders, will also operate as a true agrisolar model, enabling sheep grazing to continue across the site, with a boost in grazing capability also expected as the solar infrastructure provides protection from winds, partial shading, condensation and organic soil improvements.",
+    "Construction of the Blind Creek project is being led by GRS, the engineering, procurement and construction (EPC) contractor of Spanish group Gransolar. GRS has also signed a long-term operations and maintenance contract for the project.",
+    "GRS said the last of the project’s 505,992 modules was installed eight months ahead of schedule and that the build is moving at a fast, steady pace, adding that electrical installation is well underway and commissioning is progressing well.",
+    "This content is protected by copyright and may not be reused. If you want to cooperate with us and would like to reuse some of our content, please contact: [email protected]."
+   ],
+   "lede": "Octopus Australia is building a 243 MW/486 MWh battery energy storage system (BESS) alongside its 300 MW Blind Creek solar farm in Australia, where installation of all 505,992 solar panels is now complete.",
+   "tags": [
+    "power"
+   ]
+  },
+  {
+   "url": "https://www.pv-magazine.com/2026/12/14/cybersecurity-shapes-supply-chains/",
+   "title": "Cybersecurity shapes supply chains",
+   "source": "pv magazine",
+   "desk": "news",
+   "published": "2026-12-14T05:00:00+00:00",
+   "seen": "2026-12-14T07:57:16+00:00",
+   "cats": [
+    "Markets & Policy",
+    "Cybersecurity",
+    "Europe",
+    "United States"
+   ],
+   "description": "As utility-scale solar and battery storage become increasingly integrated into the electricity system, their dependence on digitally connected components like inverters, power conversion systems (PCS) and similar components can create new security...",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://www.pv-magazine.com/wp-content/uploads/2026/12/23436-scaled.jpeg",
+   "paragraphs": [
+    "As utility-scale solar and battery storage become increasingly integrated into the electricity system, their dependence on digitally connected components like inverters, power conversion systems (PCS) and similar components can create new security vulnerabilities. Governments have traditionally addressed these concerns through data protection, technical standards, risk assessments, and incident control training. Increasingly, we are seeing cybersecurity …"
+   ],
+   "lede": "As utility-scale solar and battery storage become increasingly integrated into the electricity system, their dependence on digitally connected components like inverters, power conversion systems (PCS) and similar…",
+   "tags": [
+    "industry",
+    "policy",
+    "power"
+   ]
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNWmkyUHRaVWU4UkVYVHBVVkhHTVJObjlLcTdZR253MVh6RTluWkhpdGt1VXZCakNNWmxHWDBnWmJpME12S0N5QWVDOTN6NVFwbjBXbWhHQ29MdzhUSVJkMi1QM0RYdnF6a0g4RmlGeGVoNzBseHlwYnIzSHEzdjNPNjFmQ083Tjlfb3pxeVBGaW1uU1hHNU9MQmRDNnhISHJiblpfVkFORGllMHc4enQzUGs1bktVbU5keTRNd1N3?oc=5",
+   "title": "Exxon to approve major LNG plants in Mozambique, Papua New Guinea, FT reports",
+   "source": "Reuters",
+   "desk": "news",
+   "published": "2026-12-14T01:32:38+00:00",
+   "seen": "2026-12-14T07:57:16+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPUVh6aDZPSXFib1ZWYmNBZDZULXdFemhJUjdCQU5VUjdiQkU0M25qYjVENGZhaDN2bjh5NjJoSGFMY3o1S2J6VGhuaVhjMFRmMTJHTUxGOFdGaEUzRzlqWTB6Z0N5Vjkzd1dWb1BLU0ExUE9oNk05anRMYmxULTlZZWI0WVA1Y3ktTGJ6aHNsTEdsOV80QmYxbnZ1Xy1zZ1o4VF9LenU2V3djbHVCbFJN?oc=5",
+   "title": "Baker Hughes agrees to sell subsea unit to Expro in $3.5 billion deal",
+   "source": "Reuters",
+   "desk": "news",
+   "published": "2026-12-14T01:17:51+00:00",
+   "seen": "2026-12-14T07:57:16+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://www.carbonbrief.org/analysis-how-a-surprise-downturn-in-coal-to-chemicals-helped-cut-chinas-co2",
+   "title": "How a surprise downturn in ‘coal-to-chemicals’ helped cut China’s CO2",
+   "source": "Carbon Brief",
+   "desk": "news",
+   "published": "2026-12-14T01:01:00+00:00",
+   "seen": "2026-12-14T07:57:16+00:00",
+   "cats": [
+    "Uncategorized",
+    "China",
+    "China CO2 emissions",
+    "China coal consumption",
+    "Coal",
+    "coal-to-chemical"
+   ],
+   "description": "When the fall in China’s carbon dioxide (CO2) emissions accelerated in the third quarter of 2026, the most surprising factor…",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://www.carbonbrief.org/wp-content/uploads/2026/12/2RRPT2P.jpg",
+   "paragraphs": [
+    "When the fall in China’s carbon dioxide (CO2) emissions accelerated in the third quarter of 2026, the most surprising factor was lower output from the “coal-to-chemicals” industry.",
+    "Coal consumption for the production of chemicals has contracted year-on-year in China for three months straight, from late August to November 2026, for the first time since at least 2020.",
+    "The sector, which has been a key source of growth in China’s CO2 emissions, has been slowing since the start of the Hormuz crisis.",
+    "After recording annual growth of 13% for the preceding three years, the outright contraction in recent months marks a sharp turnaround.",
+    "This contraction, along with lower emissions in the power sector, transportation, cement and steel, helped drive the largest fall in China’s quarterly CO2 since Covid.",
+    "Falling coal-chemicals output in the face of an oil-and-gas shock is surprising, as the raison d’être of the industry is to be an insurance policy against oil-supply disruptions.",
+    "The sector was, therefore, expected to be a major beneficiary of the Hormuz crisis, according to both Chinese and international commentary.",
+    "Instead, it has been hit by high coal prices that are tied strongly to gas and oil prices, with a resulting hit to demand, as well as coal-mining disruption and policies that favour coal power.",
+    "However, local governments and state-owned enterprises are still planning to accelerate the expansion of the industry, with the central government sending supportive signals.",
+    "These ambitions could be limited by economic viability, as the global oil market is expected to move to a supply surplus, as well as by China’s new carbon peaking policies."
+   ],
+   "lede": "When the fall in China’s carbon dioxide (CO2) emissions accelerated in the third quarter of 2026, the most surprising factor was lower output from the “coal-to-chemicals” industry.",
+   "tags": [
+    "china"
+   ]
+  },
   {
    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOVnBYOFF3S2txcVFiZEd6LW9PN0ZOOXhyOVFOcVpFVnNzQS1QcnhEX1F0QjIxcVFFQUltQm5nUF91R1hmUGg3UF8zS1h0OVBSX1p5ajNPZW14a2JvM1JQQUd6d2hwM3lYSEVVdmNLTXNEOFFPdGpPejZaMzZKaV96MUptSUR6X0tmb2NWYXVIbTdFR3o3Zl9nalZqMDd2bTI4YUJUM3dmTWViNWgwTkVvaUhvbll1dw?oc=5",
    "title": "Europe’s Turbulent Week in Power Markets Is a Warning for Winter",
@@ -133,6 +384,20 @@
    "fetched": true,
    "image": "https://electrek.co/wp-content/uploads/sites/3/2026/12/windrose_e700.jpg?quality=82&strip=all&resize=1200,628",
    "lede": "Three hundred and thirty-two thousand, seven hundred and forty-nine. That’s how many kilometers this Windrose E700 drove in 272 days...",
+   "tags": [
+    "transport"
+   ]
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOVHVzblZPd2ZkblY0ZmxqUzg4UjdYcG8yLXpFYXdja1E5UjFXdVJkZlh4LTVjUTBqUTIwMThRWkRSUHFCdkhKZUoxWUp4a0pmSFNUUW1hTS1xM29KZDZTRkxHNHd4QkNNek1iZEhpSlJpQll6ZVBQaVd0UHFNTnpnUjREV05TVFRYT2p5MkZIVEhrWUt6UVhBWVlMNEVhWU1JMk93cDVoVVpRckF1YnBucw?oc=5",
+   "title": "EVs Are No Longer Driving Battery Innovation. Here’s What Is",
+   "source": "Bloomberg",
+   "desk": "news",
+   "published": "2026-12-12T13:00:01+00:00",
+   "seen": "2026-12-14T07:57:16+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true,
    "tags": [
     "transport"
    ]
@@ -683,6 +948,20 @@
    ]
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZDJpem50TXh4eDNCUElTcV9OemxweVZ1aEpldXRNOFBnOW1fcE9TRzREQTc3NWRSa0ExMFBFajNBZGc0RjBVZDVoM0dXMUpRYlE2bHUxQXJnZWxTbTJzMXNlNlF0amRrZDFYRDFEVEVzNl9IakJSZzg0UlRhWlN1OV84NnNOMjlGdW5LTFU1UzFXYU56MklST1A1LUtpQTFISVpWR2IzWmM0QQ?oc=5",
+   "title": "Japan's Nissan to invest $1.4 billion in three US auto plants",
+   "source": "Reuters",
+   "desk": "news",
+   "published": "2026-12-11T18:38:27+00:00",
+   "seen": "2026-12-14T07:57:16+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true,
+   "tags": [
+    "transport"
+   ]
+  },
+  {
    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQUzRTTE1oWjFjOTFNS3lhTVpkaUxVVFVEQjFLZ01uMk5ISi0yVTUyNkVFZmRqdXl2WTNaVmRYWVl4TVhfQ3lVZ05Wc3pzWEN6ODlPVjV4d0MtNzhSUEl0UmQxeHJPcmFiZklXcUQ4bTR6djBMOWxyeG1QYzZQSjVDTVhadnZZNW1FV1A1NC1sVEV0Z19SSGtEWGFERWdJNm8ydWcxN20tV1dGb1puTUZxSzI1UGVzdw?oc=5",
    "title": "US Seizes Plane Canadian Pilot Used to Drop Leaflets Over Havana",
    "source": "Bloomberg",
@@ -817,6 +1096,17 @@
    "tags": [
     "policy"
    ]
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPbEU3RTZ5Vmp6bjdrX1YwYUV1ZjJhNVdjRC1zUTRJOVlEbUJhclJFcXZoYkFXUi1pUlpWaTZDd3ctcVYwN2pPNnpqVmMwVnU3RmNZZVhTbTg0d1V2c1dkTHFSUUUwaG1sOWxoak9zeFh4ak5FLWtmVmZxVHYxRGhkNkNTaEItb1EwLVRMS2pkNVE0M0xxOGduZ0FYLVFlcm8yUHNuRHlady1GdzBEbkxfS2NPYkFlMl9sd1pj?oc=5",
+   "title": "Kosovars face rolling power cuts as cold weather strains energy supply",
+   "source": "Reuters",
+   "desk": "news",
+   "published": "2026-12-11T14:59:13+00:00",
+   "seen": "2026-12-14T07:57:16+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
   },
   {
    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNeEdyTEVJaFpFUVQwb3duZ3ZTSmZOVnpkZEYxcnE0ZTVGOGp3Wk5UUXc2akcwTllsY3o2b3REa3FPbS1SbmZzaURjS0JSa3dmbHIxT3kwZkl6NlIzVFBRS1ZkWFNYbVVCaGJXTWVFS0trSG1DS3RVQk5mcERXbHVXNENoMVZhQjRUeXY2cUtEOVNZcTVmTHFoTDBiYklFVElXeTlnTmhrUQ?oc=5",
@@ -1309,6 +1599,20 @@
    "desk": "analysis",
    "published": "2026-12-11T10:36:48+00:00",
    "seen": "2026-12-11T20:56:05+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true,
+   "tags": [
+    "policy"
+   ]
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNV1dadi0yUDdpSWhhTklxeDR6T2JONHlIQ0h0dXdDYS1tZ05ISnBfWHI3ZjJ2ZVVyejEyQUZVUU1renQyTkI5YkVxVGpFN09oTkYxWWR6V0EzSmlFQTF4c2lLZW1xWVpvWGdkQVBVc1JsUzh2Y3k0eTQ1N0RtWm1wMW9lNjJQY2FSN2hEbG9PTERFbmlZTDcwM3lsTENHejJmRGh6UWJQZWUybUMtdWt0U0lXTVM?oc=5",
+   "title": "EU Nations Set to Clash Over Fractious Carbon Reform Deal",
+   "source": "Bloomberg",
+   "desk": "news",
+   "published": "2026-12-11T10:13:56+00:00",
+   "seen": "2026-12-14T07:57:16+00:00",
    "via_google": true,
    "ftries": 1,
    "fetched": true,
@@ -2519,6 +2823,20 @@
    "lede": "Uber drivers can now find and pay for Electrify America fast charging in the Driver app at select stations in three California metros.",
    "tags": [
     "transport"
+   ]
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOd0c4SWxoajVkbnV4TkpxWWJNbURXN1pLdm9FMGZyZHlwWUQwX1hvSkJjZ2g2Uk9kbnlmalFnaUdWS1E0V3dxekRMY1FnSFJFVkJHOW83eG1EWDZEOC0wMDVxekJfNjZJMUxNaXU2UmdqMDM0YWp4U2dXNVFfUFpvbkVzZ3ZseXEyWGtjMVRnRHFRWkhpVzNPZ1YwQTFyNmNFZEtoR3JHeWhEMzZsTW5Z?oc=5",
+   "title": "Battery Swapping Is Helping China’s Big Rigs Go Electric",
+   "source": "Bloomberg",
+   "desk": "news",
+   "published": "2026-12-10T12:00:02+00:00",
+   "seen": "2026-12-14T07:57:16+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true,
+   "tags": [
+    "china"
    ]
   },
   {
@@ -5186,6 +5504,20 @@
     "So this week on Open Circuit, with the election and permitting bill behind us, we explore an opening for something new. Hey everybody, welcome. I’m Stephen Lacey. I’m the executive editor at Latitude Media. Jigar Shah is the co-founder of Deploy Action and the co-host of Energy Empire. Hi, Jigar."
    ],
    "lede": "After the midterms and passage of the permitting bill, there’s hope for a true shift in results-based politics.",
+   "tags": [
+    "policy"
+   ]
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPN3VsNF9qSDlITzF1VWwyOXJTdVJXbU93cHR4QWJxU2lGYlNDWW9neldqWU9Zb0ZUVXhxWEp3aDJsaTdfS3RPWlhkcjVGNm9tT21UYTBCVWlUZ2Z3UU1waDY1bzFCaUQxbTlmUFY3SVlKNzdDWkk4WHg2TGx1Zl90MjA4ZUhXSk5FQzdCODVmV2RWQUpBS251anBTUUV3M0V0X1FlWHR4QjFyMFh6MUN1S3BOM2xjTVpkaUloVUo2ZjlFTUJqUlNTYlJnZm5sT2FKZ3c?oc=5",
+   "title": "NATO's Rutte retains 'every trust' in Trump after troop threat over US budget",
+   "source": "Reuters",
+   "desk": "news",
+   "published": "2026-12-08T19:33:43+00:00",
+   "seen": "2026-12-14T07:57:16+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true,
    "tags": [
     "policy"
    ]
@@ -11154,332 +11486,6 @@
    "fetched": true,
    "image": "https://electrek.co/wp-content/uploads/sites/3/2026/12/Volvo-EX90-2027-prices.jpeg?quality=82&strip=all&resize=1200,628",
    "lede": "Volvo’s three-row electric SUV is getting more expensive. With the entry-level Single Motor Volvo EX90 out of the lineup for..."
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxONG1hVWMxa196RjYxaDZQamdKQUZyS21KMHpmMkNwdjJvX0lEUUxfYkdXZy12OWZNSG5neTV2YXBoekNfdElMMWpZZ1EtbWR5ZURCbWRCUGZXWHZnZWZfakEwVXh0RzJPVkJhbF9VSlVqdWNxdnE4R21QZ1d2WWU2dXdRVTgxbjltNkFKaWFSVC1jckxhV0l1cGV5V0YwRFhaaDI5UEpKYXc3QTZSbzZDUWxXZHhXUQ?oc=5",
-   "title": "US Democrats seek to regroup on climate after permitting bill battle",
-   "source": "Reuters",
-   "desk": "news",
-   "published": "2026-12-03T19:39:11+00:00",
-   "seen": "2026-12-05T01:49:22+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true,
-   "tags": [
-    "policy"
-   ]
-  },
-  {
-   "url": "https://electrek.co/2026/12/03/byd-hungary-szeged-factory-slips-2027/",
-   "title": "BYD reaffirms Hungary EV factory, but production slips to 2027",
-   "source": "Electrek",
-   "desk": "news",
-   "published": "2026-12-03T18:31:39+00:00",
-   "seen": "2026-12-04T09:41:45+00:00",
-   "cats": [
-    "News",
-    "byd",
-    "china",
-    "eu",
-    "europe",
-    "tariffs"
-   ],
-   "description": "BYD's chairman met Hungary's new PM to reaffirm the Szeged EV factory, but the plant BYD promised for 2025 won't start production until 2027.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://electrek.co/wp-content/uploads/sites/3/2026/11/byd-tai-9-steer-by-wire-chassis.jpg?quality=82&strip=all&resize=1200,628",
-   "paragraphs": [
-    "BYD founder and chairman Wang Chuanfu met Hungary’s new prime minister, Péter Magyar, in Budapest on Wednesday to reaffirm the company’s “solid commitment” to its Szeged car factory. The plant still has a planned capacity of 300,000 vehicles a year.",
-    "What it doesn’t have yet is production. After the meeting, Magyar said BYD’s first European car factory will start operating in 2027. BYD originally targeted the end of 2025, and it was still promising the fourth quarter of 2026 as recently as October.",
-    "There’s no new factory here. BYD announced Szeged in December 2023, as we reported at the time, and it already builds electric buses and trucks at a separate plant in Komárom, which it has run since 2017.",
-    "What’s new is who’s on the other side of the table. Viktor Orbán’s government brought BYD to Hungary, and Magyar’s government has been reviewing the state support and permits granted to big foreign projects since taking office in May. Péter Szijjártó, the foreign minister who negotiated the Szeged deal, joined BYD as an executive this summer.",
-    "So the meeting was mostly about reassurance. In its press release, BYD says it’s in “full compliance with Hungarian and European laws,” that more than 200 Hungarian suppliers have joined since construction began (about 60% of them small and medium businesses), and that Szeged should employ more than 10,000 people at full capacity. It also said the two sides discussed expanding the Komárom bus plant.",
-    "Magyar, for his part, wrote on Facebook that he told Wang every company operating in Hungary is expected to fully respect Hungarian and EU law, especially on environmental and labor rules.",
-    "We noted last month, when BYD entered talks to buy Ineos’ French factory, that mass production was expected in early 2027. Now Hungary’s prime minister is saying it publicly, and BYD isn’t contradicting him.",
-    "None of this has slowed BYD’s sales in Europe. The company registered 320,445 vehicles in Europe over the first 10 months of 2026, up 133% year-over-year, according to Automotive News data.",
-    "But every one of those cars is still shipped in. BYD’s battery-electric imports into the EU pay a 17% countervailing duty on top of the standard 10% car tariff, which is a big part of why it has been pushing plug-in hybrids in Europe.",
-    "Szeged has also picked up a legal problem before building a car: a Dutch court ruled last month that BYD can’t sell or produce its Ti7 SUV in the EU over JLR’s Defender design, and the order explicitly covers the Hungarian unit."
-   ],
-   "lede": "BYD's chairman met Hungary's new PM to reaffirm the Szeged EV factory, but the plant BYD promised for 2025 won't start production until 2027.",
-   "tags": [
-    "china",
-    "industry",
-    "policy",
-    "transport"
-   ]
-  },
-  {
-   "url": "https://www.canarymedia.com/articles/utilities/california-regulators-rubberstamping-rate-hikes",
-   "title": "Why are California regulators rubber-stamping utility rate hikes?",
-   "source": "Canary Media",
-   "desk": "news",
-   "published": "2026-12-03T18:00:00+00:00",
-   "seen": "2026-12-04T09:41:45+00:00",
-   "description": "Gov.-elect Xavier Becerra has pledged to curb rising utility costs. Consumer advocates say the outgoing utility commission is going in the wrong direction.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://img.canarymedia.com/content/uploads/CW-risingutility-16.9.png?auto=compress%2Cformat&crop=focalpoint&fit=crop&fp-x=0.5&fp-y=0.5&h=630&q=80&w=1200&s=5f19ec60a7d7f31f08e0bfab29731205",
-   "paragraphs": [
-    "Welcome to this week’s California Wire. I hope you all had a pleasant Thanksgiving. Now it’s time to return to a less pleasant, but unavoidable, topic: California’s ongoing electricity crisis.",
-    "Gov.-elect Xavier Becerra has pledged to freeze utility rates and aggressively polic e rising utility costs when he takes office in January.",
-    "But in the final weeks of 2026, the five members of the California Public Utilities Commission, all appointed by outgoing Gov. Gavin Newsom, are moving in the opposite direction, making decisions that threaten to further burden utility customers already paying nearly twice the national average for electricity.",
-    "On Nov. 19, the CPUC approved a rate hike for Pacific Gas & Electric, the state’s largest utility, that will add roughly $ 6 per month to average residential bills starting in January.",
-    "Consumer advocates and large power users argue that it makes no sense to green-light a rate hike now while the fate of PG & E’s plan to defer $ 2 billion in investments next year — a move that could delay grid connections for thousands of customers and put gigawatts of clean energy projects in limbo — is still being determined.",
-    "But commissioners say they needed to take this interim step to reduce the ​ “ rate shock” that could come next year, when the CPUC addresses PG & E’s even broader rate request. The CPUC’s Public Advocates Office has estimated that, if approved, the full request could add $ 37 per month to the average monthly bill next year and up to $ 70 per month by 2030 — figures that PG & E disputes.",
-    "“ Newsom’s PUC is rubber-stamping rate hikes,” said Monica Embrey, executive director of the Affordable Energy Campaign, which represents dozens of consumer advocates and environmental and economic justice groups demanding that the CPUC hold a harder line on utility costs. ​ “ We need an honest diagnosis of what’s driving up rates — overspending and profits.”",
-    "Also on Nov. 19, the CPUC approved new rules for how PG & E, San Diego Gas & Electric, Southern California Edison, and Southern California Gas handle the nearly one in five customers who struggle to pay their bills.",
-    "The decision raises the cap on the number of customers each utility can disconnect for nonpayment of bills over a 12 -month period. In addition, customers who’ve had their power cut off twice in a single year and who aren’t enrolled in discount programs for income-qualified households must now pay a deposit to be reconnected.",
-    "Last year, utilities ordered more than 460, 000 disconnections of residential electric service, about 40 % of them for families using discounted-rate programs. Statewide residential utility bill indebtedness added up to roughly $ 2 billion as of last year."
-   ],
-   "lede": "Gov.-elect Xavier Becerra has pledged to curb rising utility costs. Consumer advocates say the outgoing utility commission is going in the wrong direction.",
-   "tags": [
-    "policy",
-    "power"
-   ]
-  },
-  {
-   "url": "https://www.utilitydive.com/news/what-the-permitting-reform-bill-could-do-for-renewable-energy/876312/",
-   "title": "What the permitting reform bill could do for renewable energy",
-   "source": "Utility Dive",
-   "desk": "news",
-   "published": "2026-12-03T17:58:59+00:00",
-   "seen": "2026-12-04T09:41:45+00:00",
-   "description": "The bill speeds construction and shields existing permits, but groups like the Natural Resources Defense Council said they expect the Trump administration to find other ways to limit clean energy development.",
-   "ftries": 3,
-   "lede": "The bill speeds construction and shields existing permits, but groups like the Natural Resources Defense Council said they expect the Trump administration to find other ways to limit clean energy development.",
-   "tags": [
-    "policy"
-   ]
-  },
-  {
-   "url": "https://electrek.co/2026/12/03/ford-hands-free-driving-cheaper-starting-with-30000-fathom-ev-pickup/",
-   "title": "Ford wants to make hands-free driving cheaper, starting with the $30,000 Fathom EV pickup",
-   "source": "Electrek",
-   "desk": "news",
-   "published": "2026-12-03T17:51:27+00:00",
-   "seen": "2026-12-03T18:11:38+00:00",
-   "cats": [
-    "News"
-   ],
-   "description": "Ford wants to make hands-free driving something more drivers can actually afford, and it’s starting with its $30,000 electric pickup....",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://electrek.co/wp-content/uploads/sites/3/2026/12/Ford-Fathom-hands-free-driving.jpeg?quality=82&strip=all&resize=1200,628",
-   "paragraphs": [
-    "After Ford’s BlueCruise reached a milestone this week with over 1 billion hands-free miles driven since it launched in 2021, the company offered a look at its next-generation system.",
-    "Ford is preparing to launch the Fathom in 2027, its first vehicle based on the new Universal Electric Vehicle (UEV) platform.",
-    "Ford said that its new in-house system will be one of the most capable hands-free offerings available.",
-    "Latitude AI, Ford’s wholly owned advanced-driving subsidiary, is leading development. Latitude is developing the Ford large driving model, which will use real-world driving data to improve the system over time via over-the-air (OTA) updates.",
-    "Ford and Latitude are designing the hardware and software and working with silicon partners on the computing capabilities.",
-    "At launch, Ford said the electric pickup will deliver hands-free highway driving from on-ramp to off-ramp. Over the next few years, Ford plans to expand to point-to-point, similar to Tesla FSD.",
-    "Ford’s large driving model uses machine learning to analyze and perceive the road, better understand the vehicle’s surroundings, and predict how others will behave.",
-    "The Ford driving model perceives lanes, vehicles, boundaries, and road geometry. By developing everything in-house and “owning the soul of the vehicle,” Ford can “democratize” its advanced driving capabilities.",
-    "Ford uses direct-to-chip liquid cooling, real-time monitoring, and closed-loop cooling systems, which it said are designed to help improve operational efficiency.",
-    "The Fathom will be the first to be equipped with the new system, while OTA updates will improve its capabilities over time, helping extend hands-free driving to more drivers."
-   ],
-   "lede": "After Ford’s BlueCruise reached a milestone this week with over 1 billion hands-free miles driven since it launched in 2021, the company offered a look at its next-generation system.",
-   "tags": [
-    "transport"
-   ]
-  },
-  {
-   "url": "https://electrek.co/2026/12/03/tesla-ai4-5-chip-cancelled-no-next-car-computer/",
-   "title": "Tesla reportedly kills AI4.5 chip, leaving cars with no next computer",
-   "source": "Electrek",
-   "desk": "news",
-   "published": "2026-12-03T16:10:26+00:00",
-   "seen": "2026-12-03T18:11:38+00:00",
-   "cats": [
-    "News",
-    "Full Self-Driving",
-    "Tesla",
-    "Tesla FSD",
-    "tesla optimus"
-   ],
-   "description": "Tesla reportedly cancelled its AI4.5 self-driving chip over memory bandwidth problems, 10 days after cutting its RAM. AI5 is going to Optimus.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://electrek.co/wp-content/uploads/sites/3/2026/04/Tesla-AI5-chip-hero.jpeg?quality=82&strip=all&resize=1200,628",
-   "paragraphs": [
-    "AI4.5, the chip Tesla planned as the successor to AI4 in its cars, won’t make it to production. According to The Information, which cited two people familiar with the matter yesterday, the board hit memory bandwidth problems and Elon Musk decided to cancel it.",
-    "The news lands 10 days after Musk cut AI4.5’s RAM from 32GB to 24GB and said Tesla’s next chip, AI5, is going to Optimus. Tesla’s cars are now left without a next-generation computer on the roadmap.",
-    "AI4.5 was never meant to be a big jump. When Musk first described it on the Q1 2026 call as “AI4 Plus,” the pitch was double the RAM and about 10% more compute and bandwidth. Last month, he called it “a relatively small performance improvement that is mostly due to needing to upgrade RAM to LPDDR5X.”",
-    "The problem is the memory type. LPDDR5X is the low-power memory phones use, and it’s easier on energy than the GDDR graphics memory on today’s AI4 board. But per the report, AI4.5 couldn’t move data fast enough after the switch, and Musk decided the program wasn’t worth saving. That’s a big deal for a self-driving computer, where Musk himself keeps saying bandwidth is the bottleneck.",
-    "None of this contradicts what Musk was saying in public. When he announced the cut to 24GB on November 22, he wrote that “RAM is super expensive” and that “It’s hard to use 32GB anyway, given memory bandwidth constraints.”",
-    "Tesla hasn’t commented on the report, and Musk hadn’t addressed it on X at the time of writing.",
-    "So Tesla keeps building cars with AI4. That’s the chip Musk said “costs twice as much now due to memory and storage price hikes,” and the board meant to move it onto a newer memory type is gone.",
-    "The obvious fallback is AI5, but Tesla has spent the fall steering that chip away from cars. When an owner asked whether to wait for it, Musk replied: “It’s going to Optimus. Cars will remain at AI4. That’s enough to solve superhuman driving.” And as we reported last week, Taiwan’s chip supply chain says Tesla’s 2027 TSMC 3nm allocation for AI5 is far too small for a fleet of millions of cars, with wide vehicle use possibly slipping to 2028.",
-    "The catch is power. AI5 and AI6 were designed with Optimus and data centers in mind, and they consume more than AI4, which in a car means less range. According to the report, Tesla is weighing stripped-down, lower-power versions for vehicles, plus added safeguards for automotive reliability. It hasn’t chosen a chip.",
-    "Tesla is also talking to Intel about building AI5 and AI6 on its upcoming 14A process, according to the report. That would be a third foundry for a chip that already has versions at TSMC and Samsung."
-   ],
-   "lede": "Tesla reportedly cancelled its AI4.5 self-driving chip over memory bandwidth problems, 10 days after cutting its RAM.",
-   "tags": [
-    "transport"
-   ]
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOMExOY2lkMmVWLS1qbHJqQ0pRX3dwc1dBM0ZNcUNGRGJlRm9uaTVnQmpVYjhkZG16NjNKTzdTRzB3cll4RDBvYlU4QUlsVVJSSlI3UHlwRXlQODk3VHZCdFA1ckxpMEppcVRaY1hfOTUwWWJfX2ZRX2dJaVFRMlBPUFg0RURyMlVhR19sWU9GX0JtNktaTXlGQVdrYVFhYjFteW8yS1VuVllkaUw0aUp3Y0xHSQ?oc=5",
-   "title": "BP Rejects German Proposal for Handing Back Costly Wind Leases",
-   "source": "Bloomberg",
-   "desk": "news",
-   "published": "2026-12-03T16:05:26+00:00",
-   "seen": "2026-12-04T09:41:45+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNZXhvaFZRRTBWd3dZRkFjMk9MUmJoSmdBcTBGWWZZd0g2Z1hJekRaQmwtaU05LVg3QW45YklKa0MtdklObVdmb1RJblFDR2UyZEtFRnh4Z1Q5azBiT3VTbGtqN0FCaHBNMlJncFFNSHBSQ2RBdTBPeHh3dWtkY0dkWXhrNy1wVUlqeTdsYm9qNnNOaVlnbmljLTgzQk90Q3pScXZVc20zX29SZkxvMEJ6TmNCbGQ?oc=5",
-   "title": "India’s Newest Carmaker Targets 100,000 Sales in First Year",
-   "source": "Bloomberg",
-   "desk": "news",
-   "published": "2026-12-03T15:48:04+00:00",
-   "seen": "2026-12-05T10:43:59+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://www.pv-magazine.com/2026/12/03/brazil-solar-market-to-contract-30-as-battery-storage-grows-70/",
-   "title": "Brazil solar market to contract 30% as battery storage grows 70%",
-   "source": "pv magazine",
-   "desk": "news",
-   "published": "2026-12-03T15:45:00+00:00",
-   "seen": "2026-12-03T18:11:38+00:00",
-   "cats": [
-    "Markets & Policy",
-    "Batteries",
-    "Commercial & industrial",
-    "Energy Storage",
-    "Residential",
-    "Utility-scale"
-   ],
-   "description": "Brazil is forecast to add nearly 7 GW of solar capacity in 2027, while energy storage installations are expected to reach 3.8 GW cumulatively, according to the Brazilian Photovoltaic Solar Energy Association (Absolar).",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://www.pv-magazine.com/wp-content/uploads/2026/12/Absolar-Projecoes-2027-1.jpeg",
-   "paragraphs": [
-    "Brazil’s solar market is expected to contract by slightly more than 30% in 2027, while energy storage is forecast to grow by nearly 70%, according to projections presented by Rodrigo Sauaia, CEO of Absolar.",
-    "Despite the slowdown, solar is expected to add the most installed capacity of any energy source in Brazil next year, at nearly 7 GW. Storage is beginning to scale up, supported by growth in behind-the-meter and front-of-the-meter applications and potential procurement through auctions.",
-    "Absolar estimates that Brazil’s cumulative solar capacity, measured in alternating-current (AC) terms, will reach 86.7 GW by the end of 2027. The sector is expected to add approximately 10.4 GW in 2026, bringing installed capacity close to 80 GW.",
-    "The contraction is expected to affect both utility-scale and distributed generation. For utility-scale solar, Absolar points to a smaller project pipeline following fewer contracts in recent years, regulatory uncertainty, renewable energy curtailment and high capital costs. Sauaia said these factors, particularly the reduced pipeline, generation cuts and resulting financing challenges, were weighing on project development.",
-    "Distributed generation is also expected to contract, with additions estimated at approximately 5.7 GW in 2027. It is nevertheless forecast to account for about 85% of new solar capacity added that year, compared with approximately 16% for utility-scale generation. Distributed generation is expected to represent 71% of Brazil’s cumulative installed solar capacity by the end of 2027.",
-    "In contrast, energy storage is expected to expand. For the first time, Absolar has developed specific projections for the segment, covering residential, commercial, industrial, rural and public-sector systems, as well as applications connected to generation, transmission and distribution and projects associated with auctions.",
-    "Brazil is expected to add approximately 1.6 GW of storage in 2027, bringing cumulative capacity to about 3.8 GW, Sauaia said. This would represent growth of nearly 70% from the expected 2.2 GW to 2.3 GW at the end of 2026, following the addition of 946 MW.",
-    "Most new installations are expected to be behind-the-meter and front-of-the-meter systems. Auction-related projects will account for a smaller share of 2027 additions because projects awarded in the tenders now being prepared are not expected to enter operation that year.",
-    "Sauaia compared the storage market’s development with the early years of solar expansion in Brazil, noting that the segment has recorded annual growth of approximately 70% to 80% since 2023.",
-    "Sauaia highlighted the high tax burden on storage systems in Brazil. For every BRL 3 invested by the private sector in storage, BRL 1.5 returns to the government, he said. The equivalent ratio for solar is BRL 3 to BRL 1, making the government the largest stakeholder in the storage sector at present."
-   ],
-   "lede": "Brazil is forecast to add nearly 7 GW of solar capacity in 2027, while energy storage installations are expected to reach 3.8 GW cumulatively, according to the Brazilian Photovoltaic Solar Energy Association (Absolar).",
-   "tags": [
-    "policy",
-    "power"
-   ]
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQVXVqOGlhcEZwd1pmcWxYMVY0YUFGX1Q0S1R6V0hBT25ZdkhOR1UySExlVjRoVTU2TlQ4eEYxMWdwV2NIUFVHWFNkdHh6QmthUWxnN3VnOFBfRTRzcVVwWlJJNm1BTEU5R3pxeUFqbjVCczVyQTdreHBFalVCcURab0xqOHJvR0VLTmU1VkRORmxBMWozWU82ZHFlbW56eDkzNUhBandIRjZGN09XaWc?oc=5",
-   "title": "OpenAI Faces Human Rights Complaint Over Climate Emissions",
-   "source": "Bloomberg",
-   "desk": "news",
-   "published": "2026-12-03T15:44:22+00:00",
-   "seen": "2026-12-07T08:31:48+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://electrek.co/2026/12/03/hyundais-new-mother-ev-plant-can-build-200000-evs-a-year-starting-with-genesis-gv90/",
-   "title": "Hyundai’s new ‘mother’ EV plant can build 200,000 EVs a year, starting with the Genesis GV90",
-   "source": "Electrek",
-   "desk": "news",
-   "published": "2026-12-03T15:44:00+00:00",
-   "seen": "2026-12-03T18:11:38+00:00",
-   "cats": [
-    "News"
-   ],
-   "description": "Hyundai opened the doors to its new Ulsan EV plant on Thursday, its first plant in Korea in 30 years....",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://electrek.co/wp-content/uploads/sites/3/2026/12/Hyundai-Ulsan-EV-plant.jpeg?quality=82&strip=all&resize=1200,628",
-   "paragraphs": [
-    "Hyundai opened the doors to its new Ulsan EV plant on Thursday, its first plant in Korea in 30 years. The facility can produce up to 200,000 electric vehicles a year, starting with the flagship Genesis GV90.",
-    "The Ulsan EV plant marks a milestone as Hyundai Motor’s first new manufacturing facility in Korea in 30 years following the completion of the Asan plant in 1996.",
-    "“Just as the Pony paved the way for Korea to become a powerhouse in automobile production 51 years ago, I believe Hyundai Motor will once again open the future of automobile production for South Korea and the world through electric vehicles,” South Korea’s Prime Minister, Han Seong-sook, said at the ceremony held on Thursday.",
-    "Built on a former proving ground at Hyundai’s Ulsan plant complex, the facility took about three years to complete after construction began in the fourth quarter of 2023.",
-    "Spanning about 548,000 square meters, Hyundai’s new plant can churn out up to 200,000 EVs a year. In total, Hyundai Motor now has the capacity to build over 2 million vehicles a year.",
-    "Hyundai is already building EVs at the facility, with mass production kicking off in October 2026, starting with the new full-size flagship Genesis GV90 SUV.",
-    "The new Ulsan EV plant is a Software-Defined Factory (SDF), as Hyundai calls it, using robotics and AI to automatically detect and correct defects in real time.",
-    "While the facility is dedicated to building EVs, Hyundai added a rooftop solar power system with an annual output of 15.26 GWh, curtain-wall designs, and green building materials to limit its environmental impact.",
-    "Hyundai’s EV plant uses advanced manufacturing technology at each stage of production. During the joining process, or “marriage,” as it’s often called, when the body and battery are put together, Hyundai uses a robotic buck system for precise positioning.",
-    "Meanwhile, Automated Guided Vehicles (AGVs) carry parts throughout the facility, while overhead robots can lift up to 3,747 lbs (1,700 kg) to transfer vehicle bodies between lines."
-   ],
-   "lede": "Hyundai opened the doors to its new Ulsan EV plant on Thursday, its first plant in Korea in 30 years. The facility can produce up to 200,000 electric vehicles a year, starting with the flagship Genesis GV90.",
-   "tags": [
-    "transport"
-   ]
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOS1UwWnZXMk9QclJXWEMxWkIwRVREX1JMem5vWWhLV2RfOEZsMDRqVmZqODVOZGVhYmkwU3JGc2hNZkZ6ZUpDem5CUVl3LXdmZWFpUHhhcXVjajRvZzhFLU5vVWdtSUN2UE9HbHpPMl9xS0dlY2Exa1RkQ3BpU3BLbVlXU01QUQ?oc=5",
-   "title": "IEA Workshop: Transmission-distribution co-ordination",
-   "source": "IEA",
-   "desk": "analysis",
-   "published": "2026-12-03T15:43:42+00:00",
-   "seen": "2026-12-06T08:53:49+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true,
-   "tags": [
-    "power"
-   ]
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNNDRZX1AtMDdIY0xXazdDQUZjTGZvb3ZCaEl6Q2dvc0k1ekxfaV9FcXhsTXE5Xy1wRENkNnBJNEVyQ3dSOUlJUWZXc0JOeG9jN1hXTkU5WlBubGpoRnFhSHlQem1CRXB1TjB3eXl2VWtPT3QxMndoZ2Z6YU93OXNicjEzaVI?oc=5",
-   "title": "Extreme weather to cost European regions €300bn in 2030, study shows",
-   "source": "Financial Times",
-   "desk": "news",
-   "published": "2026-12-03T15:37:20+00:00",
-   "seen": "2026-12-07T00:16:03+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://www.energy-storage.news/us-roundup-enphase-franklinwh-vpps-evos-domestic-content-midsize-bess-and-ormats-us340-million-acquisition/",
-   "title": "US ROUNDUP: Enphase & FranklinWh VPPs, EVO’s domestic content ‘midsize’ BESS and Ormat’s US$340 million acquisition",
-   "source": "Energy-Storage.news",
-   "desk": "news",
-   "published": "2026-12-03T15:35:06+00:00",
-   "seen": "2026-12-03T18:11:38+00:00",
-   "cats": [
-    "News",
-    "atlantica",
-    "battery",
-    "bess",
-    "california",
-    "ders",
-    "enphase",
-    "enphase energy"
-   ],
-   "description": "In this US news roundup, Enphase Energy and Vistra; FranklinWH and MMWEC; EVO Power USA; and Ormat Technologies and Atlantica are advancing BESS deployment across the country.",
-   "ftries": 3,
-   "lede": "In this US news roundup, Enphase Energy and Vistra; FranklinWH and MMWEC; EVO Power USA; and Ormat Technologies and Atlantica are advancing BESS deployment across the country.",
-   "tags": [
-    "power"
-   ]
-  },
-  {
-   "url": "https://www.utilitydive.com/news/ge-vernova-smr-nuclear-constellation-vistra/876154/",
-   "title": "GE Vernova sees 5-10 year window for getting SMR costs down: CEO",
-   "source": "Utility Dive",
-   "desk": "news",
-   "published": "2026-12-03T15:29:19+00:00",
-   "seen": "2026-12-03T18:11:38+00:00",
-   "description": "But with the overall increase in infrastructure costs, “it’s hard to imagine it's going to get a whole lot cheaper to build [conventional] nuclear,” Constellation Energy’s Joseph Dominguez said.",
-   "ftries": 3,
-   "lede": "But with the overall increase in infrastructure costs, “it’s hard to imagine it's going to get a whole lot cheaper to build [conventional] nuclear,” Constellation Energy’s Joseph Dominguez said.",
-   "tags": [
-    "power"
-   ]
   }
  ],
  "dropped": []
