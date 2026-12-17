@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T16:37:18+00:00",
+ "updated": "2026-12-17T21:15:06+00:00",
  "briefing": {
   "headline": "The grid, battery storage and solar",
   "period": "Dec 11–17",
@@ -45,6 +45,268 @@
  },
  "articles": [
   {
+   "url": "https://electrek.co/2026/12/17/chevy-gmc-cadillac-ev-drivers-gain-access-to-another-900-fast-chargers/",
+   "title": "Chevy, GMC, and Cadillac EV drivers gain access to another 900 fast chargers",
+   "source": "Electrek",
+   "desk": "news",
+   "published": "2026-12-17T21:08:11+00:00",
+   "seen": "2026-12-17T21:15:06+00:00",
+   "cats": [
+    "News"
+   ],
+   "description": "GM is making it easier for Chevrolet, GMC, and Cadillac EV drivers to find and use public DC fast-charging sites...",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://electrek.co/wp-content/uploads/sites/3/2026/12/GM-Red-E-fast-chargers.jpeg?quality=82&strip=all&resize=1200,628",
+   "lede": "GM is making it easier for Chevrolet, GMC, and Cadillac EV drivers to find and use public DC fast-charging sites...",
+   "tags": [
+    "transport"
+   ]
+  },
+  {
+   "url": "https://electrek.co/2026/12/17/volvo-charging-ev-at-home-cheaper-with-cash-back/",
+   "title": "Volvo wants to make charging your EV at home cheaper, with cash back",
+   "source": "Electrek",
+   "desk": "news",
+   "published": "2026-12-17T20:04:09+00:00",
+   "seen": "2026-12-17T21:15:06+00:00",
+   "cats": [
+    "News"
+   ],
+   "description": "Volvo wants to make charging your EV or PHEV at home more affordable by offering drivers cashback for plugging in....",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://electrek.co/wp-content/uploads/sites/3/2026/12/Volvo-home-EV-charging-cheaper.jpeg?quality=82&strip=all&resize=1200,628",
+   "lede": "Volvo wants to make charging your EV or PHEV at home more affordable by offering drivers cashback for plugging in....",
+   "tags": [
+    "transport"
+   ]
+  },
+  {
+   "url": "https://electrek.co/2026/12/17/tesla-robotaxi-zero-injuries-waymo-safety-data/",
+   "title": "Tesla claims zero Robotaxi injuries, but Waymo’s rules would count two",
+   "source": "Electrek",
+   "desk": "news",
+   "published": "2026-12-17T19:27:56+00:00",
+   "seen": "2026-12-17T21:15:06+00:00",
+   "cats": [
+    "News",
+    "NHTSA",
+    "robotaxi",
+    "Tesla",
+    "Tesla Robotaxi",
+    "Waymo"
+   ],
+   "description": "Tesla claims zero Robotaxi injuries over 3.1 million miles. Counted by Waymo's rules, it's two, and a Robotaxi airbag has deployed since.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://electrek.co/wp-content/uploads/sites/3/2026/12/tesla-cybercab-waymo-ojai-robotaxi-safety.jpg?quality=82&strip=all&resize=1200,628",
+   "lede": "Tesla claims zero Robotaxi injuries over 3.1 million miles. Counted by Waymo's rules, it's two, and a Robotaxi airbag has deployed since.",
+   "tags": [
+    "transport"
+   ]
+  },
+  {
+   "url": "https://electrek.co/2026/12/17/yozma-launches-in-11-pro-electric-dirt-bike/",
+   "title": "Yozma launches IN 11 Pro e-dirt bike + $395 exclusive savings, Bluetti 1,005Wh Elite 100 Mini power station hits new $379 low, more",
+   "source": "Electrek",
+   "desk": "news",
+   "published": "2026-12-17T19:00:00+00:00",
+   "seen": "2026-12-17T21:15:06+00:00",
+   "cats": [
+    "News"
+   ],
+   "description": "Leading out deals today is the exclusive pre-order launch deal for Yozma’s new IN 11 Pro Stunt-Ready Electric Dirt Bike...",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://electrek.co/wp-content/uploads/sites/3/2026/12/Yozma-Bluetti-EcoFlow-Worx-GDs-FI.jpg?quality=82&strip=all&resize=1200,628",
+   "lede": "Leading out deals today is the exclusive pre-order launch deal for Yozma’s new IN 11 Pro Stunt-Ready Electric Dirt Bike..."
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBsamZadVV6cDNJTUVVNjJVX3ZsbTZGbEVmb182WnVwTXBjQTItdEV5VE42RkZuOWM0T0lQMTIzb2JmTU1YN21VejJ0YmIyQVgyY0kwU2c4c2RPRHNhYjdpM051aU02bnkt?oc=5",
+   "title": "How El Niño Is Already Showing Up in Electricity Bills",
+   "source": "Heatmap",
+   "desk": "news",
+   "published": "2026-12-17T18:49:48+00:00",
+   "seen": "2026-12-17T21:15:06+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true,
+   "tags": [
+    "power"
+   ]
+  },
+  {
+   "url": "https://electrek.co/2026/12/17/audis-next-suv-scout-dna/",
+   "title": "Audi’s next SUV will have Scout DNA",
+   "source": "Electrek",
+   "desk": "news",
+   "published": "2026-12-17T18:22:54+00:00",
+   "seen": "2026-12-17T21:15:06+00:00",
+   "cats": [
+    "News"
+   ],
+   "description": "The upcoming SUV will combine Audi’s premium design and tech with the rugged, go-anywhere capability Scout is building its name...",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://electrek.co/wp-content/uploads/sites/3/2026/12/Audi-off-road-SUV-US-1.jpeg?quality=82&strip=all&resize=1200,628",
+   "lede": "The upcoming SUV will combine Audi’s premium design and tech with the rugged, go-anywhere capability Scout is building its name..."
+  },
+  {
+   "url": "https://www.utilitydive.com/news/states-file-ferc-complaint-over-pjm-governance-citing-permitting-reform-law/886137/",
+   "title": "States file FERC complaint over PJM governance, citing permitting reform law",
+   "source": "Utility Dive",
+   "desk": "news",
+   "published": "2026-12-17T18:00:00+00:00",
+   "seen": "2026-12-17T21:15:06+00:00",
+   "description": "Mary Yang, an energy lawyer who previously worked as external counsel for PJM, told Utility Dive that regulators would likely be receptive to the states’ arguments, but the filing could also be part of a negotiation strategy.",
+   "ftries": 1,
+   "lede": "Mary Yang, an energy lawyer who previously worked as external counsel for PJM, told Utility Dive that regulators would likely be receptive to the states’ arguments, but the filing could also be part of a negotiation strategy.",
+   "tags": [
+    "policy",
+    "power"
+   ]
+  },
+  {
+   "url": "https://electrek.co/2026/12/17/house-passes-bill-to-make-cars-more-expensive-hasten-us-autos-demise/",
+   "title": "Congress passes bill that will make cars more expensive, kill US auto industry",
+   "source": "Electrek",
+   "desk": "news",
+   "published": "2026-12-17T17:57:00+00:00",
+   "seen": "2026-12-17T21:15:06+00:00",
+   "cats": [
+    "News"
+   ],
+   "description": "Congress votes to ban cars from China because we have failed miserably to keep up on EVs. This will harm US consumers and manufacturing.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://electrek.co/wp-content/uploads/sites/3/2024/04/Capitol_Building_Full_View-public-domain-e1713472940371.jpg?quality=82&strip=all&resize=1200,628",
+   "lede": "Congress votes to ban cars from China because we have failed miserably to keep up on EVs. This will harm US consumers and manufacturing.",
+   "tags": [
+    "china",
+    "industry",
+    "policy",
+    "transport"
+   ]
+  },
+  {
+   "url": "https://www.carbonbrief.org/qa-what-andy-burnhams-uk-10-year-plan-means-for-climate-energy-and-nature",
+   "title": "Q&A: What Andy Burnham’s UK ‘10-year plan’ means for climate, energy and nature",
+   "source": "Carbon Brief",
+   "desk": "news",
+   "published": "2026-12-17T17:56:27+00:00",
+   "seen": "2026-12-17T21:15:06+00:00",
+   "cats": [
+    "Uncategorized",
+    "ccs",
+    "climate adaptation",
+    "energy bills",
+    "Transport"
+   ],
+   "description": "UK prime minister Andy Burnham’s new 10-year plan says the country will “not turn away from tackling” the “national security”…",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://www.carbonbrief.org/wp-content/uploads/2026/12/3GC1HM1.jpg",
+   "paragraphs": [
+    "UK prime minister Andy Burnham’s new 10-year plan says the country will “not turn away from tackling” the “national security” threat posed by climate change.",
+    "Burnham launched “ Hope for Britain” on 17 December, a 200-page plan including new measures to slash the cost of energy by reducing reliance on gas, cut public transport costs and boost “cheaper nature-based solutions”.",
+    "It also contains plans to scrap future carbon capture and storage projects in favour of “green, energy efficient council homes” – and reduce the ability of environmental regulators to scrutinise new infrastructure projects.",
+    "Despite recognition of the threats posed by climate change, the plan contains few new policies to reduce greenhouse gas emissions.",
+    "There are also “major gaps” in how the government intends to pay for its plan, say analysts.",
+    "Below, Carbon Brief outlines the key aspects of the plan focused on climate, energy, planning reforms, carbon capture and more.",
+    "Climate is mentioned more than 20 times throughout the plan, far less often than other terms such as energy, public control and security. (See: energy .)",
+    "The prime minister briefly referred to energy, criticising a lack of private investment in energy infrastructure and saying businesses “need to see energy costs fall”.",
+    "The 200-page plan predominately refers to climate change as an important issue for national security. It puts comparatively less emphasis on the need to cut emissions.",
+    "It says climate change and nature loss are “core to our and all countries’ national security”, adding:"
+   ],
+   "lede": "UK prime minister Andy Burnham’s new 10-year plan says the country will “not turn away from tackling” the “national security” threat posed by climate change.",
+   "tags": [
+    "industry"
+   ]
+  },
+  {
+   "url": "https://electrek.co/2026/12/17/tesla-cybercab-miami-beach-beachwalk-cyclist/",
+   "title": "Tesla Cybercab drives onto pedestrian-only Miami Beach walkway, cyclist stops it",
+   "source": "Electrek",
+   "desk": "news",
+   "published": "2026-12-17T16:46:38+00:00",
+   "seen": "2026-12-17T21:15:06+00:00",
+   "cats": [
+    "News",
+    "Miami",
+    "Self-driving",
+    "Tesla",
+    "Tesla Cybercab",
+    "Tesla Robotaxi"
+   ],
+   "description": "A driverless Tesla Cybercab drove onto Miami Beach's pedestrian Beachwalk until a cyclist blocked it with his bike. Police now want Tesla to geofence it.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://electrek.co/wp-content/uploads/sites/3/2026/12/tesla-cybercab-miami-beach-beachwalk-featured.jpg?quality=82&strip=all&resize=1200,628",
+   "lede": "A driverless Tesla Cybercab drove onto Miami Beach's pedestrian Beachwalk until a cyclist blocked it with his bike. Police now want Tesla to geofence it.",
+   "tags": [
+    "policy",
+    "transport"
+   ]
+  },
+  {
+   "url": "https://electrek.co/2026/12/17/30000-ev-most-bang-for-your-buck/",
+   "title": "Which $30,000 EV gives you the most bang for your buck?",
+   "source": "Electrek",
+   "desk": "news",
+   "published": "2026-12-17T16:40:21+00:00",
+   "seen": "2026-12-17T21:15:06+00:00",
+   "cats": [
+    "News"
+   ],
+   "description": "You don’t have to spend a fortune to get a good electric car anymore. The Kia EV3, Chevy Bolt, and...",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://electrek.co/wp-content/uploads/sites/3/2026/12/Best-30000-EV-value.jpeg?quality=82&strip=all&resize=1200,628",
+   "lede": "You don’t have to spend a fortune to get a good electric car anymore. The Kia EV3, Chevy Bolt, and...",
+   "tags": [
+    "transport"
+   ]
+  },
+  {
+   "url": "https://www.latitudemedia.com/news/teslas-high-megapack-prices-are-a-window-of-opportunity-for-the-market/",
+   "title": "Which battery makers can take advantage of rising Megapack prices?",
+   "source": "Latitude Media",
+   "desk": "news",
+   "published": "2026-12-17T16:27:45+00:00",
+   "seen": "2026-12-17T21:15:06+00:00",
+   "cats": [
+    "Energy storage",
+    "U.S. market",
+    "batteries",
+    "battery market",
+    "battery storage",
+    "Megapack",
+    "Tesla"
+   ],
+   "description": "Analysts say price hikes could open a window for competitors — but only if they can overcome manufacturing hurdles.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://www.latitudemedia.com/wp-content/uploads/2026/12/Latitude-1920px-32-Image-2026-12-17T112658.348.jpg",
+   "paragraphs": [
+    "Rising Megapack prices are frustrating Tesla customers, at a time when independent developers, utilities, and data centers alike are racing to lock in storage supply.",
+    "The price increase, which Jefferies analysts put at as much as 40% in recent weeks for both contracted and uncontracted volumes, is higher than overall market price increases. BloombergNEF’s latest battery price survey found stationary storage rack prices rose 23% this year, driven by tight cell supply and costlier raw materials.",
+    "According to Jefferies, Tesla’s price hikes, likely boosted by inflation and surging data center demand, could “open a window” for rival U.S. battery makers to pick up market share — if they can ramp up manufacturing and deliver on time, that is.",
+    "Tesla Megapacks are essentially sold out for all of 2027, Elon Musk told investors on the company’s third quarter earnings call in October. The company is ramping up production as fast as it can, including at its newest Megafactory in Brookshire, Texas. That facility is designed to churn out 200 Megapacks a week, and once fully ramped, could increase Tesla’s annual Megapack capacity by 83%, according to the company’s update.",
+    "For Tesla, added pressure may come in the form of demand from Elon Musk’s other companies: A county commission last week cleared a land-use hurdle for a six-gigawatt SpaceX data center in the southeast corner of Arizona, near the Mexican border. SpaceX alone could absorb all of Tesla’s 2027 Megapack capacity, according to analysts.",
+    "Buyers who can’t get their hands on Megapacks, or else don’t want to accept the new prices, will have to look elsewhere. That’s good news for both domestic manufacturers and those importing from Southeast Asia, which analysts expect to help fill the gap while domestic supply is still ramping up to meet demand.",
+    "Taken together, the higher prices and tighter terms are a sign of the market “firming up,” Jefferies analysts added. They pointed to Nextpower (formerly Nextracker) as the clearest beneficiary.",
+    "The company previously tested a handful of lithium-ion and flow battery pilot projects nearly a decade ago, when its bread and butter was utility-scale solar. At the time the company decided it was too early to move into the space, in part thanks to safety concerns and high upfront costs, CEO Dan Shugar told Latitude Media earlier this year. Today, though, Shugar said those problems have largely been resolved and demand for batteries is surging, thanks in part to data center demand.",
+    "Nextpower re-entered the battery space earlier this year, with its July acquisition of Prevalon Energy. Becoming a vertically-integrated BESS provider positions Nextpower to win more data center business, where project margins are high, analysts noted. The company’s “everything but cell” strategy also means Nextpower makes money on things like system engineering, power conversion, controls, and long-term service agreements, which helps shield it from swings in cell prices and execution problems hitting its peers."
+   ],
+   "lede": "Analysts say price hikes could open a window for competitors — but only if they can overcome manufacturing hurdles.",
+   "tags": [
+    "industry",
+    "power",
+    "transport"
+   ]
+  },
+  {
    "url": "https://electrek.co/2026/12/17/nissan-leaf-2027-us-price-30000-model-killed/",
    "title": "Nissan kills $30,000 LEAF in the US, raising starting price by $5,200",
    "source": "Electrek",
@@ -62,6 +324,35 @@
    "lede": "The 2027 Nissan LEAF price now starts at $35,190 in the US, up $5,200, after Nissan dropped its cheapest trim. It was also the longest-range LEAF."
   },
   {
+   "url": "https://www.canarymedia.com/articles/solar/long-slow-boil-california-solar",
+   "title": "The long, slow boil of California’s rooftop solar market",
+   "source": "Canary Media",
+   "desk": "news",
+   "published": "2026-12-17T16:00:00+00:00",
+   "seen": "2026-12-17T21:15:06+00:00",
+   "description": "Years of bad policy decisions have weakened the economics of home solar and battery systems.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://img.canarymedia.com/content/uploads/16-x-9-1.jpg?auto=compress%2Cformat&crop=focalpoint&fit=crop&fp-x=0.5&fp-y=0.5&h=630&q=82&w=1200&s=06eb48ed73543ec1bf633ef0c2258260",
+   "paragraphs": [
+    "Welcome back to California Wire! I’m sure you’re familiar with the metaphor of the boiling frog: Put a frog in a pot of boiling water, and it will immediately jump right out. But put a frog in cold water, then turn up the heat slowly, and the frog won’t recognize the danger until it’s too late.",
+    "Longtime solar industry veteran Carl Lenox uses this analogy to explain the impact of the last several years of policy decisions on the state’s solar and battery market.",
+    "Taken collectively, the changes have moved California away from its stated policy goals, said Lenox, who’s now head of product for solar and battery software and financing startup Balto Energy. Under state law, those goals include keeping electricity rates affordable and equitable. They also include promoting utility regulatory structures that allow Californians to help meet the state’s climate targets through their own investments in tools such as distributed solar and batteries.",
+    "But the California Public Utilities Commission, all five members of which were appointed by outgoing Gov. Gavin Newsom (D), has made it much harder for customers of the state’s three biggest utilities — Pacific Gas & Electric, Southern California Edison, and San Diego Gas & Electric — to afford to generate their own clean energy.",
+    "Back in 2022, a typical residential customer of one of those utilities could expect to pay back the cost of a solar system via reduced utility bills in about five to seven years.",
+    "Then in December of that year, the CPUC ordered the three big utilities to switch from old-school net metering, which offered customers retail rates for the solar power theysent back to the grid, to the current ​ “ net billing” structure, which dramatically cut the value of that power.",
+    "The CPUC stated that customers would still be able to recoup their investment within a decade or so if they paired their panels with batteries to store excess midday solar and push it back to the grid during peak evening hours in late summer and early fall. That led many new solar buyers to add batteries.",
+    "But in late 2023, the CPUC issued a maddeningly complicated decision limiting the compensation customers could receive for that stored-up power. ​ “ The value that folks were supposed to get during high-value hours for adding batteries, you don’t actually end up getting,” Lenox said.",
+    "The CPUC turned up the heat on California residents again in 2024 by authorizing PG & E, SCE, and SDG & E to impose some of the country’s highest fixed monthly charges on their bills, saying that it would reduce the cost of switching to electric heating and EV charging.",
+    "But this decision also reduced the portion of monthly bills that can be offset by generating your own power, or by investing in home energy efficiency, for that matter. That’s despite the fact that it ​ “ remains more cost-effective to electrify with solar than on grid electricity alone,” Lenox said."
+   ],
+   "lede": "Years of bad policy decisions have weakened the economics of home solar and battery systems.",
+   "tags": [
+    "policy",
+    "power"
+   ]
+  },
+  {
    "url": "https://www.utilitydive.com/news/new-power-plants-wait-years-to-connect-to-the-grid-one-overlooked-provisio/875834/",
    "title": "This could be the most consequential part of BAAJA",
    "source": "Utility Dive",
@@ -69,7 +360,7 @@
    "published": "2026-12-17T16:00:00+00:00",
    "seen": "2026-12-17T16:37:18+00:00",
    "description": "The permitting reform law’s consolidated grid planning requirements could speed interconnection times, writes Gaurav Sen at Aurora Energy Research.",
-   "ftries": 1,
+   "ftries": 2,
    "lede": "The permitting reform law’s consolidated grid planning requirements could speed interconnection times, writes Gaurav Sen at Aurora Energy Research.",
    "tags": [
     "policy",
@@ -94,7 +385,7 @@
     "poland"
    ],
    "description": "BESS offtake deals have been announced between Flower and Uniper in Germany, ZE Energy and GazelEnergie in France, and R.Power and Statkraft in Poland, all-in-all covering over 400MW of capacity.",
-   "ftries": 1,
+   "ftries": 2,
    "lede": "BESS offtake deals have been announced between Flower and Uniper in Germany, ZE Energy and GazelEnergie in France, and R.Power and Statkraft in Poland, all-in-all covering over 400MW of capacity.",
    "tags": [
     "power"
@@ -134,6 +425,33 @@
     "power",
     "transport"
    ]
+  },
+  {
+   "url": "https://www.energymonitor.ai/sponsored/can-the-energy-sector-conquer-its-methane-emissions-nemesis/",
+   "title": "Can the energy sector conquer its methane emissions nemesis?",
+   "source": "Energy Monitor",
+   "desk": "news",
+   "published": "2026-12-17T15:25:43+00:00",
+   "seen": "2026-12-17T21:15:06+00:00",
+   "cats": [
+    "Partner Content"
+   ],
+   "description": "Finding hidden valve leaks sooner could help energy operators cut methane emissions, retain valuable gas, and better target maintenance.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://www.energymonitor.ai/wp-content/uploads/sites/2/2026/12/methane_2501608769.jpg",
+   "paragraphs": [
+    "Most methane leaks can be avoided, and a closed valve should stop gas flow, but when its internal seals fail, gas can pass into a flare or vent system without revealing its source. The equipment may appear to be working efficiently while valuable product escapes.",
+    "By downloading this Report, you acknowledge that GlobalData may share your information with Score and that your personal data will be used as described in their Privacy Policy",
+    "For energy operators investing in emissions reduction solutions, this gap between assumed and actual performance can prove costly. Detecting a release is only the beginning, as operators must identify its source, assess its significance, and organise an effective repair. Every delay allows the loss to continue and grow.",
+    "Score is a global provider of advanced engineering technology services in fields such as valve and emissions management, and highlights that tackling these failures offers an opportunity to improve environmental performance and operating efficiency together.",
+    "It should also be noted that flaring and direct methane releases are distinct. Flaring burns gas, converting methane principally into carbon dioxide, whereas venting releases it without combustion. Crucially, the EU’s methane regulation recognises that venting has a greater climate impact and restricts both practices, subject to specified exceptions.",
+    "External leaks can occur at valve packings, flanged joints, gaskets and fittings. Whereas in through-seat leakage, gas passes through a valve that should be closed and then it may travel into connected flare, vent, or drain lines.",
+    "This creates a source-identification problem, as when several valves feed a common line, detecting gas downstream does not reveal the valve that is ultimately responsible for the release. Maintenance teams need evidence that connects each measured release to a specific component.",
+    "Programmes that concentrate on numerous small external leaks can overlook substantial internal losses that remain in the pipe till they meet a vent or flare, further down the process line. Instead, they should prioritise based on the volume being lost and the opportunity to prevent it, rather than relying on the number of leaks detected as a measure of progress. Periodic leak detection and repair inspections remain valuable, but they only provide a snapshot, and an intermittent release may have stopped before an inspector arrives. A fault developing after a survey can remain undetected until the next visit, particularly where equipment is remote or difficult to access. Closing this gap in knowledge requires monitoring that can capture changes as they occur.",
+    "There are two central measures of an emissions reduction programme: mean time to detection and mean time to repair. Together, they influence how long a leak continues and the total volume released. Continuous monitoring can shorten the first interval by providing operators with continuous information about equipment condition. To affect the second, that information must be sufficiently specific to support a maintenance decision."
+   ],
+   "lede": "Finding hidden valve leaks sooner could help energy operators cut methane emissions, retain valuable gas, and better target maintenance."
   },
   {
    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQVDJSMUsxUlNOaEdORGMtTXlWRWVVN2xjdGdYQ2hFT2pjQWMzdTkxaWRNX3ZGNG5FcjJMLTEwX0YwRXVKVjZvZVRHN0Nad3I2a1FtaUFVLWQwaUVxVmlHQjYzamU3WU9WYjJ6U1d5NXIwbFkwYVVKdE16Z2ViNWZvbEVfd1htTHA4Mnh3Sl84b2RPZw?oc=5",
@@ -362,7 +680,7 @@
     "verano energy"
    ],
    "description": "Statkraft and Verano Energy announced advancements for two solar-plus-storage projects in Chile yesterday (16 December).",
-   "ftries": 1,
+   "ftries": 2,
    "lede": "Statkraft and Verano Energy announced advancements for two solar-plus-storage projects in Chile yesterday (16 December).",
    "tags": [
     "industry",
@@ -387,7 +705,7 @@
     "statistics"
    ],
    "description": "The US energy storage market deployed the most gigawatts in a quarter so far in Q3 2026 and Q4 looks set to break more records.",
-   "ftries": 1,
+   "ftries": 2,
    "lede": "The US energy storage market deployed the most gigawatts in a quarter so far in Q3 2026 and Q4 looks set to break more records.",
    "tags": [
     "power"
@@ -476,11 +794,25 @@
     "strata clean energy"
    ],
    "description": "Renewables, energy storage and hybrid project developer Arevon has closed financing worth US$566 million for a 1GWh California battery storage project.",
-   "ftries": 1,
+   "ftries": 2,
    "lede": "Renewables, energy storage and hybrid project developer Arevon has closed financing worth US$566 million for a 1GWh California battery storage project.",
    "tags": [
     "power",
     "transport"
+   ]
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPVHZVUDJ0VmJVelhmMmNySWt3RkRCMEZkRll1MG9VTmVlWndZTGd1VWxvWWZtckZEdElDRlZ4OWVFcG9nTzEtT2lnTW0ycENvTHhfUkwwbERJNHNnQmliY19YWDNHUFNjVjl2YkFFdXNPVTVZRVhGZ09lMElGQjRIT1pUR19qMGxjUHYzYlVtcmZhWEJGV2ExZ1JoRnA4WkQzYTBQQ2ZPTHRjRFpOdzZFbEFTRUZnZGliTTU4?oc=5",
+   "title": "Japan solar use drops due to record wasted output, bucking global surge",
+   "source": "Reuters",
+   "desk": "news",
+   "published": "2026-12-17T12:17:37+00:00",
+   "seen": "2026-12-17T21:15:06+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true,
+   "tags": [
+    "power"
    ]
   },
   {
@@ -604,7 +936,7 @@
     "flow batteries"
    ],
    "description": "Energy-Storage.news speaks with Roger Lin of XL Batteries at RE+ 2026.",
-   "ftries": 1,
+   "ftries": 2,
    "lede": "Energy-Storage.news speaks with Roger Lin of XL Batteries at RE+ 2026.",
    "tags": [
     "power"
@@ -628,7 +960,7 @@
     "ldes"
    ],
    "description": "Carrie Xiao reports on new developments at Dyness and Hithium as the Chinese energy storage companies target their technologies at an increasingly segmented market.",
-   "ftries": 2,
+   "ftries": 3,
    "lede": "Carrie Xiao reports on new developments at Dyness and Hithium as the Chinese energy storage companies target their technologies at an increasingly segmented market.",
    "tags": [
     "china",
@@ -674,6 +1006,17 @@
    "desk": "analysis",
    "published": "2026-12-17T09:23:07+00:00",
    "seen": "2026-12-17T16:37:18+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQUEdFTHY5T2ZiUHB3MzhONEdVbHQzY1BTYklkVEM4VG0tRHUtVl9ZdDVmY2ttWUdoczlHcmtWMmQxVkZ2dG1TaXVMT2NBZEZ5VnJEeVM5anJhbjRsNFNTY0hpaUVYVDE4bWhvcFBhR3QtWXZSYkhCM0R6SkUzRDhOVHYzb0p1T2tNZWlXaW1KRXA1eEJTLWFkTFBxOUVtNnFMTUtacm5PTzd3Wm56ZDJR?oc=5",
+   "title": "Ember’s year in graphics꞉ five energy trends our data revealed in 2026",
+   "source": "Ember",
+   "desk": "analysis",
+   "published": "2026-12-17T09:22:40+00:00",
+   "seen": "2026-12-17T21:15:06+00:00",
    "via_google": true,
    "ftries": 1,
    "fetched": true
@@ -1123,10 +1466,24 @@
     "vanadium"
    ],
    "description": "The government of Western Australia has selected its Preferred Proponent to develop, own and operate Australia’s largest planned flow battery energy storage project.",
-   "ftries": 2,
+   "ftries": 3,
    "lede": "The government of Western Australia has selected its Preferred Proponent to develop, own and operate Australia’s largest planned flow battery energy storage project.",
    "tags": [
     "policy",
+    "power"
+   ]
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPNFFkdHZKTHhROGV2YWd4NV82UTVCb2xxSFlRanB6SHZyRWM1Uzhaci1sdGNEZ3FUYzM5NFFOUjV6TERNR0EtRmE4Wk50QWx2Nnh4ZzllNEpydjBUWWxZRzJtdXJITHFJQ2o3UjRBSnFtNnlheTNQQy1UWnFJenNOY2gxTWs?oc=5",
+   "title": "Setback for new data centres and power plants as UK grid connections delayed",
+   "source": "Financial Times",
+   "desk": "news",
+   "published": "2026-12-17T05:11:57+00:00",
+   "seen": "2026-12-17T21:15:06+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true,
+   "tags": [
     "power"
    ]
   },
@@ -2265,6 +2622,31 @@
    ]
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQdEVYWkNYYy1wWHRlaTE1MVBNR2pfazV3TFFWS1N6UzhLSVR3QV9FV3hDWXRqcmdMeC1HTG1tY2pfMWFrbThiVGUwbXhFS01PTkI5Q28wN21HQmh2YzhDRldaOHdMOUcwWGdSeEp6ZThCUDA3THRsdWZPdmt1MUdZR1FkVXlWV21McXRJTmtUajZFR2JZNHc?oc=5",
+   "title": "Germany launches new tender for gas storage",
+   "source": "Reuters",
+   "desk": "news",
+   "published": "2026-12-16T12:06:40+00:00",
+   "seen": "2026-12-17T21:15:06+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNYVJtamlaeHlTMUtILWNJU1dlMjFjb0FzaU1YdmxoZ3lWeW1aQlFpaXU5NzR3UGFRaVVPdUZSdXZsbjBJN0tSZXN3V0J3Ylh3V0RKOEg3cVpSM2c1UEhfU09md1dZT2pwNTFuVlAxZlNVWmJrbm1mMlBIR05YUTRqZU5mbTQ?oc=5",
+   "title": "France challenges Italy over EU plans for green vehicle industry",
+   "source": "Financial Times",
+   "desk": "news",
+   "published": "2026-12-16T11:40:57+00:00",
+   "seen": "2026-12-17T21:15:06+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true,
+   "tags": [
+    "policy"
+   ]
+  },
+  {
    "url": "https://www.pv-magazine.com/2026/12/16/moldova-fast-tracks-grid-connections-for-solar-plus-storage-projects/",
    "title": "Moldova fast tracks grid connections for solar-plus-storage projects",
    "source": "pv magazine",
@@ -2297,6 +2679,21 @@
    "lede": "Moldova is allowing grid connections for renewable energy installations paired with battery storage to be accelerated until the end of the year. The measure is not extended to solar installations without storage.",
    "tags": [
     "policy",
+    "power"
+   ]
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE15VGtVdTNoTnc3TGg0SXZXandDcEdrUlduOUR0bkUwRXg0bFBMeW5tOU56VEtDVlk5M0ZOeGlocXFQcE5COUlsVGZoOEp1NVJZM2UyWFozbUFzN2V0WlNWWGdQSFBwdlV5TmxUenZaQ09SbDRWcGpqR2JXMzNMZw?oc=5",
+   "title": "Efficient Grid-Interactive Buildings in China",
+   "source": "IEA",
+   "desk": "analysis",
+   "published": "2026-12-16T11:06:31+00:00",
+   "seen": "2026-12-17T21:15:06+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true,
+   "tags": [
+    "china",
     "power"
    ]
   },
@@ -2837,6 +3234,21 @@
    "fetched": true
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQeUZvZVc3NVlYQUE1bEZrakh6dGJ2MjFFQWdxcXVHbFZ6WDh5dXhJUjdCc3JURDdVa2NHY1ZFblBRZG4yNXZmMHhxMVFqWldNZ2ZlUWtyU0p3alZfVVlzMGpSSFBWYkNyTXNIM3ZOT2I4ME85U1pQd0UxdEx3NlFVVmEyUzUzc3BMT3ZGQ2lZbFpiX0U5TFJsNHY2T3JRVHN2WHduYmxtbHhhelBKMHBfa2VWSDQ?oc=5",
+   "title": "Thailand Raises Household Solar Subsidies by 50% to Boost Uptake",
+   "source": "Bloomberg",
+   "desk": "news",
+   "published": "2026-12-16T04:28:00+00:00",
+   "seen": "2026-12-17T21:15:06+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true,
+   "tags": [
+    "policy",
+    "power"
+   ]
+  },
+  {
    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOSy1WaGNwaWhFV2xOa2U0NWVLaHA5REVTVHNkTm9FNGtpRGc5c2xURE9DM19IM1h4WUVJNHI2c3AyTlhZeEpYaVlnM0dJSGV6aEpfb2pTQV9sYmhIZVRmdmlzVkNYSWpIbk9wTVh0bmctQTNja1BQdEVTUC1qcTBTNFU0ZzRWdDBqclM0OTRFc0JTbTBxN0otQlNoa3k0T2N1RVNEWGNGaHJDZmlVM0dV?oc=5",
    "title": "Solar Group GCL Shares Tumble on Probe by Chinese Regulator",
    "source": "Bloomberg",
@@ -3274,6 +3686,17 @@
    "tags": [
     "power"
    ]
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPamhKV3VZdDBCemVHTlotaUhqbmNrekFqTjF1Z1gyUnRkZHZTdlBwVlQwdHVJT1RueUFxajl0T0w4SGwyVTVaVjBLa1Y3Smg2eDRXR1V1Q0JaNkoycEUwTmRtNFE0ZGxTY0x0cmN2Mk9lRUFKc2h5ZlBQN3ROc3Vzb2VweVNqZGZsSTk2aUM0YV9rN3dUbWZJU21fTFJIcFFLUThaS1Y1cnJpemJCeV9PUEdoelY0MmZCQVN0UXJ4SlJiZw?oc=5",
+   "title": "European Parliament backs easing car CO2 emissions targets",
+   "source": "Reuters",
+   "desk": "news",
+   "published": "2026-12-15T17:10:41+00:00",
+   "seen": "2026-12-17T21:15:06+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
   },
   {
    "url": "https://www.latitudemedia.com/news/the-missing-piece-of-battery-storage/",
@@ -4009,6 +4432,17 @@
    ]
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5IaldSQUlhVG1ON21jaVc0WWtPT290NFByNmJhbVQ0cWtjd0dzMTFCZlk4MV8tZ0drYWxvbmx1VXpyT3g4NlRCcE5WanF4a2VmZjUwU2lfY1hSZzRSZGZiYnBTZ3E?oc=5",
+   "title": "RETA Global Roundtable 2026 - Event",
+   "source": "IEA",
+   "desk": "analysis",
+   "published": "2026-12-15T11:00:00+00:00",
+   "seen": "2026-12-17T21:15:06+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNeFdUaDl2ekxlQTdKWkxHRnhhR2FlQ0ExeHE3b3V1ckkyYy1pTFZJTDlER1ZnZEVvMVhwa1BnS2htZ2QzVDZObC1od19aWnlBZk03eEZQa0g3QlJZV0xaWjJ0NlJWUi1RT1J0ZWd6NE9qRHBNU25lMzB2VjVrWndQN05pbWNPLUZxRFFscGx1cWROMzRNWWJTLTk1ZTh3NG5WS2dsMWh3Qm8wd3dXd1Z1M2JYem9aclJCUzdkQWg2WFFPaTVDdkVMV3JRTHRYNlM2NlE?oc=5",
    "title": "Year to date change in net electricity production in Korea, January to September 2025-2026",
    "source": "IEA",
@@ -4018,6 +4452,34 @@
    "via_google": true,
    "ftries": 1,
    "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxONzBaYmhiSTFOMHUwc09uLXJTb0c3VUhfa0ZiNmU1cDVyYWxucHNFLUlUbmdYVGdwVlhHckxGcXNydTliNmJUSlFjd2FuWmRhVzNaQWhGLWZfVVVBYklzTzZjcDVGYU9UVm5fMlJTRENXOEVXOHNZa3RBUmV0X1FpdHFleElWclk5WFRScGVyeWJ1QTZyYzBjcVI0S3hKS19zTER1V3NMV09mOGdlN0xyX1QtR0ExdzkxeWpWS2puWEhJVHIwdkRGSzBiOU1zZ2F1NGY4dmhhVUQ1QVN3X3hiWkxYRFh5cWNtLUVBNGtQLTA2anpSUkdTckRkTVpLeFk?oc=5",
+   "title": "Financing sources for transmission investment in the Accelerating Clean Cooking and Electricity Services Scenario, 2026-2035",
+   "source": "IEA",
+   "desk": "analysis",
+   "published": "2026-12-15T10:40:36+00:00",
+   "seen": "2026-12-17T21:15:06+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true,
+   "tags": [
+    "power"
+   ]
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQY0xjVVFnYzkzUmJQdXg2N2VPQkEzUmxSaEQtandjUEx5VVVaekF0TVVNbXZFdFIwdi1ZMmRLU1p6NzRoWDJ1SmhNdXl5Nmp0VmhCWHY5Y0RJVlNXbU8wZlFna3pjZS1UTmJ4NGcyWi12SlBSOFZBX1o0R2hrSmNrWE10WVJsYkU5b05tMEZXa3V6N0o5Zm5nakphY1VUa1liQmVlUGZGUTR1SmpqUUxPb2FtVmQ3VG50SUpRbG1FdUtIUy0wVFdMZXcxWEJGcVFJeTV5TUdHam5QY0xsUUR3MmJQRThVUDA?oc=5",
+   "title": "Transmission line additions in the Accelerating Clean Cooking and Electricity Services Scenario, 2015-2035",
+   "source": "IEA",
+   "desk": "analysis",
+   "published": "2026-12-15T10:40:35+00:00",
+   "seen": "2026-12-17T21:15:06+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true,
+   "tags": [
+    "power"
+   ]
   },
   {
    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxONTRpNnQ2aldPTHJFMXktZ2ZiblhRYmpmZkJUbHJRX2QzMU5ubXpZRzN3ME55RmFwUDlwQ1pMWXhvWnBzQnd6RkppYWF6WEkwYU0yNHFWQ0NJOTVzejdoWElfZzZmRjJqSkVHNENuRjF3bUpqZlR6Vm1ic0hpYjNtRjJFTGczeWJSUi1ZMjRB?oc=5",
@@ -5336,6 +5798,28 @@
     "industry",
     "transport"
    ]
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNeGVDeWdQczNmeXNVckVjRjRGX2tfVkQybTlvQTZ6XzFYcXZwZDl5eGpVLUNoQnQxbVBsQjdGczlveFNxaWZmWEtCbG5ObHM3dXBnTlNoWEMzQzNhLWxWbGJ5cVpfRzJ6QWJSVVJPaHVRdFVtQy1YVUVacERXTDJpZExMXzh5d2FjMFJXbEl4c2FyRmxiSFhaVEVhZWpnR3NvMUhXNXpvc0ZkRjQ?oc=5",
+   "title": "TPG-backed Indian digital lender Fibe's IPO fully subscribed",
+   "source": "Reuters",
+   "desk": "news",
+   "published": "2026-12-14T12:41:08+00:00",
+   "seen": "2026-12-17T21:15:06+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOUTFLTGhhV1FOU2lhWWVFSjZrMWZTZmJzWENYU3h1RnJXcy03UjRwRlBHVUg5T1RoMFZqZ0dLd3dMejdOdW1pRVBYWlFFQVgxdGlEMzZtMTZFVUlWTVc4NjNCYndSRk1HbTZsNWxBR2R1QWpaaXRNcHFCLXZ5UlVtbXdBOTVXTVR4X3NKd3BMaXJiNFluN05JYXRKWlRyX3FlZE9BdUs0SFk0RE1BLThhOE9WRUt4aXB3elBzOEZDMjl5QmRaTGc?oc=5",
+   "title": "Australia's APA launches A$1.2 billion equity raise to fund power generation push",
+   "source": "Reuters",
+   "desk": "news",
+   "published": "2026-12-14T12:28:26+00:00",
+   "seen": "2026-12-17T21:15:06+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
   },
   {
    "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNa0RmTUt2MDU3ajVQNVZZbzdLVmEzejRHY1ZJTDlJWEppc3RIRkdmeU0tckpIMUI5ZVpDVmF3d2RaRlJ6blp2MFBuYzBQcFdfYzlkSndYQk9tMnJQazhYSkhJSVZHM2RzVjRySHdDZmVra3lfWGtQRXF0eFkwazVGcWlWVjZ3NGF2N3FEcThhdFB4LVFiR1dPSGJEOVEyUUQ1SUZnZ2J2Z2pXaE5zY3ZmUkxFcXlwQURvR2NjdVkzUVppcVltYUEtSU9UUG9qdm5wUnZlR1RYVS1DaF9qWmYyeXFkZm40UTNqUkV4TEcyaw?oc=5",
@@ -10882,539 +11366,6 @@
     "Fervo has raised over $ 4 billion in funding to develop next-generation geothermal projects, including its landmark Cape Station in Utah. Congress this month adopted measures to accelerate geothermal exploration under the sweeping federal permitting law, while Western states are working to boost development within their borders. Tech giants have promised to pay premium rates for clean, always-on power to run their voracious data centers. And despite the Trump administration’s hostility toward other forms of clean energy, the federal government is funding cutting-edge geothermal initiatives."
    ],
    "lede": "In the vast desert valley that stretches between craggy mountain peaks in southern Utah, rows of glimmering solar panels multiply by the day beneath the blazing sun.",
-   "tags": [
-    "power"
-   ]
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1pdmc0Z0VuZHJyZHZkWERMQWpmQW0ydW1GRHh2ZnY3elh0aTJiUWh1eUx2SV9UemNNUURYYTlpZmFWWWVSbWVMekJZZnE0OWpJUXFGNzBYTDR6Y1RrRmN5N2x5S3JXaUpZUEpZdUxhb3ZPbl9KYmwxNGN4TQ?oc=5",
-   "title": "IRENA at UN Water Conference 2026",
-   "source": "IRENA",
-   "desk": "analysis",
-   "published": "2026-12-09T08:00:00+00:00",
-   "seen": "2026-12-13T17:47:27+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQQkh4Ykw3UzBjaXE5Z0V5d0toQW1sWm9NNW43WTdnVXEtcmYwNmVuZEd1MDVRM05vMGItUmdXS3VsNURXOF9rS1JiSGJRall2UmdKRERnaXBRM3phRWd4Ym5IMlFwUE1jUFVkUGlRbW5DNVBlNW5iVzVRa0NYb1FNUG4tTmM?oc=5",
-   "title": "High energy costs weigh on British cement and chemicals manufacturers",
-   "source": "Financial Times",
-   "desk": "news",
-   "published": "2026-12-09T07:45:02+00:00",
-   "seen": "2026-12-12T11:09:10+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true,
-   "tags": [
-    "industry"
-   ]
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOUnJiT2p5dlM3cGxvQ3R3S0ZSZTN6dzk4WmJxQkYtT0pQZ0o1NXdCbjhEWml1Ym5FWWMzMUQ1Q0kyZ25NbmVaQTRyYVVud0xoTTlKdlBPZFNOZXBMY1E0Z2JXM0d4ZlAyOE12YmMxYVhEck1rMjJDUFdfbGZZZ3d6R3c3X29SMVhNYm5GSHl5WUJoVmRQN2phY3U3MnA5Y2IxMHc?oc=5",
-   "title": "Claude helped find dwarf planet candidate, Anthropic says",
-   "source": "Reuters",
-   "desk": "news",
-   "published": "2026-12-09T06:16:53+00:00",
-   "seen": "2026-12-09T21:03:29+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQcTNPX3luOUZMdm4wRG5Tc29oNUVWcW85M2cyaGFwYUstSXZmWTFiX0I2eVpMLU05Zi1rcFpnTXZ5Vl8wR2Y0dWtaaFBuLVBHQ0luVkY2SGhTWU5QOTFoVXBnVk5DM3otV2tXY3AyYjFuOU5GeE00alF4QklzckUxTl9LUGw4WVVlMHdGMXlIcnlOcmgxNU5QaUk4UkZCQmZ6U2hBbHh2czhZLWhQX3NPYWJJUVc?oc=5",
-   "title": "Synthetic Gas Startup Raises $100 Million to Tackle Europe’s Energy Crisis",
-   "source": "Bloomberg",
-   "desk": "news",
-   "published": "2026-12-09T05:45:00+00:00",
-   "seen": "2026-12-09T21:03:29+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://www.pv-magazine.com/2026/12/09/puerto-rico-to-see-increased-demand-for-on-site-solar-and-storage-in-2027/",
-   "title": "Puerto Rico’s PV capacity tops 1.82 GW",
-   "source": "pv magazine",
-   "desk": "news",
-   "published": "2026-12-09T05:30:57+00:00",
-   "seen": "2026-12-09T05:49:18+00:00",
-   "cats": [
-    "Applications & Installations",
-    "Markets & Policy",
-    "Commercial & industrial",
-    "Residential"
-   ],
-   "description": "High electricity prices and uncertainty over which entity will operate Puerto Rico’s distribution grid a year from now will increase demand for on-site solar and storage, the leader of Puerto Rico’s solar trade group predicts.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://www.pv-magazine.com/wp-content/uploads/2023/04/Equipamiento-solar-donado-por-Soltec-siendo-instalado-en-Puerto-Rico-1024x768-1.jpeg",
-   "paragraphs": [
-    "Solar and storage demand in Puerto Rico will increase in 2027, according to PJ Wilson, president and executive director of the Solar and Energy Storage Association of Puerto Rico.",
-    "Wilson made his remarks on a SESA-PR webinar that focused on a court decision that has created uncertainty over which distribution utility will serve Puerto Rico starting a year from now.",
-    "That uncertainty, alongside high electricity prices that are expected to rise further, will lead to “much stronger demand” for onsite generation with solar and storage, he said.",
-    "Last month the Puerto Rico Supreme Court issued a decision affecting the Puerto Rico electric distribution utility LUMA. SESA-PR Chief Policy Officer Javier Rúa-Jovet explained that the court set a 12-month timeline for a new RFP process to choose Puerto Rico’s next distribution grid operator, and noted that LUMA may submit a proposal to continue in its current role.",
-    "“The court did not rule on the merits of whether LUMA is doing a good job or a bad job,” Wilson said. “The only thing the court ruled on” is an earlier indefinite extension of LUMA’s contract, which the court shortened to the next 12 months.",
-    "Next year is also expected to bring faster interconnection for mid-sized solar and storage projects, and better financing for those projects.",
-    "A regulation now nearing completion would require interconnection approval within 90 days for solar and storage projects with a capacity between 25 kW and 5 MW. Projects up to 25kW must already be interconnected within 30 days.",
-    "To address financing for mid-scale solar and storage, a barrier that Wilson said is even greater than interconnection delays, legislators have advanced to a conference committee a bill to enable commercial property-assessed clean energy (C-PACE) financing.",
-    "Wilson emphasized that under LUMA “interconnection has been good” for residential solar and solar-plus storage projects.",
-    "Wilson also described a design process underway to build upon Puerto Rico’s 100 MW battery virtual power plant, which is powered by 115,000 residential batteries and used for emergencies. The goal would be to reach about 300 MW of batteries used as a consistent resource."
-   ],
-   "lede": "High electricity prices and uncertainty over which entity will operate Puerto Rico’s distribution grid a year from now will increase demand for on-site solar and storage, the leader of Puerto Rico’s solar trade group predicts.",
-   "tags": [
-    "policy",
-    "power"
-   ]
-  },
-  {
-   "url": "https://www.pv-magazine.com/2026/12/09/how-ai-turns-utility-scale-solar-drone-imagery-into-field-action/",
-   "title": "How AI turns utility-scale solar drone imagery into field action",
-   "source": "pv magazine",
-   "desk": "news",
-   "published": "2026-12-09T05:27:49+00:00",
-   "seen": "2026-12-09T05:49:18+00:00",
-   "cats": [
-    "Technology & Products",
-    "Utility-scale"
-   ],
-   "description": "Buzz Solutions focuses on managing the vast expansion of data from proliferating sensors.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://www.pv-magazine.com/wp-content/uploads/2026/12/Ameren-panel-hot-spot-1.png",
-   "paragraphs": [
-    "Drones have opened up the skies to developers and owner/operators of solar arrays for designing and maintaining PV projects, from cluttered urban rooftops to far-flung rural fields. The quadcopters carry cameras and other sensors more cheaply and in greater numbers than manned helicopters and airplanes. Brooklyn-based Drone Drafting, for example, says it has completed over 5,000 project surveys across the U.S. representing about 3 GW of proposed solar capacity and about 1 GW of infrared inspections of working projects.",
-    "If drones have made aerial reconnaissance economical for essentially anybody in the solar industry who might have need of it, the proliferation of data flowing from their sensors easily can become unmanageable. Visual cameras, thermal imagers and laser mapping systems each bring a unique perspective on – and a different data stream from – a PV project.",
-    "Vikhyat Chaudhry, chief technology officer and co-founder of California-based Buzz Solutions, told pv magazine USA that he and his partners saw in 2017 that utilities and energy infrastructure companies were awakening to drones as a coming technology. Moreover, the burgeoning industry would need more than just skilled hands on joysticks.",
-    "“We don’t want to fly drones, but we want to help integrate all the inspection data captured from drones and other aerial vehicles into an AI-based platform,” Chaudhry said.",
-    "Managing data and using it for actionable work are often more complex than collecting it. According to Chaudhry, this is definitely the case since drones have arrived on the scene available for widescale use. In founding Buzz Solutions, he says the team regarded drones as highly mobile sensors that can easily collect more data than people know what to do with.",
-    "The company’s Power AI system processes incoming visual and thermal imagery along with LiDAR and other sensors at a declared rate of 5.8 images per second and uses its trainable pattern recognition system to identify defects, hotspots, damage, encroaching vegetation and other anomalies that affect operational performance. Like many AI companies, Buzz Solutions has developed its models over time and with the experience built from its relationship with clients.",
-    "Buzz Solution works with some of the largest utilities in North America, including Dominion Energy, American Electric Power, Southern Company, Ameren and the New York Power Authority, among others. Early on, its focus was on supporting grid infrastructure inspections and monitoring of transmission lines and substations, where drones were enabling a persistence of coverage unavailable previously. It was also producing tremendous amounts of imagery that needed to be analyzed.",
-    "The same utilities were also rapidly expanding their solar assets to keep up with financial incentives and the perceived growing demand for generating capacity. Chaudhry says solar remains a rapidly increasing sector of his company’s business because solar farms are faster to deploy compared to conventional gas turbine power plants."
-   ],
-   "lede": "Buzz Solutions focuses on managing the vast expansion of data from proliferating sensors.",
-   "tags": [
-    "power"
-   ]
-  },
-  {
-   "url": "https://www.pv-magazine.com/2026/12/09/manufacturing-framing-an-industry-need/",
-   "title": "Manufacturing: Framing an industry need",
-   "source": "pv magazine",
-   "desk": "news",
-   "published": "2026-12-09T05:00:00+00:00",
-   "seen": "2026-12-09T05:49:18+00:00",
-   "cats": [
-    "Technology & Products",
-    "Manufacturing",
-    "Modules",
-    "pv magazine Awards"
-   ],
-   "description": "After announcing our 2026 pv magazine Award winners on Friday, we're taking a closer look at the winners and runners up in each category. Today the manufacturing category is up. Keep an eye out for the other categories being shared this week.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://www.pv-magazine.com/wp-content/uploads/2026/12/23522.jpeg",
-   "paragraphs": [
-    "Discussions in the manufacturing category focused on balancing innovative approaches with those that address a genuine industry need. The jury ultimately recognized a route that, while not yet widely adopted, promises to address PV manufacturing’s carbon footprint and emerging challenges around performance, reliability and module weight. Winner: Xilia Group, GF-PU Composite Frame Xilia offers its …"
-   ],
-   "lede": "After announcing our 2026 pv magazine Award winners on Friday, we're taking a closer look at the winners and runners up in each category. Today the manufacturing category is up.",
-   "tags": [
-    "industry"
-   ]
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPYnhkd25YWnFYdWVkeWt6dTMwS3NoYklXRVpvRXdnUTdINmYzR1c4SUhGLW92R3lBV2d0Smk1aTFzNjBfRVhLME5rVjJvbnI2U0hlbERmaDY0VUVaalVTMTVOdkFFN3U2alYyNDNOeGthX1Q0U2pkanBSOUk2OFhQZGl4eHRlSWpqSzl0ekE2czcyck1hZUt6YTJIdmZlVmV0cm1xMXJwel9aZ3RfMFVKaklEejYzbWJtYk15cWNKeW9fWFNnaUpV?oc=5",
-   "title": "EU lawmakers consider British EVs and Asian auto parts as 'Made in Europe'",
-   "source": "Reuters",
-   "desk": "news",
-   "published": "2026-12-09T03:38:45+00:00",
-   "seen": "2026-12-09T05:49:18+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true,
-   "tags": [
-    "policy",
-    "transport"
-   ]
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPM2JpVTdvNWpLNmlTZENnOGpVc2FJQ2VUVEcxanVOSUx5NjRjZDBUZ0F1eVJoMWU2Yk9rXzMxR054Q3VDanQ2WU1QbFBUUm1lR3MtTmFuQy1iVXBwSlN4cHBjQ21CWjJVcGNsTkQxSlNMWUFKVDBiMkNfYWRzelFoZXNFR0QzZk44c1c3WVhSY2p1YXRCUElXTF95LUVyYVp1MmtkTVhEZFN6bjlsYTIwNUVWWXF3VGUxcm5rck1JYUJDdw?oc=5",
-   "title": "French startup Alatyr targets first data centre in space by 2030",
-   "source": "Reuters",
-   "desk": "news",
-   "published": "2026-12-09T03:37:58+00:00",
-   "seen": "2026-12-09T05:49:18+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true,
-   "tags": [
-    "power"
-   ]
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiP0FVX3lxTFB0WkN4V0EyQVlleE9RZk1rRVV3MzRhdEoxU1ZKOS03bThjUlNrR3ZGanhKb2FpSlRMQmFJTlNucw?oc=5",
-   "title": "- Heatmap News",
-   "source": "Heatmap",
-   "desk": "news",
-   "published": "2026-12-09T03:12:15+00:00",
-   "seen": "2026-12-09T05:49:18+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBhS283T2ZJU2Q1QWtzQnpPTzBIWjRmM0hGOHNDS1l3TVNfWmNvcFR6aGNac1BOSm5WaXhlamxPV25UeXNhaDF2NFNvWFFubjBpOWw4elNzaFpXZ1Q0Tm1ENlliS2tMeG9WeDFZMXlTWWZFdXlYeFFoN1d0SQ?oc=5",
-   "title": "Can Energy Demand Spark Lasting Innovation?",
-   "source": "Heatmap",
-   "desk": "news",
-   "published": "2026-12-09T01:11:41+00:00",
-   "seen": "2026-12-09T21:03:29+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://electrek.co/2026/12/08/tesla-4680-battery-chief-bonne-eggleston-leaves/",
-   "title": "Tesla’s 4680 battery chief exits as cells hold back vehicle production",
-   "source": "Electrek",
-   "desk": "news",
-   "published": "2026-12-09T00:34:13+00:00",
-   "seen": "2026-12-09T05:49:18+00:00",
-   "cats": [
-    "News",
-    "4680",
-    "battery technology",
-    "Tesla",
-    "Tesla Cybertruck"
-   ],
-   "description": "Tesla's 4680 battery cell chief Bonne Eggleston has left the company, even as Tesla says battery supply is what limits how many cars it can build.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://electrek.co/wp-content/uploads/sites/3/2016/03/img_1665-e1457955946161.jpg?quality=82&strip=all&resize=1200,628",
-   "paragraphs": [
-    "Tesla has lost the executive in charge of its in-house 4680 battery cells, the same cells the company says it needs more of to build more cars.",
-    "Bloomberg reported Monday that Bonne Eggleston, Tesla’s vice president of 4680 batteries, quietly left roughly a month ago, citing people familiar with the matter. Neither Eggleston nor Tesla commented on the report.",
-    "Eggleston came up through Tesla’s powertrain group. He started in 2017 as a senior manager for new product introduction, became senior director of the 4680 program in September 2022, and took over the whole cell division in May 2024.",
-    "That promotion came just weeks after Drew Baglino, the engineering SVP who unveiled the 4680 with Elon Musk at Battery Day in 2020, resigned.",
-    "He became the public face of the program after that. In an April 2025 interview with Munro Live, he said Tesla had “not yet found the fundamental process speed limit” of its dry electrode process and claimed the 4680 was now Tesla’s cheapest cell per kWh.",
-    "And when Tesla said early this year that it was dry-coating both the anode and cathode in Austin, Eggleston, by then a VP, wrote that getting dry electrode technology to scale was “just the beginning.”",
-    "The departure lands at a bad time for Tesla’s car business. When it reported Q3 results in October, Tesla told investors that battery availability remained the limiting factor on its vehicle production ramp. Its own list of highlights for the quarter included “Increasing 4680 output to support ramp of Cybercab, Semi & Model Y.”",
-    "Tesla delivered 486,532 vehicles in Q3, down 2% year-over-year. So the company’s own explanation for flat sales is that it can’t get enough cells.",
-    "That’s despite a 4680 factory in Texas that Tesla rates at more than 40 GWh a year. On paper, that’s enough for roughly 500,000 Model Y packs of the 79 kWh “8L” size Tesla now builds with 4680 cells, and Tesla delivered fewer than 500,000 vehicles of every kind last quarter. Most of its cars still run on cells bought from Panasonic, LG and CATL.",
-    "The 4680 was supposed to be Tesla’s big battery advantage. At Battery Day in September 2020, Musk promised five times the energy, six times the power, 16% more range and a path to halving battery costs."
-   ],
-   "lede": "Tesla's 4680 battery cell chief Bonne Eggleston has left the company, even as Tesla says battery supply is what limits how many cars it can build.",
-   "tags": [
-    "transport"
-   ]
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNN1FQdUpSU0dtaUNwRDU3SmowREcxTDV3LWduRDRYanNDRGo1NkNBSmFDSGliX1dhWDFkY2tCSl9wSGhIZHRiaTR1OTVDT1BnWlVlMzBpTDBpWWFJaTk4UC1GZGlfMDdCQnB4dVRGNnNzLWtLdExUXzlhVFVMdmtMV1FlamIzbk1VU0N4bw?oc=5",
-   "title": "Data Center Non-Disclosure Agreements Might Be Going Away",
-   "source": "Heatmap",
-   "desk": "news",
-   "published": "2026-12-09T00:05:51+00:00",
-   "seen": "2026-12-09T05:49:18+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true,
-   "tags": [
-    "power"
-   ]
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQZ1gwX2Z5ZVhVWUdxdlJHWDZfSWtXYWRGRjVCMEVsNEY1bW9lVVlhX1FuYmczbEE2QnAtdUdjMHFGbVZONi00c0RwaGg1MHpfdUt5Ump6ZmVPQlZ5TWs2WnpzVXVFSHNyN1pMVnl2MWJvc2ZSYlB0ejB4anFLRW1fSUJIbm1vcExBVDN6emZkVTVLWjRrbFNINWVNbTZieWI0aGpLVlhsb3RYNWdjQlVrQU5ETk9QaTFncEE?oc=5",
-   "title": "Beyond emission factors꞉ Advancing coal mine methane measurement in Indonesia",
-   "source": "Ember",
-   "desk": "analysis",
-   "published": "2026-12-08T23:04:16+00:00",
-   "seen": "2026-12-09T05:49:18+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://electrek.co/2026/12/08/mitsubishis-new-ev-more-expensive-lease-than-tesla-model-y/",
-   "title": "Mitsubishi’s new EV is even more expensive to lease than a Tesla Model Y",
-   "source": "Electrek",
-   "desk": "news",
-   "published": "2026-12-08T22:20:22+00:00",
-   "seen": "2026-12-09T05:49:18+00:00",
-   "cats": [
-    "News"
-   ],
-   "description": "The 2027 Mitsubishi Eclipse Sportback EV starts at around $40,000, about the same as a Tesla Model Y, but leasing...",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://electrek.co/wp-content/uploads/sites/3/2026/12/Mitsubishi-Eclipse-Sportback-EV-lease-offer.jpeg?quality=82&strip=all&resize=1200,628",
-   "paragraphs": [
-    "Nearly a decade after it stopped selling the i-MiEV in 2017, Mitsubishi is taking another swing at the US electric vehicle market.",
-    "How do the two stack up? Mitsubishi’s electric SUV shares a platform with the Nissan LEAF and uses the same 75 kWh battery that provides an EPA-estimated range of up to 282 miles.",
-    "The standard Tesla Model Y RWD (shown below on the right) offers an EPA range of up to 348 miles. Like the LEAF, Mitsubishi’s Sportback Eclipse EV (shown below on the left) has a built-in NACS port so that you can use Tesla Superchargers without a separate adaptor.",
-    "With DC fast charging of up to 150 kW, it can charge from 10% to 80% in around 35 minutes. The Model Y supports up to 225 kW and can add around 166 miles in 15 minutes.",
-    "The Mitsubishi Eclipse Sportback EV measures 173.8″ long, 82.6″ wide, and 61.3″ tall, with a 105.9″ wheelbase, which is slightly shorter and lower than the Model Y, which measures 188″ long, 63.8″ tall, and 83.8″ wide.",
-    "The Model Y offers more interior space, with up to 74 cubic feet, compared to the Eclipse Sportback EV’s up to 55.5 cubic feet.",
-    "Inside, Mitsubishi’s EV (shown above on the left) features a dual 14.3″ digital driver and infotainment display with wireless Apple CarPlay and Android Auto. The Model Y (shown above on the right) has a larger 16″ center touchscreen, and Tesla runs its own software.",
-    "This car (NOT an SUV like they want to say) is certainly not a serious attempt by Mitsubishi. Period.",
-    "I've always had an interest in Mitsubishi. Probably because they are and have been the underdog forever and they've had some nice products over the years. So when I first read that they would be offering this car, I had a slight interest. Then they introduced the price and I just laughed. Come on, who in their right mind would buy this instead of a Bolt or Equinox EV or Model 3/Y or Hyundai Ioniq 5? And I'm not even a fan of the Tesla \"brand\" or the Ioniq 5. And now this joke of a lease? That's terrible.",
-    "On another note, something that needs to be changed is the way comparisons are made with EV's on range and adding range and then how it's reported. There's zero consistency in any of it. Electrek should be a leader here and begin reporting every EV's ability based on a standardized measure. Stop comparing EV's where you say one adds XYZ miles in XYZ minutes and the next one can go from 10 to 80% in XYZ time and then the next one says 20 to 80% in XYZ time. We need a standard of reporting using 150 KW charging where the cars add (fill in the blank) miles in 20 minutes. This would give the reader and possible buyers the consistent information that's important. Or if not that, then at least something that is consistent from one EV to the next."
-   ],
-   "lede": "Nearly a decade after it stopped selling the i-MiEV in 2017, Mitsubishi is taking another swing at the US electric vehicle market.",
-   "tags": [
-    "transport"
-   ]
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOaXJ6bkxoSHJOSjdQdHZYbEJKMzBkal9kRUpldzdVOFhkd3hOOGhDSTRvQ3BOODB6bTQtRlIzRk9EcW5NaGpPWkRtcXJTeWpLbVYtNlBfU2F1aXRTT0FLT09PZmpiNXZoTDdXS2Nkc2puNXV3VEZ3SkdzOGRWcUcyMTJVaEpIYTJ0OEFFMXIxeFBLZ1V4eU5Sd2pKYlFjcVpOaldVbFJxSHFySXA4RnVxakhPbk5hZEhvZ0szNHF4N04zS0J4N1FQNmxR?oc=5",
-   "title": "US LNG market faces high development costs, limits on expansion, Gulfstream LNG CEO says",
-   "source": "Reuters",
-   "desk": "news",
-   "published": "2026-12-08T22:19:37+00:00",
-   "seen": "2026-12-10T09:41:12+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://www.latitudemedia.com/news/can-dg-matrix-scale-before-the-sst-crowd-catches-up/",
-   "title": "Can DG Matrix scale before the SST crowd catches up?",
-   "source": "Latitude Media",
-   "desk": "news",
-   "published": "2026-12-08T22:01:13+00:00",
-   "seen": "2026-12-09T05:49:18+00:00",
-   "cats": [
-    "Data centers",
-    "Grid edge",
-    "DG Matrix",
-    "SSTs",
-    "transformers"
-   ],
-   "description": "CEO Haroon Inam says “investor interest is very strong” — which means it’s time to build.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://www.latitudemedia.com/wp-content/uploads/2026/12/Latitude-1920px-32-Image-2026-12-08T163217.305.jpg",
-   "paragraphs": [
-    "Running a typical data center requires a huge amount of supporting equipment: from DC/AC converters to isolation transformers, and uninterruptible power supply systems to batteries. But Haroon Inam, CEO of the solid state transformer company DG Matrix, says his company has shrunk much of that down to a single box.",
-    "“That’s a massive collapse of the existing system,” Inam said in an interview with Latitude Media. “When people see this, they used to say in the beginning, ‘Does this really work, or is this just slides [selling an unproven technology]?’”",
-    "But indeed, the equipment is already in the field, albeit at a small scale so far. As of this writing DG Matrix has built about 20 units, with 11 of them installed and running for about a year and half. Inam says they’ve logged over 100,000 operating hours so far, and are attracting interest from a wide variety of customers. The main issue, Inam says, is whether they can produce enough of them.",
-    "This is a change: In the past, the challenge for solid state transformers has been how to bring costs down. But according to Jefferies analysts, data center developers in the age of the AI boom are willing to pay a premium to bring reliable power online quickly.",
-    "“You have this massive interest in a game changing technology,” said Inam. ”And the reality is that we don’t have a balance sheet to take a billion dollar order right now, so we have to partner with the right folks.”",
-    "The scale of interest DG Matrix is fielding reflects the market opportunity, especially as load growth surges: Traditional transformers work passively, using electromagnetics to convert the unbridled electricity produced by power plants into something controlled enough to use.",
-    "They’re made using grain-oriented electrical steel, a specialized alloy needed for their magnetic cores. Cleveland-Cliffs’ steel mills in Butler, Pennsylvania and Zanesville, Ohio are the only mills producing GOES in the United States. Although the Butler plant is spending millions of dollars on an expansion, clean energy and data center developers still face a long wait to secure transformers.",
-    "SSTs, which convert voltages using computer-controlled electronics, allow for better control over voltages. They’re able to quickly step down medium-voltage electricity as it comes into data centers — and if the growing number of companies building them can scale up quickly enough, they could loosen that bottleneck.",
-    "But meeting the demand is going to require a huge jump in capacity. The SST market has taken off over the past year and DG Matrix’s competition includes Heron Power, which has a larger, higher-voltage system and aims to produce 10,000 units a year starting in 2027. Heron currently has a capacity reservation with the clean energy developer Intersect and the data center developer Crusoe.",
-    "Larger companies like GE Vernova and Hitachi Energy have also gotten in on the game, and Enphase and SolarEdge have also begun to develop SSTs to diversify revenue away from the residential solar market."
-   ],
-   "lede": "CEO Haroon Inam says “investor interest is very strong” — which means it’s time to build.",
-   "tags": [
-    "power"
-   ]
-  },
-  {
-   "url": "https://electrek.co/2026/12/08/tesla-2026-holiday-update-fsd-v15-grok-intel/",
-   "title": "Tesla’s 2026 Holiday Update bundles FSD v15, Grok for older Model 3/Y",
-   "source": "Electrek",
-   "desk": "news",
-   "published": "2026-12-08T21:07:06+00:00",
-   "seen": "2026-12-09T05:49:18+00:00",
-   "cats": [
-    "News",
-    "Full Self-Driving",
-    "Grok",
-    "Tesla",
-    "Tesla FSD",
-    "Tesla Model 3",
-    "Tesla Model Y",
-    "Tesla software update"
-   ],
-   "description": "Tesla's 2026 Holiday Update brings FSD v15 to more owners, Grok to Intel Model 3/Y, Santa Mode, an XL font and a Roadster game. Here's what's in it.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://electrek.co/wp-content/uploads/sites/3/2026/12/tesla-holiday-update-2026-featured.jpg?quality=82&strip=all&resize=1200,628",
-   "paragraphs": [
-    "Tesla has unveiled its 2026 Holiday Update, and “Full Self-Driving” v15 sits at the top of the list. Older Model 3 and Model Y vehicles with Intel chips also finally get Grok.",
-    "The package is bigger than last year’s. Beyond the games and Santa Mode, it adds an XL font, touchscreen seat and mirror controls, and a rear display you can switch off entirely.",
-    "Every December, Tesla bundles features it has been working on into one bigger software update to give owners something new over the break. Last year’s 2025 Holiday Update only had a few cool features, mostly navigation tweaks, a photobooth and a docking game.",
-    "This time, Tesla posted the full list as an article on X, titled “2026 Holiday Release,” and says it’s “rolling out shortly.” Here’s what’s in it, in the order Tesla listed it.",
-    "FSD v15 leads the release. Tesla started sending v15 to a first wave of owners on November 21, and Elon Musk said then that the wide release would come “next month.” This is that release.",
-    "The notes haven’t changed. Tesla claims “25x better handling of safety critical cases,” and adds Tesla Reality View, a live rendering of the drive that shows what FSD plans to do and lets you change it. Route choice at the beginning and end of a trip is now learned from what the fleet prefers, with the rest of the route to follow in later v15 releases.",
-    "On the driving side, Tesla promises it spots signs, animals, debris, potholes and standing water better, and handles speed more naturally in school zones and bad weather. FSD also slows for speed cameras now, and Bike Rack Mode lets you use it with a hitch accessory installed.",
-    "Tesla still hasn’t given a baseline for that 25x figure. Without one, you can’t compare it to v14 or to anything else.",
-    "The post also says nothing about hardware. Tesla has told investors its AI4 computer can run v15, and Musk explained last month that Reality View alone runs on half of one of AI4’s accelerators. HW3 cars run a separate, stripped-down FSD v14 “Lite” branch, and Tesla hasn’t announced any v15 build for them.",
-    "Each Grok Bot can now be spoken to directly, with a quick status view for all of them. Grok will also write and send texts on your behalf, emojis and all."
-   ],
-   "lede": "Tesla's 2026 Holiday Update brings FSD v15 to more owners, Grok to Intel Model 3/Y, Santa Mode, an XL font and a Roadster game.",
-   "tags": [
-    "transport"
-   ]
-  },
-  {
-   "url": "https://www.latitudemedia.com/news/open-circuit-was-the-permitting-bill-a-start-of-a-new-political-era/",
-   "title": "Was the permitting bill a start of a new political era?",
-   "source": "Latitude Media",
-   "desk": "news",
-   "published": "2026-12-08T21:05:00+00:00",
-   "seen": "2026-12-09T05:49:18+00:00",
-   "cats": [
-    "Policy",
-    "U.S. market",
-    "BAAJA",
-    "Congress",
-    "permitting bill",
-    "permitting reform",
-    "Trump administration"
-   ],
-   "description": "After the midterms and passage of the permitting bill, there’s hope for a true shift in results-based politics.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://www.latitudemedia.com/wp-content/uploads/2026/12/Latitude-1920px-32-Image-2026-12-08T121645.293.jpg",
-   "paragraphs": [
-    "Congress just passed the biggest overhaul for federal permitting in decades. It’s a big deal for clean energy, and it’s also the first real reading of the political temperature after the elections.",
-    "Debate over the bill cracked open fault lines between environmental groups and the clean energy industry, moderate Democrats and progressives, and the abundance movement and growth skeptics. Those cracks are only widening.",
-    "After the Democratic midterm election sweep, everyone is claiming a mandate. Green groups say the data center ban is proof that Americans didn’t want the bipartisan permitting bill. Supporters of the bill say that Americans want a government that can actually build things and deliver results.",
-    "The fight reveals a much bigger question: What kind of politics do Americans want right now? And what does that mean for energy and climate policy?",
-    "This week, Pier LaFarge joins Stephen and Jigar for a wide ranging conversation about what the midterms and permitting bill mean for a new kind of politics.",
-    "We dig into the on-the-ground impact of the bill, detail the split between industry and activists, and ask whether results-based politics are truly making a comeback.",
-    "Open Circuit is brought to you by EnergyHub. EnergyHub works with more than 230 utilities to coordinate over 2.6 million DERs and more than 3.6 gigawatts of dispatchable flexibility through a single platform designed to perform when it counts most. See what that looks like at EnergyHub.com.",
-    "Open Circuit is brought to you by Everyday Electric. Everyday Electric simplifies savings at home, helping support a more reliable, affordable grid. Operating the country’s largest residential VPP, it coordinates 6+ GW of capacity across connected products. Learn more at everydayelectric.com.",
-    "Stephen Lacey: Last week, Congress passed the biggest overhaul of federal permitting in decades. It’s a big deal for clean energy, and it’s our first big reading of the political temperature after the elections. And boy, oh boy, did it open up some fault lines. There is now a giant chasm between environmental groups and the clean energy industry, between moderate Dems and progressives, and between the abundance movement and let’s call them growth skeptics. Those splits have always been there, but they’re particularly consequential after the midterm election wave. Everyone is claiming the same mandate. Green groups say the data center ban is proof that Americans rejected Big Tech’s buildout. Permitting supporters say that Americans want a government that actually builds things and delivers results. And so the permitting fight reveals a much bigger question. What kind of politics do Americans want right now, and what does that mean for energy and climate policy?",
-    "So this week on Open Circuit, with the election and permitting bill behind us, we explore an opening for something new. Hey everybody, welcome. I’m Stephen Lacey. I’m the executive editor at Latitude Media. Jigar Shah is the co-founder of Deploy Action and the co-host of Energy Empire. Hi, Jigar."
-   ],
-   "lede": "After the midterms and passage of the permitting bill, there’s hope for a true shift in results-based politics.",
-   "tags": [
-    "policy"
-   ]
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPN3VsNF9qSDlITzF1VWwyOXJTdVJXbU93cHR4QWJxU2lGYlNDWW9neldqWU9Zb0ZUVXhxWEp3aDJsaTdfS3RPWlhkcjVGNm9tT21UYTBCVWlUZ2Z3UU1waDY1bzFCaUQxbTlmUFY3SVlKNzdDWkk4WHg2TGx1Zl90MjA4ZUhXSk5FQzdCODVmV2RWQUpBS251anBTUUV3M0V0X1FlWHR4QjFyMFh6MUN1S3BOM2xjTVpkaUloVUo2ZjlFTUJqUlNTYlJnZm5sT2FKZ3c?oc=5",
-   "title": "NATO's Rutte retains 'every trust' in Trump after troop threat over US budget",
-   "source": "Reuters",
-   "desk": "news",
-   "published": "2026-12-08T19:33:43+00:00",
-   "seen": "2026-12-14T07:57:16+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true,
-   "tags": [
-    "policy"
-   ]
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE93NlYxYURFZlR1WExZVThDSTdBeVlfR1hrbURneDZnNGVKWU9ZcExUOV8yQ0hEWjdyLTdpRnhRalJhakVDcHNiNDVsZUs3Tmh1SHJFaW12RkplTE1rNHl1MUpTd1FzbEs0SDdj?oc=5",
-   "title": "BAAJA Is Now Law. Here’s What Happens Next.",
-   "source": "Heatmap",
-   "desk": "news",
-   "published": "2026-12-08T19:31:09+00:00",
-   "seen": "2026-12-08T20:30:21+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1qR2VFdzZMZFBaRk1WU3pSd09sU0ZmeFU5XzFISWsyX3R1ZkEzMjE5aXEyYkk4R1hlSnZGVEd4ZGZUSjVwY3dTbWhQRFRzUUM0SUxZ?oc=5",
-   "title": "The Farm Bill Has a Big Win for Ethanol",
-   "source": "Heatmap",
-   "desk": "news",
-   "published": "2026-12-08T18:23:54+00:00",
-   "seen": "2026-12-08T20:30:21+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://www.utilitydive.com/news/txu-energy-taps-enphase-for-battery-based-retail-choice-plan/876714/",
-   "title": "TXU Energy taps Enphase for battery-based retail choice plan",
-   "source": "Utility Dive",
-   "desk": "news",
-   "published": "2026-12-08T17:57:28+00:00",
-   "seen": "2026-12-08T20:30:21+00:00",
-   "description": "The pilot-scale partnership could expand to other retail choice states, the companies said last week. Enphase’s CEO sees a durable VPP opportunity.",
-   "ftries": 3,
-   "lede": "The pilot-scale partnership could expand to other retail choice states, the companies said last week. Enphase’s CEO sees a durable VPP opportunity."
-  },
-  {
-   "url": "https://www.utilitydive.com/news/carbon-capture-not-financially-viable-without-strict-regulation-stakeholde/876710/",
-   "title": "Carbon capture not financially viable without strict regulation, stakeholders say",
-   "source": "Utility Dive",
-   "desk": "news",
-   "published": "2026-12-08T17:34:46+00:00",
-   "seen": "2026-12-09T21:03:29+00:00",
-   "description": "Advocates of the technology say CCS can be added to new gas-fired power plants. But with rising costs for labor and equipment, few in the U.S. appear willing to pay an additional premium.",
-   "ftries": 3,
-   "lede": "Advocates of the technology say CCS can be added to new gas-fired power plants. But with rising costs for labor and equipment, few in the U.S. appear willing to pay an additional premium.",
-   "tags": [
-    "industry",
-    "policy",
-    "power"
-   ]
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOZ3hOM0s3N1l0dnNwRXQ2VkJhR1ZIYjNlWWpxdGFQNmh2eG5NZGV5eWh1a0VvVFNyNXBJbmxhSXl1T1pLX1otSVV3T1o4ZTFBX0dqa3J2WjNGX3lob2lzQV9kWjNNY2VuN2JZV1doN0cyZmJnSGlpM2dsakt3c285U3p3Z2Z6SC1Sd2VGakF2dy1jT2RaaG5RSnpRZGlROVlFdzNPdnJBZ2IzMWxVTE1fQ0gyNWNYbzQ?oc=5",
-   "title": "US data center builders lured by Midwest land and speed to power",
-   "source": "Reuters",
-   "desk": "news",
-   "published": "2026-12-08T17:33:02+00:00",
-   "seen": "2026-12-09T05:49:18+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true,
-   "tags": [
-    "power"
-   ]
-  },
-  {
-   "url": "https://www.pv-magazine.com/2026/12/08/sustainability-promising-potential/",
-   "title": "Sustainability: Promising potential",
-   "source": "pv magazine",
-   "desk": "news",
-   "published": "2026-12-08T17:00:00+00:00",
-   "seen": "2026-12-08T20:30:21+00:00",
-   "cats": [
-    "Technology & Products",
-    "pv magazine Awards",
-    "Sustainability",
-    "Utility-scale"
-   ],
-   "description": "After announcing our 2026 pv magazine Award winners on Friday, we're taking a closer look at the winners and runners up in each category. Today it's time for Sustainability. Keep an eye out for the other categories being shared this week.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://www.pv-magazine.com/wp-content/uploads/2026/12/awards-for-web-scaled.jpg",
-   "paragraphs": [
-    "This year’s pv magazine Sustainability Award goes to a biodiversity monitoring system for utility-scale solar plants. Winner BNZ has implemented the system across its Spanish projects, and our jurors were impressed by how thorough and transparent the approach is. In second place, our jurors were excited by the potential of the University of Newcastle, Australia’s …"
-   ],
-   "lede": "After announcing our 2026 pv magazine Award winners on Friday, we're taking a closer look at the winners and runners up in each category. Today it's time for Sustainability.",
-   "tags": [
-    "power"
-   ]
-  },
-  {
-   "url": "https://electrek.co/2026/12/08/stepranger-pro-60v-review-this-electric-utility-cart-is-way-more-useful-and-fun-than-i-expected/",
-   "title": "StepRanger Pro 60V review: This electric utility cart is way more useful (and fun!) than I expected",
-   "source": "Electrek",
-   "desk": "news",
-   "published": "2026-12-08T16:54:29+00:00",
-   "seen": "2026-12-08T20:30:21+00:00",
-   "cats": [
-    "News"
-   ],
-   "description": "There are some electric utility vehicles that are fun because they’re fast, some because they’re weird, and others because they’re...",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://electrek.co/wp-content/uploads/sites/3/2026/12/stepranger-header-1.jpg?quality=82&strip=all&resize=1200,628",
-   "paragraphs": [
-    "There are some electric utility vehicles that are fun because they’re fast, some because they’re weird, and others because they’re just so darn useful. The StepRanger Pro 60V definitely falls into that last category.",
-    "After spending time with one around my parents’ 10-acre property, I’ve come away seriously impressed with just how many jobs this little electric utility cart can handle. It’s sort of what happens when a powered wheelbarrow, utility cart, and tiny pickup truck all get mashed together – and then electrified.",
-    "And perhaps the best endorsement I can give it is that my dad has basically adopted the thing.",
-    "The StepRanger Pro 60V is a stand-up electric utility cart with a large cargo bed in front of the operator. It’s powered by a 1,200W brushless motor and has a 1,000 lb (450 kg) cargo payload rating, yet the entire vehicle is only around 31 inches wide. Top speed is 15 mph (25 km/h), which is plenty fast for moving around a property without turning this into some sort of recreational side-by-side.",
-    "Remember, this is a work tool. No one is competing for top speed on a pallet jack, but 15 mph does get you around decently fast when you’re cruising pasture or trails.",
-    "The real benefit here though is that it can go places where you probably wouldn’t bother taking a pickup truck or even a larger UTV.",
-    "Before I get into how I used it, let me cover how it arrived. The StepRanger shows up packaged in a crate on a pallet, meaning the freight company can lower it down on a lift gate and then just maneuver it around your driveway on a pallet jack to drop it wherever you’d like.",
-    "Or, if you’re like me, you can whip out your NESHER L1400 electric tractor to pick it up and move it to where you’d like to unbox it. That meant getting it out of my family’s driveway and dropping it off out back of the property.",
-    "From there, you simply pull off the cardboard shell, remove a bit of packaging foam, and then drive your new StepRanger right down from the pallet. The only way it could be easier is if they drove the StepRanger itself right up to your front door.",
-    "From there, you get to start using it for just about any type of job you can imagine. If it’s something you might have used a wheelbarrow for, or a work truck, or a lawn cart, or a sled, or a myriad of other transportation tools, then you may end up swapping those things out for your StepRanger."
-   ],
-   "lede": "There are some electric utility vehicles that are fun because they’re fast, some because they’re weird, and others because they’re just so darn useful. The StepRanger Pro 60V definitely falls into that last category.",
    "tags": [
     "power"
    ]
