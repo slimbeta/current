@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T02:27:43+00:00",
+ "updated": "2026-12-17T09:54:11+00:00",
  "briefing": {
   "headline": "Battery storage, the grid and solar",
   "period": "Dec 10–16",
@@ -44,6 +44,362 @@
   ]
  },
  "articles": [
+  {
+   "url": "https://www.energy-storage.news/chinese-energy-storage-players-dyness-hithium-target-market-segments-with-ci-ldes-and-pv-storage-products/",
+   "title": "Chinese energy storage players Dyness, Hithium target market segments with C&I, LDES and PV-storage products",
+   "source": "Energy-Storage.news",
+   "desk": "news",
+   "published": "2026-12-17T09:39:05+00:00",
+   "seen": "2026-12-17T09:54:11+00:00",
+   "cats": [
+    "News",
+    "china",
+    "co-location",
+    "commercial & industrial",
+    "dyness",
+    "hithium",
+    "hybrid",
+    "ldes"
+   ],
+   "description": "Carrie Xiao reports on new developments at Dyness and Hithium as the Chinese energy storage companies target their technologies at an increasingly segmented market.",
+   "ftries": 1,
+   "lede": "Carrie Xiao reports on new developments at Dyness and Hithium as the Chinese energy storage companies target their technologies at an increasingly segmented market.",
+   "tags": [
+    "china",
+    "power",
+    "transport"
+   ]
+  },
+  {
+   "url": "https://www.pv-magazine.com/2026/12/17/onyx-completes-16-64-kw-solar-glass-installation-at-historic-building-in-spain/",
+   "title": "Onyx completes 16.64 kW solar glass installation at historic building in Spain",
+   "source": "pv magazine",
+   "desk": "news",
+   "published": "2026-12-17T09:15:40+00:00",
+   "seen": "2026-12-17T09:54:11+00:00",
+   "cats": [
+    "Applications & Installations",
+    "Modules",
+    "Residential"
+   ],
+   "description": "The Spanish BIPV specialist has supplied 491 square meters of semitransparent photovoltaic glass for the renovation of an 18th-century building in Toledo, Spain. The installation features 216 amorphous silicon modules across four skylights, with a combined capacity of 16.64 kW and visible light transmittance of 16.3%.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://www.pv-magazine.com/wp-content/uploads/2026/12/7b4e0bf9-14a5-4ee1-a40f-948b4d4ab9e6-1369x1536-1.jpeg",
+   "paragraphs": [
+    "Spanish building-integrated photovoltaics (BIPV) manufacturer Onyx Solar has supplied 491 square meters of semitransparent photovoltaic glazing for the renovation of the historic Nuncio Nuevo building in Toledo, central Spain. The building houses the regional government’s finance department.",
+    "The installation comprises 216 amorphous silicon modules integrated into four skylights covering the building’s interior courtyards. Each skylight has a capacity of 4.16 kW and is connected to an independent 5 kW Fronius Symo three-phase inverter, bringing the total inverter capacity to 20 kW.",
+    "Onyx Solar CEO Álvaro Beltrán told pv magazine that the installation is expected to generate approximately 23,800 kWh of electricity annually. The estimate does not account for shading losses and has not been verified against actual operating data.",
+    "The photovoltaic glass has a specific power output of 34 W/m² and visible light transmittance of 16.3%. According to Beltrán, the glazing also blocks more than 99% of ultraviolet radiation and achieves a thermal transmittance (U-value) of 1.2 W/m²K.",
+    "The 39 mm-thick glazing incorporates a 12 mm argon-filled cavity and a low-emissivity coating. The installation uses two module formats: 144 units measuring 1,849 mm × 1,245 mm, rated at 78 W each, and 72 units measuring 1,849 mm × 1,200 mm, rated at 75 W each.",
+    "The two formats were selected to accommodate the building’s existing structural layout. Both have the same operating voltage, allowing the modules to be connected in strings of six.",
+    "The photovoltaic glazing was installed on skylight structures comprising steel trusses and laminated timber purlins, with pitched roofs featuring a 10% slope. The mounting system follows conventional glazing practices, with additional electrical connections for the photovoltaic modules.",
+    "Onyx Solar manufactured and supplied the photovoltaic glass, while MMN Arquitectos designed the renovation and Spanish construction company OHLA carried out the building work.",
+    "The neoclassical building, designed by architect Ignacio Haan and completed in 1795, is protected as a Spanish cultural heritage property. It reopened as the regional finance department’s headquarters in October 2025.",
+    "According to MMN Arquitectos, the renovated building has achieved an A energy efficiency rating, with primary energy consumption reduced by 78% and carbon dioxide emissions by 82%. These improvements reflect the overall renovation, including measures beyond the photovoltaic installation."
+   ],
+   "lede": "The Spanish BIPV specialist has supplied 491 square meters of semitransparent photovoltaic glass for the renovation of an 18th-century building in Toledo, Spain.",
+   "tags": [
+    "industry",
+    "policy",
+    "power"
+   ]
+  },
+  {
+   "url": "https://www.pv-magazine.com/2026/12/17/solar-takes-off-at-glasgow-airport/",
+   "title": "Solar takes off at Glasgow Airport",
+   "source": "pv magazine",
+   "desk": "news",
+   "published": "2026-12-17T08:53:02+00:00",
+   "seen": "2026-12-17T09:54:11+00:00",
+   "cats": [
+    "Applications & Installations",
+    "UK",
+    "Utility-scale"
+   ],
+   "description": "Glasgow Airport in Scotland has completed a 10 MW solar installation expected to cover up to 25% of its electricity demand. The project was delivered under a power purchase agreement (PPA), with no upfront capital investment required from the airport.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://www.pv-magazine.com/wp-content/uploads/2026/12/Glasgow-Airport-web.jpg",
+   "paragraphs": [
+    "A 10 MW solar plant has been installed at Glasgow Airport in Scotland. The installation is expected to supply up to 25% of the airport’s electricity needs.",
+    "The project was developed by airport owner AGS Airports in partnership with Ikigai Group and Zestec Renewable Energy, with RSK Renewables serving as the engineering, procurement and construction (EPC) contractor.",
+    "Zestec Renewable Energy financed the project in partnership with Ikigai Group under a fully funded power purchase agreement (PPA). The arrangement gives Glasgow Airport access to solar electricity without upfront capital investment.",
+    "The 10 MW ground-mounted installation comprises 14,170 solar panels, a medium-voltage transformer station and 20 Sungrow string inverters.",
+    "As EPC contractor, RSK Renewables carried out civil works, including the engineering and design of a bespoke drainage system, as well as equipment procurement and installation.",
+    "“We delivered the associated civil and drainage works, structural, mechanical and electrical infrastructure such as CCTV works and cabling,” said Lewis Doyle, project manager at RSK Renewables. “This included 3,238 m of trenching, 8,300 m of ducting, 1,100 m2 of access track, more than 2,000 m of deer fencing and more than 20,000 m of AC and DC cabling.”",
+    "Doyle said working next to an operational international airport presented one of the project’s main challenges.",
+    "“Careful management of logistics, security, health and safety, stakeholder interfaces and the program dependencies between the solar farm and the wider electrical connection works was required. A particular challenge was the whooper swans that migrate to the area during autumn and winter. As part of the planning conditions, a full bird hazard mitigation plan completed by an ecologist was necessary.”",
+    "Extensive drainage works were also required, as parts of the site were subject to flood risk and surface-water constraints due to a high water table.",
+    "RSK Renewables worked with fellow RSK Group company Salix Renewable Infrastructure to implement a drainage and water management system comprising a network of swales, watercourses and associated drainage infrastructure."
+   ],
+   "lede": "Glasgow Airport in Scotland has completed a 10 MW solar installation expected to cover up to 25% of its electricity demand.",
+   "tags": [
+    "power"
+   ]
+  },
+  {
+   "url": "https://www.pv-magazine.com/2026/12/17/aneel-tightens-brazil-distributed-solar-rules-and-battery-exports/",
+   "title": "Regulator tightens Brazil distributed solar rules and battery exports",
+   "source": "pv magazine",
+   "desk": "news",
+   "published": "2026-12-17T08:45:00+00:00",
+   "seen": "2026-12-17T09:54:11+00:00",
+   "cats": [
+    "Markets & Policy",
+    "Energy Storage",
+    "Policy",
+    "Utility-scale"
+   ],
+   "description": "Brazil's electricity regulator has set a June 2027 deadline for regularizing unauthorized expansions of distributed generation systems, while restricting the export of grid-charged battery energy and introducing new grid transparency requirements.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://www.pv-magazine.com/wp-content/uploads/2026/06/Energia-solar-no-telhado-Freepik.jpeg",
+   "paragraphs": [
+    "Brazil’s Agência Nacional de Energia Elétrica (Aneel) has published new rules for micro and mini distributed generation (MMGD), changing how PV system capacity is calculated, setting procedures for regularizing unauthorized expansions and restricting the use of batteries in the country’s electricity compensation system.",
+    "The new rules update Brazil’s existing regulations for distributed solar generation and require utilities to publish more information about available grid capacity and connection requests.",
+    "One change defines installed PV capacity as the sum of the nominal electrical power ratings at the inverter outputs. The resolution also introduces the concept of maximum injectable power, defined as the lower of installed capacity and the injection capacity authorized in the grid connection budget. The new calculation method will apply to connection budget requests submitted from the date the resolution takes effect.",
+    "The resolution establishes procedures for distributed generation systems expanded without distribution company authorization, including increases in installed capacity or the amount of electricity injected into the grid. In such cases, the utility must notify the consumer, provide evidence of the irregularity and identify the measures required to regularize the system. It may also revise billing and recover tariff benefits received improperly.",
+    "Until June 30, 2027, system owners may formally acknowledge the irregularity, request regularization of the generating plant and pay all debts resulting from the billing review. Meeting these conditions allows the originally approved installed capacity and PV modules to retain eligibility under the so-called GD I framework, established by Article 26 of Law No. 14,300/2022.",
+    "Additional capacity will not receive the same tariff treatment. After the deadline, unregularized expansions will be subject to all provisions of the resolution.",
+    "For energy storage, Aneel stipulates that electricity drawn from the distribution grid and subsequently stored in batteries cannot be injected into the grid to generate surplus energy or credits under the Electricity Compensation System (SCEE). The restriction applies specifically to electricity sourced from the grid and does not constitute a general ban on injecting stored electricity generated by the system itself.",
+    "The resolution also increases transparency around distribution grid connection capacity. Utilities must publish georeferenced maps showing grid availability, current and projected loading, and power flow studies. The data must cover feeders, lines, circuits, substations and transformer stations, with updates at least quarterly.",
+    "Distribution companies must also publish queues of grid connection budget requests, including application status, installed capacity, municipality and date of budget issuance. The information must be updated every 24 hours, with a record of the previous 12 months.",
+    "The resolution also provides for the participation of Brazil’s National Electric System Operator (ONS) in assessing connection conditions for new generating plants. The operator must make a public tool available with a map of boundary substations, identifying those without current capacity for new generation connections. The map must be updated every six months."
+   ],
+   "lede": "Brazil's electricity regulator has set a June 2027 deadline for regularizing unauthorized expansions of distributed generation systems, while restricting the export of grid-charged battery energy and introducing new…",
+   "tags": [
+    "policy",
+    "power"
+   ]
+  },
+  {
+   "url": "https://www.pv-magazine.com/2026/12/17/ecoforest-unveils-25-kw-propane-geothermal-heat-pump-for-indoor-installation/",
+   "title": "Ecoforest unveils 25 kW propane geothermal heat pump for indoor installation",
+   "source": "pv magazine",
+   "desk": "news",
+   "published": "2026-12-17T08:43:54+00:00",
+   "seen": "2026-12-17T09:54:11+00:00",
+   "cats": [
+    "Markets & Policy",
+    "Heat pumps",
+    "Residential"
+   ],
+   "description": "Spanish heating technology manufacturer Ecoforest has introduced a new water-to-water heat pump using R290 refrigerant, with heating capacities ranging from 3.9 kW to 25 kW. The inverter-driven system reportedly delivers cooling capacities of up to 24.4 kW and domestic hot water temperatures of up to 75 C without auxiliary heating.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://www.pv-magazine.com/wp-content/uploads/2026/12/ecoforest_ecogeo_4_25_pro_render_1000x625.jpg",
+   "paragraphs": [
+    "Spanish heat pump manufacturer Ecoforest has launched the ecoGEO+ 4-25 PRO, a propane (R290)-based ground-source heat pump designed for indoor installation in residential and commercial buildings.",
+    "The new water-to-water unit offers a modulating heating capacity of 3.9 kW to 25 kW and an active cooling capacity of up to 24.4 kW, according to preliminary technical specifications released by the manufacturer. It uses an inverter-driven scroll compressor and can modulate its thermal output between 15% and 100% of nominal capacity.",
+    "The system also features variable flow-rate control on both the source and heating distribution circuits, with modulation ranging from 20% to 100%. Ecoforest said the unit is expected to achieve an A+++ energy efficiency rating at water supply temperatures of both 35 C and 55 C.",
+    "To address the refrigerant’s flammability in indoor applications, the manufacturer has incorporated forced ventilation and a deaeration device into the system’s safety design.",
+    "The unit can supply domestic hot water at temperatures of up to 75 C without electric resistance backup heating. This is achieved through Ecoforest’s proprietary High Temperature Recovery (HTR) technology, which also allows domestic hot water production during space heating or cooling operation.",
+    "The heat pump can provide space heating, active cooling, domestic hot water and swimming pool heating. Its integrated controller can manage up to four different distribution temperatures, two buffer tanks, one domestic hot water storage tank and a swimming pool.",
+    "Ecoforest said the system is compatible with geothermal, groundwater, aerothermal and hybrid heat sources. Its controller can select between available heat sources according to operating conditions and includes photovoltaic integration, external auxiliary heating control and energy monitoring functions.",
+    "The integrated metering system monitors electricity consumption, thermal energy production, instantaneous efficiency and seasonal performance. The unit is available in single-phase and three-phase electrical configurations.",
+    "Up to eight units can be connected in cascade, providing a maximum combined heating capacity of 200 kW. This configuration is intended for buildings with higher thermal loads, including large residential properties and commercial applications.",
+    "Ecoforest has not disclosed a coefficient of performance (COP), seasonal coefficient of performance (SCOP), refrigerant charge, acoustic power level, dimensions, weight or pricing for the new model in its launch announcement. Commercial availability details also remain to be confirmed."
+   ],
+   "lede": "Spanish heating technology manufacturer Ecoforest has introduced a new water-to-water heat pump using R290 refrigerant, with heating capacities ranging from 3.9 kW to 25 kW.",
+   "tags": [
+    "industry",
+    "policy",
+    "power"
+   ]
+  },
+  {
+   "url": "https://www.canarymedia.com/articles/clean-energy/wind-solar-revitalize-rural-county",
+   "title": "Could wind and solar reinvigorate this rural Indiana county?",
+   "source": "Canary Media",
+   "desk": "news",
+   "published": "2026-12-17T08:30:00+00:00",
+   "seen": "2026-12-17T09:54:11+00:00",
+   "description": "Renewable development could help out struggling farmers and give the local economy a boost, but a restrictive ordinance may stand in the way.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://img.canarymedia.com/content/uploads/HORIZONTAL-1-Newton_County_grain-silo_6-EDITED-1_2026-12-16-202948_ydgz.jpg?auto=compress%2Cformat&crop=focalpoint&fit=crop&fp-x=0.5&fp-y=0.5&h=630&q=82&w=1200&s=91322f7fe4bf5b2fc35768d07e70641d",
+   "paragraphs": [
+    "His family’s roots in this part of northwest Indiana trace back to the 1860 s. He still farms the land, but has also built a lucrative career as a private equity investor and entrepreneur. He loves professional sports, live music, and eating out — interests better suited to a metropolis than a rural enclave like Newton County, where main streets are dotted with vacant storefronts, and corn and soybean fields stretch for miles.",
+    "But Blanding is devoted to this community, where he raised his kids and still lives. He bought up vacant industrial properties and started several businesses in the area, in part to give his kids and grandkids more reasons to stay.",
+    "Now, he’s among the leaders of a small but passionate movement trying to bring a new crop to Newton County: renewable energy.",
+    "Wind and solar projects have proliferated across Indiana in recent years. The state ranks 12 th in the U.S. for installed wind power capacity, with over 4 gigawatts in 2025. Solar has also expanded rapidly, with the nation’s third-largest capacity growth last year.",
+    "As renewable generation has grown, so too has opposition, and many of the county commissions that govern rural Indiana have enacted policies to curb wind and solar development. According to USA Today and IndyStar, 40 of Indiana’s 92 counties had bans or regulatory restrictions on wind power as of September 2025, and 24 counties did for solar. The advocacy group Solar United Neighbors found that in the past few years, more than two dozen Indiana counties adopted moratoriums on large-scale solar development. Newton County was one of them.",
+    "Last year, the state passed a law that limits any county’s moratorium on renewables to one year, starting in July 2025. The legislation’s purpose is to discourage counties from using such policies as de facto bans and to give them time to craft more permanent regulations.",
+    "Newton County passed a moratorium on New Year’s Eve 2024, so by this fall it was technically in violation of state law.",
+    "At its Oct. 6 meeting, the Plan Commission finalized recommendations for a renewables ordinance. Then on Nov. 2 — the day before the national midterm elections — the three-member Newton County Board of Commissioners, the highest local regulatory body, voted to adopt a renewables ordinance reflecting those recommendations in a quick, sparsely attended session at a county building in the small town of Morocco.",
+    "The ordinance ends the moratorium, but Blanding and others feel like the process was rushed and the resulting standards are too restrictive, instituting strict setback requirements for wind turbines and a mandate that developers guarantee residents’ property values.",
+    "Blanding and other local supporters hope Newton County’s new ordinance can still be revised to unlock the full potential of renewables to boost the economy and provide much-needed revenue to struggling farmers."
+   ],
+   "lede": "Renewable development could help out struggling farmers and give the local economy a boost, but a restrictive ordinance may stand in the way.",
+   "tags": [
+    "power"
+   ]
+  },
+  {
+   "url": "https://www.pv-magazine.com/2026/12/17/japanese-utility-enters-battery-retrofit-market-for-curtailed-solar/",
+   "title": "Japanese utility enters battery retrofit market for curtailed solar",
+   "source": "pv magazine",
+   "desk": "news",
+   "published": "2026-12-17T08:00:00+00:00",
+   "seen": "2026-12-17T09:54:11+00:00",
+   "cats": [
+    "Markets & Policy",
+    "Curtailment",
+    "Energy Storage",
+    "Utility-scale"
+   ],
+   "description": "Kyushu Electric Power says it will help solar plant owners on feed-in tariffs (FIT) to switch to Japan's feed-in premium (FIP) scheme and add batteries. It is entering a market that independent developers have been building as regional curtailment rises.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://www.pv-magazine.com/wp-content/uploads/2026/12/geoff-oliver-Cttv-HVt3FI-unsplash-scaled.jpg",
+   "paragraphs": [
+    "Japan’s most solar-heavy regional utility has launched a service to convert older solar plants from feed-in tariffs to market-based premiums and fit them with batteries. Curtailment of renewables in its area is forecast to keep rising, and rule changes will soon push more of it onto plants that stay on fixed tariffs.",
+    "Kyushu Electric Power, its renewables arm Kyuden Mirai Energy and group company Nishimu Electronics Industries said on Dec. 9 that their Enebee FIP service will cover:",
+    "Kyushu Electric will handle sales, Kyuden Mirai Energy the FIP conversion and balancing, and Nishimu the battery and control equipment. The companies did not disclose pricing, revenue-sharing terms or capacity targets. Each customer will contract separately with each company.",
+    "Kyushu had 12.61 GW of solar connected at the end of March 2026. That is about 74% of the region’s 17.09 GW summer peak demand. Renewables curtailment in the area was 5.8% in fiscal 2025, which ended in March. The Ministry of Economy, Trade and Industry (METI) forecasts 6.9% for fiscal 2026, and its long-term study, published in August, puts the rate at 21% for Kyushu by 2035.",
+    "The commercial case rests on a change to curtailment priority. Under METI’s revised guideline, FIT solar and wind will be curtailed before FIP output. Kyushu Electric says the change applies in its area from fiscal 2027, which begins in April 2027. Under FIP, solar stored in a battery and sold later can still earn the premium, provided the battery charges only from the certified plant.",
+    "The companies cited a reference plant, Omura Mega Solar No. 4, which pairs 2.73 MW of solar with a 1.99 MW/7.4 MWh battery.",
+    "Conversions remain limited. METI data show that less than 1 GW of solar nationwide had moved from FIT to FIP as of the end of March 2026. A METI-backed subsidy for batteries co-located with renewables covers half the cost of newer types of storage systems and a third of others.",
+    "Mitsubishi Research Institute estimated this month that a battery must lift a plant’s power-sales revenue by about 30% to 40% to pay for itself. It identified Kyushu as the region where batteries are most effective, because of heavy curtailment.",
+    "At the company’s investor meeting in May, Kyushu Electric President Masaru Nishiyama said curtailment was equivalent to about 5% of renewable generation. He said it was mostly solar, mostly during daytime peaks, and driven by high renewable penetration and limited interconnector capacity.",
+    "Enebee FIP is the second service under Kyushu Electric’s Enebee brand, after Enebee DR, a demand response service for corporate customers’ batteries and air conditioning launched in May. In March, the utility also began a demonstration using remotely controlled home batteries supplied by Sharp Energy Solutions to ease solar curtailment. Curtailment is no longer confined to Kyushu, however. In March, economic curtailment reached the Tokyo grid area, the last of Japan’s transmission areas to experience it."
+   ],
+   "lede": "Kyushu Electric Power says it will help solar plant owners on feed-in tariffs (FIT) to switch to Japan's feed-in premium (FIP) scheme and add batteries.",
+   "tags": [
+    "policy",
+    "power"
+   ]
+  },
+  {
+   "url": "https://www.pv-magazine.com/2026/12/17/german-energy-transition-monitor-downgrades-renewable-power-grid-outlook/",
+   "title": "German energy transition monitor downgrades renewable power, grid outlook",
+   "source": "pv magazine",
+   "desk": "news",
+   "published": "2026-12-17T07:30:00+00:00",
+   "seen": "2026-12-17T09:54:11+00:00",
+   "cats": [
+    "Markets & Policy",
+    "Grid",
+    "Utility-scale"
+   ],
+   "description": "Germany's monitoring commission warns that shortages of grid connections, uncertainty over future dispatchable power capacity and stalled hydrogen development threaten the country's energy transition goals.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://www.pv-magazine.com/wp-content/uploads/2026/12/amprion-pressebilder-systemfuehrung-001_1600x1600-ezgif.com-webp-to-jpg-converter-1536x1024-1.jpg",
+   "paragraphs": [
+    "Germany’s energy monitoring commission has lowered its assessment of renewable electricity generation and grid expansion, while rating the country’s renewable energy share of total energy consumption as red in its latest report to the federal government.",
+    "The commission presented its latest assessment of Germany’s energy transition to Frank Wetzel, state secretary at the Federal Ministry for Economic Affairs and Energy, one day before the government approved the appointment of two new members to the four-member panel.",
+    "Economy Minister Katherina Reiche proposed the appointments, which the Cabinet approved on Dec. 16. Andreas Löschel of Ruhr University Bochum, the commission’s chairman since its establishment in 2011, and Veronika Grimm of Nuremberg Institute of Technology were reappointed.",
+    "Anke Weidlich of the University of Freiburg and Felix Matthes of the Öko-Institut left the commission. Reiche appointed Sylwia Bialek-Gregory of the Institute of Energy Economics at the University of Cologne and Mario Ragwitz of the Fraunhofer Research Institution for Energy Infrastructures and Geothermal Systems and Brandenburg University of Technology Cottbus-Senftenberg to replace them.",
+    "Wetzel said the report recognized positive momentum in solar PV deployment and confirmed the continued high quality and security of Germany’s electricity supply. He also acknowledged remaining challenges, including the slow development of the hydrogen sector and energy consumption in the heating sector.",
+    "The commission’s own assessment was more critical. Although its language remained diplomatic, it concluded that Germany’s energy transition had lost ground and remained in need of further improvement.",
+    "The experts assess progress across different sectors using an “energy transition traffic light,” ranging from green for good to red for poor. Most areas remain yellow, as they did in the previous report. Energy security remains red, referring not simply to electricity system security but to security of energy supply overall.",
+    "The commission identified growing dependencies on raw materials and natural gas, the need to secure dispatchable capacity as Germany phases out coal, grid expansion and limited grid connections, and the slow development of hydrogen as areas requiring action. “People continue to support the goals of the energy transition, but doubts about its implementation are increasing,” commission chairman Andreas Löschel said. He called for better coordination of measures while keeping security of supply and costs in view.",
+    "In the electricity sector, the commission identified progress in electrification, particularly in electric mobility and heat pumps. It noted that more heat pumps than gas heating systems were sold in 2025 for the first time, while the share of electric cars among new registrations increased significantly. Electric drivetrains are also gaining ground in trucks.",
+    "However, the outlook for renewable electricity generation had deteriorated, mainly because wind power targets were missed. The commission suggested that its next report, based on 2026 data, could present a more positive picture. For now, it has downgraded the electricity sector to yellow on its energy transition traffic light. The share of renewables in total energy consumption has remained broadly unchanged, contrary to targets and requirements, prompting a red rating in that area."
+   ],
+   "lede": "Germany's monitoring commission warns that shortages of grid connections, uncertainty over future dispatchable power capacity and stalled hydrogen development threaten the country's energy transition goals.",
+   "tags": [
+    "industry",
+    "policy",
+    "power",
+    "transport"
+   ]
+  },
+  {
+   "url": "https://www.pv-magazine.com/2026/12/17/japan-offers-50-subsidies-for-solar-panel-recycling-projects/",
+   "title": "Japan offers 50% subsidies for solar panel recycling projects",
+   "source": "pv magazine",
+   "desk": "news",
+   "published": "2026-12-17T07:08:49+00:00",
+   "seen": "2026-12-17T09:54:11+00:00",
+   "cats": [
+    "Markets & Policy",
+    "Asia-Pacific",
+    "Highlights",
+    "Modules"
+   ],
+   "description": "Japan's Ministry of the Environment has opened a third funding round for recycling technologies covering solar panels, batteries and wind power equipment. The initiative complements legislation enacted earlier this year to strengthen the country's photovoltaic waste management framework.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://www.pv-magazine.com/wp-content/uploads/2026/11/Recycling-1024x734-1.jpg",
+   "paragraphs": [
+    "Japan’s Ministry of the Environment has opened a new call for proposals to support the development and demonstration of recycling and reuse technologies for renewable energy equipment, including solar photovoltaic modules, lithium-ion batteries and wind turbines.",
+    "The third application round, announced on Dec. 15, 2026, will provide subsidies covering up to 50% of eligible equipment and operational costs for projects aimed at improving material recovery and reducing carbon emissions from recycling processes.",
+    "Applications will be accepted until Feb. 15, 2027, with the Japan Waste Research Foundation administering the program. Eligible projects include technologies for dismantling, sorting and processing renewable energy equipment into secondary raw materials, as well as recovering ferrous, non-ferrous and rare metals from other waste streams.",
+    "The ministry has not specified the total funding available, the number of projects expected to receive support or dedicated allocations for solar panel recycling. Application requirements and selection procedures are available through the website of the Japan Waste Research Foundation.",
+    "The funding round follows Japan’s adoption of the Act on Promotion of Recycling and Other Measures for Waste Solar Cells, approved by lawmakers on May 29, 2026, and promulgated on June 5. The legislation establishes a framework for managing end-of-life PV modules, with implementing regulations still under development. The ministry has also published technical guidance on solar panel reuse, recycling and disposal.",
+    "In November 2026, the Ministry of the Environment and the Ministry of Economy, Trade and Industry proposed a 50-metric-ton threshold that would require commercial solar plant owners disposing of large quantities of PV modules to submit advance disposal plans. The legislation is expected to take effect around December 2027. The government estimates that annual end-of-life solar panel waste could reach approximately 500,000 metric tons in the 2040s.",
+    "Japanese companies are meanwhile developing recycling technologies to recover higher-value materials from discarded modules. Earlier this month, AGC, Mitsui Fudosan, Kansai Electric Power, TRE Holdings and Tokuyama announced plans to convert recovered solar glass into architectural flat glass, with a demonstration scheduled for fiscal 2027.",
+    "The project follows an earlier collaboration between AGC and equipment manufacturer NPC to develop solar cover glass recycling technology. Japanese researchers have also investigated the effects of contaminants on recycled solar glass quality, highlighting the technical challenges of recovering materials suitable for high-value applications.",
+    "This content is protected by copyright and may not be reused. If you want to cooperate with us and would like to reuse some of our content, please contact: [email protected]."
+   ],
+   "lede": "Japan's Ministry of the Environment has opened a third funding round for recycling technologies covering solar panels, batteries and wind power equipment.",
+   "tags": [
+    "industry",
+    "policy",
+    "power"
+   ]
+  },
+  {
+   "url": "https://www.pv-magazine.com/2026/12/17/italy-installs-6-3-gw-of-solar-in-first-11-months-of-2026/",
+   "title": "Italy installs 6.3 GW of solar in first 11 months of 2026",
+   "source": "pv magazine",
+   "desk": "news",
+   "published": "2026-12-17T06:45:00+00:00",
+   "seen": "2026-12-17T09:54:11+00:00",
+   "cats": [
+    "Markets & Policy",
+    "Energy Storage",
+    "Utility-scale"
+   ],
+   "description": "Italy added 6.32 GW of solar capacity from January to November 2026, nearly matching the 6.4 GW installed throughout 2025, according to grid operator Terna. The country's cumulative installed solar capacity reached 49.8 GW.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://www.pv-magazine.com/wp-content/uploads/2026/09/pretty-pink-osCA8nrV96Y-unsplash-scaled.jpg",
+   "paragraphs": [
+    "In November, Italy installed 19,973 new PV systems, adding 624.09 MW of capacity, and 13,837 new battery storage systems, up 1.37%. Terna reported the figures in an update to its portal on installed power generation capacity in Italy.",
+    "Since the beginning of the year, Italy has added 183,110 solar installations, an increase of 8.75%. Compared with November 2025, the number of solar PV systems increased by 9.57%, or 198,643.",
+    "In terms of capacity, new generation capacity added over the past year totaled 6,961.61 MW, up 16.2%. From January to Nov. 30, the increase was 6,322.87 MW, up 14.5%, nearly matching the total installed in 2025.",
+    "Italy now has 2,275,198 solar PV systems, accounting for 99.4% of all renewable energy source (RES) installations. Solar represents 55.15% of total RES capacity, at 49,835.94 MW.",
+    "For battery storage systems (BESS), new installations integrated with renewable energy systems added 185.44 MWh of capacity and 106.36 MW of power in November, increases of 1.44% and 1.63%, respectively, compared with the previous month.",
+    "Compared with November 2025, the number of BESS installations integrated with renewable energy systems increased by 16.55%, or 144,985. Storage capacity rose by 2,134.92 MWh, up 19.52%, while power capacity increased by 1,142.62 MW, up 20.84%.",
+    "As of Nov. 30, Italy had 1,021,008 electrochemical storage systems integrated with renewable energy sources, with a combined capacity of 13,074.51 MWh and power capacity of 6,626.64 MW.",
+    "In October, Italy installed 25,026 new PV systems, adding 864.66 MW of capacity. In 2025, the country installed 213,200 solar PV systems with a combined capacity of 6.4 GW, including 15,533 systems totaling 638.6 MW in December.",
+    "This content is protected by copyright and may not be reused. If you want to cooperate with us and would like to reuse some of our content, please contact: [email protected]."
+   ],
+   "lede": "Italy added 6.32 GW of solar capacity from January to November 2026, nearly matching the 6.4 GW installed throughout 2025, according to grid operator Terna. The country's cumulative installed solar capacity reached 49.8 GW.",
+   "tags": [
+    "policy",
+    "power"
+   ]
+  },
+  {
+   "url": "https://www.energy-storage.news/western-australia-picks-preferred-proponent-for-500mwh-state-supported-flow-battery/",
+   "title": "Western Australia picks Preferred Proponent for 500MWh state-supported flow battery",
+   "source": "Energy-Storage.news",
+   "desk": "news",
+   "published": "2026-12-17T05:34:26+00:00",
+   "seen": "2026-12-17T09:54:11+00:00",
+   "cats": [
+    "News",
+    "energystorageaus",
+    "flow battery",
+    "government contracts",
+    "ldes",
+    "long-duration energy storage",
+    "StorageAus",
+    "vanadium"
+   ],
+   "description": "The government of Western Australia has selected its Preferred Proponent to develop, own and operate Australia’s largest planned flow battery energy storage project.",
+   "ftries": 1,
+   "lede": "The government of Western Australia has selected its Preferred Proponent to develop, own and operate Australia’s largest planned flow battery energy storage project.",
+   "tags": [
+    "policy",
+    "power"
+   ]
+  },
   {
    "url": "https://electrek.co/2026/12/16/the-verdict-is-in-rosenbauer-rt-electric-fire-truck-slashes-departmet-response-times/",
    "title": "The verdict is in: Rosenbauer RT electric fire truck SLASHES departmet response times",
@@ -442,7 +798,7 @@
    "published": "2026-12-16T18:20:43+00:00",
    "seen": "2026-12-16T21:45:35+00:00",
    "description": "“Local processing centers” can roughly quadruple power utilization at 2-5 MW sites without requiring onsite generation or local grid upgrades, the company says.",
-   "ftries": 2,
+   "ftries": 3,
    "lede": "“Local processing centers” can roughly quadruple power utilization at 2-5 MW sites without requiring onsite generation or local grid upgrades, the company says.",
    "tags": [
     "power"
@@ -602,7 +958,7 @@
    "published": "2026-12-16T16:21:23+00:00",
    "seen": "2026-12-16T21:45:35+00:00",
    "description": "Electric vehicle charging offers utilities a unique value proposition for managing demand and costs while reinforcing grid performance, writes EVgo CEO Badar Khan.",
-   "ftries": 2,
+   "ftries": 3,
    "lede": "Electric vehicle charging offers utilities a unique value proposition for managing demand and costs while reinforcing grid performance, writes EVgo CEO Badar Khan.",
    "tags": [
     "power",
@@ -617,7 +973,7 @@
    "published": "2026-12-16T16:14:20+00:00",
    "seen": "2026-12-16T21:45:35+00:00",
    "description": "“It's a way to ensure that data centers don't shift any of their costs, including fuel costs, to existing customers,” said Tom Krause, public information officer for the Georgia Public Service Commission.",
-   "ftries": 2,
+   "ftries": 3,
    "lede": "“It's a way to ensure that data centers don't shift any of their costs, including fuel costs, to existing customers,” said Tom Krause, public information officer for the Georgia Public Service Commission.",
    "tags": [
     "power"
@@ -732,7 +1088,7 @@
    "published": "2026-12-16T15:34:00+00:00",
    "seen": "2026-12-16T21:45:35+00:00",
    "description": "Fleet-charging company Voltera added 400 new charging stalls in six cities this year, with more coming in the next two years, the company said.",
-   "ftries": 2,
+   "ftries": 3,
    "lede": "Fleet-charging company Voltera added 400 new charging stalls in six cities this year, with more coming in the next two years, the company said.",
    "tags": [
     "transport"
@@ -946,7 +1302,7 @@
     "solid-state transformer"
    ],
    "description": "What exactly is Tesla's recent solid-state transformer (SST) product, and how does it compare to those announced by other companies?",
-   "ftries": 2,
+   "ftries": 3,
    "lede": "What exactly is Tesla's recent solid-state transformer (SST) product, and how does it compare to those announced by other companies?",
    "tags": [
     "transport"
@@ -1076,7 +1432,7 @@
     "residential"
    ],
    "description": "This edition of news in brief spans the US energy storage market from large-scale to residential, but the common theme is perhaps utility participation.",
-   "ftries": 2,
+   "ftries": 3,
    "lede": "This edition of news in brief spans the US energy storage market from large-scale to residential, but the common theme is perhaps utility participation.",
    "tags": [
     "power"
@@ -4124,6 +4480,42 @@
    "tags": [
     "policy",
     "power"
+   ]
+  },
+  {
+   "url": "https://electrek.co/2026/12/14/diesels-dire-days-continue-as-toyota-electric-workhorse-heads-down-under/",
+   "title": "Diesel’s dire days continue as Toyota electric workhorse heads down under",
+   "source": "Electrek",
+   "desk": "news",
+   "published": "2026-12-14T12:53:52+00:00",
+   "seen": "2026-12-17T09:54:11+00:00",
+   "cats": [
+    "News",
+    "electric trucks",
+    "fortescue",
+    "mining",
+    "toyota"
+   ],
+   "description": "It just gets worse and worse for diesel as Toyota’s electric workhorse heads down under. Australian mining giant Fortescue announced...",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://electrek.co/wp-content/uploads/sites/3/2026/12/fortescue-hilux.jpg?quality=82&strip=all&resize=1200,628",
+   "paragraphs": [
+    "It just gets worse and worse for diesel as Toyota’s electric workhorse heads down under. Australian mining giant Fortescue announced a plan to replace up to 1,000 diesel pickups with electric Hilux models at its giant Pilbara iron ore mines in Western Australia.",
+    "The Australian mining company’s decarbonization efforts have made headlines in recent years, with its impossibly huge, ultra heavy-duty electric haul trucks and excavators garnering global attention. Now, Fortescue is turning its attention to its light-duty fleet, and its latest order of 1,000 Toyota Hilux electric pickups will help slash their on-road diesel emissions as well.",
+    "“This EV will be able to substitute about 80% of the jobs on site,” claims Fortescue, in a promotional video announcing the plan. “With the rate of battery technology developing, we are very confident that we can cover the last 20% as well.”",
+    "Toyota’s electric Hilux packs a 59 kWh lithium-ion battery pack that sends electrons to a pair of electric motors offerin a combined 144 kW (193 hp) and 468 Nm (345 lb-ft) of torque. That’s good enough to handle a 725 kg (1,598 lb.) payload up to 315 km (196 miles) on the NEDC cycle. The chassis cab variant shown, above, offers a higher 855 kg (1,885 lb.) payload, but a shorter 152 mile estimated range.",
+    "Toyota’s first mainstream electric pickup was announced earlier this year, and it’s been making its way to the brand’s global markets ever since.",
+    "Rising energy costs mean more people than ever are considering solar, and it’s always a good idea to get quotes from a few installers. To make sure you find a trusted, reliable installer near you at a competitive price, check out EnergySage, a free service that makes it easy for you to go solar. It has hundreds of pre-vetted solar installers competing for your business, ensuring you get high-quality solutions and save 20-30% compared to going it alone. Plus, it’s free to use, and you won’t get sales calls until you select an installer and share your phone number with them.",
+    "Your personalized solar quotes are easy to compare online and you’ll get access to unbiased Energy Advisors to help you every step of the way. Get started here.",
+    "NOTE: any opinions expressed here are solely my own and do not necessarily reflect those of the Federal government, the State of Illinois, Electrek, or anyone else. Nothing here should be interpreted as a statement of official policy, legal guidance, or an endorsement unless expressly labeled as such.",
+    "Establish office dominance with this super creamy blank key masterpiece that makes it easy.",
+    "Find a reliable home solar and battery installer and save 20-30% compared to going it alone."
+   ],
+   "lede": "It just gets worse and worse for diesel as Toyota’s electric workhorse heads down under.",
+   "tags": [
+    "industry",
+    "transport"
    ]
   },
   {
@@ -11135,341 +11527,6 @@
    "tags": [
     "industry",
     "policy",
-    "power"
-   ]
-  },
-  {
-   "url": "https://www.pv-magazine.com/2026/12/08/storing-renewables-with-iron-powder/",
-   "title": "Storing renewables with iron powder",
-   "source": "pv magazine",
-   "desk": "news",
-   "published": "2026-12-08T08:00:00+00:00",
-   "seen": "2026-12-08T08:13:42+00:00",
-   "cats": [
-    "Research & Development",
-    "Energy Storage",
-    "Utility-scale"
-   ],
-   "description": "German researchers have found that using iron powder as an energy carrier could reduce European energy system costs by up to 14% while facilitating seasonal storage of renewable electricity. The proposed technology has a round-trip efficiency of 29% to 33% and could leverage existing coal-fired power plants and bulk storage infrastructure.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://www.pv-magazine.com/wp-content/uploads/2026/12/Screenshot-2026-12-07-141049.v1.jpg",
-   "paragraphs": [
-    "Researchers from the Institute of Energy Economics (EWI) at the University of Cologne (EWI) and the Karlsruhe Institute of Technology (KIT) in Germany have investigated the potential of iron powder as an energy carrier for long-duration energy storage and dispatchable electricity and heat generation in Europe.",
-    "Their analysis suggests that iron could provide a cost-competitive alternative to hydrogen-fired power generation and natural gas power plants equipped with carbon capture and storage (CCS), particularly in countries with large coal-fired power plant fleets.",
-    "The proposed concept relies on a circular process in which renewable electricity is initially used to produce hydrogen via electrolysis. The hydrogen is then used to reduce iron oxide to metallic iron powder, which can be stored in silos or transported using conventional bulk logistics infrastructure.",
-    "When electricity or heat is needed, the iron powder is combusted with ambient air, releasing high-temperature heat that can be used to generate steam and drive turbines. The resulting iron oxide is collected and returned to a reduction facility, where it is converted back into metallic iron. No CO2 is directly emitted during combustion.",
-    "“The round-trip efficiency starting and ending with electricity, including hydrogen production, iron production and combustion, lies between 29-33%,” research co-author Christoph Mehler told pv magazine. “This does not include potential losses from transport, as these are location-specific and do not occur in the case of domestic production.”",
-    "According to Mehler, storage losses are negligible, while the largest energy losses occur during iron combustion. The overall production and combustion efficiency is slightly lower than that of green hydrogen-based power generation, which he said typically ranges from 35% to 40%.",
-    "“However, due to iron’s solid aggregate state at ambient pressure, it does not require compression or liquefaction for handling,” he explained. The resulting reduction in transportation and storage losses could potentially offset the technology’s lower conversion efficiency.",
-    "As hydrogen production represents the most energy-intensive step of the iron value chain, the economics of the proposed storage technology are closely linked to renewable electricity prices and electrolyzer utilization rates.",
-    "“Given that hydrogen production is the most energy intensive step of the iron process chain, similar economics regarding a required electricity price, full load hours or electrolyser utilization rates for cost competitiveness apply,” Mehler said.",
-    "The scientists conducted their analysis using the Hyebrid linear optimization model, which minimizes energy system costs by optimizing investments in and the operation of electricity generation, hydrogen production, energy storage and district heating technologies."
-   ],
-   "lede": "German researchers have found that using iron powder as an energy carrier could reduce European energy system costs by up to 14% while facilitating seasonal storage of renewable electricity.",
-   "tags": [
-    "power"
-   ]
-  },
-  {
-   "url": "https://www.pv-magazine.com/2026/12/08/whes-launches-integrated-battery-storage-system-for-solar-powered-computing/",
-   "title": "WHES launches integrated battery storage system for solar-powered computing",
-   "source": "pv magazine",
-   "desk": "news",
-   "published": "2026-12-08T07:56:53+00:00",
-   "seen": "2026-12-08T08:13:42+00:00",
-   "cats": [
-    "Technology & Products",
-    "Batteries",
-    "Energy Storage",
-    "Utility-scale"
-   ],
-   "description": "The outdoor solution supports up to 32 graphics processing units (GPUs) for industrial artificial intelligence applications. Its eight- and 16-GPU configurations feature 261 kWh of battery storage, a 125 kW hybrid inverter and up to 250 kW of PV input capacity.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://www.pv-magazine.com/wp-content/uploads/2026/12/WHES-Edge-Serverschrank-auf-Weis.png",
-   "paragraphs": [
-    "Chinese energy storage specialist WHES has developed an integrated edge computing and energy storage system for industrial artificial intelligence (AI) applications, with support for direct solar PV integration.",
-    "Dubbed WHES Edge, the system is available in eight-, 16-, 24- and 32-graphics processing unit (GPU) configurations. It combines servers, battery storage, power conversion and cooling equipment, as well as an uninterruptible power supply (UPS), in a factory-assembled outdoor enclosure.",
-    "The eight- and 16-GPU versions feature a 261 kWh lithium iron phosphate (LFP) battery and a 125 kW hybrid inverter. The inverter supports up to 250 kW of PV input capacity across 10 maximum power point trackers (MPPTs).",
-    "The battery system uses 314 Ah cells and comprises five 52.25 kWh battery packs. It has a nominal DC voltage of 832 V and an operating voltage range of 702 V to 936 V.",
-    "The system can draw power from solar PV, battery storage, diesel generators and the grid. The battery can supplement grid electricity during periods of high computing demand, potentially reducing peak power requirements.",
-    "According to the manufacturer, the integrated energy management system (EMS) adjusts battery charging and discharging strategies based on computing load forecasts, while computing tasks can be scheduled according to energy availability and power constraints.",
-    "The eight- and 16-GPU models support maximum continuous IT loads of 15 kW and 30 kW, respectively. Both configurations feature a 30 kVA online UPS with a dedicated battery bank and a 30 kW air-cooled thermal management unit for the computing equipment.",
-    "The battery storage system features liquid cooling, multi-sensor fire detection and an aerosol fire suppression system. WHES specifies a backup switching time of less than 10 milliseconds.",
-    "The units measure 4,750 mm x 2,000 mm x 2,700 mm and weigh approximately 7.6 metric tons. They feature an IP55 protection rating and an operating temperature range of -20 C to 45 C, with a maximum installation altitude of 2,000 meters.",
-    "The computing infrastructure supports Nvidia B200, B300 and H200 GPUs, with up to two Intel Xeon 6 processors and 8 TB of memory per server."
-   ],
-   "lede": "The outdoor solution supports up to 32 graphics processing units (GPUs) for industrial artificial intelligence applications.",
-   "tags": [
-    "china",
-    "power",
-    "transport"
-   ]
-  },
-  {
-   "url": "https://www.pv-magazine.com/2026/12/08/corona-unveils-co2-heat-pump-water-heaters-for-apartments/",
-   "title": "Corona unveils CO2 heat pump water heaters for apartments",
-   "source": "pv magazine",
-   "desk": "news",
-   "published": "2026-12-08T07:33:32+00:00",
-   "seen": "2026-12-08T08:13:42+00:00",
-   "cats": [
-    "Technology & Products",
-    "Heat pumps",
-    "Residential"
-   ],
-   "description": "The new systems feature increased hot water supply pressure, rooftop solar integration and demand response capabilities.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://www.pv-magazine.com/wp-content/uploads/2026/12/CORONA-Klimagerate-im-Studio.png",
-   "paragraphs": [
-    "Japanese heating equipment manufacturer Corona is launching five new air-source heat pump water heaters for multifamily residential buildings in Japan this month.",
-    "The new CHP-XE37AZ2K heat pump systems are part of the company’s EcoCute portfolio, which comprises heat pumps that use CO2 (R744) as a refrigerant.",
-    "The manufacturer has increased the hot water supply pressure from 170 kPa to 180 kPa compared to the previous generation of products. The figures refer to the pressure-reducing valve settings.",
-    "The new systems support several electricity tariff schemes offered by Japanese utilities and enable homeowners to schedule water heating during daytime hours to increase the self-consumption of solar power generated by rooftop PV systems.",
-    "They also feature cloud connectivity and support the ECHONET Lite Web API communication protocol. The devices are compatible with a demand response service offered by Tokyo Electric Power Company (Tepco) Energy Partner.",
-    "The Sanjo-based manufacturer is also planning to launch two new heat pump water heaters for cold climates under its Advance product series in January 2027.",
-    "The two systems have a cold-climate annual water heating and heat retention efficiency rating of 3.1, measured in accordance with the JIS C 9220:2018 Japanese industrial standard. They can produce high-temperature water at ambient temperatures as low as -25 C and feature a hot water supply pressure of 300 kPa.",
-    "Established in 1937, Corona is headquartered in Sanjo, in Japan’s Niigata prefecture, and operates three main manufacturing facilities in the country. The company commercialized what it describes as the world’s first residential CO2 heat pump water heater in April 2001. It also manufactures air conditioners, space heating equipment and geothermal heat pumps.",
-    "This content is protected by copyright and may not be reused. If you want to cooperate with us and would like to reuse some of our content, please contact: [email protected]."
-   ],
-   "lede": "The new systems feature increased hot water supply pressure, rooftop solar integration and demand response capabilities.",
-   "tags": [
-    "industry",
-    "power"
-   ]
-  },
-  {
-   "url": "https://www.pv-magazine.com/2026/12/08/ireland-hits-2-gw-of-grid-scale-solar-nears-3-5-gw-total/",
-   "title": "Ireland hits 2 GW of grid-scale solar, nears 3.5 GW total",
-   "source": "pv magazine",
-   "desk": "news",
-   "published": "2026-12-08T07:30:00+00:00",
-   "seen": "2026-12-08T08:13:42+00:00",
-   "cats": [
-    "Applications & Installations",
-    "Ireland",
-    "Utility-scale"
-   ],
-   "description": "Despite reaching 9 GW of installed renewable electricity capacity, including 2 GW of grid-scale solar, Ireland will likely fail to meet its 2030 climate targets.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://www.pv-magazine.com/wp-content/uploads/2026/12/Solar_farm_and_opencast_-_geograph.org_.uk_-_6912339.jpg",
-   "paragraphs": [
-    "With existing policy measures in place, the Sustainable Energy Authority of Ireland (SEAI) projects that Irish solar capacity will reach between 6.3 GW to 7.1 GW by 2030. Even the more optimistic 7.1 GW projection, which depends on additional solar-friendly policies being put in place, falls short of the 8 GW 2030 target.",
-    "The SEAI’s projections for 2040 solar capacity range from 9.1 GW with existing measures or 11.6 GW with additional policies.",
-    "The state’s most recent renewables auction, RESS 6, secured a further 1.5 GW of renewable electricity, mostly solar PV, or enough power for more than 450,000 households. The provisional results of RESS 6 were announced on November 25.",
-    "“Reaching 9 GW of renewable electricity capacity, including 2 GW of grid-scale solar, is a major achievement for Ireland and a clear demonstration of the progress we are making in our energy transition,” said Minister for Climate Energy and the Environment, Darragh O’Brien.",
-    "This brings Ireland’s total cumulative installed solar capacity to just under 3.5 GW, up from 3 GW in August 2026.",
-    "“The delivery of new wind and solar farms across Ireland is core to addressing the longer-term affordability and security of energy supply,” O’Brien said, adding that RESS has played “a pivotal role in delivering this progress, providing the support and certainty needed to bring projects forward.”",
-    "The Minister addressed some concerns about how ineffectively Ireland uses the renewable energy it produces shared by Irish energy market watchers, including Solar Ireland, Energy Storage Ireland, and Aurora Energy Research. A lack of defined market participation for energy storage, plus high volumes of solar and wind curtailment coupled with high fossil fuel imports from the UK as well as ongoing grid update costs mean Irish consumers are paying high electricity prices.",
-    "“We need renewable generation at every scale, if we are to reduce our reliance on imported fossil fuels, protect households and business from volatile energy prices, and meet our renewable energy targets. We need to continue accelerating the delivery of wind and solar farms alongside investment in our grid, storage and flexibility, so that we can make the most of Ireland’s abundant renewable electricity resources,” O’Brien said.",
-    "Across the board, Ireland is projected to miss its agreed 2030 targets for renewable energy share, greenhouse gas emissions reductions, and energy efficiency. Final energy consumption is expected to overshoot the 2030 target by 23-29%.",
-    "Fossil fuels are expected remain roughly half of energy use out to 2040 based on current policies and measures, according to the SEAI’s data. Overall renewable energy share is projected to fall short of the Renewable Energy Directive (RED III) 2030 target by 14-18%."
-   ],
-   "lede": "Despite reaching 9 GW of installed renewable electricity capacity, including 2 GW of grid-scale solar, Ireland will likely fail to meet its 2030 climate targets.",
-   "tags": [
-    "policy",
-    "power"
-   ]
-  },
-  {
-   "url": "https://www.energy-storage.news/the-rise-of-sodium-ion-for-bess-applications-technology-market-and-bankability-outlook/",
-   "title": "The rise of sodium-ion for BESS applications: technology, market and bankability outlook",
-   "source": "Energy-Storage.news",
-   "desk": "news",
-   "published": "2026-12-08T07:29:48+00:00",
-   "seen": "2026-12-08T08:13:42+00:00",
-   "cats": [
-    "Analysis",
-    "Features",
-    "bankability",
-    "cycle life",
-    "degradation",
-    "manufacturing",
-    "market research",
-    "na-ion"
-   ],
-   "description": "Sodium-ion is considered the next-most commercially-ready battery chemistry, but there are still gaps to close, writes market analyst Charlotte Gisbourne of PV Tech Research.",
-   "ftries": 3,
-   "lede": "Sodium-ion is considered the next-most commercially-ready battery chemistry, but there are still gaps to close, writes market analyst Charlotte Gisbourne of PV Tech Research.",
-   "tags": [
-    "industry",
-    "power"
-   ]
-  },
-  {
-   "url": "https://www.pv-magazine.com/2026/12/08/ja-launches-25-5-efficient-back-contact-solar-modules-in-europe/",
-   "title": "JA launches 25.5%-efficient back-contact solar modules in Europe",
-   "source": "pv magazine",
-   "desk": "news",
-   "published": "2026-12-08T07:11:03+00:00",
-   "seen": "2026-12-08T08:13:42+00:00",
-   "cats": [
-    "Technology & Products",
-    "Commercial & industrial",
-    "Modules",
-    "Residential"
-   ],
-   "description": "The Chinese manufacturer has opened European orders for its HyperGen Pro solar panels, which offer efficiencies of up to 25.5%. The modules are available in glass-glass and glass-backsheet configurations, with initial deliveries scheduled for January 2027.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://www.pv-magazine.com/wp-content/uploads/2026/12/JA_Solarmodule_HyperGen_Pro-1536x851-1.jpg",
-   "paragraphs": [
-    "Chinese solar module manufacturer JA has announced the commercial launch of its HyperGen Pro back-contact (BC) solar module series in Europe.",
-    "The company first presented the modules to the Australian market at the All Energy Australia trade show in November. The European offering comprises two module variants designed for residential rooftop applications. Both have a length of 1,762 mm.",
-    "The all-black, dual-glass module achieves a power output of up to 505 W and a power conversion efficiency of 25.3%. It features 1.6 mm glass on either side and is available with HW3 or HW4 hail resistance ratings.",
-    "The glass-backsheet version delivers up to 510 W with an efficiency of 25.5%. It features 2.8 mm front glass and meets HW4 hail resistance requirements.",
-    "JA said the single-glass panel weighs 12% to 14% less than comparable dual-glass products, although it did not disclose its exact weight. Both versions can be supplied with acid-etched, low-glare glass for installations in locations where reflected sunlight may pose a problem, such as near airports and highways.",
-    "The modules combine rear-side electrical contacts with busbar-free cell interconnection to increase the active surface area. They also incorporate microdiode technology, which the manufacturer says enables individual cells to operate independently under partial shading conditions.",
-    "Both products come with a 30-year product warranty and a 30-year linear power output warranty. First-year degradation is capped at 1%, while annual degradation over the subsequent 29 years is limited to 0.35%. The guaranteed power output after 30 years is 88.85% of the nominal value.",
-    "JA said production of the dual-glass modules is already underway, with the first European shipments expected in January 2027. Manufacturing of the glass-backsheet panels is scheduled to begin in the first quarter of 2027, with deliveries expected shortly thereafter.",
-    "In May, JA Solar and Chinese PV equipment supplier Gold Stone Energy announced a power conversion efficiency of 28.2% for a hybrid back-contact (HBC) solar cell developed as part of their joint HBC industrialization project.",
-    "This content is protected by copyright and may not be reused. If you want to cooperate with us and would like to reuse some of our content, please contact: [email protected]."
-   ],
-   "lede": "The Chinese manufacturer has opened European orders for its HyperGen Pro solar panels, which offer efficiencies of up to 25.5%.",
-   "tags": [
-    "china",
-    "industry",
-    "power"
-   ]
-  },
-  {
-   "url": "https://www.pv-magazine.com/2026/12/08/canadian-solar-unveils-rooftop-module-series-with-24-5-efficiency/",
-   "title": "Canadian Solar unveils 490 W rooftop solar module with 24.5% efficiency",
-   "source": "pv magazine",
-   "desk": "news",
-   "published": "2026-12-08T07:00:26+00:00",
-   "seen": "2026-12-08T08:13:42+00:00",
-   "cats": [
-    "Technology & Products",
-    "Modules"
-   ],
-   "description": "Canadian Solar’s new TOPCon solar panels offer power outputs of 470 W to 490 W and efficiencies of up to 24.5%. The dual-glass modules feature a temperature coefficient of −0.26% per C and a 30-year linear power output warranty.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://www.pv-magazine.com/wp-content/uploads/2026/12/canadian-module-vert.png",
-   "paragraphs": [
-    "Chinese-Canadian solar module manufacturer Canadian Solar has introduced a new series of n-type tunnel oxide passivated contact (TOPCon) solar modules for residential and commercial and industrial (C&I) rooftop installations.",
-    "The TOPHiKu6 CS6.3-48TD series utilizes the company’s third-generation TOPCon technology and is available in five power classes – 470 W, 475 W, 480 W, 485 W and 490 W – with corresponding power conversion efficiencies of 23.5%, 23.8%, 24.0%, 24.3% and 24.5%.",
-    "The monofacial modules incorporate 192 cut cells distributed across two 6 × 16 sections. Each panel measures 1,762 mm × 1,134 mm × 30 mm, with the highest-power version achieving a power density of approximately 245 W/m².",
-    "The modules designed for the Australian market weigh 21.6 kg and feature 1.6 mm heat-strengthened glass on both sides, an anodized aluminum frame and an IP68-rated junction box.",
-    "According to a preliminary technical datasheet published by the manufacturer, the series has an open-circuit voltage ranging from 36.1 V to 36.9 V and a short-circuit current of 16.13 A to 16.36 A. The maximum power point voltage ranges from 30.8 V to 31.5 V, while the maximum power point current is between 15.27 A and 15.56 A.",
-    "The datasheet specifies a maximum system voltage of 1,500 V, a maximum series fuse rating of 30 A and a positive power tolerance of up to 10 W. The operating temperature range is −40 C to 85 C, with a nominal module operating temperature of 41 C ± 3 C.",
-    "The temperature coefficient of power is −0.26% per C, while the temperature coefficients of open-circuit voltage and short-circuit current are −0.22% per C and 0.045% per C, respectively.",
-    "Canadian Solar’s preliminary datasheet also describes a 24.6 kg version featuring 2 mm heat-strengthened glass on both sides and an anti-reflective coating on the front glass. This configuration is rated for snow and wind loads of up to 5,400 Pa and 2,400 Pa, respectively, and has been tested against hailstones measuring 35 mm in diameter in accordance with the IEC 61215 standard.",
-    "The heavier variant also features three bypass diodes, 4 mm² cables with a length of 1,100 mm, and either T6 or MC4-EVO2A connectors.",
-    "Canadian Solar provides a 25-year product warranty and a 30-year linear performance warranty. First-year degradation is capped at 1%, with subsequent annual degradation limited to 0.35%. The guaranteed residual power output at the end of the warranty period is 88.85%."
-   ],
-   "lede": "Canadian Solar’s new TOPCon solar panels offer power outputs of 470 W to 490 W and efficiencies of up to 24.5%. The dual-glass modules feature a temperature coefficient of −0.26% per C and a 30-year linear power output warranty.",
-   "tags": [
-    "china",
-    "industry",
-    "power"
-   ]
-  },
-  {
-   "url": "https://www.pv-magazine.com/2026/12/08/byd-sodium-ion-battery-storage-system-passes-ul-9540a-large-scale-fire-test/",
-   "title": "BYD sodium-ion battery storage system passes UL 9540A large-scale fire test",
-   "source": "pv magazine",
-   "desk": "news",
-   "published": "2026-12-08T07:00:00+00:00",
-   "seen": "2026-12-08T08:13:42+00:00",
-   "cats": [
-    "Technology & Products",
-    "Energy Storage",
-    "Highlights",
-    "Utility-scale"
-   ],
-   "description": "The system prevented fire propagation between adjacent battery cabinets during a 22-hour test under extreme conditions.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://www.pv-magazine.com/wp-content/uploads/2026/12/BYD_Anti_Fire_Institute.jpg",
-   "paragraphs": [
-    "Chinese battery and energy storage manufacturer BYD has announced that its sodium-ion battery energy storage system (BESS) has passed a large-scale fire test conducted under the sixth edition of UL 9540A, published in 2026.",
-    "The company claims to be the world’s first manufacturer to successfully complete the latest version of the large-scale fire test with a sodium-ion battery storage system.",
-    "The test was conducted on November 26 at BYD’s Fire Research Institute and witnessed by representatives of CSA Group and China’s Certification General Center (CGC). BYD announced the results on December 4.",
-    "The testing configuration was designed to replicate densely arranged commercial energy storage installations. Battery cabinets were positioned with zero separation on their sides and rear, while opposing cabinets were separated by 2.5 meters.",
-    "All battery cabinets were charged to a 100% state of charge (SOC), with active fire suppression systems disabled and the front doors and ventilation panels opened to assess the system’s passive fire protection capabilities.",
-    "During the 22-hour test, temperatures inside the initiating cabinet exceeded 1,300 C. According to BYD, the fire remained confined to the initiating cabinet throughout the test, without spreading to adjacent units.",
-    "Cell temperatures inside neighboring cabinets remained below their venting thresholds, preventing secondary thermal runaway and ignition.",
-    "The system uses polyanion-type sodium-ion battery cells, combined with a modular cabinet architecture, active gas venting and fire-resistant barriers between cabinets. The design aims to limit heat transfer and prevent fire propagation at multiple levels of the storage system.",
-    "The sixth edition of UL 9540A introduces more stringent installation-level fire testing requirements. Unlike the previous edition, meeting cell- or module-level performance criteria does not eliminate the requirement for large-scale installation-level fire testing for nonresidential BESS.",
-    "The updated methodology places greater emphasis on fire propagation between storage units, enclosure design and installation separation distances, providing more representative data for project developers and fire safety authorities."
-   ],
-   "lede": "The system prevented fire propagation between adjacent battery cabinets during a 22-hour test under extreme conditions.",
-   "tags": [
-    "china",
-    "industry",
-    "power",
-    "transport"
-   ]
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9hQldZc3J4ZGg0LS1hRWh2ay1ZMHlzT2hjdWFaRDZFSTZpdmhXb3dMVjlqY3VUUkNCU2pCN3JsUU1zV2lwZDhjN21aSWJkWDNNTFVPM2JxSkFoa0E?oc=5",
-   "title": "Big Green Machine",
-   "source": "Heatmap",
-   "desk": "news",
-   "published": "2026-12-08T05:42:40+00:00",
-   "seen": "2026-12-08T08:13:42+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPc2VKbXpSam5lLXRHbk1vUXBzUjUtTEswSG14Rzk0a1QzbFpwWS1yTE1HNkVsQXUxM3hhbVVQRTRJZGNYY01LZ053SEhoVFJJODdtQ2xRcVhUV1NYYjk1Q3Y3REhON29uRWowMmZwM0pNMmtjV0tvbGRoajN2Qmx2TkNQaGxFQQ?oc=5",
-   "title": "Seventeenth Session of the IRENA Assembly",
-   "source": "IRENA",
-   "desk": "analysis",
-   "published": "2026-12-08T05:23:15+00:00",
-   "seen": "2026-12-08T20:30:21+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNNzBPY2l6SThQcm5PWlNrUVNHbUkzWGxaZjVFVkpHT1hDWk80a2F2Ry1lTEtVT2tSOGE5b1E1U0F0SFAtWVpwX0VlV2V4RC1lRFRiYWw1U0RIa01DM2hGZmxkMzVxWGg5UGV4MkVtanlJeFo2cVhjLVl3ZGdDN2FxY05BSzFBVXlLR05zc0FhMExpQjlwYl95Z3dhY2JjUnlIS2RQQS1Ed2FFTE1PTW1taQ?oc=5",
-   "title": "US Home Solar Installs Hit Six-Year Low, Industry Report Says",
-   "source": "Bloomberg",
-   "desk": "news",
-   "published": "2026-12-08T05:01:00+00:00",
-   "seen": "2026-12-09T05:49:18+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true,
-   "tags": [
-    "power"
-   ]
-  },
-  {
-   "url": "https://electrek.co/2026/12/07/us-solar-just-hit-300-gw-it-could-double-in-five-years/",
-   "title": "US solar just hit 300 GW. It could double in five years.",
-   "source": "Electrek",
-   "desk": "news",
-   "published": "2026-12-08T05:01:00+00:00",
-   "seen": "2026-12-08T08:13:42+00:00",
-   "cats": [
-    "News"
-   ],
-   "description": "Solar and storage accounted for 76% of new US grid capacity through September 2026, as Texas overtook California in total solar capacity.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://electrek.co/wp-content/uploads/sites/3/2026/10/Cold-Creek-solar-park-Roncelli.jpg?quality=82&strip=all&resize=1200,628",
-   "paragraphs": [
-    "The US topped 300 gigawatts (GW) of installed solar capacity in Q3 2026, and Texas passed California to become the US’s largest solar state by total capacity.",
-    "Solar and energy storage together made up 76% of the new power capacity added to the US grid in the first nine months of the year, according to the latest US Solar Market Insight report from the Solar Energy Industries Association (SEIA) and Wood Mackenzie.",
-    "Texas installed 6.6 GW of solar through September, the most of any state. Arizona had its biggest quarter ever, adding 1.5 GW and moving into second place for utility-scale solar additions through the first nine months of 2026.",
-    "By the end of September, eight states had already installed more solar than they did in all of 2025 – Arizona, Illinois, Michigan, Oklahoma, Oregon, Alabama, Washington, and Tennessee.",
-    "The US added 10.4 GW of solar in Q3. Those installation figures and the 300 GW milestone are measured on the direct-current (DC) side, using the panels’ rated capacity.",
-    "With more large solar projects in the works, Wood Mackenzie raised its near-term installation forecast by 5.4% from Q2. The report projects that total US solar capacity will double over the next five years. It expects strong demand for new power through 2028, then a modest dip in annual solar installations starting in 2029 as developers contend with tariffs, permitting delays, and expiring federal tax credits.",
-    "Residential solar had its weakest quarter in six years. However, the report expects home installations to return to modest growth in 2027 and 2028.",
-    "The Bipartisan American Affordability and Jobs Act (BAAJA), signed into law on December 3, aims to speed up federal permitting and make it easier to connect new power projects to the grid. It also supports simpler local permitting for rooftop solar and home batteries and opens more opportunities for those batteries to earn money through virtual power plants.",
-    "Developers have taken steps to preserve federal tax credit eligibility for roughly 250 GW of planned solar projects, according to Wood Mackenzie. How quickly that solar comes online still comes down to getting permits and securing grid connections.",
-    "“If implemented as intended, BAAJA could improve project certainty and shorten development timelines, supporting faster deployment of the solar and storage needed to meet growing electricity demand,” said Caitlin Connelly, senior analyst at Wood Mackenzie and the report’s lead author."
-   ],
-   "lede": "Solar and storage accounted for 76% of new US grid capacity through September 2026, as Texas overtook California in total solar capacity.",
-   "tags": [
     "power"
    ]
   }
