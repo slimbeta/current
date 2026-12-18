@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T00:44:06+00:00",
+ "updated": "2026-12-18T06:38:05+00:00",
  "briefing": {
   "headline": "The grid, battery storage and solar",
   "period": "Dec 11–17",
@@ -44,6 +44,31 @@
   ]
  },
  "articles": [
+  {
+   "url": "https://www.pv-magazine.com/2026/12/18/recovery-remains-elusive/",
+   "title": "Recovery remains elusive",
+   "source": "pv magazine",
+   "desk": "news",
+   "published": "2026-12-18T05:00:00+00:00",
+   "seen": "2026-12-18T06:38:05+00:00",
+   "cats": [
+    "Markets & Policy",
+    "polysilicon",
+    "United States",
+    "Utility-scale"
+   ],
+   "description": "Polysilicon prices in China remain stable. OPIS’ China Mono Premium assessment, covering polysilicon used in n-type ingot production, stood at CNY 38.786 ($5.82)/kg, or $0.081/W, on Nov. 10, unchanged for six consecutive weeks. Manufacturers maintained...",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://www.pv-magazine.com/wp-content/uploads/2026/12/23640-pdf.jpg",
+   "lede": "Polysilicon prices in China remain stable. OPIS’ China Mono Premium assessment, covering polysilicon used in n-type ingot production, stood at CNY 38.786 ($5.82)/kg, or $0.081/W, on Nov. 10, unchanged for six consecutive weeks.",
+   "tags": [
+    "china",
+    "industry",
+    "policy",
+    "power"
+   ]
+  },
   {
    "url": "https://electrek.co/2026/12/17/colorado-is-offering-up-to-7500-off-a-new-ev-but-theres-a-catch/",
    "title": "Colorado is offering up to $7,500 off a new EV",
@@ -277,7 +302,7 @@
    "published": "2026-12-17T18:00:00+00:00",
    "seen": "2026-12-17T21:15:06+00:00",
    "description": "Mary Yang, an energy lawyer who previously worked as external counsel for PJM, told Utility Dive that regulators would likely be receptive to the states’ arguments, but the filing could also be part of a negotiation strategy.",
-   "ftries": 2,
+   "ftries": 3,
    "lede": "Mary Yang, an energy lawyer who previously worked as external counsel for PJM, told Utility Dive that regulators would likely be receptive to the states’ arguments, but the filing could also be part of a negotiation strategy.",
    "tags": [
     "policy",
@@ -11194,36 +11219,6 @@
    "lede": "If there’s a teenager in your life asking for an e-bike this holiday season, I’ve got some good news: electric bicycles actually make fantastic gifts.",
    "tags": [
     "transport"
-   ]
-  },
-  {
-   "url": "https://www.pv-magazine.com/2026/12/09/peru-unveils-11-1-billion-power-and-grid-investment-pipeline/",
-   "title": "Peru unveils $11.1 billion power and grid investment pipeline",
-   "source": "pv magazine",
-   "desk": "news",
-   "published": "2026-12-09T12:27:16+00:00",
-   "seen": "2026-12-09T21:03:29+00:00",
-   "cats": [
-    "Markets & Policy",
-    "Grid",
-    "Utility-scale"
-   ],
-   "description": "Peru's Ministry of Energy and Mines has presented an investment pipeline worth $11.083 billion, including 11 solar plants, five wind farms and 115 additional solar and wind projects with approved pre-operational studies.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://www.pv-magazine.com/wp-content/uploads/2026/12/1484566-c3_w-1.jpg",
-   "paragraphs": [
-    "Santillán also highlighted 115 solar and wind projects whose pre-operational studies have been approved by the Economic Operation Committee of the National Interconnected System (COES). The main opportunities for solar development are in Arequipa and Moquegua, while Lambayeque, Ica and Piura stand out for their wind potential.",
-    "As pv magazine reported in November, Peru had 22 operational solar plants with a combined installed capacity of 1,241 MW, more than 97% of which was concentrated in Arequipa, Moquegua and Ica. Solar power accounted for 4.3% of national electricity generation during the first eight months of 2026.",
-    "Recent solar investment announcements in the country include Grenergy’s Pacific Oasis complex, with 960 MWp of solar capacity and 3,080 MWh of storage, and Acciona’s construction of the 257 MW Solimana solar plant.",
-    "For electricity transmission, the Ministry of Energy and Mines identified 51 transmission line and substation projects. Of these, 33 are under construction, representing investment of USD 2.059 billion, while another 18, valued at USD 853 million, will be awarded through the Private Investment Promotion Agency (ProInversión).",
-    "These initiatives are complemented by 16 binding projects in the 2027-36 Transmission Plan, with estimated investment of USD 1.772 billion. Their objectives include reducing grid congestion, strengthening regional power systems and facilitating the delivery of electricity from new renewable energy plants.",
-    "This content is protected by copyright and may not be reused. If you want to cooperate with us and would like to reuse some of our content, please contact: [email protected]."
-   ],
-   "lede": "Peru's Ministry of Energy and Mines has presented an investment pipeline worth $11.083 billion, including 11 solar plants, five wind farms and 115 additional solar and wind projects with approved pre-operational studies.",
-   "tags": [
-    "policy",
-    "power"
    ]
   }
  ],
