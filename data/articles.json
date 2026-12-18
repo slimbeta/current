@@ -1,49 +1,681 @@
 {
- "updated": "2026-12-18T06:38:05+00:00",
+ "updated": "2026-12-18T13:54:47+00:00",
  "briefing": {
   "headline": "The grid, battery storage and solar",
-  "period": "Dec 11–17",
-  "made": "2026-12-17T16:37:18+00:00",
+  "period": "Dec 12–18",
+  "made": "2026-12-18T13:54:47+00:00",
   "bullets": [
    {
-    "text": "The permitting reform law’s consolidated grid planning requirements could speed interconnection times, writes Gaurav Sen at Aurora Energy Research.",
-    "source": "Utility Dive",
-    "url": "https://www.utilitydive.com/news/new-power-plants-wait-years-to-connect-to-the-grid-one-overlooked-provisio/875834/",
+    "text": "Benan Energy has deployed a 4.5 MW/9.44 MWh system combining electricity cost management with grid demand response.",
+    "source": "pv magazine",
+    "url": "https://www.pv-magazine.com/2026/12/18/sodium-ion-battery-storage-enters-chinas-data-center-market/",
     "theme": "the grid"
    },
    {
-    "text": "BESS offtake deals have been announced between Flower and Uniper in Germany, ZE Energy and GazelEnergie in France, and R.Power and Statkraft in Poland, all-in-all covering over 400MW of capacity.",
+    "text": "We catch up with the CEO of BESS owner-operator BW ESS Erik Strømsø following a busy 2026, with the company now among Europe’s leading owner-operators.",
     "source": "Energy-Storage.news",
-    "url": "https://www.energy-storage.news/flower-r-power-and-ze-energy-secure-offtake-for-400mw-of-bess-in-germany-poland-and-france/",
+    "url": "https://www.energy-storage.news/interview-bw-esss-erik-stromso-expansion-macse-returns-bess-supplier-consolidation/",
     "theme": "battery storage"
    },
    {
-    "text": "Canada's federal government says four projects will share nearly CAD 5 million ($3.45 million) to modernize the grid, including AI-managed EV charging in Ontario and a community-owned solar pilot in British Columbia.",
-    "source": "pv magazine",
-    "url": "https://www.pv-magazine.com/2026/12/17/canada-funds-ai-charging-grid-codes-and-community-solar-projects/",
+    "text": "The domestic solar manufacturing giant sees room for higher prices as Section 232 duties raise costs for its silicon-based competitors.",
+    "source": "Canary Media",
+    "url": "https://www.canarymedia.com/articles/solar/new-tariffs-first-solar-prices",
     "theme": "solar"
    },
    {
-    "text": "BYD's Denza Z set a Nürburgring production EV record of 6:50.964, beating the Porsche Taycan Turbo GT by 4.6 seconds.",
+    "text": "Heavy-duty powertrain specialists Janus have made a name for themselves with clever engineering and great-looking trucks – this week, they...",
     "source": "Electrek",
-    "url": "https://electrek.co/2026/12/17/byd-denza-z-nurburgring-production-ev-record-porsche/",
-    "theme": "EVs"
-   },
-   {
-    "text": "Fervo Energy has secured a conditional loan commitment of up to $4.8bn from the US DOE's Office of Energy Dominance Financing.",
-    "source": "Energy Monitor",
-    "url": "https://www.energymonitor.ai/news/us-backs-fervo-geothermal-loan/",
+    "url": "https://electrek.co/2026/12/18/janus-battery-swap-system-for-electric-semi-trucks-gets-government-funding/",
     "theme": "clean-energy finance"
    },
    {
-    "text": "Mainspring Energy President Shannon Miller on fuel-flexible linear generators and solving the data center energy bottleneck.",
-    "source": "Latitude Media",
-    "url": "https://www.latitudemedia.com/news/green-blueprint-modular-generator-power-for-the-hyperscaler-era/",
+    "text": "“It's a way to ensure that data centers don't shift any of their costs, including fuel costs, to existing customers,” said Tom Krause, public information officer for the Georgia Public Service Commission.",
+    "source": "Utility Dive",
+    "url": "https://www.utilitydive.com/news/georgia-psc-orders-large-load-customers-to-cover-additional-fuel-costs/886040/",
     "theme": "AI’s power demand"
+   },
+   {
+    "text": "When the fall in China’s carbon dioxide (CO2) emissions accelerated in the third quarter of 2026, the most surprising factor was lower output from the “coal-to-chemicals” industry.",
+    "source": "Carbon Brief",
+    "url": "https://www.carbonbrief.org/analysis-how-a-surprise-downturn-in-coal-to-chemicals-helped-cut-chinas-co2",
+    "theme": "China"
    }
   ]
  },
  "articles": [
+  {
+   "url": "https://www.pv-magazine.com/2026/12/18/sodium-ion-battery-storage-enters-chinas-data-center-market/",
+   "title": "Sodium-ion battery storage enters China’s data center market",
+   "source": "pv magazine",
+   "desk": "news",
+   "published": "2026-12-18T13:22:54+00:00",
+   "seen": "2026-12-18T13:54:47+00:00",
+   "cats": [
+    "Applications & Installations",
+    "Batteries",
+    "Energy Storage"
+   ],
+   "description": "Benan Energy has deployed a 4.5 MW/9.44 MWh system combining electricity cost management with grid demand response.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://www.pv-magazine.com/wp-content/uploads/2026/12/Benan-Sodium-Ion-BESS-for-AIDC.jpg",
+   "paragraphs": [
+    "hinese sodium-ion battery manufacturer Benan Energy has announced the commissioning of a 4.5 MW/9.44 MWh battery energy storage system (BESS) at an operational large-scale data center campus in eastern China, marking the company’s first commercial deployment of sodium-ion storage in the data center sector.",
+    "The project, announced on December 9, has already been operating for nearly two months. It is connected to the campus’s existing 10 kV power distribution network and has been incorporated into its daily electricity dispatch operations.",
+    "The system comprises four 20-foot battery containers, each with a capacity of 2.36 MWh, and two 2.25 MW power conversion and transformer units. It adopts a string-based inverter architecture and connects to the campus distribution network through an existing spare 10 kV switchgear connection.",
+    "The project utilizes Benan Energy’s proprietary polyanionic sodium-ion cells. According to the company, the chemistry features low heat generation and high thermal stability, resulting in limited temperature rise during normal charging and discharging. Dedicated thermal management and insulation at the battery pack level are designed to limit heat propagation between neighboring cells.",
+    "The storage system primarily operates under a time-of-use electricity pricing mechanism, charging during off-peak periods and discharging during peak hours to offset part of the campus’s electricity demand.",
+    "It also supports grid demand response, allowing the data center operator to increase battery output during designated periods and reduce electricity drawn from the grid.",
+    "Benan Energy said operational data showed that the system’s round-trip efficiency was nearly three percentage points higher than its conventional energy storage benchmark, although the company did not specify the benchmark technology or comparison conditions.",
+    "The manufacturer also released cell-level degradation data used in the project’s technology selection process. Its polyanionic sodium-ion cells recorded a capacity loss of just 2% after three years of calendar aging tests and retained 92% of their initial capacity after 5,200 charge-discharge cycles.",
+    "Based on these results, the company projects cell-level capacity retention of more than 80% after 20 years under modeled operating conditions. At the system level, taking into account the data center’s dispatch requirements and operating profile, projected capacity retention is approximately 76% after two decades.",
+    "Benan Energy said no noticeable capacity degradation had been observed during the project’s initial operating period."
+   ],
+   "lede": "Benan Energy has deployed a 4.5 MW/9.44 MWh system combining electricity cost management with grid demand response.",
+   "tags": [
+    "china",
+    "industry",
+    "power"
+   ]
+  },
+  {
+   "url": "https://www.pv-magazine.com/2026/12/18/the-hydrogen-stream-hydro-x-ships-first-commercial-hydrogen-storage-units-to-japan/",
+   "title": "The Hydrogen Stream: Hydro X ships first commercial hydrogen storage units to Japan",
+   "source": "pv magazine",
+   "desk": "news",
+   "published": "2026-12-18T12:51:18+00:00",
+   "seen": "2026-12-18T13:54:47+00:00",
+   "cats": [
+    "Markets & Policy",
+    "Hydrogen"
+   ],
+   "description": "In other news, researchers at Texas Tech University have highlighted uncertainties surrounding underground hydrogen storage well integrity, while the UK government has outlined a more targeted hydrogen support strategy and Thyssenkrupp Nucera has reported a sharp decline in annual revenue.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://www.pv-magazine.com/wp-content/uploads/2026/12/Screenshot-2026-12-18-134725.png",
+   "paragraphs": [
+    "Researchers at Texas Tech University have found that evidence on well integrity in underground hydrogen storage (UHS) remains limited and, in some cases, contradictory. The five researchers, from the university’s Department of Petroleum Engineering, said the effects of hydrogen exposure on cement permeability and mechanical strength vary depending on material composition and experimental conditions, while the susceptibility of well casings to hydrogen embrittlement depends on steel grade and hydrogen pressure. Initial field demonstrations have shown promising results, including two storage cycles at the Rubensdorf demonstration site in Austria without indications of well completion leakage. However, uncertainties remain over long-term barrier durability, hydrogen-specific leak detection, and acceptance criteria, particularly in depleted oil and gas reservoirs where legacy wells could pose additional leakage risks. The review, published in Processes, stressed the need to distinguish between material degradation, loss of barrier performance, the formation of connected leakage pathways, and actual fluid migration. “Long-term barrier durability, hydrogen leak-detection thresholds, and hydrogen-specific acceptance criteria therefore remain priorities for UHS integrity management,” the researchers said.",
+    "The UK government has outlined plans to prioritize hydrogen projects that deliver the greatest economic and strategic value, launching a market consultation on its proposed support framework. The government said it is seeking industry feedback on how to streamline the allocation process and improve value for money. A potential third Hydrogen Allocation Round remains subject to funding decisions in the 2027 Spending Review. The government did not reiterate its previous target for low-carbon hydrogen production by 2030 and said it would pause work on Low Carbon Hydrogen certification until 2030.",
+    "Repsol and DHL Express have signed an agreement for the supply of approximately 6 million liters of sustainable aviation fuel (SAF) for DHL Express flights operating from Vitoria Airport in northern Spain. The Spanish energy company said the agreement marks the first SAF supply at the airport. Repsol will produce the fuel from waste feedstocks, including used cooking oil. The agreed volumes are additional to the minimum requirements under the European Union’s ReFuelEU Aviation regulation.",
+    "The French Alternative Energies and Atomic Energy Commission (CEA) and Adele Hydrogen have announced a partnership to advance anion exchange membrane (AEM) electrolysis technology, following tests of Adele Hydrogen’s electrodes by the French research organization. The partners plan to conduct long-duration tests in the coming months using a CEA-Liten AEM electrolyzer stack equipped with Adele Hydrogen electrodes. The aim is to develop a French-made AEM assembly, including the stack and electrodes, that combines performance and durability without relying on critical raw materials. CEA-Liten has also developed a stack architecture designed to optimize fluid flow and pressure control, enabling uniform cell operation and stable performance across a wide range of operating conditions."
+   ],
+   "lede": "In other news, researchers at Texas Tech University have highlighted uncertainties surrounding underground hydrogen storage well integrity, while the UK government has outlined a more targeted hydrogen support strategy…",
+   "tags": [
+    "industry",
+    "policy"
+   ]
+  },
+  {
+   "url": "https://electrek.co/2026/12/18/janus-battery-swap-system-for-electric-semi-trucks-gets-government-funding/",
+   "title": "Janus battery-swap system for electric semi trucks gets government funding",
+   "source": "Electrek",
+   "desk": "news",
+   "published": "2026-12-18T12:46:51+00:00",
+   "seen": "2026-12-18T13:54:47+00:00",
+   "cats": [
+    "News",
+    "battery swap",
+    "electric trucks",
+    "ev incentives",
+    "janus"
+   ],
+   "description": "Heavy-duty powertrain specialists Janus have made a name for themselves with clever engineering and great-looking trucks – this week, they...",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://electrek.co/wp-content/uploads/sites/3/2026/12/janus_MAIN.jpg?quality=82&strip=all&resize=1200,628",
+   "lede": "Heavy-duty powertrain specialists Janus have made a name for themselves with clever engineering and great-looking trucks – this week, they...",
+   "tags": [
+    "policy",
+    "transport"
+   ]
+  },
+  {
+   "url": "https://www.pv-magazine.com/2026/12/18/chinese-pv-industry-brief-shanghai-hubei-allocate-2134-7-gwh-of-solar-power-in-2027-mechanism-price-auctions/",
+   "title": "Chinese PV Industry Brief: Shanghai, Hubei allocate 2,134.7 GWh of solar power in 2027 mechanism price auctions",
+   "source": "pv magazine",
+   "desk": "news",
+   "published": "2026-12-18T12:41:52+00:00",
+   "seen": "2026-12-18T13:54:47+00:00",
+   "cats": [
+    "Markets & Policy",
+    "China",
+    "Utility-scale"
+   ],
+   "description": "Shanghai and Hubei have awarded 2,134.7 GWh of solar electricity under their 2027 renewable energy mechanism price auctions, selecting a combined 86,565 PV projects. The clearing prices were CNY 0.390/kWh ($0.0574/kWh) in Shanghai and CNY 0.360/kWh ($0.0529/kWh) in Hubei.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://www.pv-magazine.com/wp-content/uploads/2025/03/freeman-zhou-oV9hp8wXkPE-unsplash.jpg",
+   "paragraphs": [
+    "China’s State Power Investment Corp. (SPIC) launched its 2027 framework procurement tenders for 7.6 GW of solar modules and 7 GW of inverters on Dec. 14. The module tender covers 6 GW of tunnel oxide passivated contact (TOPCon) modules, 1 GW of back-contact (BC) modules, and 600 MW of heterojunction (HJT) modules. Minimum conversion efficiencies are set at 23.5% for BC modules and 23.2% for HJT products. The inverter tender covers 6 GW of string inverters rated at 400 kW or higher and 1 GW of units rated at 300 kW or higher. SPIC also launched a separate 7 GW tender for solar mounting systems, including fixed steel structures and single-axis trackers.",
+    "CCCC Third Harbor Engineering said a consortium it leads has secured an engineering, procurement and construction (EPC) contract for China General Nuclear Power Group’s Tuci offshore solar project in Xiangshan county, Zhejiang province. The project will have 200 MW of AC capacity and 260.26 MW of DC capacity and will be co-located with an operational 300 MW offshore wind farm. The development will comprise 308 offshore PV platforms, with construction scheduled to take 365 days.",
+    "Tongwei said it has started mass production of its TNC 2.0 FULLX G12R-48 residential TOPCon modules at its manufacturing facility in Nantong, Jiangsu province. The modules measure 1,762 mm × 1,134 mm and deliver up to 490 W of power output, with a conversion efficiency of 24.5%. They feature 360-degree passivation and high-density cell packing technologies. Tongwei first unveiled the product at a trade show in the United Kingdom in September.",
+    "Shanghai Xingyi Xinneng Technology has partnered with Shanghai Jiao Tong University and other institutions to launch a research and development project focused on flexible perovskite solar arrays for space-based computing platforms in the 100 kW class. The project aims to develop an engineering prototype with a surface area of at least 10 square meters, assess the feasibility of scaling the array to more than 600 square meters, and validate its performance in orbit aboard commercial satellites.",
+    "This content is protected by copyright and may not be reused. If you want to cooperate with us and would like to reuse some of our content, please contact: [email protected]."
+   ],
+   "lede": "Shanghai and Hubei have awarded 2,134.7 GWh of solar electricity under their 2027 renewable energy mechanism price auctions, selecting a combined 86,565 PV projects.",
+   "tags": [
+    "china",
+    "industry",
+    "policy",
+    "power"
+   ]
+  },
+  {
+   "url": "https://www.energy-storage.news/interview-bw-esss-erik-stromso-expansion-macse-returns-bess-supplier-consolidation/",
+   "title": "Interview: BW ESS’s Erik Strømsø on expansion, MACSE returns and BESS supplier consolidation",
+   "source": "Energy-Storage.news",
+   "desk": "news",
+   "published": "2026-12-18T12:36:36+00:00",
+   "seen": "2026-12-18T13:54:47+00:00",
+   "cats": [
+    "Features",
+    "Interviews",
+    "bw ess",
+    "EnergyStorageEurope",
+    "france",
+    "germany",
+    "italy",
+    "macse"
+   ],
+   "description": "We catch up with the CEO of BESS owner-operator BW ESS Erik Strømsø following a busy 2026, with the company now among Europe’s leading owner-operators.",
+   "ftries": 1,
+   "lede": "We catch up with the CEO of BESS owner-operator BW ESS Erik Strømsø following a busy 2026, with the company now among Europe’s leading owner-operators.",
+   "tags": [
+    "power"
+   ]
+  },
+  {
+   "url": "https://www.pv-magazine.com/2026/12/18/unipers-first-uk-solar-farm-enters-commercial-operation-in-staffordshire/",
+   "title": "Uniper’s first UK solar farm enters commercial operation in Staffordshire",
+   "source": "pv magazine",
+   "desk": "news",
+   "published": "2026-12-18T12:33:31+00:00",
+   "seen": "2026-12-18T13:54:47+00:00",
+   "cats": [
+    "Applications & Installations",
+    "Uncategorized",
+    "Utility-scale"
+   ],
+   "description": "The 21 MW Totmonslow solar farm is the first of two Uniper solar projects in the Midlands to enter commercial operations. The German energy company previously owned the last operational UK coal-fired power station Ratcliffe-on-Soar.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://www.pv-magazine.com/wp-content/uploads/2026/12/Uniper-totmonslow-solar-farm_WEB.jpg",
+   "paragraphs": [
+    "Uniper’s first UK solar farm has entered commercial operation in Staffordshire, two years after it started decommissioning work at Britain’s last coal-fired power station – Ratcliffe on Soar.",
+    "The 21 MW Totmonslow solar farm is now able to export its full available output to the National Grid distribution network.",
+    "Construction at Totmonslow solar farm began in 2025 as one of two utility-scale projects announced by Uniper in the Midlands, alongside the 44 MW Tamworth solar farm, also in Staffordshire.",
+    "Uniper would not comment on the full scale of its UK solar pipeline, although a company spokesperson told pv magazine that the United Kingdom “remains and important market for Uniper, with further solar and onshore wind projects in development.” Other known pipeline projects include the developer’s first solar project in Scotland, the 69 MW Berryhill solar farm located north of Dundee, which has been jointly developed with UK-based partner Solar2.",
+    "In a press release, Iulia Tica, CEO of Uniper Renewables, said: “With Totmonslow now in commercial operation, we are expanding our renewable generation portfolio in the UK, complementing our established flexible generation business.”",
+    "Uniper’s existing UK portfolio includes five gas fired power stations, one gas-oil power plant, a fast-cycle gas storage facility, two high pressure gas pipelines, and regasification capacity at the Grain LNG terminal in Kent. The company is also progressing carbon capture and storage and hydrogen projects, alongside its solar and onshore wind pipeline.",
+    "This content is protected by copyright and may not be reused. If you want to cooperate with us and would like to reuse some of our content, please contact: [email protected]."
+   ],
+   "lede": "The 21 MW Totmonslow solar farm is the first of two Uniper solar projects in the Midlands to enter commercial operations. The German energy company previously owned the last operational UK coal-fired power station Ratcliffe-on-Soar.",
+   "tags": [
+    "power"
+   ]
+  },
+  {
+   "url": "https://www.carbonbrief.org/what-the-democratic-republic-of-the-congos-2035-climate-pledge-means-for-forests",
+   "title": "What the Democratic Republic of the Congo’s 2035 climate pledge means for forests",
+   "source": "Carbon Brief",
+   "desk": "news",
+   "published": "2026-12-18T12:10:52+00:00",
+   "seen": "2026-12-18T13:54:47+00:00",
+   "cats": [
+    "Uncategorized",
+    "Climate pledge",
+    "Democratic Republic of Congo",
+    "DRC",
+    "Emissions",
+    "forests",
+    "Greenhouse gas emissions",
+    "Nationally Determined Contributions"
+   ],
+   "description": "The Democratic Republic of the Congo (DRC) has pledged to cut its greenhouse gas emissions by 21% by 2035.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://www.carbonbrief.org/wp-content/uploads/2026/12/2F8RKJJ.webp",
+   "paragraphs": [
+    "The country submitted a new UN climate pledge – called a “ nationally determined contribution ”, or NDC – during COP31 in November.",
+    "Most countries have by now submitted a 2035 NDC, almost two years after the near-universally missed UN deadline.",
+    "The DRC’s pledge says it will reduce emissions by 21% compared to a “business-as-usual” future scenario of emissions rising without new climate policies to stem them.",
+    "This represents a cumulative saving of around 700m tonnes of carbon dioxide by 2035, with most of its emissions-cutting efforts focused on tackling forest loss.",
+    "The climate-vulnerable nation produces few emissions from fossil fuel and industry, but high amounts from deforestation across its vast forested area.",
+    "The level of ambition in the DRC’s target is not “satisfactory”, a Congo basin researcher tells Carbon Brief.",
+    "The DRC is a megadiverse country that holds 60% of the Congo basin forest, the world’s second-largest tropical rainforest.",
+    "Based on emissions from fossil fuels and industry, the nation has the world’s lowest per-capita carbon emissions.",
+    "But, factoring in land-use emissions, it is a significant emitter due to deforestation and forest degradation."
+   ],
+   "lede": "The Democratic Republic of the Congo (DRC) has pledged to cut its greenhouse gas emissions by 21% by 2035.",
+   "tags": [
+    "policy"
+   ]
+  },
+  {
+   "url": "https://www.pv-magazine.com/2026/12/18/polands-solar-capacity-to-overtake-coal-in-2027/",
+   "title": "Poland’s solar capacity to overtake coal in 2027",
+   "source": "pv magazine",
+   "desk": "news",
+   "published": "2026-12-18T11:03:32+00:00",
+   "seen": "2026-12-18T13:54:47+00:00",
+   "cats": [
+    "Markets & Policy",
+    "Batteries",
+    "Commercial & industrial",
+    "Energy Storage",
+    "Europe",
+    "Highlights",
+    "Poland",
+    "Residential"
+   ],
+   "description": "Analysis by GlobalData forecasts Poland's solar capacity to grow at a compound annual growth rate of around 8% to 2035, with growth to be led by larger-scale market segments.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://www.pv-magazine.com/wp-content/uploads/2026/02/aliaksandra-yadzeshka-JdtTYa5EIMo-unsplash.jpg",
+   "paragraphs": [
+    "Solar energy in Poland is forecast to overtake coal as the country’s largest source of installed capacity in 2027, according to analysis by GlobalData.",
+    "The consultancy says Poland is “undertaking one of Europe’s largest coal-to-clean power transitions”, with solar capacity expected to more than double between 2025 and 2035. Over the same time period, coal capacity is forecast to decline by more than a third.",
+    "Attaurrahman Ojindaram Saibasan, Power Analyst at GlobalData, said solar has become the defining growth technology in Poland, with capacity growing at a compound annual growth rate of more than 40% during 2020 to 2025.",
+    "Saibasan told pv magazine Poland’s solar story so far has “really been a rooftop story”, with households driving the first wave of deployment thanks to generous net metering and residential solar and storage grant schemes.",
+    "While prosumers currently account for roughly half of installed solar capacity, Saibasan said the market segment began to change after net billing replaced net metering. “We expect steady, rather than explosive, growth in residential rooftops, with far more systems sold together with storage,” he predicted.",
+    "Looking over the forecast period, Saibasan said future growth in Poland’s solar market will be driven by the utility-scale and commercial and industrial market segments.",
+    "“Manufacturers are increasingly looking at on-site solar and corporate power purchase agreements to manage energy costs and meet decarbonisation goals,” Saibasan explained. “On the utility side, we see a shift toward hybrid projects, with solar sharing a grid connection with wind or batteries, and plants built on former coal sites.”",
+    "Saibasan said the grid stands as Poland’s biggest obstacle as its solar build-out continues, with a large queue of solar, wind and storage projects waiting for connections.",
+    "“The amendment to the grid connection law that took effect in April 2026 is a good step as it lets more projects share grid connections and cuts down on speculative applications,” he said.",
+    "GlobalData is expecting Poland’s solar capacity to grow at a compound annual growth rate of around 8% to 2035. Saibasan added this forecast is assuming battery storage keeps scaling up alongside solar."
+   ],
+   "lede": "Analysis by GlobalData forecasts Poland's solar capacity to grow at a compound annual growth rate of around 8% to 2035, with growth to be led by larger-scale market segments.",
+   "tags": [
+    "policy",
+    "power"
+   ]
+  },
+  {
+   "url": "https://www.volts.wtf/p/catching-up-with-us-green-banks",
+   "title": "Catching up with US green banks",
+   "source": "Volts",
+   "desk": "analysis",
+   "published": "2026-12-18T11:03:24+00:00",
+   "seen": "2026-12-18T13:54:47+00:00",
+   "byline": "David Roberts",
+   "description": "A conversation with Dan Adler and Bennett Byerley of Green Bank 50.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://substackcdn.com/image/fetch/$s_!CsJ2!,w_1200,h_600,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-video.s3.amazonaws.com%2Fvideo_upload%2Fpost%2F223282934%2F28f21879-a227-460f-ac19-34aa45e6d27a%2Ftranscoded-1796658682.png",
+   "paragraphs": [
+    "Green banks are one of the cleverest tools in clean energy policy: put public money in once, lend it out, get it back, lend it again. The Inflation Reduction Act was supposed to scale them up nationwide, until the Trump administration froze the money. Dan Adler and Bennett Byerley of the US Green Bank 50 explain what these small lenders have done since, how they reach communities banks ignore, and how a future Congress could build something harder to kill.",
+    "Unfortunately, the vast bulk of that money was never released. The Trump EPA froze the Greenhouse Gas Reduction Fund (GGRF) in early 2025; the money is still sitting at Citibank while the lawsuit makes its way, probably, to the Supreme Court.",
+    "That sounds nice, but it raises some questions. How much of that private money would have shown up anyway and how much did green banks actually unlock? Can a field this small scale up without a federal backstop? What might green banks want from the next Democratic administration, if there is one?",
+    "To explore these questions, I’ve got the coalition’s executive director, Dan Adler, a longtime figure in California clean energy finance, and its COO, Bennett Byerley, with me today. Let’s get into it.",
+    "AP: Trump wants the Supreme Court to let his EPA cancel billions in Biden-era climate grants",
+    "David Roberts: With no further ado, Dan Adler, Bennett Byerley, welcome to Volts. Thank you so much for coming.",
+    "David Roberts: All right. So let’s start with some basics. I described what a green bank is in the intro, but I will confess that I still am slightly hazy on what counts. So maybe Dan, let’s just start with you. I think when most people think of green banks, they think of something quasi-public, quasi-governmental, but that’s not always true. Is there a set definition or some sort of council that decides whether you are a green bank or not, or is it more informal? Basically what counts as a green bank? What kinds of animals fall under that phylum? I don’t know if I used that word right.",
+    "Dan Adler: I have always been confused by that one. They are defined by their actions, and you’re right that they are public and quasi-public with the mission of mobilizing capital for clean energy projects that benefit their communities. They take a variety of forms. Some have been around for 15 or more years. Others were created really to take advantage of the Greenhouse Gas Reduction Fund and the IRA.",
+    "But their basic mission is to organize capital and particularly do a lot of the early development work to make sure that projects are sufficiently de-risked, communities are aligned, developers are in place, and some of the early challenges are addressed so that there can be this partnership with the next phase of finance, and that can come from commercial lenders.",
+    "Increasingly, we’re seeing it coming from community development finance institutions and credit unions, which is a great natural partnership. So it’s a combination of orientation to the mission, getting clean energy assets financed with a strong emphasis on equity and support for communities that are underserved at this point, but providing a lot of technical assistance to make sure the projects mature and a lot of community alignment, and then building the ecosystem from there so that we can continuously recycle these funds (they are revolving funds by nature) and find access to scale capital in a variety of forms. So the GGRF was one example, but there’s tremendous appetite for financing these assets, and green banks are..."
+   ],
+   "lede": "A conversation with Dan Adler and Bennett Byerley of Green Bank 50.",
+   "tags": [
+    "policy"
+   ]
+  },
+  {
+   "url": "https://www.pv-magazine.com/2026/12/18/ampyr-distributed-energy-acquires-controlling-stake-in-ortus-energy-ireland/",
+   "title": "Ampyr Distributed Energy acquires controlling stake in Ortus Energy Ireland",
+   "source": "pv magazine",
+   "desk": "news",
+   "published": "2026-12-18T10:36:35+00:00",
+   "seen": "2026-12-18T13:54:47+00:00",
+   "cats": [
+    "Markets & Policy",
+    "Acquisition",
+    "Commercial & industrial",
+    "Ireland"
+   ],
+   "description": "Ampyr Distributed Energy plans to establish a dedicated Irish business for funded power purchase agreements using Ortus’ knowledge of the Irish C&I market.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://www.pv-magazine.com/wp-content/uploads/2026/07/commercial-solar-bernd-dittrich-unsplash-scaled.jpg",
+   "paragraphs": [
+    "Ampyr Distributed Energy (ADE) has expanded into Ireland, having completed its acquisition of Ortus Energy, a London-headquartered company operating in Ireland and the UK.",
+    "London-based ADE offers fully funded onsite energy to commercial customers in Europe via power purchase agreements (PPAs) and has worked on more than 150 sites.",
+    "Distributed energy enables businesses to reduce their costs and have more say in how they use their onsite energy source, ADE’s website says, claiming that no upfront capital is required.",
+    "Backed by investment firm Stonepeak, the company has more than 200 MW of contracted capacity in Europe.",
+    "Now, it is bringing its distributed PPA model to Irish customers, taking advantage of Ortus Energy’s experience of offering a similar product for commercial rooftop projects in the UK and Ireland through its partnership with SSE Energy Solutions.",
+    "Ireland’s pharmaceuticals, manufacturing, and technology businesses represent a significant opportunity for energy PPAs, said John Behan, CEO of ADE.",
+    "“Ireland is a market we have been following closely for some time. The fundamentals are attractive: a strong commercial and industrial customer base, growing demand for onsite renewable energy and significant scope for further deployment.”",
+    "He added that the Ortus team has strong customer relationships, local market expertise and a compelling pipeline of projects. “Combining that expertise with our capital and operational capabilities will enable us to accelerate delivery and scale the business,” the ADE CEO said.",
+    "“Our strategy is to build a leading European distributed energy platform, investing in markets where we see long-term demand and working with teams that understand how to deliver. This acquisition is a natural progression of that strategy.”",
+    "ADE’s controlling stake means Ortus will transition to its brand but will retain its management. Ortus Energy Ireland managing director Andrew Marsden said the company’s commitment to customers remains unchanged."
+   ],
+   "lede": "Ampyr Distributed Energy plans to establish a dedicated Irish business for funded power purchase agreements using Ortus’ knowledge of the Irish C&I market.",
+   "tags": [
+    "policy",
+    "power"
+   ]
+  },
+  {
+   "url": "https://www.energy-storage.news/gigawatt-hour-scale-projects-and-growth-outside-of-china-defined-2026-in-battery-storage-benchmark-says/",
+   "title": "Gigawatt-hour-scale projects and growth outside of China defined 2026 in battery storage, Benchmark says",
+   "source": "Energy-Storage.news",
+   "desk": "news",
+   "published": "2026-12-18T10:03:27+00:00",
+   "seen": "2026-12-18T13:54:47+00:00",
+   "cats": [
+    "News",
+    "benchmark mineral intelligence",
+    "china",
+    "data centre",
+    "deployment figures",
+    "forecasts",
+    "market research",
+    "trends"
+   ],
+   "description": "This year saw a wave of gigawatt-hour-scale battery storage projects built in ten different countries, with total storage deployments expected to rise 34% from 2025 figures.",
+   "ftries": 1,
+   "lede": "This year saw a wave of gigawatt-hour-scale battery storage projects built in ten different countries, with total storage deployments expected to rise 34% from 2025 figures.",
+   "tags": [
+    "china",
+    "power"
+   ]
+  },
+  {
+   "url": "https://www.pv-magazine.com/2026/12/18/japan-funds-perovskite-control-and-battery-inspection-startup-studies/",
+   "title": "Japan funds perovskite control and battery inspection startup studies",
+   "source": "pv magazine",
+   "desk": "news",
+   "published": "2026-12-18T10:01:00+00:00",
+   "seen": "2026-12-18T13:54:47+00:00",
+   "cats": [
+    "Research & Development",
+    "Modules",
+    "perovskites"
+   ],
+   "description": "Japan's New Energy and Industrial Technology Development Organization (NEDO) says it has selected five startup and small-business projects for feasibility funding, including a perovskite module control system and X-ray CT inspection for stationary batteries.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://www.pv-magazine.com/wp-content/uploads/2020/01/1024px-Muza_Kawasaki2.jpg",
+   "paragraphs": [
+    "NEDO, Japan’s state-backed research agency, has selected five of 16 proposals in the second fiscal 2026 round of its New Energy SME/Startup Support Program. Each covers a different field: solar, small hydro, biomass, hydrogen and battery storage.",
+    "In solar, Tokyo-based EBOSI will study a high-performance, high-durability control system for perovskite solar modules.",
+    "In storage, Zodiac, a small Hamamatsu-based 3D image-processing and measurement software company founded in 2003, will develop X-ray CT technology to quantify the internal 3D structure of stationary batteries without dismantling them, and to verify how that structure correlates with performance.",
+    "The other three projects are an automated design tool to maximize the efficiency of small-hydro turbines from Calmarion, a microalgae-based system from Novelgen that recovers nitrogen and phosphorus from biomass digestate, and a water electrolysis system from Qolombo Elements that converts the anode reaction to cut power use.",
+    "Larger phases of the program offer up to JPY 150 million for practical-application R&D. In a separate notice the same day, NEDO said the second fiscal 2026 round of its Future-Type New Energy Demonstration Program, which offers up to JPY 300 million per project, received two proposals and selected none.",
+    "Japan’s 7th Strategic Energy Plan, approved in February 2025, targets about 20 GW of cumulative perovskite solar capacity by 2040.",
+    "Most of NEDO’s perovskite funding goes through much larger programs under the Green Innovation Fund. In May, the agency reopened its call for single-junction perovskite mass-production projects, following a tandem perovskite call in October 2025. NEDO also published design and construction guidelines for flexible solar installations in March. In September, Japan said it would exclude silicon solar from new subsidies and prioritize perovskite.",
+    "This content is protected by copyright and may not be reused. If you want to cooperate with us and would like to reuse some of our content, please contact: [email protected]."
+   ],
+   "lede": "Japan's New Energy and Industrial Technology Development Organization (NEDO) says it has selected five startup and small-business projects for feasibility funding, including a perovskite module control system and X-ray…",
+   "tags": [
+    "industry",
+    "power"
+   ]
+  },
+  {
+   "url": "https://www.energy-storage.news/enbw-luxcara-juniz-tesvolt-envision-advance-3-5gw-4-5-hour-germany-bess-2027-fid-deadline/",
+   "title": "EnBW, Luxcara and ju:niz, Tesvolt & Envision advance 3.5GWh of 4/5-hour German BESS ahead of 2027 FID deadline",
+   "source": "Energy-Storage.news",
+   "desk": "news",
+   "published": "2026-12-18T09:54:17+00:00",
+   "seen": "2026-12-18T13:54:47+00:00",
+   "cats": [
+    "News",
+    "enbw",
+    "envision",
+    "germany",
+    "ju:niz",
+    "ldes",
+    "luxcara",
+    "storagegermany"
+   ],
+   "description": "A flurry of Germany project news: EnBW has taken FID on a 2.7GWh BESS, Luxcara is proceeding to construction on a 600MWh one, while ju:niz Energy, Tesvolt & Envision have reached RTB on a 240MWh system.",
+   "ftries": 1,
+   "lede": "A flurry of Germany project news: EnBW has taken FID on a 2.7GWh BESS, Luxcara is proceeding to construction on a 600MWh one, while ju:niz Energy, Tesvolt & Envision have reached RTB on a 240MWh system.",
+   "tags": [
+    "power"
+   ]
+  },
+  {
+   "url": "https://www.energymonitor.ai/news/recurrent-energy-starts-operations-arizona-projects/",
+   "title": "Recurrent Energy starts operations at two Arizona energy projects",
+   "source": "Energy Monitor",
+   "desk": "news",
+   "published": "2026-12-18T09:25:44+00:00",
+   "seen": "2026-12-18T13:54:47+00:00",
+   "cats": [
+    "News"
+   ],
+   "description": "Recurrent Energy has announced that two projects in Maricopa County, Arizona, have reached commercial operation.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://www.energymonitor.ai/wp-content/uploads/sites/2/2026/12/BESS-EM-18-12-26.jpg",
+   "paragraphs": [
+    "Recurrent Energy, a US-based subsidiary of Canadian Solar, has announced that two projects in Maricopa County, Arizona, have reached commercial operation.",
+    "The Papago photovoltaic (PV) project has a capacity of 150MWac of solar generation, while the Desert Bloom battery energy storage system (BESS) project provides 600MWh of energy storage.",
+    "Combine business intelligence and editorial excellence to reach engaged professionals across 36 leading media platforms.",
+    "According to the company, the projects are expected to generate tax revenue for the local community and support grid reliability.",
+    "Recurrent Energy CEO Dylan Marx said: “The commercial operation of these projects demonstrates Recurrent Energy’s ability to execute complex projects across technologies and markets, combining solar generation, advanced energy storage, and strong customer partnerships.",
+    "“These projects reinforce our US operating capabilities and our commitment to disciplined growth and reliable, sustainable energy infrastructure.”",
+    "The company develops, contracts, finances, constructs, and operates large-scale solar and energy storage assets.",
+    "Last month, Recurrent Energy confirmed that the Court Barton Solar Farm in South Devon had begun commercial operation.",
+    "The 20MWp facility is expected to generate enough clean electricity to supply approximately 8,500 homes each year. It is also projected to avoid more than 6,200t of CO₂ emissions annually, equivalent to removing around 1,300 cars from the road, stated the company.",
+    "The Court Barton Solar Farm is also anticipated to deliver more than 60% Biodiversity Net Gain (BNG), supporting habitat enhancement and local biodiversity."
+   ],
+   "lede": "Recurrent Energy has announced that two projects in Maricopa County, Arizona, have reached commercial operation.",
+   "tags": [
+    "policy",
+    "power"
+   ]
+  },
+  {
+   "url": "https://www.pv-magazine.com/2026/12/18/uk-startup-raises-2-4-million-for-ai-powered-solar-forecasting/",
+   "title": "UK startup raises £2.4 million for AI-powered solar forecasting",
+   "source": "pv magazine",
+   "desk": "news",
+   "published": "2026-12-18T09:24:20+00:00",
+   "seen": "2026-12-18T13:54:47+00:00",
+   "cats": [
+    "Technology & Products",
+    "Commercial & industrial",
+    "Highlights",
+    "UK",
+    "Utility-scale"
+   ],
+   "description": "SKAIY founders say its forecasting technology, combining ground-based sky cameras and AI to predict changes in solar generation up to an hour ahead, is currently being installed across more than 500 MW of solar capacity.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://www.pv-magazine.com/wp-content/uploads/2026/12/Skaiy-Team-scaled.jpg",
+   "paragraphs": [
+    "The funding round brings together venture capital and climate investment firms, several exited technology founders and the former CEOs of Centrica and Scottish and Southern Energy. It arrives alongside a £500,000 grant from the Innovate UK Growth Catalyst programme, geared towards supporting innovation-focused businesses.",
+    "SKAIY’s technology is designed to help manage the growing volatility of solar generation. It combines AI with ground-based sky cameras to anticipate sudden changes in solar output, providing forecasts from less than five minutes to 60 minutes ahead.",
+    "The company says these forecasts can help energy traders, asset owners, battery optimisers and electricity network operators manage renewable generation and reduce the costs associated with forecasting errors.",
+    "“Patent-pending hardware images the sky above the array every minute, computer vision tracks the approaching clouds, and deep learning models trained end-to-end fuse this with multimodal data to predict what the site will generate next,” explained SKAIY co-founder and CEO Tasmiat Rahman.",
+    "Rahman told pv magazine that SKAIY is currently installing its technology across more than 500 MW of solar capacity, with further expansion planned across Europe and Asia.",
+    "“In these markets, rising imbalance prices are driving up energy bills, and more accurate short-term solar forecasts cut those costs for asset owners, grid operators and ultimately consumers,” he said.",
+    "According to the company, early deployments have demonstrated materially improved forecast accuracy compared with conventional approaches, particularly during rapid changes in solar generation.",
+    "“Over time, SKAIY plans to extend its technology, creating a real-time predictive intelligence layer connecting physical energy assets with electricity markets.” it says.",
+    "The growing importance of this technology comes as electricity systems become increasingly dependent on weather-driven generation. According to SKAIY, the UK’s national energy system operator NESO now spends more than £2 billion annually balancing the electricity grid.",
+    "Rahmad added that the company believes its real-time intelligence “will become an essential part of how future electricity systems operate”."
+   ],
+   "lede": "SKAIY founders say its forecasting technology, combining ground-based sky cameras and AI to predict changes in solar generation up to an hour ahead, is currently being installed across more than 500 MW of solar capacity.",
+   "tags": [
+    "power"
+   ]
+  },
+  {
+   "url": "https://www.energy-storage.news/making-the-most-of-every-ray-the-next-chapter-of-solar-and-energy-storage/",
+   "title": "Making the Most of Every Ray: The Next Chapter of Solar and Energy Storage",
+   "source": "Energy-Storage.news",
+   "desk": "news",
+   "published": "2026-12-18T08:46:07+00:00",
+   "seen": "2026-12-18T13:54:47+00:00",
+   "cats": [
+    "News",
+    "grid-forming",
+    "huawei",
+    "inverter",
+    "pcs",
+    "renewables integration",
+    "solar"
+   ],
+   "description": "The convergence of solar, storage and grid-supporting technologies is reshaping how clean electricity is generated, managed and delivered.",
+   "ftries": 1,
+   "lede": "The convergence of solar, storage and grid-supporting technologies is reshaping how clean electricity is generated, managed and delivered.",
+   "tags": [
+    "power"
+   ]
+  },
+  {
+   "url": "https://www.energy-storage.news/solar-energy-corporation-of-india-invites-bids-for-solar-plus-storage-with-4-8gwh-bess-capacity-in-ladakh/",
+   "title": "Solar Energy Corporation of India invites bids for solar-plus-storage with 4.8GWh BESS capacity in Ladakh",
+   "source": "Energy-Storage.news",
+   "desk": "news",
+   "published": "2026-12-18T08:32:32+00:00",
+   "seen": "2026-12-18T13:54:47+00:00",
+   "cats": [
+    "News",
+    "build own operate",
+    "competitive solicitation",
+    "india",
+    "ists",
+    "seci",
+    "solar pv",
+    "solar-plus-storage"
+   ],
+   "description": "SECI has invited bids to develop 1,200MW of solar integrated with 1,200MW/4,800MWh of battery storage at Pang in Leh district, Ladakh.",
+   "ftries": 1,
+   "lede": "SECI has invited bids to develop 1,200MW of solar integrated with 1,200MW/4,800MWh of battery storage at Pang in Leh district, Ladakh.",
+   "tags": [
+    "power"
+   ]
+  },
+  {
+   "url": "https://www.canarymedia.com/articles/solar/new-tariffs-first-solar-prices",
+   "title": "New tariffs won’t hit First Solar, but it’s raising panel prices anyway",
+   "source": "Canary Media",
+   "desk": "news",
+   "published": "2026-12-18T08:30:00+00:00",
+   "seen": "2026-12-18T13:54:47+00:00",
+   "description": "The domestic solar manufacturing giant sees room for higher prices as Section 232 duties raise costs for its silicon-based competitors.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://img.canarymedia.com/content/uploads/First-Solar-logo-on-phone_GettyImages-2287299576.jpg?auto=compress%2Cformat&crop=focalpoint&fit=crop&fp-x=0.5&fp-y=0.5&h=630&q=82&w=1200&s=f553b1e759ab2ed351ddbc9f19cd241f",
+   "paragraphs": [
+    "Earlier this month, a new era of solar trade protectionism took hold in the U.S., as the federal government set price floors for imported silicon-based panels and their precursor materials.",
+    "Ostensibly, these tariffs represent a trade-off on behalf of the public good: American consumers shoulder higher costs in exchange for long-term progress toward industrial self-sufficiency in this strategically vital technology.",
+    "For First Solar, the tariffs create cash for the taking. The Tempe, Arizona–based firm survived the hard years when nearly all U.S. solar manufacturers succumbed to cheap imports from China. The publicly traded company, with a nearly $ 15 billion market cap, did so by avoiding the silicon-based solar panels that China came to dominate and instead focusing on a cadmium-telluride-based thin-film technology.",
+    "Now, as the recently launched Section 232 tariffs enforce minimum import prices for silicon-based solar products, even domestic module makers have to pay more for imported silicon cells, and domestic cell makers have to pay more for imported silicon wafers. In contrast, the tariffs had no direct cost implications for First Solar’s silicon-free panels. The company is charging more anyway.",
+    "“ Since the announcement of 232, we have revised and increased our pricing,” CEO Mark Widmar told investors on a third-quarter earnings call.",
+    "Prior to Section 232, First Solar had been selling modules in the U.S. at around 36 cents per watt, the company reported. Stock analyst Philip Shen commented on the call that silicon module prices were rising by 10 to 20 cents per watt, and asked about First Solar’s pricing strategy going forward. Widmar replied, ​ “ If crystalline silicon stays in the range that you referenced, then that gives us quite a bit of opportunity to improve pricing dynamics for our technology.”",
+    "Kevin Smith, CEO of solar developer Cypress Creek Energy, has done business with First Solar, most notably to buy 3 million of its panels for the enormous Steel River solar plant in Arkansas. Smith described Widmar as a smart operator with a duty to maximize shareholder value.",
+    "“ If they have the ability to add some additional value because the competition’s prices have gone up, then they’re going to take advantage of that,” Smith said. ​ “ You know, that’s just kind of the way it works.”",
+    "Indeed, that is how it works — it’s common practice for domestic producers to raise prices in response to tariffs on imports, even if the cost of producing their goods has not changed. But it’s worth clarifying that even as voters demanded greater affordability in the November election, the U.S. embrace of solar protectionism is making all solar products more expensive in the country, not just the standard silicon stuff.",
+    "Widmar and others who support U.S. solar tariffs argue that higher hardware costs — which are ultimately just one part of the cost of building solar plants — are worth accepting to secure lasting benefits, like ensuring that factories can open and thrive here over the years."
+   ],
+   "lede": "The domestic solar manufacturing giant sees room for higher prices as Section 232 duties raise costs for its silicon-based competitors.",
+   "tags": [
+    "industry",
+    "policy",
+    "power"
+   ]
+  },
+  {
+   "url": "https://www.canarymedia.com/articles/data-centers/off-grid-gas-plants-map-us",
+   "title": "Data centers are fueling a boom in off-grid gas plants. Here’s where.",
+   "source": "Canary Media",
+   "desk": "news",
+   "published": "2026-12-18T08:30:00+00:00",
+   "seen": "2026-12-18T13:54:47+00:00",
+   "description": "In their rush to get online, more data centers are turning to gas plants built just for them — especially in regions that produce a lot of the fuel.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://img.canarymedia.com/content/uploads/COTW-gas-plants-for-data-centers.png?auto=compress%2Cformat&crop=focalpoint&fit=crop&fp-x=0.5&fp-y=0.5&h=630&q=80&w=1200&s=ec9ae20fcdf01fa1860287215e3ecce1",
+   "paragraphs": [
+    "In their hurry to satiate the AI boom’s computing needs, many companies are looking to skip the line for grid connection and instead rely on gas-fired power plants built expressly for their data centers. A new report by the Environmental Integrity Project identifies 130 proposals for these ​ “ behind-the-meter” gas plants in the U.S. — 76 % more than there were in the watchdog group’s analysis this past spring.",
+    "It’s unlikely that all these plans will come to fruition: The mad dash to profit from the AI boom has spurred a number of proposals that are likely more wishful thinking than reality — after all, actually building a multibillion-dollar power plant is harder than announcing one.",
+    "But still, the proposals are alarming for those of us who value clean air and climate action. Gas is already a dirty fuel, and a supply chain crunch has lots of developers reaching for less-efficient, even more polluting types of turbines. The Environmental Integrity Project says that if all 130 of the plants above are built, they could emit more planet-warming pollution each year than Canada did in 2024. They’ll also spew lots of pollutants that contribute to smog and lung disease.",
+    "Some states will bear more of the brunt of these behind-the-meter facilities than others. Projects are concentrated in areas that produce a lot of natural gas, like Appalachia and Texas. The Lone Star State is far and away the top state for proposals, according to the Environmental Integrity Project. Texas has 53 data center gas plants planned within its borders; the state with the next most plans, Utah, has only 13 proposals.",
+    "There is a way to curb this explosion in gas power plans: Decision-makers could embrace policies that require data centers to procure clean power instead. It’s an idea that’s gaining momentum in some states — but it’ll need a whole lot more traction to actually keep emissions in check.",
+    "Help Canary Media keep publishing a chart every week by making a donation, which is currently being matched.",
+    "This site is protected by reCAPTCHA and the Google Privacy Policy and Terms of Service apply."
+   ],
+   "lede": "In their rush to get online, more data centers are turning to gas plants built just for them — especially in regions that produce a lot of the fuel.",
+   "tags": [
+    "power"
+   ]
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQbjR4dEhjVTFORjFEQjVCT2cxWUt0NkVXY0JmSjJqUTRYVDU4VnM0dC1VUEtYbXdxNkdkUTUzS3JzWnZlMFNmWFI0NHp6VURvTGd3OWlrTVZ5clpVV2pjZmNJU0taQUNFenhXZDRFZ1pGMGVJS3IxN1ZtNzVVTkdJMC1nTUpzWTA?oc=5",
+   "title": "COP28 Tripling Renewable Capacity Pledge 2026: Update",
+   "source": "IEA",
+   "desk": "analysis",
+   "published": "2026-12-18T08:00:00+00:00",
+   "seen": "2026-12-18T13:54:47+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true,
+   "tags": [
+    "policy"
+   ]
+  },
+  {
+   "url": "https://www.carbonbrief.org/revealed-uk-falls-170m-short-of-forest-finance-pledge-after-claiming-it-was-exceeded",
+   "title": "Revealed: UK falls £170m short of forest-finance pledge",
+   "source": "Carbon Brief",
+   "desk": "news",
+   "published": "2026-12-18T07:00:00+00:00",
+   "seen": "2026-12-18T13:54:47+00:00",
+   "cats": [
+    "Uncategorized",
+    "biodiversity finance",
+    "Carbon offsets",
+    "Climate finance",
+    "Deforestation",
+    "Finance",
+    "forests",
+    "Plants and forests"
+   ],
+   "description": "The UK has fallen nearly £170m short of a funding pledge to protect forests in developing countries, according to data…",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://www.carbonbrief.org/wp-content/uploads/2026/12/G4XY6W.jpg",
+   "paragraphs": [
+    "The UK has fallen nearly £170m short of a funding pledge to protect forests in developing countries, according to data obtained by Carbon Brief.",
+    "As part of its wider climate-finance goals, the government committed to spending at least £1.5bn from its foreign-aid budget on forest conservation between 2021 and 2026.",
+    "But official data acquired via freedom-of-information (FOI) requests reveals that this target was missed.",
+    "This is in spite of ministers stating in May that the government had hit and even “exceeded” its forest-finance target.",
+    "The UK has pledged to retain a “strong focus on nature” in its overseas spending, even as the aid budget is being reduced to historically low levels.",
+    "Yet, forest conservation projects in the Congo basin and other nature-related schemes are among those already undergoing cuts.",
+    "As part of its wider goal of providing £11.6bn of “climate finance” between 2021-22 and 2025-26, the UK pledged £3bn for “protecting and restoring nature”.",
+    "Within that £3bn, the Boris Johnson-led government said in 2021 it would set aside £1.5bn specifically to support a pledge made at COP26 to “halt and reverse forest loss and land degradation”.",
+    "This funding from the UK aid budget is all part of its obligation under UN climate treaties to financially support climate action in developing countries.",
+    "It is also considered part of the nation’s contribution to global biodiversity finance, which the UK and other developed countries have also pledged to provide."
+   ],
+   "lede": "The UK has fallen nearly £170m short of a funding pledge to protect forests in developing countries, according to data obtained by Carbon Brief."
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNVlVmTUdPTktYQTFWVEYtX2RFVXhwaGNDVkhrNTNqSnhERUVJRkpLOEtTc0x3dngycDVNQ0lIUlp1OU9SNEgtWW1zMVJFLWxKcnBZX2wzVXo0a2JfdUU1blJockQ2WGJTX2xONXgzbHNyUFU2aFcyVVg5TmRmMkFZQlhsekZrbDc4R21tTm9pNndFYkRMWDBfMmUwdnNqR19TaWlLLXJ6clB3R1ZubVVYVVltTXhTeFJZUUkxdkR3VGNYTURFTlpOWW94WQ?oc=5",
+   "title": "New podcast episode explores how the Age of Electricity, the Hormuz crisis and AI are affecting energy jobs",
+   "source": "IEA",
+   "desk": "analysis",
+   "published": "2026-12-18T07:00:00+00:00",
+   "seen": "2026-12-18T13:54:47+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQSDhFY2R0bV9xbXNybHFNLU5jcXNXcUhXcGVOcGExRG9NYnlVVDJyVzNZU3Z3LVZHdlhkdGdLYnZkX0JfSWJ1amlqREotaXB6ZlA1SHFFWGxrMTZkSDg1akJhc2dsYnNGS0ZOa3A4MWpzNWxiT05XRG1IbVRTdGlFb3RBMl94MmN3TXVmcUVzb0dfRjBsc09UUW1YbGpGb0tnUVhXRnBraVBldndub21vYkE1WVZJV05vMkNv?oc=5",
+   "title": "JPMorgan, BofA to help finance $21 billion Japan-backed US chip project",
+   "source": "Reuters",
+   "desk": "news",
+   "published": "2026-12-18T06:10:04+00:00",
+   "seen": "2026-12-18T13:54:47+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
   {
    "url": "https://www.pv-magazine.com/2026/12/18/recovery-remains-elusive/",
    "title": "Recovery remains elusive",
@@ -68,6 +700,28 @@
     "policy",
     "power"
    ]
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQRHQtaXh2LXlZOUxRNUxRUHhaUjVpTjU4a1loWGU3dFZ3R1JOR3JCRHlUMExEM0hCRFR2VDQxeFZUYTFMVUt6Z28zcDRISkI4RjFLcGRJcmFWSTJBSVdPQWQtS0N4dmE3MjF5NXdycWdZMHpTaWl0eHE0bzdZQ1V2U0ROcFZBamZkenJZX2IyZ3Izd1F2cE1pSTVYeTBwWlFKdmRMOUYtdFZDOTdTbk9RRw?oc=5",
+   "title": "South Korea approves $7.6 billion for US investment project in Texas",
+   "source": "Reuters",
+   "desk": "news",
+   "published": "2026-12-18T02:40:12+00:00",
+   "seen": "2026-12-18T13:54:47+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiP0FVX3lxTFB0WkN4V0EyQVlleE9RZk1rRVV3MzRhdEoxU1ZKOS03bThjUlNrR3ZGanhKb2FpSlRMQmFJTlNucw?oc=5",
+   "title": "- Heatmap News",
+   "source": "Heatmap",
+   "desk": "news",
+   "published": "2026-12-18T00:00:51+00:00",
+   "seen": "2026-12-18T13:54:47+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
   },
   {
    "url": "https://electrek.co/2026/12/17/colorado-is-offering-up-to-7500-off-a-new-ev-but-theres-a-catch/",
@@ -121,6 +775,20 @@
    "lede": "You don’t have to spend a fortune to get a good electric car anymore. The Kia EV3, Chevy Bolt, and...",
    "tags": [
     "transport"
+   ]
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1FajAwTmI4b3JSdktmYjNNSTZ4MlNpeGpqcEM4NTc5YUhMcjNjN1VvWUFDRXUzY1V3eFEwNHY3LWxlT2Q3ZTZFcXhQTWxCN2hHSlpHTXZvYS1EZkNCWjlHZ1Y4eEVjWjRqeklUcnpoVU5TaHg1X0ZFM0xXWQ?oc=5",
+   "title": "How Well-Meaning Reformers ‘Accidentally Broke’ the U.S. Government",
+   "source": "Heatmap",
+   "desk": "news",
+   "published": "2026-12-17T22:34:50+00:00",
+   "seen": "2026-12-18T13:54:47+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true,
+   "tags": [
+    "policy"
    ]
   },
   {
@@ -367,6 +1035,31 @@
    ]
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNR2s5ak1sYzA2Q0FwNFk5d2hlclBzTmZjc3RsNU9XelJ2UzJ5OWdzNnREbkZLa2h6VFFHUjQ2ZUVaTjVzSzFXWFBBWjh1RHVqYnJjbi1TZTRISnlXTTVETTlyeVhSamdrWkJvWHJtYVUwOFZ6MFlqUEVKTFJHRlRFWmNaV0c0cG5QZ3V5UkpLVGtWYlhkVGpBRURqRkwyRndKS0swWHdhWHFxUmM?oc=5",
+   "title": "Rare BP disclosure highlights importance of BP trading arm",
+   "source": "Reuters",
+   "desk": "news",
+   "published": "2026-12-17T17:50:04+00:00",
+   "seen": "2026-12-18T13:54:47+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPbDhjd1NSNUhYdVZEbU1fOG1LMXc2czI5Y3J4ZnlRVGc3enFZb1o1U1VUa2VIM2JuUjI4cmt1LV9IWERIeGZFNERoOTZnZWRrOU8wMEc1MUVUU05FNnNUald4aE1YM2J4Q3g0ZTJOcjhUS21LSl9XTm9TanA1SHlBVy0xdEhOZFZDZUc2UW5BcmhzME5Gdkw4M3RpUmF2RHN4akh1NHpiMnVISG8?oc=5",
+   "title": "Italy's Enel completes $355 million deal to buy US wind farm",
+   "source": "Reuters",
+   "desk": "news",
+   "published": "2026-12-17T17:14:30+00:00",
+   "seen": "2026-12-18T13:54:47+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true,
+   "tags": [
+    "power"
+   ]
+  },
+  {
    "url": "https://electrek.co/2026/12/17/tesla-cybercab-miami-beach-beachwalk-cyclist/",
    "title": "Tesla Cybercab drives onto pedestrian-only Miami Beach walkway, cyclist stops it",
    "source": "Electrek",
@@ -422,6 +1115,20 @@
    "fetched": true,
    "tags": [
     "china"
+   ]
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQdHBrdGJoOWFWX1EtdEp4UW1zS1IxZEEzeFRMeElsQUV6OWhBeWh0bjdWWi1DS3hjTEozSnYtZFBwU1p1Ykp3VGVBS21XbTRMdnd5ZjhmQ2xwQm9NZm56ZWpMOVZDY2xrWWlJbTBLXzdZZ01qclljbXdCcHp6OFlTa180Uldtb1VENnBrbnkta0NwZk9QVlNLLWFnYnRRQS1IYjU4Wl9sNmNBZlRhN2ZZMGE0QQ?oc=5",
+   "title": "UK Weighs Gas Power Plant Profit Caps and Storage Support",
+   "source": "Bloomberg",
+   "desk": "news",
+   "published": "2026-12-17T16:31:55+00:00",
+   "seen": "2026-12-18T13:54:47+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true,
+   "tags": [
+    "power"
    ]
   },
   {
@@ -986,6 +1693,17 @@
    ]
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQZEZuU3ViV2c3VHZJVzRkWDFEb2lFMjhJRDlvQzRMSkMtUGc5ZDVmcWR4VXZ0N1psdTBzNjhCSFNjcWh5TjlvMl9FZG5Hd2RUaThOdXBacUlSVGZGYW1wY2VlY3BranNqS1JMQ0V0dGtTRllZTHlKTkNKV3J4aGR0WWFLdzB3RlNhbG1qSGd5T25BOFhmeU5SZzlIeHVfa0RWX3RJcXNSZm9iZjJnaVFRNVN1TmRpZw?oc=5",
+   "title": "AfDB approves $400 million loan to bring power to 7.5 million Nigerians",
+   "source": "Reuters",
+   "desk": "news",
+   "published": "2026-12-17T12:09:07+00:00",
+   "seen": "2026-12-18T13:54:47+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://www.pv-magazine.com/2026/12/17/irish-solar-capture-rates-plummet-to-record-low-of-81-in-2026/",
    "title": "Irish solar capture rates plummet to record low of 81% in 2026",
    "source": "pv magazine",
@@ -1328,6 +2046,17 @@
     "policy",
     "power"
    ]
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOcEM3Y3ZkOUxHRTc5ZzJFdFJnYk9FZHJ1VVhVYmRKcnozczk4WDBIRkVUOTlRMlRrazVPc2xsTkxrdXIwbW1wWXJ4VzEyVjNfNjhtRTlxUVRSTzlXdVlkN1JDS1dIR2IwX1ZYR2NNc2ZGQzd6UmlnTnVfS2VETmJJX2YtVWFyRDVNcmFKRUZaOGx5QVByUWpKMmxYSndmc3NjeDRBUEJDR0h4cXhCenl3?oc=5",
+   "title": "Coal Use to Hit New Record on War-Driven Gas Rally, IEA Says",
+   "source": "Bloomberg",
+   "desk": "news",
+   "published": "2026-12-17T08:41:57+00:00",
+   "seen": "2026-12-18T13:54:47+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
   },
   {
    "url": "https://www.canarymedia.com/articles/clean-energy/wind-solar-revitalize-rural-county",
@@ -2514,6 +3243,17 @@
     "industry",
     "power"
    ]
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPRXZFVkU3djVIUVQ3SC1EWkE0NldlUXFlNFFGWXd3S0t1QnByNG84Uk5hRnN0RVRmSEY2bmJrLTBtVmJ4OExRU0lGbjU5X3d3M3Uyd2N0T1o0SURHYzBjNVpMQ3hCYmVwTWZpdGRwV2FIaFVkaTRfcmZNR2dXUnhGckZRQnM4cHFEZ2g2X0JxN0owbnVKZVprR29FRmJ1LUVtZEh4SFZtSjkybHVwZjZXNEoxRldVcDJ2OWN4X0x4SHI1SUk?oc=5",
+   "title": "G20 Nations Disagree on Climate Change and Underscore Green Divide",
+   "source": "Bloomberg",
+   "desk": "news",
+   "published": "2026-12-16T14:23:46+00:00",
+   "seen": "2026-12-18T13:54:47+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
   },
   {
    "url": "https://www.pv-magazine.com/2026/12/16/japanese-company-testing-solar-integrated-materials-for-slope-protection/",
@@ -4530,6 +5270,17 @@
    "tags": [
     "industry"
    ]
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5JSnhuRGhMUldLYWJyMUlQSHB3YmM2T05PUlB5Q092U3lxQlRuZUlnTDB1ZmpURHVYcmMyeTV0VFQ1bkhXUVd0Zk9TeWxFYk9pbUd0YlZ3WXJXMDJtOFNfT0RUbHY2QQ?oc=5",
+   "title": "World Energy Employment 2026",
+   "source": "IEA",
+   "desk": "analysis",
+   "published": "2026-12-15T12:00:00+00:00",
+   "seen": "2026-12-18T13:54:47+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
   },
   {
    "url": "https://www.energy-storage.news/aypa-power-receives-county-approval-for-9-2gwh-california-bess-project/",
@@ -8216,6 +8967,17 @@
    ]
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPNTBfUE50bHFsWjdKRXdoaHpUS0hObFh5ZGxybTBkcmJZTjllQk5LdjBzdncweUR3djhyaC1lX2NpWkI1TGt1ek85d2U4bDNkZENLNG5Ld3JMbWx2ZGlfY1RXNmF2cm5ybXY2RnBqMlNJOXVtNFFIVkhzUFBPLWJGZzBWZEpCV2FZeFFEZ2ZkdDMyd09O?oc=5",
+   "title": "Investments in coal projects and emissions abateme... - Coal 2026",
+   "source": "IEA",
+   "desk": "analysis",
+   "published": "2026-12-11T08:00:00+00:00",
+   "seen": "2026-12-18T13:54:47+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB2NDQzN1RuV0FiLVh1RUk2RnVGTE1YdzA4SnE0N1FpSEp0eXZmXzNYVlk4WjcyRm5CMFhBckpURG1DZzQ0STRoaVRQbXFUMWU5R1Q4Q0tNSDZselhz?oc=5",
    "title": "Production",
    "source": "IEA",
@@ -10320,906 +11082,6 @@
     "Candela is now scaling quickly. Earlier this year, the company raised €30 million to expand production, with more than 65 P-12s on order for markets including Norway, India, Thailand, Saudi Arabia and the Maldives."
    ],
    "lede": "Mumbai has officially launched its first Candela P-12 electric hydrofoil ferry, bringing one of the more interesting forms of electric transportation to one of the world’s most congested cities."
-  },
-  {
-   "url": "https://electrek.co/2026/12/09/eve-energy-100c-battery-cell-36-second-charge/",
-   "title": "EVE claims insane 100C battery cell that charges in 36 seconds",
-   "source": "Electrek",
-   "desk": "news",
-   "published": "2026-12-09T20:30:05+00:00",
-   "seen": "2026-12-09T21:03:29+00:00",
-   "cats": [
-    "News",
-    "bmw",
-    "china",
-    "ev batteries"
-   ],
-   "description": "EVE Energy, which makes cells for the BMW iX3, claims a 100C racing battery cell that fully charges in 36 seconds. Here's what it means for road EVs.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://electrek.co/wp-content/uploads/sites/3/2025/09/EVE-solid-state-plant.jpg?quality=82&strip=all&resize=1200,628",
-   "paragraphs": [
-    "EVE Energy, the Chinese company making the large cylindrical cells in BMW’s new iX3, has unveiled a racing battery cell it says can charge and discharge at more than 100C. At that rate, a full charge of the cell takes 36 seconds or less.",
-    "EVE is calling it “a battery that shouldn’t exist.” But the company left out the numbers that would tell us how much energy the cell holds.",
-    "The company detailed the cell in a post on its official WeChat account this week. The headline figure is the C-rate. 1C means a battery fills or empties its full capacity in one hour, so 100C means it does it in 1/100th of an hour. That’s where the 36 seconds comes from.",
-    "To get there, EVE says it made the electrodes 60% thinner than in mainstream power-oriented cells and paired them with an in-house “ultra-fast” electrolyte and “low-polarization” electrode materials.",
-    "What’s missing is everything that matters for a car you’d drive every day. EVE didn’t share the cell’s capacity, chemistry, voltage or energy density. None of its figures have been independently tested.",
-    "EVE says the cell is designed for racing. Chinese media reports say it won a 2022 tender to supply high-rate cells to Mercedes-AMG’s F1 program, but Mercedes hasn’t named its cell supplier.",
-    "EVE isn’t a lab startup. It’s one of China’s biggest battery makers, and BMW picked it alongside CATL in 2022 to build the cylindrical cells for its Neue Klasse EVs. It also supplies Tesla and Mercedes-Benz, and we covered it rolling solid-state cells off a new line in Chengdu last year.",
-    "But the cells going into road cars look nothing like this racing cell. EVE’s fast-charging product for high-end cars is its Omnicell line, rated at 6C.",
-    "And the BMW iX3 50 xDrive, which runs on EVE cells, has a 108.7 kWh pack that peaks at 400 kW on a DC fast charger. That’s roughly 3.7C. BMW quotes 21 minutes from 10% to 80%, which is excellent for a road car and still a long way from 36 seconds. We reported on BMW’s Neue Klasse ramp earlier this year.",
-    "It’s a cool racing cell. But I wouldn’t read the 36-second figure as anything that’s coming to your next EV."
-   ],
-   "lede": "EVE Energy, which makes cells for the BMW iX3, claims a 100C racing battery cell that fully charges in 36 seconds. Here's what it means for road EVs.",
-   "tags": [
-    "china",
-    "transport"
-   ]
-  },
-  {
-   "url": "https://www.latitudemedia.com/news/post-baaja-states-have-sway-over-data-center-power/",
-   "title": "Post-BAAJA, states have sway over data center power",
-   "source": "Latitude Media",
-   "desk": "news",
-   "published": "2026-12-09T20:28:38+00:00",
-   "seen": "2026-12-09T21:03:29+00:00",
-   "cats": [
-    "Data centers",
-    "Policy",
-    "BAAJA",
-    "behind-the-meter gas",
-    "data centers",
-    "gas",
-    "permitting law",
-    "permitting reform"
-   ],
-   "description": "The question of whether permitting reform benefits clean energy or fossil fuels will depend in part on what happens in statehouses.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://www.latitudemedia.com/wp-content/uploads/2026/12/Latitude-1920px-32-Image-2026-12-09T152755.008.jpg",
-   "paragraphs": [
-    "Now that the Bipartisan American Affordability and Jobs Act of 2026 is law, decisions in statehouses will play a large part in determining whether the main benefits of permitting reform tilt toward clean energy sources or fossil fuels.",
-    "The bill won support from both sides of the energy spectrum, with the American Petroleum Institute and American Clean Power Association both cheering its passage. The central question now is: With the regulatory playing field leveled, who can better seize the advantage? Will clean or dirty generation win out in the race to meet load growth in the coming decades?",
-    "Much of the answer will come down to action in the states. And when it comes to data centers, those state-level decisions will be especially key. It’s federal agencies that are tasked with implementing the new law; the Federal Energy Regulatory Commission, for example, faces a long list of rulemakings in a short time period. But independent environmental consultant Craig Segall argued that states can now make a big impact.",
-    "“A lot of the federal armature is being stripped down, which kicks things back to states,” Segall said. Segall’s career has included a leadership position with the California Air Resources Board and a stint as a lawyer with the Sierra Club. He pointed out that states retain significant authority over land use, permits, pollution rules, and energy portfolios, even as federal policy shifts.",
-    "“And the states, of course, just went astonishingly blue,” Segall said of the midterm elections. “The outcome of all the state legislative flips may matter as much as or more to how BAAJA plays out than whatever Donald Trump does.”",
-    "BAAJA’s most significant federal-level change for data centers is the ratepayer protection section that requires data centers to cover the costs of their new energy demand and the energy infrastructure improvements they’ll need.",
-    "But the law also gives states new powers, including more options for how they price and prioritize data center load. As data centers seek grid connections, states will no longer have to treat them on a “first-come, first-served” basis; state officials can now use competitive “open seasons” that favor the projects that offer the most benefits to ratepayers and local communities. That calculus could include requirements for data centers to buy or build their own generation needs, or to adopt demand flexibility agreements with limits on how much power data centers use and at what times they draw it.",
-    "Segall said states can use these new tools to address one of the biggest issues with data centers: whether they connect to the gradually decarbonizing grid or opt for their own, behind-the-meter gas power.",
-    "In an analysis of BAAJA’s effects, the Rhodium Group found major differences in data center emissions depending on whether they rely primarily on on- or off-grid power; the former results in emissions that are anywhere from 31% to 90% lower than those from the latter.",
-    "The tech industry has engaged in a rush to build new on-site gas generation, which is generally dirtier than the regulated combined-cycle plants that serve the grid."
-   ],
-   "lede": "The question of whether permitting reform benefits clean energy or fossil fuels will depend in part on what happens in statehouses.",
-   "tags": [
-    "industry",
-    "policy",
-    "power"
-   ]
-  },
-  {
-   "url": "https://electrek.co/2026/12/09/hyundais-hydrogen-ev-drove-912-miles-straight-beating-toyotas-world-record/",
-   "title": "Hyundai’s hydrogen EV drove 912 miles straight, beating Toyota’s world record",
-   "source": "Electrek",
-   "desk": "news",
-   "published": "2026-12-09T19:34:08+00:00",
-   "seen": "2026-12-09T21:03:29+00:00",
-   "cats": [
-    "News"
-   ],
-   "description": "Hyundai drove the hydrogen-powered Nexo for 912 miles (1468.95 km) without stopping to refuel, setting a new Guinness World Record...",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://electrek.co/wp-content/uploads/sites/3/2026/12/Hyundai-Nexo-World-Record.jpeg?quality=82&strip=all&resize=1200,628",
-   "paragraphs": [
-    "Hyundai drove the hydrogen-powered Nexo for 912 miles (1468.95 km) without stopping to refuel, setting a new Guinness World Record previously held by Toyota.",
-    "The Hyundai Nexo set a Guinness World Record for the “longest distance by a hydrogen-powered fuel cell electric vehicle (FCEV) without refueling,” covering 912 miles and 4,209 feet (1,468.95 km) on public roads in Japan.",
-    "Hyundai broke the world record, previously held by the Toyota Mirai since 2021 (1,360.378 km), by over 62 miles (100 km). It’s also twice the Nexo’s certified driving range in Korea of 447 miles (720 km).",
-    "Three production-spec Nexo vehicles departed after fueling at a regular hydrogen station, just as you normally would with a fuel-cell electric vehicle (FCEV).",
-    "The journey took three days and two nights, running from November 4 to 6, starting from Shizuoka and finishing in Kagoshima. Hyundai drove on public roads across 14 prefectures and recorded the entire journey on video.",
-    "It wasn’t a straight shot either. Hyundai said it encountered conditions everyday drivers face, including heavy rain, accident-related traffic delays, and steep hills.",
-    "The Nexo’s standard control logic helps distribute power based on driving conditions, maximizing efficiency in both the fuel cell system and the battery.",
-    "A Guinness World Records certified judge sealed the refueling port and verified the start and end times, along with the video recorder.",
-    "All three Nexo vehicles exceeded the Toyota Mirai’s previous record of 845 miles (1,360.378 km), which was set in California on August 23-24, 2021.",
-    "Hyundai is among a short list of automakers that are still committed to hydrogen fuel-cell electric vehicles, alongside Toyota. BMW will enter the segment with the upcoming iX5 Hydrogen, which it said will have a WLTP range of up to 466 miles (750 km) and refueling in under five minutes."
-   ],
-   "lede": "Hyundai drove the hydrogen-powered Nexo for 912 miles (1468.95 km) without stopping to refuel, setting a new Guinness World Record previously held by Toyota.",
-   "tags": [
-    "industry",
-    "transport"
-   ]
-  },
-  {
-   "url": "https://www.canarymedia.com/articles/balcony-solar/new-york-governor-balcony-solar-bill",
-   "title": "New York governor is finally about to make a call on balcony solar bill",
-   "source": "Canary Media",
-   "desk": "news",
-   "published": "2026-12-09T19:30:00+00:00",
-   "seen": "2026-12-09T21:03:29+00:00",
-   "description": "After sitting on the legislation for six months, Gov. Hochul just brought the bill to her desk. That sets off a shot clock for her to sign or veto the…",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://img.canarymedia.com/content/uploads/Berlin-balcony-solar-compressed_GettyImages-2307650465-1.jpg?auto=compress%2Cformat&crop=focalpoint&fit=crop&fp-x=0.5&fp-y=0.5&h=630&q=82&w=1200&s=2154d1d61fda806699a6f093d5d871db",
-   "paragraphs": [
-    "In May, the New York Legislature overwhelmingly passed a balcony solar bill to let people install small plug-in systems themselves to lower their energy costs.",
-    "On Tuesday, Hochul finally had the Legislature deliver the bill to her desk, alongside hundreds of other measures she has yet to act on. This move sets off a ticking clock: She now has until Dec. 19 to sign or veto the legislation. If she does neither, it automatically becomes law.",
-    "“ We’re in discussions with the Legislature over the bill, and it should be resolved by the end of the year,” Ken Lovett, Hochul’s senior communications adviser for energy and environment, told Canary Media.",
-    "Whereas Hochul has delayed on balcony solar, leaders elsewhere have embraced it. Ten states nationwide have enacted balcony solar bills in the last two years, with many governors quickly signing the politically popular measures after they’re passed.",
-    "Elected officials from around the state have urged Hochul to sign the bill, the Solar Up Now New York ( SUNNY) Act, including more than a dozen mayors, New York City council members, and Suffolk County Executive Edward Romaine (R).",
-    "“ At a time when affordability remains a significant concern for New Yorkers, this legislation represents a commonsense approach to reducing household expenses while advancing environmental stewardship and eliminating unnecessary regulatory burdens,” Romaine wrote in a Nov. 27 letter to Hochul.",
-    "Meanwhile, at least one property owner group has pushed back on the bill. Small Property Owners of New York expressed concern over liability if a panel should fall from a tenant’s balcony or window and argued that the building owners could face higher insurance premiums. By contrast, the Council of New York Cooperatives and Condominiums supports the bill.",
-    "A 1, 200 -watt balcony solar system with a price tag of less than $ 3, 000 could save a household about $ 400 to $ 800 annually in New York, according to nonprofit Solar United Neighbors.",
-    "If enacted, the bill would allow people to install plug-in solar systems up to 1, 200 watts without permission from their utility; however, they will be required to notify the utility of the setup within 30 days. And although some balcony solar kits are already sold in the U.S., none have been certified safe by a nationally recognized testing laboratory — a feature New York’s legislation requires.",
-    "“ I believe the Governor is still considering the SUNNY Act,” Assemblymember Emily Gallagher (D), sponsor of the bill, said in an email. ​ “ I also suspect that she hears about it everywhere she goes, just like I do. SUNNY has captured the attention of so many New Yorkers because of its unique promise to lower utility bills and emissions.”"
-   ],
-   "lede": "In May, the New York Legislature overwhelmingly passed a balcony solar bill to let people install small plug-in systems themselves to lower their energy costs.",
-   "tags": [
-    "policy",
-    "power",
-    "transport"
-   ]
-  },
-  {
-   "url": "https://electrek.co/2026/12/09/byds-new-tang-suv-launch-drone-from-its-roof/",
-   "title": "BYD’s new Tang SUV can launch a drone from its roof",
-   "source": "Electrek",
-   "desk": "news",
-   "published": "2026-12-09T18:03:23+00:00",
-   "seen": "2026-12-09T21:03:29+00:00",
-   "cats": [
-    "News"
-   ],
-   "description": "BYD found a new way to make its new luxury electric SUV stand out. The third-generation Tang debuts a new...",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://electrek.co/wp-content/uploads/sites/3/2026/12/BYD-Tang-Drone-System-image.jpeg?quality=82&strip=all&resize=1200,628",
-   "paragraphs": [
-    "BYD found a new way to make its new luxury electric SUV stand out. The third-generation Tang debuts a new aftermarket “Lingyuan” package that adds a roof-mounted drone you can control directly through the vehicle’s infotainment system.",
-    "BYD held a launch event for the third-generation Tang in China on November 24, a five-seat flagship electric SUV.",
-    "The Tang sits below the Great Tang, or Da Tang as it’s called in China, BYD’s larger seven-seat electric SUV.",
-    "During the event, BYD also showcased its new Lingyuan aftermarket docking system on the updated SUV, but didn’t reveal many details.",
-    "On December 8, BYD announced that the third-generation Tang is the first vehicle to debut the new Lingyuan drone-mounted system.",
-    "BYD said the biggest advantage of the aftermarket option is that it’s easy to install and use, eliminating the need for a pre-installed system. It can be disassembled at any time and even stored in the vehicle.",
-    "The drone can take off and land at speeds up to about 15 mph (25 km/h), letting drivers capture high-quality photos or videos directly from the vehicle’s infotainment system.",
-    "At the push of a button, the drone will return to its docking station on the vehicle’s roof. The dock includes a customized charging interface that supports up to 60W power replenishment.",
-    "The drone itself has a maximum following speed of around 28 mph (45 km/h). It also supports beacon and visual tracking, plus automatic obstacle avoidance.",
-    "The drone also includes a 2 km (1.24-mile) dynamic safe return distance, so you don’t have to worry about losing it."
-   ],
-   "lede": "BYD found a new way to make its new luxury electric SUV stand out. The third-generation Tang debuts a new aftermarket “Lingyuan” package that adds a roof-mounted drone you can control directly through the vehicle’s infotainment system.",
-   "tags": [
-    "china",
-    "transport"
-   ]
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPUDVpSXlpRjNZQUZjakh5LVV0bmQtU2NheS1DUGJLVWV0YkVrY2txazE1MWZ0LVlDd1VoQnIydktDQVVodTJsOTVsbnduMTVBaVhUbVR5bHRDNUhtMGQwc0FjMnVyY3lpaXVOVmxrZGpIYnRrb3hGV2NGWDVVVFp3N3pWM3dUeXJick9BQ3B0V3J5NURLMjYzWF9YX0dfUV9hSV9DamhjdWctd29yS2g4ZGV6T1o?oc=5",
-   "title": "US to Loan Hawaiian Electric $3 Billion for Grid Upgrades",
-   "source": "Bloomberg",
-   "desk": "news",
-   "published": "2026-12-09T18:01:57+00:00",
-   "seen": "2026-12-11T03:31:25+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true,
-   "tags": [
-    "power"
-   ]
-  },
-  {
-   "url": "https://www.latitudemedia.com/news/west-coast-regulators-are-getting-behind-wildfire-liability-reform/",
-   "title": "West Coast regulators are getting behind wildfire liability reform",
-   "source": "Latitude Media",
-   "desk": "news",
-   "published": "2026-12-09T17:25:05+00:00",
-   "seen": "2026-12-09T21:03:29+00:00",
-   "cats": [
-    "Regulation",
-    "Resilience",
-    "CPUC",
-    "OPUC",
-    "regulators",
-    "utilities",
-    "wildfire"
-   ],
-   "description": "Oregon is looking to California as a cautionary tale.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://www.latitudemedia.com/wp-content/uploads/2026/12/Latitude-1920px-32-Image-2026-12-09T122115.185.jpg",
-   "paragraphs": [
-    "Wildfires started by grid infrastructure have taken such a toll on communities in the west that structural utility reform has become a real possibility. However, that need is coming right as the public outcry over rising utility bills crescendoes — and in states like California and Oregon, wildfire mitigation and recovery itself is a major cause.",
-    "In the years since, and as temperatures warm and infrastructure continues to age, utilities across the West and beyond have seen this as a cautionary tale, investing huge sums in preventing similar destruction in their own territories. But it’s complicated. A report released last week from the Oregon Public Utility Commission paints a picture of how messy wildfire liability has become for utilities that are simultaneously feeling pressure to keep rates down.",
-    "The takeaway? OPUC thinks it may be time to consider liability limitations. It recommends considering a clear “standard of care”; in other words, utilities need to know where the line is between necessary mitigation measures, like clearing brush from the area around power lines, and those that go too far, driving up costs for ratepayers while providing limited additional risk reduction. The report also suggests that a wildfire recovery fund could be a part of a solution.",
-    "“While utility wildfire liability is often seen as a mechanism to hold utilities accountable for providing safe, reliable service, it can also present challenges to their ability to access the low-cost capital needed to affordably meet clean energy goals,” the report reads, paraphrasing the findings of the state’s Department of Energy, which developed a strategy that led in part to the report’s creation.",
-    "The report references and builds on a similar report from the California PUC, which highlights the credit and capital impact of wildfire liability specifically, per Gov. Gavin Newsom’s request for an analysis of what would happen if the state doesn’t make reforms. It found that California faces “the prospect of increasingly unaffordable electric bills, further utility credit rating downgrades, constrained grid investments, and continued risks to utilities’ ability to pay wildfire claims.” According to the S&P, PG&E is already below investment grade, the CPUC noted, and Southern California Edison, which is facing lawsuits over the 2025 Eaton Fire in Altadena and Pasadena, is hovering at the lowest investment-grade level.",
-    "The primary problem, as the OPUC defines it, is that Oregon has no defined standard for when a utility has done enough to prevent wildfire. That means that, for a utility hoping to prevent catastrophe, it’s only logical to invest heavily — and cause rates to balloon as a consequence.",
-    "Even so, it may not be enough. OPUC found that the wildfire threat in Oregon is growing faster than the pots of both public and private resources. In the 2026 fire season, about 2.5 million acres burned in the state, which is nearly quadruple the 10-year average.",
-    "Learn how virtual power plants can cut expected residential rate increases in half, with new research from The Brattle Group."
-   ],
-   "lede": "Oregon is looking to California as a cautionary tale.",
-   "tags": [
-    "policy",
-    "power"
-   ]
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOTTlUOFRYSG5neUd5a0daelQ4TVRUMkdBU0RLNVUwZi00R0NobTg3cG5HaDdneDEySGFNcnk2SHBCdVdvTms4c2tsUHZEaUVmNFU1ZUMtaVRwQkFTQXoyVDFpWGRFQ01MUXpvWlVDQ0d6UVBKaEk3VFdjbG1TNVRlbDNmLUZmcTlQQ1Y5LUdDbHRKUVhTcC1uWEZONWdTMkFhMUVndWVxX0dDTUxQbHRGZmF5eUt5OFZ2elA2dENR?oc=5",
-   "title": "EU members fail to agree on car CO2 targets, Made in Europe rules",
-   "source": "Reuters",
-   "desk": "news",
-   "published": "2026-12-09T17:08:34+00:00",
-   "seen": "2026-12-10T09:41:12+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true,
-   "tags": [
-    "policy"
-   ]
-  },
-  {
-   "url": "https://www.pv-magazine.com/2026/12/09/bos-optimizing-costs/",
-   "title": "BoS: Optimizing costs",
-   "source": "pv magazine",
-   "desk": "news",
-   "published": "2026-12-09T17:00:00+00:00",
-   "seen": "2026-12-09T21:03:29+00:00",
-   "cats": [
-    "Technology & Products",
-    "Balance of System",
-    "Construction",
-    "pv magazine Awards",
-    "Trackers",
-    "Utility-scale"
-   ],
-   "description": "After announcing our 2026 pv magazine Award winners on Friday, we're taking a closer look at the winners and runners up in each category. Today it's time for BoS. Keep an eye out for the other categories being shared this week.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://www.pv-magazine.com/wp-content/uploads/2026/12/23487.jpeg",
-   "paragraphs": [
-    "Balance-of-system (BoS) innovations can help reduce the cost and complexity of solar project construction and development. This year’s winner and highly commended entry demonstrate how prefabrication, robotics and automation can cut installation times, reduce labor requirements and improve project economics. Winner Cambridge Energy, Nomad Montaro solar tracker UK-based clean-tech company Cambridge Energy has walked away …"
-   ],
-   "lede": "After announcing our 2026 pv magazine Award winners on Friday, we're taking a closer look at the winners and runners up in each category. Keep an eye out for the other categories being shared this week.",
-   "tags": [
-    "power"
-   ]
-  },
-  {
-   "url": "https://electrek.co/2026/12/09/rivian-unveils-d2-its-lidar-equipped-uber-set-to-debut-in-2028/",
-   "title": "Rivian unveils D2, its lidar-equipped Uber set to debut in 2028",
-   "source": "Electrek",
-   "desk": "news",
-   "published": "2026-12-09T16:50:50+00:00",
-   "seen": "2026-12-09T21:03:29+00:00",
-   "cats": [
-    "News"
-   ],
-   "description": "Today at Rivian’s Autonomy Day, Rivian is taking its next big step beyond building electric trucks and SUVs. The company...",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://electrek.co/wp-content/uploads/sites/3/2026/12/Rivian-R2-D2-Uber.jpg?quality=82&strip=all&resize=1200,628",
-   "paragraphs": [
-    "Today at Rivian’s Autonomy Day, Rivian is taking its next big step beyond building electric trucks and SUVs. The company has unveiled the D2, a purpose-built driverless rideshare vehicle developed in partnership with Uber, with plans to put it into service in 2028.",
-    "The D2 is based on Rivian’s R2 platform, but don’t expect it to simply be an R2 with the steering wheel removed. Rivian says it has rethought the vehicle from the inside out for a very different purpose: carrying a steady stream of passengers without anyone behind the wheel.",
-    "The vehicle will launch exclusively on Uber’s network, with the first deployments expected in San Francisco and Miami as part of a planned 25-city rollout.",
-    "And while autonomous vehicle companies have spent years talking about robotaxis, Rivian is taking a somewhat different approach: building a dedicated EV designed specifically around the realities of rideshare.",
-    "The D2 retains the general architecture of Rivian’s R2, but gets a series of changes intended to make it recognizable, accessible, and practical as a driverless rideshare vehicle.",
-    "The exterior gets front and rear RGB lightbars, along with translucent displays integrated into the quarter glass on both sides. Those displays can show the Uber logo and a passenger’s initials, making it easier to identify the correct vehicle at pickup. Both can be controlled through the Uber app.",
-    "Rivian is also giving the D2 its own appearance, with exclusive wheels and a new Heron Grey exterior featuring Navi Blue accents.",
-    "One particularly interesting detail is the lidar integration. Rather than mounting the sensor hardware on top of the vehicle in the familiar robotaxi-style roof pod, Rivian has integrated lidar directly into the roof header.",
-    "That’s a cleaner approach, and one that suggests Rivian wants the D2 to look like a production vehicle rather than an experimental autonomous-driving test mule.",
-    "Rivian calls the new interior Karl Fog, a nod to San Francisco’s famously foggy weather. It combines the company’s spacious, minimalist design approach with materials and features intended to survive thousands of rides and a constant rotation of passengers."
-   ],
-   "lede": "Today at Rivian’s Autonomy Day, Rivian is taking its next big step beyond building electric trucks and SUVs.",
-   "tags": [
-    "transport"
-   ]
-  },
-  {
-   "url": "https://electrek.co/2026/12/09/rivians-point-to-point-autonomy-is-shockingly-close-to-tesla-fsd/",
-   "title": "Rivian’s Point-to-Point autonomy is shockingly close to Tesla FSD",
-   "source": "Electrek",
-   "desk": "news",
-   "published": "2026-12-09T16:48:51+00:00",
-   "seen": "2026-12-09T21:03:29+00:00",
-   "cats": [
-    "News"
-   ],
-   "description": "Rivian has been talking about its autonomy ambitions for years, but at its 2026 Autonomy & AI Day, the company...",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://electrek.co/wp-content/uploads/sites/3/2026/12/image_2c7a15.png?resize=1200,628",
-   "paragraphs": [
-    "Rivian has been talking about its autonomy ambitions for years, but at its 2026 Autonomy & AI Day, the company finally showed how those ambitions are translating into something that customers can actually use. Today we learned that Point to Point is here now, and it is really good…",
-    "The new Point to Point was on a bunch of Rivian R1 and R2s, and after taking a quick ride in a Rivian equipped with the software, I’m impressed. In terms of its overall driving capability, it performed about as well as Tesla’s Full Self-Driving running on Hardware 3 vehicles. But in two areas, I thought Rivian actually did better: driving smoothness and the user interface.",
-    "That’s a pretty significant milestone for a company that is still relatively new to developing its own autonomous driving stack.",
-    "Point to Point is the next evolution of Rivian’s Autonomy+ driver-assistance system. Rather than simply keeping a vehicle centered in its lane on a highway, the software can navigate an entire route, handling acceleration, steering, traffic lights, intersections, and turns along the way.",
-    "In other words, it is designed to get you from your starting point to your destination, rather than just handling one portion of the drive.",
-    "The system remains driver-supervised, meaning the driver is responsible for monitoring the road and remaining ready to take over. This isn’t a driverless system, and Rivian isn’t claiming otherwise. If you get a ticket for running a stop sign or speeding, that’s on you.",
-    "During my brief ride, Point to Point demonstrated a level of competence that puts it squarely in the conversation with Tesla’s Full Self-Driving technology. My daily driver and comparison point is Tesla’s Model Y (Hardware 3) running FSD 14.3 lite, and while this wasn’t an exhaustive back-to-back evaluation, I came away impressed by how capable Rivian’s system already feels. FSD runs better on the hardware 4 of its newer vehicles, which I’ve also tried. If I had to put a number on it, I’d say Rivian is about a year or two behind Tesla right now.",
-    "One of the things that has always separated good driver-assistance systems from great ones is how naturally they drive.",
-    "A vehicle can technically navigate a route, make a turn, and stop at a traffic light, but if it does all of those things with abrupt braking, awkward acceleration, or unnecessary steering corrections, the experience quickly becomes uncomfortable.",
-    "The driving behavior felt natural, and in my brief experience, it was at least as good as Tesla FSD on Hardware 3 in overall capability, with an edge in refinement. In some cases, as with Tesla’s earlier builds, it erred on the side of being too smooth and … slow."
-   ],
-   "lede": "Rivian has been talking about its autonomy ambitions for years, but at its 2026 Autonomy & AI Day, the company finally showed how those ambitions are translating into something that customers can actually use.",
-   "tags": [
-    "transport"
-   ]
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBCV1RudEdmaVhaQU1yZWNncXdIaTc3Mlk3a2h4MXYySEVFYWJpbzNYck94TjdkbktFbHJGWFJzVDZkZTdzaS1RLVMwM19wd1BZZ1RNeC1RaWFqalNmWUE?oc=5",
-   "title": "The Startups Trying to Destroy Methane",
-   "source": "Heatmap",
-   "desk": "news",
-   "published": "2026-12-09T16:25:51+00:00",
-   "seen": "2026-12-09T21:03:29+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://www.utilitydive.com/news/massachusetts-municipal-vpp-adds-another-battery-option/876824/",
-   "title": "Massachusetts municipal VPP adds another battery option",
-   "source": "Utility Dive",
-   "desk": "news",
-   "published": "2026-12-09T15:59:39+00:00",
-   "seen": "2026-12-09T21:03:29+00:00",
-   "description": "Participants will be able to opt out of individual events and maintain 20% of their battery in reserve for backup during outages, according to FranklinWH, the hardware manufacturer.",
-   "ftries": 3,
-   "lede": "Participants will be able to opt out of individual events and maintain 20% of their battery in reserve for backup during outages, according to FranklinWH, the hardware manufacturer.",
-   "tags": [
-    "industry"
-   ]
-  },
-  {
-   "url": "https://electrek.co/2026/12/09/tesla-megapack-netherlands-mufasa-1-4-gwh-battery/",
-   "title": "Tesla is installing 372 Megapacks in a 1.4 GWh Dutch grid battery",
-   "source": "Electrek",
-   "desk": "news",
-   "published": "2026-12-09T15:35:20+00:00",
-   "seen": "2026-12-09T21:03:29+00:00",
-   "cats": [
-    "News",
-    "energy storage",
-    "europe",
-    "Tesla",
-    "Tesla Megapack"
-   ],
-   "description": "Tesla is installing 372 Megapacks at Return's 350 MW / 1.4 GWh Mufasa battery in Vlissingen, the largest grid battery in the Netherlands when done in 2027.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://electrek.co/wp-content/uploads/sites/3/2026/12/tesla-megapack-mufasa-vlissingen.jpg?quality=82&strip=all&resize=1200,628",
-   "paragraphs": [
-    "The Netherlands’ biggest grid battery is taking shape in the port of Vlissingen, and it runs on 372 Tesla Megapacks. Project Mufasa is rated at 350 MW / 1.4 GWh and should come online in 2027.",
-    "And Tesla isn’t only shipping batteries. It’s running the whole job, from engineering to construction, at a time when Chinese suppliers hold the top three spots in Europe’s storage market.",
-    "Tesla’s Megapack team posted an update from the site on X on Tuesday, writing that “full-wrap EPC is how we deploy Megapack at scale.” EPC stands for engineering, procurement and construction, and Tesla says it owns all three on this project.",
-    "The customer is Return, a Dutch storage company building Mufasa under its Lion Storage brand. French contractor SPIE is Tesla’s construction partner.",
-    "According to SPIE, Tesla is the main contractor and supplies the battery units, transformers and control rooms. SPIE handles the installation and electrical work to Tesla’s specifications: the high-voltage switchyard, fire detection, fire water systems, fencing and cameras. The batteries are split between two plots connected to TenneT’s high-voltage substations, more than 3 km apart.",
-    "The grid connection is the smart part. Mufasa plugs in at Borssele, on the site of a former coal power plant, and reuses its connection. That’s a big deal in the Netherlands, where roughly 14,000 businesses were on the waiting list for a new or bigger grid connection at the end of 2025, according to the Dutch Chamber of Commerce, along with 8,600 parties waiting to feed power into the grid.",
-    "When Return closed financing in February 2025, it specified Tesla’s Megapack 2 XL. At roughly 3.9 MWh per unit, 372 of them come out to about 1.45 GWh. That matches the 364 MW / 1,457 MWh rating Lion Storage gave when it secured its building permit in 2024 better than Tesla’s rounded 1.4 GWh.",
-    "Either way, a four-hour battery. Tesla has since started producing Megapack 3 in Texas, at about 5 MWh per unit, so the same project specced today would need closer to 290 units.",
-    "Return raised over €350 million for Mufasa, all of it through non-recourse project financing. Macquarie Capital is the lead equity investor, alongside listed infrastructure investor TINC and six banks.",
-    "Tesla is still the world’s top battery storage integrator by market share, according to Wood Mackenzie’s 2025 rankings. But in Europe, Sungrow, BYD and Huawei took the top three spots, and Chinese integrators held 76% of the global market."
-   ],
-   "lede": "Tesla is installing 372 Megapacks at Return's 350 MW / 1.4 GWh Mufasa battery in Vlissingen, the largest grid battery in the Netherlands when done in 2027.",
-   "tags": [
-    "power",
-    "transport"
-   ]
-  },
-  {
-   "url": "https://www.energy-storage.news/monsson-on-romania-and-cee-bess-market-development-supplier-dynamics-and-building-in-house-capabilities/",
-   "title": "Monsson on Romania and CEE BESS market development, supplier dynamics, and building in-house capabilities",
-   "source": "Energy-Storage.news",
-   "desk": "news",
-   "published": "2026-12-09T15:29:08+00:00",
-   "seen": "2026-12-09T21:03:29+00:00",
-   "cats": [
-    "Analysis",
-    "Features",
-    "analytics",
-    "energystoragecee",
-    "financing",
-    "market development",
-    "optimisation",
-    "romania"
-   ],
-   "description": "The Romanian grid-scale market has emerged as one of Europe’s busiest in the past few years, but what are the views and strategy of one of its early-movers?",
-   "ftries": 3,
-   "lede": "The Romanian grid-scale market has emerged as one of Europe’s busiest in the past few years, but what are the views and strategy of one of its early-movers?",
-   "tags": [
-    "power"
-   ]
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPRzZKem9tU19xdDEzSW03QWZQTWZhUG8xR09Xa0RPazlldHFCNWdfUmwwZ2M2dUdPWElWeXRteHE4bGN5RnJiWGYwM1lMNG9fSGxrV000RDdhVXBQOXBCelNhYnNqb0ZzQS12ZWJKWEZaTU9hQk5iODRxbzQ2NGRmZm9FUWViLS1JRzlPSnMteW41cllSQllxRU04aVZHaFhsX25UY2ZPN0loV2U1ZWNGbGRaNC1HSzdyTktjU2QwNm5EUQ?oc=5",
-   "title": "EU to target magnets, inverters as first step to cut reliance on China",
-   "source": "Reuters",
-   "desk": "news",
-   "published": "2026-12-09T15:21:07+00:00",
-   "seen": "2026-12-09T21:03:29+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true,
-   "tags": [
-    "china",
-    "policy"
-   ]
-  },
-  {
-   "url": "https://electrek.co/2026/12/09/hyundai-santa-fe-sharp-new-look-high-tech-interior-images/",
-   "title": "Hyundai gives the Santa Fe a sharp new look and high-tech interior [Images]",
-   "source": "Electrek",
-   "desk": "news",
-   "published": "2026-12-09T15:15:52+00:00",
-   "seen": "2026-12-09T21:03:29+00:00",
-   "cats": [
-    "News"
-   ],
-   "description": "The Hyundai Santa Fe is getting quite the makeover. Hyundai just unveiled the redesigned SUV with a rugged new look...",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://electrek.co/wp-content/uploads/sites/3/2026/12/Hyundai-new-Santa-Fe-side.jpeg?quality=82&strip=all&resize=1200,628",
-   "paragraphs": [
-    "The Hyundai Santa Fe is getting quite the makeover. Hyundai just unveiled the redesigned SUV with a rugged new look and tech-loaded interior featuring its new Pleos Connect.",
-    "Hyundai pulled the sheets off the new Santa Fe on Wednesday, revealing a redesigned exterior and interior.",
-    "After launching the all-new Santa Fe in 2023, Hyundai is giving its flagship mid-size SUV an overhaul, including a fresh new style and a redesigned interior with its advanced new Pleos Connect infotainment system.",
-    "Like the new Tucson, the Santa Fe adopts a new front and rear-end design. Up front, you’ll notice the new vertical H-Edge Lighting and horizontal light bar that resemble Hyundai’s “H” logo.",
-    "The rear also features Hyundai’s new H-shaped lights, which have been moved up and no longer sit on the bumper.",
-    "While the new model retains the Santa Fe’s signature rugged, boxy design, Hyundai is adding an even tougher-looking XRT trim to the lineup.",
-    "The Santa Fe XRT gets exclusive design elements, including a radiator grille, front and rear bumpers, and a skid plate. It also features black alloy wheels and an exclusive XRT badge.",
-    "Inside, the updates are even more evident. The new Santa Fe adopts Hyundai’s updated interior design, which includes its latest Pleos Connect OS and infotainment system.",
-    "The setup includes a large center screen and a slim driver display. Based on Android Automotive OS, Hyundai’s new Pleos setup is much easier to use with a smartphone-like interface that includes customizable screens, apps, and Gleo AI, an in-vehicle AI companion.",
-    "Hyundai has yet to reveal powertrain details, but the new Santa Fe will likely remain available with gas and hybrid configurations."
-   ],
-   "lede": "The Hyundai Santa Fe is getting quite the makeover. Hyundai just unveiled the redesigned SUV with a rugged new look and tech-loaded interior featuring its new Pleos Connect."
-  },
-  {
-   "url": "https://www.energy-storage.news/nextpower-energy-storage-targets-20-30-growth-standalone-division-gaining-traction-post-acquisition/",
-   "title": "NextPower Energy Storage targets 20-30% growth, standalone division gaining traction post-acquisition",
-   "source": "Energy-Storage.news",
-   "desk": "news",
-   "published": "2026-12-09T14:58:11+00:00",
-   "seen": "2026-12-09T21:03:29+00:00",
-   "cats": [
-    "Analysis",
-    "Features",
-    "Interviews",
-    "acquisition",
-    "aesc",
-    "battery",
-    "bess",
-    "clou electronics"
-   ],
-   "description": "Energy-Storage.news Premium catches up with Tom Cornell, CEO of Energy Storage at solar and battery energy storage system (BESS) solutions provider NextPower, at RE+ 2026, in Las Vegas, Nevada, US.",
-   "ftries": 3,
-   "lede": "Energy-Storage.news Premium catches up with Tom Cornell, CEO of Energy Storage at solar and battery energy storage system (BESS) solutions provider NextPower, at RE+ 2026, in Las Vegas, Nevada, US.",
-   "tags": [
-    "power"
-   ]
-  },
-  {
-   "url": "https://www.utilitydive.com/news/nextera-dominion-merger-agreement-south-carolina/876809/",
-   "title": "NextEra, Dominion reach agreement with South Carolina stakeholders on $66.8B merger",
-   "source": "Utility Dive",
-   "desk": "news",
-   "published": "2026-12-09T14:57:14+00:00",
-   "seen": "2026-12-09T21:03:29+00:00",
-   "description": "The settlement agreement centers on ending a $494 million nuclear surcharge on customer bills. South Carolina regulators are slated to vote on the merger by the end of January.",
-   "ftries": 3,
-   "lede": "The settlement agreement centers on ending a $494 million nuclear surcharge on customer bills. South Carolina regulators are slated to vote on the merger by the end of January.",
-   "tags": [
-    "policy",
-    "power"
-   ]
-  },
-  {
-   "url": "https://www.energy-storage.news/italy-based-bess-operator-plt-energia-reaches-financial-close-on-480mwh-texas-project/",
-   "title": "Italy-based BESS operator PLT energia reaches financial close on 480MWh Texas project",
-   "source": "Energy-Storage.news",
-   "desk": "news",
-   "published": "2026-12-09T14:55:54+00:00",
-   "seen": "2026-12-09T21:03:29+00:00",
-   "cats": [
-    "News",
-    "battery",
-    "bess",
-    "energy storage",
-    "ercot",
-    "itc",
-    "jv",
-    "LTSA"
-   ],
-   "description": "Italian independent energy storage operator PLT energia has announced financial close of a 240MW/480MWh energy storage project in Fisher County, Texas, US.",
-   "ftries": 3,
-   "lede": "Italian independent energy storage operator PLT energia has announced financial close of a 240MW/480MWh energy storage project in Fisher County, Texas, US.",
-   "tags": [
-    "power"
-   ]
-  },
-  {
-   "url": "https://www.energy-storage.news/canadian-solar-bess-backlog-hits-us3-1-billion-shipments-rise-29-but-developer-subsidiarys-challenges-take-toll/",
-   "title": "Canadian Solar BESS backlog hits US$3.1 billion, shipments rise 29% but developer subsidiary’s challenges take toll",
-   "source": "Energy-Storage.news",
-   "desk": "news",
-   "published": "2026-12-09T14:54:45+00:00",
-   "seen": "2026-12-09T21:03:29+00:00",
-   "cats": [
-    "News",
-    "backlog",
-    "battery",
-    "bess",
-    "canadian solar",
-    "e-storage",
-    "financials",
-    "modules"
-   ],
-   "description": "Solar cell and module manufacturer Canadian Solar has reported a 31% year-on-year decline in solar module sales in Q3 2026 and highlighted a liquidity crunch in its project subsidiary, Recurrent Energy.",
-   "ftries": 3,
-   "lede": "Solar cell and module manufacturer Canadian Solar has reported a 31% year-on-year decline in solar module sales in Q3 2026 and highlighted a liquidity crunch in its project subsidiary, Recurrent Energy.",
-   "tags": [
-    "industry",
-    "policy",
-    "power"
-   ]
-  },
-  {
-   "url": "https://electrek.co/2026/12/09/mercedes-amg-c-53-electric-671-hp-414-mile-range/",
-   "title": "Electric Mercedes-AMG C 53 unveiled with 671 hp and 414-mile range",
-   "source": "Electrek",
-   "desk": "news",
-   "published": "2026-12-09T14:31:25+00:00",
-   "seen": "2026-12-10T09:41:12+00:00",
-   "cats": [
-    "News",
-    "amg",
-    "bmw",
-    "mercedes-benz",
-    "Tesla Model 3"
-   ],
-   "description": "The electric Mercedes-AMG C 53 makes 671 hp, hits 62 mph in 3.2 s and gets 414 miles of WLTP range, quicker than the C 63 hybrid for far less money.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://electrek.co/wp-content/uploads/sites/3/2026/12/amg-c53-featured.jpg?quality=82&strip=all&resize=1200,628",
-   "paragraphs": [
-    "Mercedes-AMG just took the wraps off the C 53 4MATIC electric, the first AMG version of the new electric C-Class, with up to 671 hp (500 kW) and up to 414 miles (666 km) of WLTP range.",
-    "That’s exactly the peak output of the plug-in hybrid AMG C 63 S E Performance. The electric sedan gets to 62 mph quicker, and in Germany it costs about €33,000 less than the C 63 hybrid did at launch.",
-    "Mercedes unveiled the electric C-Class in April as the C 400 4MATIC, with 482 hp, a 94 kWh battery and up to 473 miles (762 km) of WLTP range. It opened orders in May at €67,711 in Germany.",
-    "The C 53 isn’t a new car. It keeps the same 94 kWh pack and 800-volt system, with a motor on each axle and a two-speed gearbox at the rear. AMG then turned everything up. Mercedes calls it the “new entry-level model” of its electric AMG lineup, a step below the dedicated AMG.EA cars like the 1,153 hp electric AMG GT SUV.",
-    "So the AMG costs €14,280 more than the C 400. For that, you get about 190 more horsepower, a run to 62 mph that’s 0.8 seconds quicker and about 60 miles less WLTP range at the top end.",
-    "Part of how a 671 hp sedan still clears 400 miles on the European cycle: under light load, AMG shuts the front motor off and decouples it completely, which Mercedes claims trims front-axle losses by as much as 90%. A heat pump is standard, and the car is ready for bidirectional charging, which Mercedes says will come later through an over-the-air update.",
-    "In the AMGFORCE Sport+ drive mode, the C 53 simulates gear changes, complete with interruptions in tractive force that you can feel, and plays a recreated AMG six-cylinder sound inside and outside the car. To build the soundtrack, AMG put 16 microphones in and around a car with a real AMG six-cylinder and took more than 100 readings on a dyno. You can “shift” with the paddles, and a slider lets you pick between a futuristic and a classic sound.",
-    "“Rarely have there been so many rational arguments for such an emotionally engaging AMG,” said AMG boss Stefan Weckbach, adding that “an AMG must feel like an AMG immediately.”",
-    "The rest of the chassis is more conventional AMG stuff. Standard AMG Ride Control+ air suspension handles ride height on its own: 10 mm lower in Sport modes or above 75 mph, and up to 20 mm higher at the push of a button for rough roads. Rear-axle steering is optional: up to 4.5 degrees in the opposite direction of the front wheels below 50 mph, and up to 2.5 degrees in the same direction above that.",
-    "Regenerative braking peaks at 385 kW, with five levels, and the friction brakes use 370 mm rotors with six-piston calipers up front."
-   ],
-   "lede": "The electric Mercedes-AMG C 53 makes 671 hp, hits 62 mph in 3.2 s and gets 414 miles of WLTP range, quicker than the C 63 hybrid for far less money.",
-   "tags": [
-    "transport"
-   ]
-  },
-  {
-   "url": "https://electrek.co/2026/12/09/the-country-where-a-third-of-all-motorcycles-sold-are-electric/",
-   "title": "The country where a third of all motorcycles sold are electric",
-   "source": "Electrek",
-   "desk": "news",
-   "published": "2026-12-09T14:29:00+00:00",
-   "seen": "2026-12-10T09:41:12+00:00",
-   "cats": [
-    "News"
-   ],
-   "description": "Electric motorcycles are still a rounding error in many major motorcycle markets. But there’s at least one country where they’re...",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://electrek.co/wp-content/uploads/sites/3/2025/07/hanoi-vietnam-motorcycles-head.jpg?quality=82&strip=all&resize=1200,628",
-   "paragraphs": [
-    "Electric motorcycles are still a rounding error in many major motorcycle markets. But there’s at least one country where they’re quickly becoming downright mainstream.",
-    "According to data from Motorcycles Data, Vietnam saw 3.38 million motorcycles sold during the first ten months of 2026, a whopping 24.5% increase compared to the same period last year.",
-    "But the really interesting number is buried inside that growth. Electric motorcycle sales surged 77.8% to 1.08 million units, giving electric models a 31.9% share of the entire market. That’s up from 22.3% during the same period last year.",
-    "In other words, Vietnam isn’t merely selling more motorcycles. Much of that growth is coming specifically from electric motorcycles, which reportedly accounted for around 70% of the market’s net sales growth.",
-    "Part of the answer is simply that Vietnam is an ideal market for electric two-wheelers. Motorcycles and scooters are already deeply embedded in everyday transportation, and the relatively short urban trips made by many riders are well suited to today’s electric models.",
-    "Vietnam has been moving toward restrictions on gasoline-powered motorcycles in its largest cities as it attempts to reduce urban air pollution. Hanoi has announced plans to restrict fossil-fuel motorcycles within parts of the city beginning in 2026, with increasingly broad restrictions expected to follow. Those plans have helped accelerate interest in electric alternatives.",
-    "At the same time, riders increasingly have compelling electric options from major manufacturers.",
-    "Vietnamese automaker VinFast has become the country’s second-largest motorcycle brand overall, according to the data, with sales rising an incredible 123.5%. Chinese electric two-wheeler giant Yadea is also growing rapidly.",
-    "Even Honda, which remains Vietnam’s dominant motorcycle manufacturer, is getting serious about electric two-wheelers. Its electric motorcycle sales reportedly jumped 481.7%, albeit from a much smaller base.",
-    "Charging at home might be the biggest challenge if it is possible at all. I can't speak for Vietnam but I was in Taiwan a little over a month ago and electric scooters are getting popular there too (Soo many scooters in Taiwan OMG). In the areas I spent my time most (all?) of the scooters were parked out on the street over night so I think they relied on battery swap kiosks for all their charging needs."
-   ],
-   "lede": "Electric motorcycles are still a rounding error in many major motorcycle markets. But there’s at least one country where they’re quickly becoming downright mainstream."
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBOcU5uTEpvbld4dExTa0o3Njk1S1RxSVBvMUUwR3dEVVljR3lFTGVKMnRqNDkyd1RsaWY3MmVFWUpTc0VTb20xeU9iYmJ1aHo2T0RCejNYOTNVdw?oc=5",
-   "title": "Westinghouse Makes a Bid to Sell Saudi Arabia the AP1000",
-   "source": "Heatmap",
-   "desk": "news",
-   "published": "2026-12-09T14:10:51+00:00",
-   "seen": "2026-12-09T21:03:29+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://www.pv-magazine.com/2026/12/09/voltec-unveils-framed-solar-module-weighing-just-7-5-kg/",
-   "title": "Voltec unveils framed solar module weighing just 7.5 kg",
-   "source": "pv magazine",
-   "desk": "news",
-   "published": "2026-12-09T14:05:07+00:00",
-   "seen": "2026-12-09T21:03:29+00:00",
-   "cats": [
-    "Technology & Products",
-    "Modules",
-    "Residential"
-   ],
-   "description": "Voltec Solar’s new bifacial module weighs just 7.5 kg, including its beveled aluminum frame, and offers a power output of 160 W to 170 W. It measures 1,970 mm x 405 mm, features 36 G12R monocrystalline half-cut cells, and is available with RG4 or RG5 hail resistance ratings.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://www.pv-magazine.com/wp-content/uploads/2026/12/PXL_20261209_111451339-1536x1157-1.jpg",
-   "paragraphs": [
-    "Voltec Solar has entered the lightweight solar module market, targeting existing rooftops unable to support conventional PV installations. The French manufacturer, based in Dinsheim-sur-Bruche, in the Alsace region of eastern France, is showcasing its new Be Light solar module at the Energaïa trade show in Montpellier. The product is designed for industrial self-consumption applications.",
-    "The Be Light weighs just 7.5 kg, including the frame, resulting in a claimed rooftop load of less than 5 kg/m² and eliminating the need for structural reinforcement. Its low weight is partly attributable to its compact design, featuring two rows of cells for a total of 36 half-cut cells and measuring 1,970 mm x 405 mm. Available with RG4 or RG5 hail resistance ratings, the module has a power output ranging from 160 W to 170 W.",
-    "“The bifacial panel features a beveled aluminum frame and is installed on rooftops at a 30-degree tilt using specially designed support struts,” Maud Bertrand, technical manager at Voltec Solar, told pv magazine. “This tilt angle enables us to achieve a bifacial gain of 40%.”",
-    "Featuring G12R monocrystalline cells, the module is also designed to better distribute solar power generation throughout the day and across seasons. It aims to increase self-consumption rates by optimizing power generation in the morning, in the evening, and during winter, when solar electricity is most valuable to consumers.",
-    "“Thanks to its size and tilt angle, the Be Light module sheds snow naturally much faster than larger modules. It is also subject to considerably lower wind loads,” Bertrand said.",
-    "To assess the module’s performance, Voltec Solar installed Be Light panels on the rooftop of its factory in Alsace. According to the manufacturer, the pilot installation achieves an annual specific yield of 1,300 kWh/kW, around 40% higher than that of a conventional PV system.",
-    "The investment, financed entirely through the company’s own funds, covers equipment sourced exclusively from European suppliers. Factory acceptance tests were recently conducted at Mondragon in Spain and Ecoprogetti in Italy. The equipment is currently being delivered and is scheduled for installation by the end of the year. The upgrades are expected to reduce manufacturing costs, with Voltec Solar planning to cut selling prices by up to 15% for selected products.",
-    "Established in 2009, Voltec Solar has been expanding its crystalline silicon module portfolio, with a focus on low-carbon manufacturing and product differentiation. In October 2025, it unveiled its Tarka Diamant solar module, featuring RG5-certified solar glass capable of withstanding impacts from 55 mm hailstones. In November of the same year, it signed a solar cell supply agreement with Japanese TOPCon specialist Toyo. In June 2026, the manufacturer also introduced a new 50-cell layout for its residential solar modules to increase power output without altering panel dimensions.",
-    "The company is also pursuing the industrialization of next-generation PV technologies. In November 2026, Voltec Solar and the French photovoltaic research institute Institut Photovoltaïque d’Île-de-France (IPVF) commissioned a pilot production line for four-terminal perovskite-silicon tandem solar modules. The €30 million project aims to validate manufacturing processes ahead of potential commercial production in Alsace, with a rooftop demonstrator scheduled for mid-2027."
-   ],
-   "lede": "Voltec Solar’s new bifacial module weighs just 7.5 kg, including its beveled aluminum frame, and offers a power output of 160 W to 170 W.",
-   "tags": [
-    "industry",
-    "power"
-   ]
-  },
-  {
-   "url": "https://www.energymonitor.ai/news/nexans-to-buy-viakable-from-xignux-4-4bn/",
-   "title": "Nexans to buy Viakable from Xignux in $4.4bn deal",
-   "source": "Energy Monitor",
-   "desk": "news",
-   "published": "2026-12-09T14:04:00+00:00",
-   "seen": "2026-12-11T03:31:25+00:00",
-   "cats": [
-    "News"
-   ],
-   "description": "Nexans has agreed to buy North American electrification company Viakable from its owner Xignux in a transaction valued at €4.1bn ($4.4bn).",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://www.energymonitor.ai/wp-content/uploads/sites/2/2026/12/Power-2-9Dec26-shutterstock_2789156649.jpg",
-   "paragraphs": [
-    "The deal, agreed on a cash-free, debt-free basis, is expected to increase Nexans’ presence in the region’s electrification market and accelerate the company’s “Electrification Pure Play” strategy.",
-    "Combine business intelligence and editorial excellence to reach engaged professionals across 36 leading media platforms.",
-    "Completion of the transaction is expected in the second quarter of 2027, subject to the required shareholder approval for the capital increase.",
-    "The closing remains contingent on standard conditions, including securing all required regulatory consents.",
-    "Nexans’ board has unanimously supported the deal, and the company’s reference shareholder Bpifrance, which holds a 5.2% stake, has stated its support.",
-    "Viakable is headquartered in Mexico and has been operating since 1956, employing around 4,900 people.",
-    "The company is projected to generate approximately €3.4bn in sales and €370m in adjusted earnings before interest, taxes, depreciation, and amortisation (EBITDA) in 2026, with about 65% of its sales in the US.",
-    "Nexans has indicated that combining Viakable’s operations with its own will increase the group’s projected 2026 sales by over 35% to €12.5bn, with North America accounting for roughly 43% of sales, compared to 24% for Nexans alone.",
-    "Nexans plans to raise around €2.1bn through a rights issue, subject to shareholder approval, and issue approximately €2bn in new bonds.",
-    "Nexans CEO Julien Hueber said: “Since 2021, we have transformed Nexans into a global pure player in electrification. The acquisition of Viakable marks a major next step in this journey."
-   ],
-   "lede": "Nexans has agreed to buy North American electrification company Viakable from its owner Xignux in a transaction valued at €4.1bn ($4.4bn)."
-  },
-  {
-   "url": "https://www.latitudemedia.com/news/what-400000-devices-have-taught-us-about-getting-data-into-vpps/",
-   "title": "What 400,000 devices have taught us about getting data into VPPs",
-   "source": "Latitude Media",
-   "desk": "news",
-   "published": "2026-12-09T14:00:00+00:00",
-   "seen": "2026-12-09T21:03:29+00:00",
-   "cats": [
-    "Grid edge",
-    "U.S. market",
-    "DERs",
-    "devices",
-    "EVs",
-    "standardization",
-    "telemetry"
-   ],
-   "description": "Why getting data from DERs, comes down to standards and telemetry — and what it takes to make every device eligible.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://i0.wp.com/www.latitudemedia.com/wp-content/uploads/2026/12/Latitude-1920px-32-Image-2026-12-08T100918.643.jpg?fit=1920%2C1280&ssl=1",
-   "paragraphs": [
-    "This is partner content, brought to you by ev.energy. Nate Kinsey is the company’s director of policy.",
-    "Over the past eight years, ev.energy has run more than 55 managed charging programs with utilities, energy retailers, and community choice aggregators across two continents and three countries, enrolling more than 400,000 devices. Across all of them, one of the most common questions we hear is: Why can’t we just get the data from the car?",
-    "The answer is both simpler and more complicated than it appears, but it largely comes down to two things: standards and telemetry.",
-    "Cars are built to requirements, and those requirements are set years before the car is sold. A new vehicle typically takes three to five years to go from first plans to first delivery, and safety and regulatory standards shape much of that work. If a standard requires something, like seat belts, it gets built in. If no standard covers it, like the features managed charging relies on, the automaker builds its own version or leaves it out entirely. Either way, programs can’t count on the details they depend on, such as how often the car reports its charge level, or how it responds to a request to pause.",
-    "The accuracy of the charging data a car reports is one of those details, and it depends on the hardware the car was built with. SAE International has started work on a voluntary U.S. standard for telematics data, but each automaker will decide whether to adopt it, and adoption will take years to reach every model. Platforms can run for a decade, and many limits can’t be fixed after the car is sold.",
-    "EV chargers, meanwhile, are further along in their standards journey. The Open Charge Point Protocol (OCPP) connects chargers to the networks that manage them in a standardized way. Federal rules require it for public chargers built with highway funds, but most residential chargers still run on proprietary systems.",
-    "Even when a device can produce good data, it still has to reach the program, which requires the customer’s permission to access it, a pathway to share it, and a connection to send it. Any of the three can break down:",
-    "On permission and pathway, Europe has gone furthest. The EU’s Data Act, in effect since September 2025, gives people the right to share data from their connected products with providers of their choice, with conditions. In principle, that right helps make every device eligible. In the U.K., U.S., and Canada, privacy laws let people see, move, or delete some of their data, but none creates a defined pathway for the ongoing access a virtual power plant needs.",
-    "None of this is a failure by automakers or charger makers. Cars are safety-critical and should be tested carefully, and privacy protections exist for good reason. But together, standards and telemetry decide which households a program can enroll, often years before the program exists.",
-    "Thermostats, water heaters, home batteries, and solar inverters face the same questions. What a device can do depends on the standards in place when it was designed. Whether its data arrives depends on permission, pathway, and connection. Some devices are further along because standards came early. Washington state required electric storage water heaters to include a standard demand-response port. California defined a default protocol for its utilities to communicate with smart inverters, directly or through an aggregator."
-   ],
-   "lede": "Why getting data from DERs, comes down to standards and telemetry — and what it takes to make every device eligible.",
-   "tags": [
-    "policy",
-    "power",
-    "transport"
-   ]
-  },
-  {
-   "url": "https://www.eia.gov/todayinenergy/detail.php?id=68605",
-   "title": "In-state refineries supply most of the transportation fuels consumed in Alaska",
-   "source": "EIA Today in Energy",
-   "desk": "analysis",
-   "published": "2026-12-09T14:00:00+00:00",
-   "seen": "2026-12-09T21:03:29+00:00",
-   "description": "Energy Information Administration - EIA - Official Energy Statistics from the U.S. Government",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://www.eia.gov/todayinenergy/images/2026.12.09/main.png?1796850235",
-   "paragraphs": [
-    "Data source: U.S. Energy Information Administration Note: b/cd=barrels per calendar day. Barrels per calendar day capacity represents the operator’s estimate of the input volume a unit can process in a 24-hour period under usual operating conditions. Alaska’s transportation fuel market is heavily influenced by its vast geography, subarctic climate, and rugged terrain. Jet fuel demand is particularly strong in Alaska because air travel is necessary to connect remote communities. Distillate fuel demand, which includes diesel fuel demand, in Alaska is boosted by oil production and resource extraction, as well as marine transport, which plays a critical role in moving both people and goods throughout the state.",
-    "Alaska’s transportation fuel supply comes primarily from in-state refineries, which distribute refined products via pipeline, rail, truck, and marine vessel. Fuel shipments delivered by marine vessel from Washington and California as well as imports from Canada supplement in-state production.",
-    "Although geographically isolated, Alaska produces a large amount of crude oil compared with other PADD 5 states. The North Slope contains some of the largest conventional oil fields in North America. Production from the North Slope gathers into Prudhoe Bay on the northern coast of Alaska where two refineries manufacture diesel fuel used directly in field operations. The remaining crude oil is then shipped on the Trans-Alaska Pipeline System (TAPS) south to the Fairbanks refinery, with the remainder flowing south to Valdez, where crude oil is processed by the Petro Star Valdez refinery or is loaded onto tankers destined for other West Coast refineries.",
-    "You can find more information about transportation fuel supply, consumption, distribution, and refined product infrastructure in Alaska, as well as other regions of the West Coast (PADD 5), in our recently released West Coast Transportation Fuels Markets report.",
-    "Crude oil, gasoline, heating oil, diesel, propane, and other liquids including biofuels and natural gas liquids.",
-    "Sales, revenue and prices, power plants, fuel use, stocks, generation, trade, demand & emissions.",
-    "Forms EIA uses to collect energy data including descriptions, links to survey instructions, and additional information.",
-    "Monthly and yearly energy forecasts, analysis of energy topics, financial analysis, congressional reports.",
-    "Tools to customize searches, view specific data sets, study detailed documentation, and access time-series data.",
-    "Forms EIA uses to collect energy data including descriptions, links to survey instructions, and additional information."
-   ],
-   "lede": "Data source: U.S. Energy Information Administration Note: b/cd=barrels per calendar day.",
-   "tags": [
-    "policy"
-   ]
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOM21Rc2lvdjk5ZExBZjZRaUlPSWJnc2Z4UmZ2WndPN3hmUFNOd3ZsLVBUelJnVTNZZUZRNFVhMENzaHdCMG5qdFVld19sRFhhWTJ4dmVHSDdwZTdZMHhWUnp4VEFVTnZwS2U0MFN0NTd1T0JpNjNldVFFcXN4ZTZ1V1FyOFlfcTI3MlJKOEM2YlJseFNpdENic3V6MTJXQjdCTVE?oc=5",
-   "title": "As BP slashes debt, analysts see room for buyback return",
-   "source": "Reuters",
-   "desk": "news",
-   "published": "2026-12-09T13:45:13+00:00",
-   "seen": "2026-12-09T21:03:29+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://www.pv-magazine.com/2026/12/09/south-korean-utility-rewards-households-for-using-power-in-solar-hours/",
-   "title": "South Korean utility rewards households for using power in solar hours",
-   "source": "pv magazine",
-   "desk": "news",
-   "published": "2026-12-09T13:45:00+00:00",
-   "seen": "2026-12-09T21:03:29+00:00",
-   "cats": [
-    "Markets & Policy",
-    "Policy",
-    "Residential"
-   ],
-   "description": "Korea Electric Power Corp. (Kepco) says it will extend its midday appliance-cashback pilot into spring 2027, after launching a tariff that halves Jeju island's power prices during renewable surpluses.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://www.pv-magazine.com/wp-content/uploads/2026/08/rawkkim-_csc3xB8e0k-unsplash.jpg",
-   "paragraphs": [
-    "South Korean utility Kepco said about 110,000 households joined its first cashback pilot for smart appliances, linking more than 171,000 connected appliances to a scheme that paid them to run machines during hours of high solar output.",
-    "Consumption by the target appliances during those hours totaled 340 MWh. Kepco said that is roughly equal to the output of 54 solar plants of 100 kW each running at rated capacity during the pilot hours. That works out to about 3 kWh per household over the full pilot. The utility reported total appliance consumption in the window rather than load shifted from other hours against a baseline.",
-    "Kepco said it plans to run the pilot in spring as well as fall in 2027 and is reviewing an increase in the KRW 100/kWh rate to attract more participants. It also said it will work with Samsung and LG to make the service easier to use and to strengthen its systems.",
-    "The results follow Kepco’s Dec. 1 launch of a surplus-hour tariff on Jeju, the South Korean island with the country’s highest share of renewables. Under the program, called the Tamna Electricity Forecast, Kepco issues a day-ahead alert when it expects a renewable surplus. It sets discount hours between 10 a.m. and 4 p.m. based on the hourly system marginal price (SMP) that market operator Korea Power Exchange (KPX) publishes the previous evening. Registered customers get 50% off the energy charge for electricity used in those hours. Kepco has not published enrollment figures, the number of discount hours triggered so far, or the SMP level that triggers them.",
-    "Renewables supply 65% of Jeju’s generation, compared with 11% on the mainland, and Kepco said midday solar output on the island already exceeds demand at times. Eligible customers include households on seasonal and time-of-use tariffs, EV charging customers that consume their own power, and general and industrial self-consumption customers with energy storage systems. Commercial EV charging operators can join from March 2027, after upgrading their systems.",
-    "Kepco CEO Kim Dong-cheol said that as renewables expand, when electricity is used has become as important as how much is used. He said the program would lower customers’ bills while making more efficient use of renewable power.",
-    "The tariff is part of a wider effort to use Jeju as a test bed for power market reform. In February, the Ministry of Climate, Energy and Environment said a demand bidding system would start on Jeju. The system would steer consumption toward uses such as power-to-heat and EV charging when renewable generation pushes prices down. LG Electronics is already testing a power-to-heat hot-water system at an apartment building on the island, using surplus or low-cost renewable electricity to charge a shared hot-water tank.",
-    "South Korea is also adding storage to absorb surplus output. KPX’s 2026 central contract market tender for six-hour battery storage includes 80 MW for Jeju, and the ministry’s 2027 budget adds new money for transmission-side batteries. Curtailment is not limited to the island. In 2025, the government fined eight solar operators in South Jeolla province for failing to comply with output curtailment orders."
-   ],
-   "lede": "Korea Electric Power Corp. (Kepco) says it will extend its midday appliance-cashback pilot into spring 2027, after launching a tariff that halves Jeju island's power prices during renewable surpluses.",
-   "tags": [
-    "policy",
-    "power"
-   ]
-  },
-  {
-   "url": "https://www.utilitydive.com/news/heres-a-plan-to-save-texas-ratepayers-up-to-22-billion-in-transmission-co/876650/",
-   "title": "Competition could save Texas ratepayers up to $22B on transmission",
-   "source": "Utility Dive",
-   "desk": "news",
-   "published": "2026-12-09T13:26:24+00:00",
-   "seen": "2026-12-09T21:03:29+00:00",
-   "description": "Texans deserve an answer to a simple question: Are we getting the best price for new infrastructure? Under current law, we never ask, says former PUCT chair Barry Smitherman.",
-   "ftries": 3,
-   "lede": "Texans deserve an answer to a simple question: Are we getting the best price for new infrastructure? Under current law, we never ask, says former PUCT chair Barry Smitherman.",
-   "tags": [
-    "power"
-   ]
-  },
-  {
-   "url": "https://www.pv-magazine.com/2026/12/09/egypt-launches-1-gw-rooftop-solar-initiative-targeting-7000-factories/",
-   "title": "Egypt launches 1 GW rooftop solar initiative targeting 7,000 factories",
-   "source": "pv magazine",
-   "desk": "news",
-   "published": "2026-12-09T13:10:00+00:00",
-   "seen": "2026-12-09T21:03:29+00:00",
-   "cats": [
-    "Markets & Policy",
-    "Africa",
-    "Commercial & industrial",
-    "Egypt",
-    "Finance",
-    "Highlights"
-   ],
-   "description": "Egypt’s new five-year financing initiative for rooftop solar at factories offers subsidized loans and a 20-year power purchase agreement option through qualified energy developers.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://www.pv-magazine.com/wp-content/uploads/2026/12/dad-hotel-eNzotIHdUsY-unsplash-e1796820675946.jpg",
-   "paragraphs": [
-    "Egypt’s Ministry of Industry has launched a program to finance up to 1 GW of rooftop solar capacity across approximately 7,000 factories.",
-    "The Shams El-Sinaa initiative is geared towards rooftop solar installations operating under a self-consumption model. A statement published by the government says it will help reduce reliance on the national grid during daytime hours.",
-    "The program, which is being implemented in coordination with the Ministries of Electricity and Renewable Energy and Finance, as well as the Central Bank of Egypt (CBE), offers financing at a current interest rate of 14%, with the Ministry of Finance covering the interest rate differential.",
-    "Hussein Fouad El-Ghazzawy, advisor to the industry minister for energy affairs, explained that factories can participate through two financing models.",
-    "Under the first option, industrial facilities obtain direct bank financing and develop their own solar installations. Alternatively, they can use the so-called ‘energy developer’ model, under which a specialized company qualified by Egypt’s New and Renewable Energy Authority finances, designs, builds, operates and maintains the system.",
-    "Under this developer model, electricity is supplied through a 20-year power purchase agreement, subject to bank credit assessments.",
-    "The initiative is due to run for five years from activation of CBE’s automated system, during which the reduced interest rate will apply. Applications will be accepted during a one-year window.",
-    "The program has two application tracks, depending on system capacity and grid connection voltage. The first covers installations of up to 499 kW in size, while the second applies to projects starting at 500 kW.",
-    "The government’s statement says eligible factories must hold valid operating licenses, have suitable rooftop space and demonstrate daytime electricity demand that matches the proposed solar installation’s capacity in order to qualify for the initiative.",
-    "Participating factories may also qualify for International Renewable Energy Certificates and access voluntary carbon markets by registering verified emissions reductions."
-   ],
-   "lede": "Egypt’s new five-year financing initiative for rooftop solar at factories offers subsidized loans and a 20-year power purchase agreement option through qualified energy developers.",
-   "tags": [
-    "policy",
-    "power"
-   ]
-  },
-  {
-   "url": "https://electrek.co/2026/12/09/woolworths-goes-green-with-41-new-electric-delivery-vans/",
-   "title": "Woolworths goes green with 41 new electric delivery vans",
-   "source": "Electrek",
-   "desk": "news",
-   "published": "2026-12-09T12:38:05+00:00",
-   "seen": "2026-12-10T09:41:12+00:00",
-   "cats": [
-    "News",
-    "electric trucks",
-    "new zealand",
-    "zenobē"
-   ],
-   "description": "Woolworths is electrifying its last-mile delivery operations in New Zealand with the deployment of a new fleet of Foton electric...",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://electrek.co/wp-content/uploads/sites/3/2026/12/woolworths_MAIN.png?resize=1200,628",
-   "paragraphs": [
-    "Woolworths is electrifying its last-mile delivery operations in New Zealand with the deployment of a new fleet of Foton electric box vans powered and charged by the energy infrastructure experts at Zenobē.",
-    "The Woolworths name might sound like a blast from America’s retail past, but Woolworths is still going strong Down Under in Australia and New Zealand, where the name coincidentally belongs to an unrelated supermarket chain. Now, that Woolworths is getting a little greener, rolling out dozens of battery-electric delivery trucks in New Zealand as it works toward an all-electric last-mile fleet managed by the crew at Zenobē.",
-    "“ The decarbonization of the New Zealand economy will only accelerate in coming years ,” explains Zenobē Australia and New Zealand Country Director Gareth Ridge. “There are tremendous economic opportunities for the country in the transformation and Woolworths New Zealand have achieved a significant first mover advantage.”",
-    "The initial order was announced back in October, but a key milestone was reached this week as the grocery chain took delivery of the first 10 of its Foton eAumark BJ1088EV electric box trucks. The remaining trucks are being upfit for use now, and will be delieverd in January 2027.",
-    "“We are proud of the innovation our team and partners have driven to make this fleet expansion a reality,” says Mark Wolfenden, Director of eCommerce, Woolworths New Zealand said. “The next-generation electric vehicles represent a major technological upgrade for our business, bringing us much closer to our 100% electric last-mile fleet ambition.”",
-    "Australasia’s best-selling electric medium-duty box truck, the Foton eAumark BJ1088EV is powered by a 150 kW (201 hp) electric motor sending 560 Nm (413 lb-ft) of torque through an integrated e-axle – more than enough to get the big box van and its 20,000 lb. combined vehicle weight up to speed and over NZ’s hilly terrain.",
-    "Power comes from a 100 kWh CATL-sourced battery good for up to 130 miles of range. The BJ1088EV can recharge from 20% to 80% in about half hour, or from 20-100% in as little as four hours on a Level 2 AC port.",
-    "Rising energy costs mean more people than ever are considering solar, and it’s always a good idea to get quotes from a few installers. To make sure you find a trusted, reliable installer near you at a competitive price, check out EnergySage, a free service that makes it easy for you to go solar. It has hundreds of pre-vetted solar installers competing for your business, ensuring you get high-quality solutions and save 20-30% compared to going it alone. Plus, it’s free to use, and you won’t get sales calls until you select an installer and share your phone number with them.",
-    "Your personalized solar quotes are easy to compare online and you’ll get access to unbiased Energy Advisors to help you every step of the way. Get started here.",
-    "NOTE: any opinions expressed here are solely my own and do not necessarily reflect those of the Federal government, the State of Illinois, Electrek, or anyone else. Nothing here should be interpreted as a statement of official policy, legal guidance, or an endorsement unless expressly labeled as such."
-   ],
-   "lede": "Woolworths is electrifying its last-mile delivery operations in New Zealand with the deployment of a new fleet of Foton electric box vans powered and charged by the energy infrastructure experts at Zenobē.",
-   "tags": [
-    "transport"
-   ]
-  },
-  {
-   "url": "https://electrek.co/2026/12/09/e-bikes-make-great-holiday-gifts-for-teens-but-heres-what-parents-should-know-first/",
-   "title": "E-bikes make great holiday gifts for teens, but here’s what parents should know first",
-   "source": "Electrek",
-   "desk": "news",
-   "published": "2026-12-09T12:27:33+00:00",
-   "seen": "2026-12-10T09:41:12+00:00",
-   "cats": [
-    "News"
-   ],
-   "description": "If there’s a teenager in your life asking for an e-bike this holiday season, I’ve got some good news: electric...",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://electrek.co/wp-content/uploads/sites/3/2026/07/huffy-teen-ebike-head.jpg?quality=82&strip=all&resize=1200,628",
-   "paragraphs": [
-    "If there’s a teenager in your life asking for an e-bike this holiday season, I’ve got some good news: electric bicycles actually make fantastic gifts.",
-    "E-bikes can give teenagers more independence, encourage them to spend more time outside, provide useful transportation, and even sneak some exercise into the equation. But there’s an important caveat here: you’ve got to buy the right kind of e-bike.",
-    "One of the biggest problems with the term “e-bike” these days is that it gets slapped onto virtually anything with two wheels and an electric motor.",
-    "There’s a major difference between a conventional electric bicycle and the increasingly popular Sur-Ron-style electric motorcycles that teenagers often covet. The latter, now commonly referred to as e-motos, can be incredibly fun machines, but they’re generally much more powerful, much faster, and often aren’t legal to ride anywhere except private property or designated off-road areas unless properly registered for road use.",
-    "For most teenagers in the US, a much better choice would be a legitimate Class 1 or Class 2 electric bicycle.",
-    "Both are generally limited to 20 mph (32 km/h) of motor assistance. Class 1 e-bikes require the rider to pedal, while Class 2 models also include a hand throttle.",
-    "Going 20 mph (32 km/h) may not sound particularly exciting compared to the wild performance numbers teens see on TikTok, but it’s plenty fast on a bicycle. And frankly, teenagers don’t need thousands of watts of power to get themselves to school or a friend’s house.",
-    "For parents who like the idea of a Class 1 pedal-assist e-bike but find a better deal or a better-fitting bike that happens to be Class 2, here’s another trick: the throttle on many e-bikes is incredibly easy to remove.",
-    "Often it’s held onto the handlebar with a single hex bolt and connected to the electrical system with a simple waterproof plug.",
-    "That creates what I think is a pretty interesting parenting opportunity. Remove the throttle when you give your teenager the bike and let them start out using pedal assist. After they’ve demonstrated that they can ride responsibly, follow traffic rules, and generally treat the bike with respect, perhaps they’ve earned the throttle."
-   ],
-   "lede": "If there’s a teenager in your life asking for an e-bike this holiday season, I’ve got some good news: electric bicycles actually make fantastic gifts.",
-   "tags": [
-    "transport"
-   ]
   }
  ],
  "dropped": []
