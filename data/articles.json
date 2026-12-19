@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T22:49:37+00:00",
+ "updated": "2026-12-19T02:13:38+00:00",
  "briefing": {
   "headline": "The grid, battery storage and solar",
   "period": "Dec 12–18",
@@ -44,6 +44,37 @@
   ]
  },
  "articles": [
+  {
+   "url": "https://electrek.co/2026/12/18/evs-could-cost-2900-less-than-gas-cars-without-tax-credits/",
+   "title": "EVs could cost $2,900 less than gas cars",
+   "source": "Electrek",
+   "desk": "news",
+   "published": "2026-12-18T22:56:40+00:00",
+   "seen": "2026-12-19T02:13:38+00:00",
+   "cats": [
+    "News"
+   ],
+   "description": "A new study finds EVs could cost up to $2,900 less to buy than comparable gas cars by 2036–38, even without tax credits or rebates.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://electrek.co/wp-content/uploads/sites/3/2026/11/Kia-EV3-Chevy-Equinox-EV-range-price-comparison.jpeg?quality=82&strip=all&resize=1200,628",
+   "paragraphs": [
+    "Automotive engineering firm Roush crunched the numbers for the Environmental Defense Fund ( EDF) to find out how much EVs will cost to buy in 2036–38 compared to their internal combustion engine (ICE) counterparts.",
+    "Roush looked at three vehicle categories, and EVs came out cheaper in all three. Here’s how much you could save upfront by going electric:",
+    "What’s particularly interesting is how little Roush expects the cost of gas-powered vehicles to change over the next decade.",
+    "EV battery pack costs have already fallen 77% since 2015, and Roush expects the cost of manufacturing battery packs in the US to fall by nearly another 50% by 2036–38.",
+    "Even at today’s production levels, switching from nickel manganese cobalt batteries to lithium iron phosphate (LFP) batteries, which don’t require pricey nickel or cobalt, could cut battery manufacturing costs by 29%.",
+    "Roush also expects automakers to increasingly use electric motors that don’t require rare-earth magnets, further driving down costs and reducing their exposure to volatile mineral prices.",
+    "But what happens if the price of critical minerals skyrockets instead? Roush found that even then, small electric cars and small electric SUVs would still be cheaper to buy than their gas-powered counterparts.",
+    "If you’ve ever considered going solar, make it easy by finding a trusted, reliable solar installer near you that offers competitive pricing by checking out EnergySage. It has hundreds of pre-vetted solar installers competing for your business, ensuring you get high-quality solutions and save 20-30% compared to going it alone. Plus, it’s free to use, and you won’t get sales calls until you select an installer and share your phone number with them.",
+    "Your personalized solar quotes are easy to compare online, and you’ll get access to unbiased Energy Advisors to help you every step of the way. Get started here."
+   ],
+   "lede": "A new study finds EVs could cost up to $2,900 less to buy than comparable gas cars by 2036–38, even without tax credits or rebates.",
+   "tags": [
+    "policy",
+    "transport"
+   ]
+  },
   {
    "url": "https://electrek.co/2026/12/18/santa-gets-a-new-benz-big-trucks-get-funded-and-hd-charging-with-greenlane/",
    "title": "Santa gets a new Benz, big trucks get funded, and HD charging with Greenlane",
@@ -149,6 +180,41 @@
    "lede": "Voltpost has turned lampposts into Level 2 EV chargers in nine Connecticut communities. Here's where EV drivers can plug in today.",
    "tags": [
     "transport"
+   ]
+  },
+  {
+   "url": "https://www.latitudemedia.com/news/the-year-of-large-load-tariffs/",
+   "title": "The year of large load tariffs",
+   "source": "Latitude Media",
+   "desk": "news",
+   "published": "2026-12-18T21:12:53+00:00",
+   "seen": "2026-12-19T02:13:38+00:00",
+   "cats": [
+    "Data centers",
+    "Policy",
+    "Colorado",
+    "large load tariffs",
+    "Xcel"
+   ],
+   "description": "Pending and already approved tariffs have largely missed the mark on flexibility, as well as on clean energy.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://www.latitudemedia.com/wp-content/uploads/2026/12/Latitude-1920px-32-Image-2026-12-18T161151.645.jpg",
+   "paragraphs": [
+    "Almost exactly a year ago, I wrote that the large load tariff landscape was “unsettled.” At the time, there were at least 65 large load tariffs either pending or in place across 34 states — most of them newly implemented that year.",
+    "Utilities were scrambling to protect themselves and their existing ratepayers from an onslaught of AI data center development, and most didn’t have existing mechanisms designed for the sheer scale and impact of this new type of customer. The result was a national patchwork, in which rules and outcomes, including how much a utility could earn from its tariff, varied dramatically.",
+    "Some themes were starting to emerge around decade-plus contracts and exit fees, but at the time flexibility provisions were largely absent. Given the buzz around flexible data centers last year, we predicted that in 2026, the large load tariff focus would “likely shift to flexibility.”",
+    "Thanks to data from our new research arm, Latitude Intelligence, we’ve got a pretty good sense of the current landscape of large load tariffs. And according to research director Nick Zenkin, pending and already approved tariffs have largely missed the mark on flexibility, as well as on clean energy. Instead, both priorities are largely being handled outside of utility tariffs, including by state lawmakers and grid operators. That said, flexibility has certainly seen more momentum in 2026 than clean energy has.",
+    "Last week, Nick and I sat down with executive editor Stephen Lacey to chat through the AI power outlook for 2027 on a Latitude Dispatch that became this week’s Open Circuit episode. Nick, who spent most of 2026 building our research platform from scratch — which included reading more utility commission filings, rate case testimonies, and 400-page resource plans than any sane person should — pointed out some significant challenges ahead for clean energy.",
+    "“Fifty-nine percent of the data centers that we track that have contracts exist in states that have no renewables requirements,” he told us. “What we have to do is really think about what our clean energy laws are… and are they enough as written to actually make the meaningful change they were intended to make?”",
+    "Nick’s answer to his own rhetorical question was a resounding “absolutely not!” (Keep an eye out for more of his thoughts on this topic, as he said on the Dispatch that he wants to write an op-ed to dig in further: “I’m literally going to title it ‘Every single clean energy law needs to be rewritten,’ because I really think that.”)",
+    "One major exception to the generalization that tariffs aren’t tackling flexibility is Xcel Energy’s large load tariff in Colorado, which regulators tentatively approved earlier this week. As I explained in a story published this morning, that tariff includes both flexibility and clean energy mechanisms, distinguishing it from the approaches taken by most of Xcel’s utility peers.",
+    "For one thing, the proposal includes a version of the clean transition tariff, the incentive structure Google first unveiled in Nevada in mid-2024, which lets a large customer pay extra for power from emerging technologies. Colorado is the first state to approve a CTT as part of large load tariff design; while other utilities and states have taken steps to replicate Google’s Nevada framework, those have so far taken the form of special contracts, rather than utility-wide structures."
+   ],
+   "lede": "Pending and already approved tariffs have largely missed the mark on flexibility, as well as on clean energy.",
+   "tags": [
+    "policy",
+    "power"
    ]
   },
   {
@@ -379,6 +445,21 @@
    ]
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPbFg2VmlmRjAwWERKQk5Eek5wczgtd1ppWG9zRmJzNWZ3WFhsSkU2ZFM4SVphb1JEV1FWbHpHcHJQeTNtU2dRc0plaE9jcWRXRWc2NFZzZzNvR2lCV0ZpR3JRT1NMMzdaQjdrZjV6a3BFZEJoODdlUy11MFFJWVEzdzhPMnhLR3M3cEVTN2NGMVZvTTB0LVNyMklER2FfYjZZX0U3dnpEQm9iLUoyMUIySDcxcjRqMHRFbHlKT1NmMS04bzJ3cWlmVUhCWWNnNUxkc3c?oc=5",
+   "title": "EU, UK expected to agree two-year delay to post-Brexit EV trade deal to avoid tariffs, sources say",
+   "source": "Reuters",
+   "desk": "news",
+   "published": "2026-12-18T16:29:44+00:00",
+   "seen": "2026-12-19T02:13:38+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true,
+   "tags": [
+    "policy",
+    "transport"
+   ]
+  },
+  {
    "url": "https://electrek.co/2026/12/18/state-ev-incentives-3500-mike-murphy-wrong-approach/",
    "title": "Push for $3,500 EV incentives in up to 10 more states is the wrong fix",
    "source": "Electrek",
@@ -411,7 +492,7 @@
    "published": "2026-12-18T16:12:41+00:00",
    "seen": "2026-12-18T18:56:49+00:00",
    "description": "The lawsuit, over a 2.8 GW project, is the fourth filed by New York State contesting the legality of the administration’s deals with energy companies to cancel such projects.",
-   "ftries": 2,
+   "ftries": 3,
    "lede": "The lawsuit, over a 2.8 GW project, is the fourth filed by New York State contesting the legality of the administration’s deals with energy companies to cancel such projects.",
    "tags": [
     "policy",
@@ -489,7 +570,7 @@
    "published": "2026-12-18T15:13:01+00:00",
    "seen": "2026-12-18T18:56:49+00:00",
    "description": "The 400-MW, gas-fired Broadwing Energy Center outside Decatur, Illinois, is backed by Google and designed to store more than 2 million tons of CO2 annually on site. It has a build cost of more than $7,000/kW, according to a Jefferies analysis.",
-   "ftries": 2,
+   "ftries": 3,
    "lede": "The 400-MW, gas-fired Broadwing Energy Center outside Decatur, Illinois, is backed by Google and designed to store more than 2 million tons of CO2 annually on site.",
    "tags": [
     "industry"
@@ -891,6 +972,20 @@
    "tags": [
     "policy",
     "power"
+   ]
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQREZJaGVPUjAzRnpDS3ljd1dzd0NNak4tcFc5MUt2dFk3dlVBdGI4Q2tqZldRMlctUUMzM01Mc3lLR0ZOd0gxem11YUFWZG5Kc3hhXzZEYVFxU09GZ3RWSkg0MGM2MjBXRGM2c21TRjVjVVB1NEIzbWRyOHdkSFdSQU1PVUJxblQyci1BZXQ4NU5GUG9leGZrd1hYMEpfV0VPSm1LZUgyamVpZw?oc=5",
+   "title": "Toyota's China JV to fix parking-assist software in 50,000 electric SUVs",
+   "source": "Reuters",
+   "desk": "news",
+   "published": "2026-12-18T11:30:25+00:00",
+   "seen": "2026-12-19T02:13:38+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true,
+   "tags": [
+    "china"
    ]
   },
   {
@@ -1343,6 +1438,17 @@
    "fetched": true
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9jX1FrUTdoYlNScDJHWVRFcXB2U3pZYVphTDE3MGNLNlBGc0ZITVcyM2tBMUpBS1M2bkw1RGU3SDQwTXhNWElOcA?oc=5",
+   "title": "Heatmap News",
+   "source": "Heatmap",
+   "desk": "news",
+   "published": "2026-12-18T06:15:53+00:00",
+   "seen": "2026-12-19T02:13:38+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQSDhFY2R0bV9xbXNybHFNLU5jcXNXcUhXcGVOcGExRG9NYnlVVDJyVzNZU3Z3LVZHdlhkdGdLYnZkX0JfSWJ1amlqREotaXB6ZlA1SHFFWGxrMTZkSDg1akJhc2dsYnNGS0ZOa3A4MWpzNWxiT05XRG1IbVRTdGlFb3RBMl94MmN3TXVmcUVzb0dfRjBsc09UUW1YbGpGb0tnUVhXRnBraVBldndub21vYkE1WVZJV05vMkNv?oc=5",
    "title": "JPMorgan, BofA to help finance $21 billion Japan-backed US chip project",
    "source": "Reuters",
@@ -1352,6 +1458,20 @@
    "via_google": true,
    "ftries": 1,
    "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOWEU4TnoyN3JKSUtfdkNRZEZNbi0yWmJfVXlmcmptTmwwUlctc280QzhQVExwQ2NBQjFRNTA4UDhIYXZTTkFGb1c3eExKRm15c3E3Vmw2X3dsS2RXN0hsUHpxS3F3WFdwSVlrWUQyc3VRcHhOMlhsS2RBRGRSbXM1bFY1ZEs?oc=5",
+   "title": "Italy’s stance on climate reforms may risk EU budget talks, Sweden warns",
+   "source": "Financial Times",
+   "desk": "news",
+   "published": "2026-12-18T06:02:07+00:00",
+   "seen": "2026-12-19T02:13:38+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true,
+   "tags": [
+    "policy"
+   ]
   },
   {
    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOZk9FV3FqejVMQ0tlazRIVEdhVGtaaVg1V2pQdTd2NHZtdHF4NTUyd0xyc0dTdmN4UHowd1lna2JTamg1aWw4VDJzT1VnUzVLT2ZYVlFneHhVd3o2aXBPS0U4alVBWnRNQ2kxR0xEckpEdTRyRlpOWFZZMjVyQW80ZnVhT3lVQlRzZzVJQVBPOG1VbVk0UmkyN2ZtcU11alJTMjZja1dGSlI2QTIyS3N3QmM3NGQ?oc=5",
@@ -1676,7 +1796,7 @@
    "published": "2026-12-17T18:00:00+00:00",
    "seen": "2026-12-18T18:56:49+00:00",
    "description": "A long-duration export credit lock paired with rate design that rewards on-site power consumption can keep residential solar viable without large federal tax credits, writes Zachary Smith, the founder of Nevada Solar Guide.",
-   "ftries": 2,
+   "ftries": 3,
    "lede": "A long-duration export credit lock paired with rate design that rewards on-site power consumption can keep residential solar viable without large federal tax credits, writes Zachary Smith, the founder of Nevada Solar Guide.",
    "tags": [
     "policy",
@@ -1983,7 +2103,7 @@
    "published": "2026-12-17T15:35:00+00:00",
    "seen": "2026-12-18T18:56:49+00:00",
    "description": "During a public hearing preceding the vote, some criticized the commission’s expedited process, which bypassed an independent recommendation from an administrative law judge about whether the project was in the public interest.",
-   "ftries": 2,
+   "ftries": 3,
    "lede": "During a public hearing preceding the vote, some criticized the commission’s expedited process, which bypassed an independent recommendation from an administrative law judge about whether the project was in the public interest.",
    "tags": [
     "policy"
@@ -2107,6 +2227,17 @@
    "tags": [
     "industry"
    ]
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQSjhKT29QRFZneWNPS3VwR2QyVmpiNDJVdnlOSUFjZTF2bUh5NVdSdGtYYnZVSHpibXhpQ3gwc0dKb1lURExTVlAtaG53YzhRS3A5X2N1SnZzZ0h3aHhDNjBXeTl2ZEl1cU5taE1TZ3BRTVU1U1hCLUhWM04zbWlsUUZwNGZJNGJzTzRNazNwMUtQYjFHYXptSUJUQUdqS3lKMURKWXBOeVk?oc=5",
+   "title": "India's Juniper Green Energy to invest $3.5 billion in Gujarat",
+   "source": "Reuters",
+   "desk": "news",
+   "published": "2026-12-17T14:46:17+00:00",
+   "seen": "2026-12-19T02:13:38+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
   },
   {
    "url": "https://www.latitudemedia.com/news/catalyst-2027-trends-to-watch-with-jesse-jenkins/",
@@ -2525,6 +2656,17 @@
    "desk": "analysis",
    "published": "2026-12-17T10:48:44+00:00",
    "seen": "2026-12-18T22:49:37+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOeHdPUnFJeHZjU1NXaHpoYm1BVUZxYkNtR28tQUFXWDVCRHAtOTlTQXZFSXNMWEJwVmY1Z1NTS29wSEtJcThHeDRnRHl5Sm1iQjNQU09Idm15SlgybWZDNXpTNldBdWlYbWxqRS1seTNldHJNWlBIMkw3LUttYlJubzd5alNkdDIxQ213V2lYeTF3cll1YzJ5d0F5VzJNQUJ5NUJNT2VHRl85U0hWdTNjUklVRDR3RG16dTNvX3kwalNfQkpya3RxNHZHNjU?oc=5",
+   "title": "Middle East conflict to drive global coal demand to new record high this year, IEA says",
+   "source": "Reuters",
+   "desk": "news",
+   "published": "2026-12-17T10:28:29+00:00",
+   "seen": "2026-12-19T02:13:38+00:00",
    "via_google": true,
    "ftries": 1,
    "fetched": true
@@ -3051,6 +3193,17 @@
    ]
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPellBdGJ0RW90WUNSM09RTmNqRGcwRGFiRFZCTldmOGlremNVZDRRc2VwRVVWYmkwM3JjdF94N2hrZGVJQ1ZaRWR0NE9id1k0TGRJT0JaNkJRQmR1a2lIMG50NVlDMW1CdjJpTTZvSWFING52YkRNS1dLdkEzbEZxRlF2cnhiR0JzdldyWDQ4ZmpsLTZJd3dqbDJCQVNYMTh6MzRKOGw3a0lKQWdpSU9vd2QwUlZUbWxUQkpTeQ?oc=5",
+   "title": "Nestlé Malaysia to sell ice cream arm to Froneri in $430.9 million deal",
+   "source": "Reuters",
+   "desk": "news",
+   "published": "2026-12-17T06:54:09+00:00",
+   "seen": "2026-12-19T02:13:38+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://www.pv-magazine.com/2026/12/17/italy-installs-6-3-gw-of-solar-in-first-11-months-of-2026/",
    "title": "Italy installs 6.3 GW of solar in first 11 months of 2026",
    "source": "pv magazine",
@@ -3224,6 +3377,17 @@
     "policy",
     "power"
    ]
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPY0hsSjhVT1V5blVIcTFpNXIxMkJIcEpjTkhDbjNLNWhVSjBCMUpVNjZOVEZMM25MSWlvNi1SOTRkZmtmd29vN2pPS2MxMTJ6WGVNcEV0bXdlcUhQdlhfZmNSM3VKZFVIM0Zib3NVNHJfLWpuMFM0eDJsdEJWQ0Zsd0tpWUkwSjRYd3UtZHlCNTR0Wk1hTnlQUU1QVjRMcnBkWDZBcGlMMExoQQ?oc=5",
+   "title": "Ecopetrol shifts back to oil and gas in growth plan through 2030",
+   "source": "Reuters",
+   "desk": "news",
+   "published": "2026-12-16T23:48:27+00:00",
+   "seen": "2026-12-19T02:13:38+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
   },
   {
    "url": "https://electrek.co/2026/12/16/the-verdict-is-in-rosenbauer-rt-electric-fire-truck-slashes-departmet-response-times/",
@@ -3681,6 +3845,17 @@
    "tags": [
     "transport"
    ]
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNOUVJQlFMX0E4MGZudnB5UV9WRXY5Yk5YSEF4UFVNOE9CaFVJS3RxU0NOOEVBcGFLbnNuenRlTXNsUFJOMGF1elpXaDc1NjJBRjY4eWVZXzVfSk5RMzAzVmo1b3IwTkhGdndPYjhkU2tYdGtfdDBrU2N6Q3dYZVVGb0NvaHFpSEN1ODZ3ZzJkU0ZaVTVBWHpfQ0RjQmdVd3dTMzJnNWQ4ME1VX256ckZSRERNQ05hUDFaWlk3UE5PUTZxSk1NeW1BdTJoNHdPZlFLTVVkMA?oc=5",
+   "title": "Erdogan says Turkey talking to Indonesia and Russia about offloading defence systems",
+   "source": "Reuters",
+   "desk": "news",
+   "published": "2026-12-16T17:30:51+00:00",
+   "seen": "2026-12-19T02:13:38+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
   },
   {
    "url": "https://electrek.co/2026/12/16/bmw-cant-build-new-ix3-fast-enough-after-record-start/",
@@ -10631,225 +10806,6 @@
    "description": "The AP1000 is ready. No one wants to go first after Vogtle because the financial risk is lopsided, writes Joy Jiang, a nuclear energy innovation analyst at the Breakthrough Institute.",
    "ftries": 3,
    "lede": "No one wants to go first after Vogtle because the financial risk is lopsided, writes Joy Jiang, a nuclear energy innovation analyst at the Breakthrough Institute.",
-   "tags": [
-    "power"
-   ]
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPZ3FFX29xZGxSNmQ2T2pFSWM5ZEl1bmNBTTVoREo4MHh0Z3IwREJzTTVzbE5FVDBkbl9KaE1jZEZiUHoyemIxUHBpajkzeW5LUzB3YWhFWnRsVE13UnBQM1lVNy15VEhyZy00TkJna0psRHNRR29RVEd0NUpFbFBWR2Y1d3A4RUJYeVh4ODk1ZGlkbF9iZF9IRkJuT3YxdTJNeHpROHdaTQ?oc=5",
-   "title": "Youth impact report: From beneficiaries to builders",
-   "source": "IRENA",
-   "desk": "analysis",
-   "published": "2026-12-10T15:38:46+00:00",
-   "seen": "2026-12-11T20:56:05+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://www.pv-magazine.com/2026/12/10/masdar-secures-0-02485-kwh-tariff-for-dubai-solar-plus-storage-project/",
-   "title": "Masdar secures $0.02485/kWh tariff for Dubai solar-plus-storage project",
-   "source": "pv magazine",
-   "desk": "news",
-   "published": "2026-12-10T15:21:52+00:00",
-   "seen": "2026-12-11T03:31:25+00:00",
-   "cats": [
-    "Applications & Installations",
-    "Batteries",
-    "Energy Storage",
-    "Highlights",
-    "UAE",
-    "Utility-scale"
-   ],
-   "description": "The seventh phase of the Mohammed bin Rashid Al Maktoum Solar Park will combine 3.2 GW of solar capacity with a 1.6 GW battery energy storage system.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://www.pv-magazine.com/wp-content/uploads/2017/03/Mohammed_bin_Rashid_al_Maktoum_Solar_Park_Dubai_image_DEWA.jpg",
-   "paragraphs": [
-    "Dubai Electricity and Water Authority (DEWA) has selected Abu Dhabi-based developer Masdar as the preferred bidder for the seventh phase of the Mohammed bin Rashid Al Maktoum Solar Park, billed as the world’s largest single-site solar park.",
-    "The seventh phase of works at the solar park, located around 50 kilometres south of Dubai, will combine 3.2 GW of solar PV capacity with a 1.6 GW battery energy storage system (BESS).",
-    "DEWA has increased the planned solar capacity for the seventh phase from 2 GW to 3.2 GW, while battery storage capacity has risen from 1.4 GW to 1.6 GW. The authority has also raised the solar park’s 2030 installed capacity target to more than 8 GW.",
-    "The tender for the seventh phase was originally launched in February 2025. It subsequently received 49 expressions of interest.",
-    "In September, DEWA refinanced the fourth phase of the solar park, including a 950 MW concentrated solar power plant, without disclosing the lenders or financing terms.",
-    "The solar park is a cornerstone of the Dubai Clean Energy Strategy 2050 and the Dubai Net Zero Carbon Emissions Strategy 2050, which target 100% of the emirate’s power production capacity from clean sources by mid-century.",
-    "This content is protected by copyright and may not be reused. If you want to cooperate with us and would like to reuse some of our content, please contact: [email protected]."
-   ],
-   "lede": "The seventh phase of the Mohammed bin Rashid Al Maktoum Solar Park will combine 3.2 GW of solar capacity with a 1.6 GW battery energy storage system.",
-   "tags": [
-    "policy",
-    "power"
-   ]
-  },
-  {
-   "url": "https://electrek.co/2026/12/10/geely-e5-canada-2027-affordable-chinese-ev/",
-   "title": "Meet the Geely E5, the first affordable Chinese EV coming to Canada in 2027",
-   "source": "Electrek",
-   "desk": "news",
-   "published": "2026-12-10T15:06:02+00:00",
-   "seen": "2026-12-12T11:09:10+00:00",
-   "cats": [
-    "News",
-    "canada",
-    "china",
-    "Chinese EVs",
-    "electric SUV",
-    "geely"
-   ],
-   "description": "Geely confirmed the 2027 E5 electric SUV as its first model for Canada. Here are the specs, the global pricing, and the rebate it won't get.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://electrek.co/wp-content/uploads/sites/3/2026/12/geely-e5-canada-2027-exterior.jpg?quality=82&strip=all&resize=1200,628",
-   "lede": "Geely confirmed the 2027 E5 electric SUV as its first model for Canada. Here are the specs, the global pricing, and the rebate it won't get.",
-   "tags": [
-    "china",
-    "transport"
-   ]
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQUEJ1UW5LWlN4QTBBS2hHa1c5UERIUmtVUjY5YlpWQmNXX01ZcGlpUTk0VWlobm1HT3BoM1RNY1lNbGVsMGpITk54elZwM24wWVdtaFNMYms5NGVJX0xGTG04QkMyYmlicGg1Y0I1cTk4QXZVNzVFYkRZdndNVXg4ZjlvWk80Y09qRjZMVUlneXhnX09HcG85eWNqQ0FVVGRsLVB0bTBUNjFjTEYzNzdCWXFxcGtyaE53NDNNX2JvU0NHS0U?oc=5",
-   "title": "Goldman Sachs hits green finance target four years early, eyes $1 trillion",
-   "source": "Reuters",
-   "desk": "news",
-   "published": "2026-12-10T15:02:49+00:00",
-   "seen": "2026-12-13T02:58:08+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://electrek.co/2026/12/10/elon-musk-spacex-wouldnt-pay-up-tesla-tsla-stock/",
-   "title": "Even Elon Musk’s SpaceX wouldn’t pay up for Tesla (TSLA) stock",
-   "source": "Electrek",
-   "desk": "news",
-   "published": "2026-12-10T14:43:33+00:00",
-   "seen": "2026-12-12T11:09:10+00:00",
-   "cats": [
-    "News",
-    "elon musk",
-    "SpaceX",
-    "Tesla",
-    "tsla"
-   ],
-   "description": "Tesla stock is up just 2.6% in five years while the S&P 500 gained 54%, and Elon Musk's own SpaceX wouldn't pay much of a premium for it.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://electrek.co/wp-content/uploads/sites/3/2025/05/Elon-Musk-Tesla-Money-hero.png?resize=1200,628",
-   "lede": "Tesla stock is up just 2.6% in five years while the S&P 500 gained 54%, and Elon Musk's own SpaceX wouldn't pay much of a premium for it.",
-   "tags": [
-    "transport"
-   ]
-  },
-  {
-   "url": "https://www.utilitydive.com/news/nuclear-developers-vying-to-build-in-new-york-outline-risk-mitigation-strat/876946/",
-   "title": "Nuclear developers vying to build in New York outline risk mitigation strategies",
-   "source": "Utility Dive",
-   "desk": "news",
-   "published": "2026-12-10T14:42:49+00:00",
-   "seen": "2026-12-11T03:31:25+00:00",
-   "description": "Proven reactor designs, private capital and an emphasis on the role of developer-integrators can help ensure timely delivery and shield ratepayers from cost overruns, they say.",
-   "ftries": 3,
-   "lede": "Proven reactor designs, private capital and an emphasis on the role of developer-integrators can help ensure timely delivery and shield ratepayers from cost overruns, they say.",
-   "tags": [
-    "power"
-   ]
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPRmpCM0p2MGNLazdCbVZsMUJvdkxMTnlwQUVwNzBFa09CdUJSZTVDTWhQZ29GbnFlZEhKSWl5aGFQeVhORktwa1Q5aGI5Uzd2MmRjWHowSi1Zb090b0pwMVR4c3kzaDBNZExVZHR3S0prcWVJVzkySTNseEN5MnBqZmhUemh2ZC1CM3NVYVM3ZHRXX0UzSmE5bjlETk5FMmxDZ1MwTjEzMHdMdnB1ME00aGp3?oc=5",
-   "title": "Honda's new boss wants to restore 'youthfulness' at struggling automaker",
-   "source": "Reuters",
-   "desk": "news",
-   "published": "2026-12-10T14:08:45+00:00",
-   "seen": "2026-12-11T20:56:05+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true,
-   "tags": [
-    "transport"
-   ]
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOOUtwaHR6XzF2dy01Sm8yTHgwVjIxZzRnZHM1Qkd6ZjhpeDBDSEVYa1JFTTdjckZzT1E3dzQ0SnlUMVR0SnBnYzRUZHB3Tmd3MHNQWmFkZEZvNlVfUF9LYjJPT01fMk9zVGNpaUVoYjA0Vmk2WTVKbEFBa3NiYVh5alJDTTR1TkxVaHNqU2owMkxLN00xbzdEcTktZkFSWXBhb2hxMkhuM25Hb3lTMGhj?oc=5",
-   "title": "China’s Geely Plans Canada Entry in Early 2027 With Electric SUV",
-   "source": "Bloomberg",
-   "desk": "news",
-   "published": "2026-12-10T14:00:00+00:00",
-   "seen": "2026-12-11T20:56:05+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true,
-   "tags": [
-    "china"
-   ]
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOcWJKRVNXcVh0NHBYRkY4SmhMS05HMXdibE9YNWF0UzgwN0gyckE4am15aGxPODJfcUJXRDJjR2d2dU16aWxBdFdNLXdwajhBSzE5UnYtMDdzR1RRaURJOUVSaFdicUtQSF9Wcjc2RTVSd2JRVjRNVDZMTnNjQ3BvUFBob2Y?oc=5",
-   "title": "Maserati pins revival on tech tie-up with Huawei under new CEO",
-   "source": "Financial Times",
-   "desk": "news",
-   "published": "2026-12-10T13:44:40+00:00",
-   "seen": "2026-12-15T05:11:45+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://electrek.co/2026/12/10/renault-geely-zeekr-lynk-co-distribution-brazil-korea-argentina/",
-   "title": "Renault to sell Geely, Zeekr, and Lynk & Co cars in Brazil, Korea, Argentina",
-   "source": "Electrek",
-   "desk": "news",
-   "published": "2026-12-10T13:34:52+00:00",
-   "seen": "2026-12-12T11:09:10+00:00",
-   "cats": [
-    "News",
-    "brazil",
-    "china",
-    "Chinese EVs",
-    "geely",
-    "renault",
-    "zeekr"
-   ],
-   "description": "Renault will sell Zeekr and Lynk & Co in Brazil, Geely cars in South Korea, and Geely hybrids and EVs in Argentina under new distribution deals.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://electrek.co/wp-content/uploads/sites/3/2026/12/Geely-hero.jpeg?quality=82&strip=all&resize=1200,628",
-   "paragraphs": [
-    "Renault Group is about to start selling three more Chinese car brands. Under new agreements with Geely Auto Group announced today, Renault’s operations will distribute Zeekr and Lynk & Co in Brazil, Geely-branded cars in South Korea, and Geely’s electrified lineup in Argentina.",
-    "It’s the latest step in a partnership that already has Renault building Geely cars in Brazil and selling Geely-platform SUVs in Korea. Outside Europe, the French automaker is starting to look a lot like Geely’s dealer network.",
-    "In Brazil, Renault Geely do Brasil, which already builds and sells the Geely brand, adds Zeekr and Lynk & Co to its portfolio, subject to antitrust approval. In South Korea, Renault Korea takes over distribution of the Geely brand. And Renault Argentina will handle Geely’s “new energy vehicles,” which Geely defines in a footnote as hybrids, plug-in hybrids, and EVs.",
-    "Fabrice Cambolive, Renault Group’s Chief Growth Officer, said the deals are about “strengthening our international presence” in the three countries.",
-    "That bet paid off for Renault. The Grand Koleos, built in Busan on Geely’s CMA platform, accounted for 40,877 of Renault Korea’s 52,271 domestic sales in 2025. The Filante crossover, which went on sale in Korea in March, uses the same Geely architecture.",
-    "The Brazilian part is a rescue of sorts. Zeekr launched in Brazil in 2024 through an independent local operator and had sold about 1,000 cars in total by May 2026. Zeekr’s headquarters took direct control in March. Nine months later, it’s handing Zeekr and the yet-to-launch Lynk & Co to Renault’s network.",
-    "Korea is going the other way. Zeekr entered the market on its own this year with the 7X SUV, while the mainstream Geely brand will go through Renault Korea. It’s getting crowded: BYD sold 6,107 cars in Korea in 2025 and 11,675 in just the first half of 2026, according to figures reported by the Korea Herald.",
-    "For US buyers, none of this matters directly. Geely, Zeekr, and Lynk & Co don’t sell cars here, and Congress is moving a bill that would ban Chinese cars from the US for 15 years. The closest Geely is getting is Canada, where it plans to launch its own brand in 2027.",
-    "Outside Europe, Renault is becoming the storefront while Geely supplies more and more of what’s on the shelf. Renault’s best-selling vehicle in Korea is a Geely underneath, its Brazilian plant builds Geely’s EX5, and now its dealers will carry Geely, Zeekr, and Lynk & Co badges too.",
-    "And it makes sense for Geely. Building dealers and after-sales service from scratch is the slowest, most expensive part of entering a new market, and Zeekr in Brazil proves it: about 1,000 cars in roughly two years on its own. BYD can afford to build everything itself and sell more than 11,000 cars in Korea in six months. Most Chinese brands can’t, and they’ll happily trade some margin for a dealer body that already services cars in São Paulo and Busan."
-   ],
-   "lede": "Renault will sell Zeekr and Lynk & Co in Brazil, Geely cars in South Korea, and Geely hybrids and EVs in Argentina under new distribution deals.",
-   "tags": [
-    "china",
-    "transport"
-   ]
-  },
-  {
-   "url": "https://www.energy-storage.news/otero-county-approves-up-to-us468-million-in-bonds-for-two-nextera-bess-projects-in-new-mexico/",
-   "title": "Otero County approves up to US$468 million in bonds for two NextEra BESS projects in New Mexico",
-   "source": "Energy-Storage.news",
-   "desk": "news",
-   "published": "2026-12-10T13:32:52+00:00",
-   "seen": "2026-12-11T03:31:25+00:00",
-   "cats": [
-    "News",
-    "battery",
-    "bess",
-    "dominion energy",
-    "energy storage",
-    "new mexico",
-    "nextera",
-    "nextera energy"
-   ],
-   "description": "The Otero County Commission has approved industrial revenue bonds worth up to US$468 million to support construction of two energy storage projects south of Alamogordo, New Mexico, US, both developed by NextEra Energy.",
-   "ftries": 3,
-   "lede": "The Otero County Commission has approved industrial revenue bonds worth up to US$468 million to support construction of two energy storage projects south of Alamogordo, New Mexico, US, both developed by NextEra Energy.",
    "tags": [
     "power"
    ]
