@@ -1,15 +1,21 @@
 {
- "updated": "2026-12-19T07:58:22+00:00",
+ "updated": "2026-12-19T14:13:35+00:00",
  "briefing": {
-  "headline": "The grid, battery storage and solar",
-  "period": "Dec 12–18",
-  "made": "2026-12-18T13:54:47+00:00",
+  "headline": "The grid, solar and battery storage",
+  "period": "Dec 13–19",
+  "made": "2026-12-19T14:13:35+00:00",
   "bullets": [
    {
-    "text": "Benan Energy has deployed a 4.5 MW/9.44 MWh system combining electricity cost management with grid demand response.",
+    "text": "The European Union has extended its grant action period supporting the Celtic Interconnector electricity cable until September 2029, French and Irish grid operators confirmed.",
     "source": "pv magazine",
-    "url": "https://www.pv-magazine.com/2026/12/18/sodium-ion-battery-storage-enters-chinas-data-center-market/",
+    "url": "https://www.pv-magazine.com/2026/12/18/france-ireland-electricity-interconnector-retains-late-2028-delivery-target-after-eu-grant-action/",
     "theme": "the grid"
+   },
+   {
+    "text": "On Friday, the Senate passed the Farm Bill, a sweeping piece of legislation that governs crop insurance, ethanol regulations, food assistance, and more.",
+    "source": "Canary Media",
+    "url": "https://www.canarymedia.com/articles/food-and-farms/farm-bill-restores-rural-energy-for-america-program",
+    "theme": "solar"
    },
    {
     "text": "We catch up with the CEO of BESS owner-operator BW ESS Erik Strømsø following a busy 2026, with the company now among Europe’s leading owner-operators.",
@@ -18,21 +24,15 @@
     "theme": "battery storage"
    },
    {
-    "text": "The domestic solar manufacturing giant sees room for higher prices as Section 232 duties raise costs for its silicon-based competitors.",
-    "source": "Canary Media",
-    "url": "https://www.canarymedia.com/articles/solar/new-tariffs-first-solar-prices",
-    "theme": "solar"
-   },
-   {
     "text": "Heavy-duty powertrain specialists Janus have made a name for themselves with clever engineering and great-looking trucks – this week, they...",
     "source": "Electrek",
     "url": "https://electrek.co/2026/12/18/janus-battery-swap-system-for-electric-semi-trucks-gets-government-funding/",
     "theme": "clean-energy finance"
    },
    {
-    "text": "“It's a way to ensure that data centers don't shift any of their costs, including fuel costs, to existing customers,” said Tom Krause, public information officer for the Georgia Public Service Commission.",
-    "source": "Utility Dive",
-    "url": "https://www.utilitydive.com/news/georgia-psc-orders-large-load-customers-to-cover-additional-fuel-costs/886040/",
+    "text": "The state just became the second in the U.S., after Nevada, to adopt a clean transition tariff.",
+    "source": "Latitude Media",
+    "url": "https://www.latitudemedia.com/news/what-colorados-new-large-load-tariff-means-for-its-data-center-pipeline/",
     "theme": "AI’s power demand"
    },
    {
@@ -44,6 +44,168 @@
   ]
  },
  "articles": [
+  {
+   "url": "https://www.pv-magazine.com/2026/12/19/u-s-energy-storage-deploys-record-6-7-gw-in-q3-outlook-tops-231-gw-by-2031/",
+   "title": "U.S. energy storage deploys record 6.7 GW in Q3, outlook tops 231 GW by 2031",
+   "source": "pv magazine",
+   "desk": "news",
+   "published": "2026-12-19T09:30:00+00:00",
+   "seen": "2026-12-19T14:13:35+00:00",
+   "cats": [
+    "Applications & Installations",
+    "Energy Storage"
+   ],
+   "description": "U.S. energy storage installations reached a quarterly record of 6.7 GW (16.2 GWh) in Q3 2026, driven by data center storage and utility-scale deployments, while Wood Mackenzie and the American Clean Power Association project cumulative capacity will exceed 231 GW (787 GWh) by 2031.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://www.pv-magazine.com/wp-content/uploads/2025/08/1024px-Lilysolar_battery_wiki.jpg",
+   "paragraphs": [
+    "The U.S. energy storage market installed 6.7 GW and 16.2 GWh across all segments in Q3 2026, up 26% in megawatts and 11% in megawatt-hours year over year, according to the Q4 2026 U.S. Energy Storage Monitor from Wood Mackenzie Power & Renewables and the American Clean Power Association.",
+    "Strong utility-scale additions pushed year-to-date 2026 deployments 16% higher year over year and prompted an 18% upward revision to the full-year 2026 installation forecast from the prior quarter, even as distributed storage segments softened",
+    "Community-scale, commercial and industrial (C&I) deployments totaled 57 MW (113 MWh), rising 21% in both megawatts and megawatt-hours year over year but falling 20% in megawatts quarter over quarter. Massachusetts recorded no C&I storage additions in Q3 following its transition to SMART 3.0, and New York dropped sharply amid interconnection delays, rising development costs, and market saturation, partially offset by roughly 7 MW of combined additions in Hawaii and Texas.",
+    "Residential storage added 697 MW (968 MWh), down 2% in megawatts and up 8% in megawatt-hours year over year, and essentially unchanged quarter over quarter from 700 MW in Q2. The national attachment rate climbed 4 percentage points quarter over quarter to 49%, led by 19% sequential megawatt growth in Texas, a 28% gain in Colorado, and a record 9 MW in Massachusetts, while Puerto Rico declined 21%.",
+    "Wood Mackenzie forecasts U.S. storage will grow at a 10% compound annual rate through 2031, surpassing 231 GW and 787 GWh of cumulative capacity. Utility-scale deployments are projected to reach 30 GW annually by 2031 and expand beyond California, Texas, and Arizona into the Mid-Atlantic, Midwest, West, and East.",
+    "Data center projects, spanning both co-located sites and off-site contracted resources, are expected to account for roughly 25% of the five-year U.S. storage forecast as developers rely on storage for load smoothing, peak shaving, reliability, and virtual power plants amid interconnection queues and siting opposition. Annual C&I installations are projected to grow 40% over the next five years toward nearly 290 MW in 2031, with California representing roughly 75% of annual volume and Massachusetts and New York reaching 50 MW each.",
+    "Annual residential deployments are forecast to reach 4.6 GW by 2031 at a 9% average annual growth rate, as California’s share shifts from 52% to 38% while Texas nearly doubles to 917 MW and Illinois grows more than threefold to 379 MW.",
+    "This content is protected by copyright and may not be reused. If you want to cooperate with us and would like to reuse some of our content, please contact: [email protected]."
+   ],
+   "lede": "U.S. energy storage installations reached a quarterly record of 6.7 GW (16.2 GWh) in Q3 2026, driven by data center storage and utility-scale deployments, while Wood Mackenzie and the American Clean Power Association…",
+   "tags": [
+    "power"
+   ]
+  },
+  {
+   "url": "https://www.pv-magazine.com/2026/12/19/new-metric-assesses-pole-mounted-solar-performance-based-on-footprint/",
+   "title": "New metric assesses pole-mounted solar performance based on footprint",
+   "source": "pv magazine",
+   "desk": "news",
+   "published": "2026-12-19T09:28:00+00:00",
+   "seen": "2026-12-19T14:13:35+00:00",
+   "cats": [
+    "Research & Development",
+    "Cells & modules",
+    "Modules"
+   ],
+   "description": "Researchers have developed a performance metric that evaluates pole-mounted PV systems based on energy yield per unit of horizontal footprint rather than installed capacity. Testing across five configurations revealed that vertical PV tubes performed best under the new metric, despite recording the lowest yield per rated watt.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://www.pv-magazine.com/wp-content/uploads/2026/12/1-s2.0-S0038092X26010005-gr2_lrg-scaled.jpg",
+   "paragraphs": [
+    "A research team from Qatar’s Hamad Bin Khalifa University has developed a new methodology for evaluating pole-mounted PV systems based on energy production per unit of horizontal footprint rather than installed capacity. Their new performance metric, called k_FP, was demonstrated across five configurations measured over a year.",
+    "“PV configurations are almost always compared per installed watt (Wh/Wp). However, for pole-mounted systems the binding constraint is often the ground area the assembly occupies, and no existing metric captures it,” co-author Khaled A’amar told pv magazine.",
+    "“Therefore, we introduce a footprint-normalized yield coefficient, k_FP, which links measured per-Wp yield to the installed power density of a single module assembly,” A’amar added. “It is derived from one full year of simultaneous outdoor measurements on five configurations at Qatar Environment and Energy Research Institute’s (QEERI’s) Outdoor Test Facility (OTF) in Doha. To our knowledge, this is the first experimental footprint-normalized comparison of a vertical photovoltaic tube (VPVT) with tilted and vertical flat-plate modules.”",
+    "The researchers calculated the new metric by first determining the horizontal footprint of each PV configuration, defined as the horizontal projection of the module and its immediate mounting hardware. They then divided each configuration’s measured daily energy output by its footprint area and performed a linear regression, constrained to pass through the origin, against daily global horizontal irradiation. The resulting coefficient, k_FP, represents the energy generated per unit of footprint area for a given level of solar irradiation.",
+    "To demonstrate this, the researchers tested two 425 W ultra-integrated back-contact (U-IBC) modules and two 370 W bifacial multi-busbar (MBB) modules, with one of each technology mounted vertically and the other at a 22-degree tilt angle. The fifth configuration was an octagonal VPVT supplied by Sunray Solutions, measuring 2,060 mm in height and 272 mm across opposite flat faces, with an expanded-flat rated power of 300 W and a vertical-service rating of 90 W.",
+    "Electrical and meteorological measurements were recorded at one-minute intervals between August 2025 and August 2026, and regression analysis used 337 to 347 valid days per configuration after data quality screening. The researchers subsequently used the coefficient to calculate the footprint required to meet a representative daily electricity demand of 1 kWh under minimum, mean, and maximum irradiation conditions.",
+    "“The most surprising result of our research is that the rankings invert,” A’amar said. “The tilted bifacial module has the highest yield per watt, but the VPVT delivers far more energy per square meter of footprint. For an off-grid critical load, the tube needs a footprint 9.6 times smaller than the 22° bifacial module and 11.4 times smaller than the 22° back-contact module. The VPVT’s yield per watt is 2.7 times lower, but its installed power density is about 26 times higher, so it comes out ahead.”"
+   ],
+   "lede": "Researchers have developed a performance metric that evaluates pole-mounted PV systems based on energy yield per unit of horizontal footprint rather than installed capacity.",
+   "tags": [
+    "power"
+   ]
+  },
+  {
+   "url": "https://www.pv-magazine.com/2026/12/19/im-determined-to-build-the-balanced-inclusive-team-i-never-had-the-chance-to-work-in-myself/",
+   "title": "‘I’m determined to build the balanced, inclusive team I never had the chance to work in myself’",
+   "source": "pv magazine",
+   "desk": "news",
+   "published": "2026-12-19T09:10:00+00:00",
+   "seen": "2026-12-19T14:13:35+00:00",
+   "cats": [
+    "Markets & Policy",
+    "Opinion"
+   ],
+   "description": "This week, Women in Solar+ Europe gives voice to Courtney Clark, Head of Streetwork & Project Delivery at UK's Bauer Energy. shares her journey in the male-dominated energy sector, highlighting the importance of resilience, leadership and allyship. She advocates for greater gender diversity, equal opportunities and inclusive training to empower more women in technical and leadership roles across renewable energy.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://www.pv-magazine.com/wp-content/uploads/2026/12/134.-Courtney-Clark.jpeg",
+   "paragraphs": [
+    "The energy transition will touch every home, business and street in the country, so the people delivering it should reflect the communities it serves. That belief sits at the heart of how I work as Head of Streetworks and Project Delivery at Bauer Energy.",
+    "My route here hasn’t been a straight line. I started in the legal sector, which was predominantly female, before moving into telecoms, where I progressed from coordination into management in a male-dominated world. Energy has been much the same. I’ve never worked in a truly balanced team, which showed me how much one-sided teams can overlook.",
+    "I moved into renewables to put my streetworks expertise into an industry making a difference. When I joined Bauer, I saw clear opportunities to strengthen the Streetworks function. Challenging established processes took confidence, but I backed every decision with legislation, experience and commercial understanding. That work led to building Bauer Infrastructure Services from scratch and supporting EV infrastructure projects nationwide. It taught me that credibility is earned through knowledge, accountability and results.",
+    "Being a woman in this industry still brings challenges. I’ve often been the only woman in the room, watching technical questions go to male colleagues even when I was the decision-maker. Recently, a client assumed my colleague Rachel and I were administrators and directed the whole conversation towards the only man present, overlooking two of the people running the business. I confidently clarified our roles. Unconscious bias shouldn’t go unchallenged, but challenging it doesn’t always require confrontation.",
+    "I haven’t got here alone. A former manager never treated my gender as a barrier. He pushed me to aim higher and championed me in rooms I wasn’t in, helping me achieve two promotions in two years. That’s genuine allyship. Hollie Carek, a Women in Solar+ Europe – WiSEu Ambassador, has also been a fantastic source of encouragement, while WiSEu has connected me with inspiring women through events such as the Breakfast Club during Solar & Storage Live UK in Birmingham.",
+    "Today, five of our seven colleagues at Bauer are women, which is uncommon in our industry. I’m proud of that because it demonstrates that when you proactively look for female talent, you find it. But building a truly balanced team requires the same intentional approach across every area of the business.",
+    "Office representation is only part of the picture. Engineering roles remain predominantly male, while women are more commonly found in administrative and coordination positions. A business can appear gender-diverse without offering equal opportunities across its technical and leadership functions. Our next ambition is to encourage more women into field engineering roles.",
+    "I’m passionate about recruiting based on ability, attitude and potential rather than what a role has historically looked like. Building balanced teams doesn’t happen by chance. It requires us to challenge our assumptions, broaden where and how we look for talent, and actively create opportunities for those who might otherwise be overlooked."
+   ],
+   "lede": "This week, Women in Solar+ Europe gives voice to Courtney Clark, Head of Streetwork & Project Delivery at UK's Bauer Energy. shares her journey in the male-dominated energy sector, highlighting the importance of…",
+   "tags": [
+    "policy",
+    "power",
+    "transport"
+   ]
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQc005UTdEd2h3dm5ieEhseDlLTDc2eTV1QUN4MWdibVQzdEFsd0tPdTJmdnVKa1RUcHNoa0hCd1dDZEFwMDRNTmFFRVBVcmRyTUF5ZFp4MjdOT085N3EzVHkxZ0RQaExrR3VvN3BDU293Y0RlUk9CbndkY2U1aWltV05SVUhvdW1iakV5VDMtU1NsSXJnRGZvbHNIS1NsVV9iRXg5T1U2N19yY2NncDhwRmg5Vk5vS05SLVVob3BXSFJjQ2lKYU45cjRVQ2RSdnJXLWo5Xw?oc=5",
+   "title": "Changes in 2030 renewable capacity ambitions by economic group, 2025 edition vs 2026 edition",
+   "source": "IEA",
+   "desk": "analysis",
+   "published": "2026-12-19T08:08:02+00:00",
+   "seen": "2026-12-19T14:13:35+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPQlBHSERlOENwN2VhdXdrbWVmMzY0WXBMYnJpTGFzQmdQVmtGbXpvNjd2LWZlZ01NOXljeW5YYmh5MjQ4SUptdGRqNVI2X3NRcE9ndEkzUGRoamVKMmItQ205OGQ1M1RlQWd3TTFmWmhIbVdqb1RhSUZBcFBUNVQtNVNBMVB5QVZMbHd4SW9QaWEtQzRXNDBseTZnUEg5QmNFLXpKaGI4OEEyZWFlVmxQN2xZS3cxLVVmYm5UNzZlY3dWRnFDN1U4OHpGY2xFdVdJTWlqclBrUjU2ejlyMUdrQ1VEaG45ZEFaX0FVbWxFWDk?oc=5",
+   "title": "Global renewable capacity, national ambitions and IEA forecasts compared with the COP28 tripling pledge, 2022-2031",
+   "source": "IEA",
+   "desk": "analysis",
+   "published": "2026-12-19T08:08:02+00:00",
+   "seen": "2026-12-19T14:13:35+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true,
+   "tags": [
+    "policy"
+   ]
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOT1kyYVVaZGpJUHFUQ1c1eWZSUTBvWDJrcFlRdy12RlZqSnlfM0ljYnVpdktnU2NrS25hS2VpcDZSUnFDaUVnUDdYYkRJeEJ5c3NqNkgxWjRSbXNzS3VIYlhqaGRqdTU1Y3lBUUhOT3JuQ1hZa2NoSkxxLWVQb182dkppLWI2M3p0TThGMU9zTFpLVUJEQUdmVnE3U05INm42QnRHazVhZEc2UXNDMnBQSDhR?oc=5",
+   "title": "Number of NDCs submitted in the NDC 3.0 round by content, 2024-2026",
+   "source": "IEA",
+   "desk": "analysis",
+   "published": "2026-12-19T08:06:01+00:00",
+   "seen": "2026-12-19T14:13:35+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://www.pv-magazine.com/2026/12/19/6-mw-rooftop-pv-goes-live-in-ireland-thanks-to-funded-ppa-model/",
+   "title": "6 MW rooftop PV goes live in Ireland thanks to funded PPA model",
+   "source": "pv magazine",
+   "desk": "news",
+   "published": "2026-12-19T08:00:00+00:00",
+   "seen": "2026-12-19T14:13:35+00:00",
+   "cats": [
+    "Applications & Installations",
+    "Commercial & industrial",
+    "Ireland",
+    "PPAs"
+   ],
+   "description": "Activ8 Solar Energies CEO and founder Ciaran Marron told pv magazine how the company's funded PPA model works and the projects it has funded since it was introduced in May 2026.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://www.pv-magazine.com/wp-content/uploads/2026/12/mannock-drone-7-scaled-1.png",
+   "paragraphs": [
+    "Activ8 takes on the role of developer and operator while SSE Airtricity provides the funding and takes care of the billing.",
+    "“We fund the asset, develop the project, go live and the customer will pay as they use or pay as generated over that time frame. And we own the asset across the time frame – of 15, 20, 25 years. We’ll also operate and maintain and guarantee the output of the production,” said Marron, adding: “It’s a cushion for the market.”",
+    "The first phase was successful, and the second phase is due to open in 2027. Marron pointed out that the model works for corporates who are taking a conservative approach to spending on large energy projects in response to the upheaval of the past few months.",
+    "“The way we approach it is it’s about levelized cost of energy going forward. It’s a no-brainer for large energy users and they don’t need to tie up the capex; there’s no commitment. The commitment is only to use the energy we produce.”",
+    "In July 2026, Activ8 announced the start of work on one of Ireland’s largest commercial rooftop solar installations, a 6 MW project for manufacturing company Mannok which went live in October through the funded PPA. That project involved additional works on the roof, said Marron, but otherwise it was straightforward.",
+    "Another project, Gyproc Ireland’s 2.5 MW ground mount facility in Kingscourt, Co Cavan, will save the manufacturer around €200,000 a year with no capex or development costs, he said. In total, Activ8 has completed more than 500 C&I installations in Ireland.",
+    "Smaller C&I project development benefits from state support, and the government’s commitment back in September 2026 to increase this means “the capex is still very attractive in Ireland,” for smaller projects of 500 kilowatts to one megawatt, said Marron, adding: “The grant has basically doubled from what it was.”",
+    "But the grant extension is only for a nine-month period, so Marron expects a rush of activity over a short period. “For the grant, I think nine months is not sufficient in a commercial environment,” he said, adding he foresees a bottleneck coming up at the deadline but hopes the government will make a definite decision to extend well before then to give the market some certainty.",
+    "“In previous governments, they were dropping it year on year and in 2025 they decided not to drop it which was brilliant,” he added, noting that the majority of Activ8’s work is behind the meter which is not as complex as front of the meter for grid connection and approval. “But it has its issues as well. The grid connection process is stretched out far beyond where it would be when we would have had a fairly quick turnaround in earlier days,” said Marron.",
+    "He mentioned a UK project that Activ8 worked on as a comparison. The deadline is very strict in the UK. “We put in our application; we get commitment within 12 weeks no matter what. In Ireland, we’ve seen projects go six, seven, eight months waiting for approval. That has an effect, whether you’re working with a grant or a power purchase agreement – you’ve everything lined up and you’re still waiting on that grid connection. In Ireland, they’re under-resourced. It can be frustrating on the client and sometimes a client will just go cold.”"
+   ],
+   "lede": "Activ8 Solar Energies CEO and founder Ciaran Marron told pv magazine how the company's funded PPA model works and the projects it has funded since it was introduced in May 2026.",
+   "tags": [
+    "power"
+   ]
+  },
   {
    "url": "https://www.pv-magazine.com/2026/12/19/active-surfaces-raises-8-million-to-bring-ultralight-solar-to-weight-restricted-roofs/",
    "title": "Active Surfaces raises $8 million to bring ultralight solar to weight-restricted roofs",
@@ -106,6 +268,17 @@
    ]
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQd0x5ektGWU83YmNFZXVkWjkyc2hVdGdzYkpfNHoxSkIwQzZpeGFWdkZTd1hOMURaYjF4eUJwUE9mclp4RTZ3OVhMTzlnemc0YUtWaE5KdXJiVjJjMmlRQ2JDdENLMUZaaHJtb1V6eHZ3YkhsaENCQnotdDNfcl81WGhRTW0?oc=5",
+   "title": "The big cultural quiz of 2026",
+   "source": "Financial Times",
+   "desk": "news",
+   "published": "2026-12-19T05:00:20+00:00",
+   "seen": "2026-12-19T14:13:35+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://www.pv-magazine.com/2026/12/19/storage-takes-center-stage-in-italy/",
    "title": "Storage takes center stage in Italy",
    "source": "pv magazine",
@@ -137,6 +310,20 @@
    "tags": [
     "policy",
     "power"
+   ]
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQTEdTZG45NTZOb1hUZlNwZ19EaW9RVHpzYW1nUzBZM3JyazFmODZ5cjNIOFBnd0ExQWRYQ25xYkEzZTA2ekg2RFJnaWFpWWlRSERxR3JOeVc1RUxYMHcwbWlMdExGM2ZtZXJRM2h1eU5kaUJtejY2SFZFSVloVmlEdUlSZS1kekxtUDFlUXZweVE2cXZYU2lnbmw3OHhTS1FSN0o3ZlBhWHQyVkVmRURCSkpxVQ?oc=5",
+   "title": "Tesla Falters in California DMV Fight Over Autopilot Marketing",
+   "source": "Bloomberg",
+   "desk": "news",
+   "published": "2026-12-19T01:13:00+00:00",
+   "seen": "2026-12-19T14:13:35+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true,
+   "tags": [
+    "transport"
    ]
   },
   {
@@ -507,6 +694,17 @@
     "policy",
     "power"
    ]
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOOHR4TzVvWGs0YUpiaHhMRkhPc0U0Y2VrZmJnVmFIc2MxRU5tTzdnU2VObkhYdzRVTWVlbDhsWlpLRmhXbUtWc21sRFFZSWxnZW9HNzdGMHgyWFlweDlSZ2xlM2tscDJjaGl4OUx5aVdsZUxMSFd6UENtNFNVRDNLNGVvRUNfUmR4aC1pVklRYlhMaG9WMmhScTFMX19sYWVXd0JrVmkyNEVoR1RLdTl3?oc=5",
+   "title": "RWE Reins In UK Investment as Burnham’s Reforms Raise Alarm",
+   "source": "Bloomberg",
+   "desk": "news",
+   "published": "2026-12-18T16:41:51+00:00",
+   "seen": "2026-12-19T14:13:35+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
   },
   {
    "url": "https://www.pv-magazine.com/2026/12/18/france-ireland-electricity-interconnector-retains-late-2028-delivery-target-after-eu-grant-action/",
@@ -1000,6 +1198,20 @@
    "lede": "The 21 MW Totmonslow solar farm is the first of two Uniper solar projects in the Midlands to enter commercial operations. The German energy company previously owned the last operational UK coal-fired power station Ratcliffe-on-Soar.",
    "tags": [
     "power"
+   ]
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQWWdLZnVST29PSzVSVWpWYzRrX1FXZUxpMVJEbm50V0hxdGJqNkl1ODN0eFM4ZXBDMzhGZDNkcTdXbzRTRnplNHVXOVVobmdfTmFiT01Cc0tURlN1cUVaZ0xoWEpRWlZJcDRWVXN6N1F6R2tkNWF6YU5tdDN6Um5fdXVQaWI?oc=5",
+   "title": "UK government drops clean energy target",
+   "source": "Financial Times",
+   "desk": "news",
+   "published": "2026-12-18T12:17:01+00:00",
+   "seen": "2026-12-19T14:13:35+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true,
+   "tags": [
+    "policy"
    ]
   },
   {
@@ -1595,6 +1807,17 @@
    ]
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxONW5kYlNGTlVwY09mTm5hSEE0Q05ERXlhV0ZJaHdVSmdFSWhjQXN3SmZTakVNVngwdU5mU2hxeng0dG1WZHVLNUg1TVRDSlNJaTFKTnpLWXQzMWh1TTJ1NGdQSGRSQ0g1Q2NFU3JMaGJhSHR6V2VTQTFXT0xXbHp1WTEtd0E?oc=5",
+   "title": "Why the world should hope for a ‘Goldilocks’ AI scare",
+   "source": "Financial Times",
+   "desk": "news",
+   "published": "2026-12-18T05:01:35+00:00",
+   "seen": "2026-12-19T14:13:35+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://www.pv-magazine.com/2026/12/18/recovery-remains-elusive/",
    "title": "Recovery remains elusive",
    "source": "pv magazine",
@@ -1822,6 +2045,20 @@
    "lede": "Volvo wants to make charging your EV or PHEV at home more affordable by offering drivers cashback for plugging in....",
    "tags": [
     "transport"
+   ]
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNR1lCMERDOEFnancwYjV4YmVhWEJBRU9hZ2NPRkV1b01majI2NEJoZ1ptU3d0TlhhX1VtcVhEMVlsbTU4QzhyUm12S2pjTDE0M3pNY1ZEOEJ0cGExeVY1TzdiNDJsMEhYOHkwaXM0UEQyWGVyYmFjaU9WSEhUMFcwV2dRVVhGcUFQUGZncjhtcTBnY0d5b3k3am8xNHBpZFp6bDMwSENOX2hiN0FiVVVoMWJ5TlBHRjQtRE9OeGRR?oc=5",
+   "title": "British Columbia Explores Adding More Gas to Grid in Pro-Industry Push",
+   "source": "Bloomberg",
+   "desk": "news",
+   "published": "2026-12-17T19:35:52+00:00",
+   "seen": "2026-12-19T14:13:35+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true,
+   "tags": [
+    "power"
    ]
   },
   {
@@ -3394,6 +3631,17 @@
    "tags": [
     "china"
    ]
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPUWM0cnhkQ2Zfd0tJZnFoZ1gzWDI5Y0Fsb2lIXzdyRnpXaDl2aVlwVDhNd3ZDbWh2V0xUOGRNaDV3OW41V045dkJhR2JpZzdYXzJfUFRmeDRYalhIREtRWWVKNGdrTWstRkQzdjdaVng5eFM4a2tEaGV1SEdYamhMejRFamFqYXJRT3RrMEl6elBhbkIyOWFGWWJxeXFQUmJaUVRFbGgwNGFTa09wYVoxSGlxVG5yVTdKTXc?oc=5",
+   "title": "As Mark Carney Looks to Europe, Canada’s Banks Are Already Expanding",
+   "source": "Bloomberg",
+   "desk": "news",
+   "published": "2026-12-17T06:15:00+00:00",
+   "seen": "2026-12-19T14:13:35+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
   },
   {
    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNSWVOZjM4TVZfRHVTZ2NyQXBNR0ZncGI4V2dlSDV6U2lhZmh4YklLbVlFc1NTNjlESlRTV1R1QU52Zms4N2o3U3N3SWxBSGNzcThFOERUTEd3NWFrc2xOS0JFMUJVWnRFZEtmSXZGN1RzT094Zy1mT2xWWmJ1WWRHc0phcHAzNE5MQmZ4Sm9ObmpPd0gydS1JTGRDOWpUZTVJUlRsQlhldk9PcGtSYU1fOGgxUDQ5Q3cxRVE?oc=5",
@@ -6490,6 +6738,17 @@
    ]
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOOVRacHlqTGRvdGQ4eXExWGFVRVNkRThqV2JiZTJ3VXRDcC1XeThaNjVCZUhnNm83R1dzWThQUkpwdml4TndzdGszMUtGV2VxYmtpcFRNVThnN1RlcE4tak9qcENTZTBjSkg3TWEyekVFX3lHQ0xNSXRJYnV6ZG1rT2ppV2g1aEhVOFgxTkRteElQeWNXRmZaT2wtMVowVkxoeUxPZQ?oc=5",
+   "title": "US Trade Deals With India, Vietnam Inch Closer to Reality",
+   "source": "Bloomberg",
+   "desk": "news",
+   "published": "2026-12-15T12:00:01+00:00",
+   "seen": "2026-12-19T14:13:35+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5JSnhuRGhMUldLYWJyMUlQSHB3YmM2T05PUlB5Q092U3lxQlRuZUlnTDB1ZmpURHVYcmMyeTV0VFQ1bkhXUVd0Zk9TeWxFYk9pbUd0YlZ3WXJXMDJtOFNfT0RUbHY2QQ?oc=5",
    "title": "World Energy Employment 2026",
    "source": "IEA",
@@ -6696,6 +6955,17 @@
     "policy",
     "power"
    ]
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5jYWZmNkZ5QzlwWkV5emN0cENVR2k3ejhuR0tlSDJfSHcyV1hRMVJEMEpNRTN6Ukdqd3hLME9URzR2bHhDRlRHa3dPQ0JkVmxWdElGYVV0bjZFN1JBMENBY3ZxQnNzQXljdVMwNHYzcEtLVDM0Q2E2RWVGSkc4Zw?oc=5",
+   "title": "Transcript: Why This Is a Make or Break Week for Wildfires",
+   "source": "Heatmap",
+   "desk": "news",
+   "published": "2026-12-15T10:22:55+00:00",
+   "seen": "2026-12-19T14:13:35+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
   },
   {
    "url": "https://www.energymonitor.ai/news/equans-wins-epc-west-burton-farm/",
@@ -10456,367 +10726,6 @@
    "lede": "AI researchers say it’s a step toward transparency but still lacks crucial information to assess the lab's total footprint.",
    "tags": [
     "power"
-   ]
-  },
-  {
-   "url": "https://electrek.co/2026/12/10/byd-overhauling-dolphin-with-cutting-edge-technology/",
-   "title": "BYD is overhauling the Dolphin with ‘cutting-edge’ technology",
-   "source": "Electrek",
-   "desk": "news",
-   "published": "2026-12-10T22:02:18+00:00",
-   "seen": "2026-12-11T03:31:25+00:00",
-   "cats": [
-    "News"
-   ],
-   "description": "BYD is updating its popular electric hatch, which starts at about $15,000 in China, with a new look and its...",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://electrek.co/wp-content/uploads/sites/3/2026/12/BYD-new-Dolphin-spotted.jpeg?quality=82&strip=all&resize=1200,628",
-   "paragraphs": [
-    "The Dolphin is among BYD’s most popular models and one of the world’s top-selling electric vehicles.",
-    "According to CleanTechnica, the BYD Dolphin was the seventh top-selling electric vehicle worldwide through the first ten months of 2026.",
-    "BYD first launched the Dolphin in China in August 2021 as the first model in its Ocean series. By December 2025, Dolphin sales had surpassed 1 million cumulatively, which BYD said made it the fastest vehicle in its segment to reach the milestone.",
-    "After unveiling its new second-generation Blade Batteries and Flash Charging system at its Disruptive Tech event in March, BYD has launched several updated models equipped with the innovations.",
-    "The Dolphin appears to be next in line. The new Dolphin was recently spotted testing in China, revealing a few design changes.",
-    "The images from Chinese auto news outlet Autohome show a lower stance that looks closer to the Seal 06 GT, BYD’s electric hot hatch.",
-    "While it’s still partially disguised, the updated model is expected to feature frameless doors, which BYD typically reserves for sleeker models like the new Seal 07 launched earlier this year.",
-    "Like the Seal 07, the new Dolphin is also expected to use BYD’s second-generation Blade Batteries and Flash Charging system. It will also likely include an optional LiDAR, similar to the second-generation Seagull (sold as the Dolphin Mini and Dolphin Surf) that went on sale in October.",
-    "The new BYD Dolphin is rumored to feature “cutting-edge technology,” but exactly what that entails has yet to be confirmed.",
-    "Thanks to BYD’s latest Blade Batteries 2.0, it will almost certainly offer more range and faster charging."
-   ],
-   "lede": "The Dolphin is among BYD’s most popular models and one of the world’s top-selling electric vehicles.",
-   "tags": [
-    "china",
-    "transport"
-   ]
-  },
-  {
-   "url": "https://www.latitudemedia.com/news/energys-copper-crunch-is-here/",
-   "title": "Energy’s copper crunch is here",
-   "source": "Latitude Media",
-   "desk": "news",
-   "published": "2026-12-10T21:14:35+00:00",
-   "seen": "2026-12-11T03:31:25+00:00",
-   "cats": [
-    "Global markets",
-    "copper",
-    "critical minerals",
-    "IEA",
-    "supply chain"
-   ],
-   "description": "As clean energy and AI vie for the metal, startups are racing to find workarounds.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://www.latitudemedia.com/wp-content/uploads/2026/12/Latitude-1920px-32-Image-2026-12-10T134143.544.jpg",
-   "paragraphs": [
-    "Copper is one of the best conductors of heat and electricity out there and consequently has become critical to modern life, running through energy infrastructure like wires, transmission lines, circuit breakers, and batteries, as well as power tools, refrigerators, air conditioners, vehicles — and major industrial facilities like data centers.",
-    "So in 2025, as the data center construction boom intensified, the International Energy Agency’s annual World Energy Outlook warned that hyperscalers would increasingly be competing with clean energy, as well as the defense industry, for the same limited metals and minerals. Copper, predictably, is on the shortlist.",
-    "According to Amanda Van Dyke, founder of the intelligence platform Critical Minerals Hub, the metal “is the canary in the coal mine. In an interview just over a year ago, Van Dyke told Latitude Media that the industry anticipated shortages, which would “affect the roll out of everything.”",
-    "Now those shortages have arrived. Since that IEA report was released, copper was added to the United States’ critical minerals list, and prices hit record highs. And the industry is alarmed.",
-    "This kind of rhetoric is becoming increasingly common across the mining industry. Competition over minerals is no longer simply a matter of countries competing with other countries, Robert Friedland, the founder and executive co-chair of Ivanhoe Mines told the Financial Times in an alarming interview. “It’s hyperscaler versus hyperscaler,” he said. “You have an entire world that’s starting to hoard critical minerals.”",
-    "This year’s IEA World Energy Outlook’s State Policy scenario — which assumes tensions cool in the Middle East and passage through the Strait of Hormuz becomes more secure by the end of 2027 — projects a 25% gap between copper supply and demand by 2035, with deficits starting around 2030. Notably, that’s down from the 30% gap they predicted last year, due to new mines opening up in the Democratic Republic of Congo and Zambia. But the disparity is significantly wider in their net-zero scenario, which sees clean energy deployment and electrification increase substantially.",
-    "Should the world manage to seriously curtail its emissions by 2050, “copper emerges as the most significant challenge,” according to the report. “Projected primary supply in 2035 covers less than two-thirds of expected demand.”",
-    "The reserve received its first 12,000 metric tons of copper from commodity trader, Mercuria, in October. But the initiative isn’t enough to solve the broader copper crisis or to shield the U.S. from serious disruption. The reserve is meant to cushion supply shocks, not close a long term gap; Wood Mackenzie estimated that just a two month supply of copper would eat up 40% of Project Vault’s budget.",
-    "The materials science startup Dexmat, for example, is manufacturing a material called Galvorn, a material made from carbon nanotubes that is roughly equivalent to copper on a per mass basis and could stand in for aluminum as well in certain applications. How to bring prices down is an open question, but CEO Bryan Hassin argues that Galvorn could serve as a solution for hyperscalers who are willing to pay a premium to bring power online quickly — a phenomenon that has been a boon across the emerging cleantech space."
-   ],
-   "lede": "As clean energy and AI vie for the metal, startups are racing to find workarounds.",
-   "tags": [
-    "industry",
-    "power"
-   ]
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1mbHJoT3NBakxIMFdGU25SeC1JcE45Z25sMVpmM1o4aG96LWsxU2lQU1ZtMlYwUGc0bXhYNVZid0pNNVZoV25KSVVmaVZVLWttMnptNlU0QkZYcTlp?oc=5",
-   "title": "Utah to El Niño: Give Us Your Worst!",
-   "source": "Heatmap",
-   "desk": "news",
-   "published": "2026-12-10T21:08:02+00:00",
-   "seen": "2026-12-11T03:31:25+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9yQlFkZy04NjZqY2lTQkc1d0pNRmVLZEpyUEg2NVQ5Z3RGYTFoV2hNS1F5LVBVeG1pZW1sZk1mQmFJb0hHc1REYnhNYkZnRDJ4WTZSdU95UQ?oc=5",
-   "title": "The Fed Raises Rates",
-   "source": "Heatmap",
-   "desk": "news",
-   "published": "2026-12-10T21:08:02+00:00",
-   "seen": "2026-12-11T03:31:25+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://electrek.co/2026/12/10/this-new-no-defrost-heat-pump-can-heat-down-to-%e2%88%9231f-%e2%88%9235c/",
-   "title": "This new no-defrost heat pump can heat down to −31F (−35C)",
-   "source": "Electrek",
-   "desk": "news",
-   "published": "2026-12-10T21:02:41+00:00",
-   "seen": "2026-12-11T03:31:25+00:00",
-   "cats": [
-    "News"
-   ],
-   "description": "Worksport’s AetherLux heat pump is entering pilot production and is designed to keep homes warm without defrost pauses.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://electrek.co/wp-content/uploads/sites/3/2026/12/aetherlux3-home-winter-street.jpg?quality=82&strip=all&resize=1200,628",
-   "paragraphs": [
-    "Worksport is putting a cold-climate heat pump into production that’s designed to keep your home warm without pausing to defrost. Its subsidiary, Terravis Energy, will use the first AetherLux units in a commercial pilot.",
-    "When frost builds up on a conventional heat pump’s outdoor coil, the unit runs a defrost cycle, interrupting the heat it delivers indoors.",
-    "The AetherLux ZeroFrost 36K Ductless Multi-Split Heat Pump is a no-defrost heat pump, and Worksport claims it’s the “world’s first.” It circulates a separate fluid through the outdoor heat exchanger to prevent frost from forming while the heat pump continues running. That system uses a 6 kW electric heating element when needed, and the unit can still run a conventional defrost cycle as a fail-safe.",
-    "The ductless system can serve up to three indoor units. Terravis says it can heat at outdoor temperatures as low as −31F (−35C) and still deliver about 65% of its rated heating capacity at −24F (−31C).",
-    "Actually, while insurers will sometimes want a back up heat source / my Daikin mini split heat pumps work excellent replacing diesel furnace. They run to -20 C -not including wind chill is the important part. Only one day in 5 years did it briefly for about an hour at 6 am did it ever reach that low and that’s in Canada. So just check your historical low temps and don’t worry too much about the canard of ‘they don’t work in low temps. Heat pumps are great and work extra well as a/c which is now needed in my area in unheard of heatwaves. Good idea to make them extreme low temp of course but I doubt most places would need them. The efficiency on newer models is great so might jsjecsense to upgrade if you have really old ones.",
-    "Worksport expects Air-Conditioning, Heating, and Refrigeration Institute certification in December and is targeting Energy Star certification in early 2027. It hasn’t announced pricing or a retail launch date. The pilot will give Terravis a chance to see how often the outdoor heating element kicks in and what that means for electricity use over the winter.",
-    "If you’ve ever considered going solar, make it easy by finding a trusted, reliable solar installer near you that offers competitive pricing by checking out EnergySage. It has hundreds of pre-vetted solar installers competing for your business, ensuring you get high-quality solutions and save 20-30% compared to going it alone. Plus, it’s free to use, and you won’t get sales calls until you select an installer and share your phone number with them.",
-    "Your personalized solar quotes are easy to compare online, and you’ll get access to unbiased Energy Advisors to help you every step of the way. Get started here.",
-    "Michelle Lewis is a writer and editor on Electrek and an editor on DroneDJ, 9to5Mac, and 9to5Google. She lives in White River Junction, Vermont. She has previously worked for Fast Company, the Guardian, News Deeply, Time, and others. Message Michelle on Twitter or at michelle@9to5mac.com. Check out her personal blog."
-   ],
-   "lede": "Worksport’s AetherLux heat pump is entering pilot production and is designed to keep homes warm without defrost pauses.",
-   "tags": [
-    "industry",
-    "policy"
-   ]
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQcGVEYklydWJKN3RMYUxTbmNiN3F5X2c3ZVdNVEtzMEhzUXhLY29IVjhLbzBGNEhoel9LRTVjell6S0I3VXNvS2dHckRtQjFZS1FzX0QzbGJYR2pqMEx1QkVsNkR6dllJTTd4emlIR25EOUE2M1d2RUg0N0VwS3NzMzRWM24wb3pVOTZvdEJlWkE0VktjTWNJMVhUTFRoc2p0dEJGVEh6bUFVZWZWM0d6RFhMVQ?oc=5",
-   "title": "Japan Wary of Being Hit by EU Protectionism That Targets China",
-   "source": "Bloomberg",
-   "desk": "news",
-   "published": "2026-12-10T21:00:00+00:00",
-   "seen": "2026-12-11T03:31:25+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true,
-   "tags": [
-    "china",
-    "policy"
-   ]
-  },
-  {
-   "url": "https://electrek.co/2026/12/10/bmws-new-i3-getting-wagon-sibling-early-look/",
-   "title": "BMW’s new i3 is getting a wagon sibling",
-   "source": "Electrek",
-   "desk": "news",
-   "published": "2026-12-10T19:33:02+00:00",
-   "seen": "2026-12-11T03:31:25+00:00",
-   "cats": [
-    "News"
-   ],
-   "description": "The new BMW i3 sedan already offers more range than nearly any other EV, ultra-fast charging, and BMW’s Neue Klasse...",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://electrek.co/wp-content/uploads/sites/3/2026/12/BMW-i3-wagon.jpeg?quality=82&strip=all&resize=1200,628",
-   "paragraphs": [
-    "The new BMW i3 sedan already offers more range than nearly any other EV, ultra-fast charging, and BMW’s Neue Klasse tech. Soon, it will get a wagon sibling.",
-    "BMW’s new i3 now has an official EPA-estimated driving range of up to a whopping 468 miles on a single charge.",
-    "Only the Lucid Air Grand Touring XR AWD (512 miles) and Chevrolet Silverado EV Max Range Work Truck (493 miles) offer more EPA range for the 2027 model year.",
-    "Under WLTP conditions, the new BMW i3 delivers up to 566 miles of range, making it the longest-range EV in the UK.",
-    "While we know an M model is also coming soon, BMW previewed a Touring variant during the i3’s world premiere earlier this year.",
-    "Ahead of its upcoming debut, the new BMW i3 Touring was captured by @ringprototypes racing around the Nürburgring.",
-    "Although it’s partially still covered, you can see in the video above that the Touring version retains the i3’s updated Neue Klasse design with the same headlights, front fascia, and kidney grille, but swaps the sedan rear for a wagon.",
-    "It’s expected to share the same Neue Klasse architecture with BMW’s Gen6 eDrive system. The i3 sedan uses a 108.7 kWh battery, providing an EPA range of up to 468 miles and a WLTP range of 566 miles (912 km).",
-    "Thanks to the stretched back end, the Touring will offer more interior space for rear passengers, but it will likely trade some driving range.",
-    "Inside, the i3 Touring will adopt the same Neue Klasse interior design. The setup features BMW’s new Panoramic Vision, a full-length display that spans the base of the windshield, and a 17.9″ central infotainment screen running its latest Operating System X. Plus, there’s the optional BMW 3D Head-Up Display available."
-   ],
-   "lede": "The new BMW i3 sedan already offers more range than nearly any other EV, ultra-fast charging, and BMW’s Neue Klasse tech. Soon, it will get a wagon sibling.",
-   "tags": [
-    "transport"
-   ]
-  },
-  {
-   "url": "https://electrek.co/2026/12/10/house-passes-bill-to-make-cars-more-expensive-hasten-us-autos-demise/",
-   "title": "Banning Chinese EVs won’t save US auto, merely hasten its demise",
-   "source": "Electrek",
-   "desk": "news",
-   "published": "2026-12-10T19:28:37+00:00",
-   "seen": "2026-12-11T03:31:25+00:00",
-   "cats": [
-    "News"
-   ],
-   "description": "The House moved to ban cars from China because we have failed miserably to keep up on EVs. This will harm US consumers and manufacturing.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://electrek.co/wp-content/uploads/sites/3/2024/04/Capitol_Building_Full_View-public-domain-e1713472940371.jpg?quality=82&strip=all&resize=1200,628",
-   "paragraphs": [
-    "The US House of Representatives has passed a bill that would ban Chinese autos from even entering the US for the next 15 years, the latest sign of America’s absolute surrender of the global US auto industry to China.",
-    "The bill will make cars more expensive for Americans, restrict the country from having access to the best technology, and ensure the irrelevance of the US auto industry in the long term.",
-    "The bill in question is called the “Connected Vehicle Security Act,” and uses a national security rationale to claim that Chinese cars must not be allowed to enter the US under any circumstances, even if driven over the border by vacationing Canadians, for fear of them participating in Chinese surveillance of US roads.",
-    "It would apply to any company with over 20% Chinese ownership – and that number was chosen deliberately, which we’ll get to in a moment.",
-    "It is a bipartisan bill, introduced by representatives John Moolenaar (R-MI) and Debbie Dingell (D-MI) in the house, with a Senate version introduced by Bernie Moreno (R-OH) and Elissa Slotkin (D-MI). Three of these initial sponsors are from Michigan, the home of the US auto industry, and the fourth, Moreno, is a wealthy car dealership owner (who will benefit from cars being more expensive).",
-    "It received wide bipartisan support, adding 167 cosponsors before its passing on Wednesday, which happened by unanimous voice vote.",
-    "However, the fast-track method used to get the bill passed before the lame duck session of Congress ends also requires a unanimous vote in the Senate, which must be taken prior to the end of the year. And at the very least, Senator Rand Paul of Kentucky reportedly plans to vote no on the protectionist measure.",
-    "If that happens, the bill will be dead – but its language may live on in a portion of the National Defense Authorization Act (NDAA), which was also passed by the House already and is headed to the Senate.",
-    "There are two notable exceptions here, Mercedes and Volvo. Mercedes is partially owned by Chinese companies, with an ownership percentage just under 20% – thus the 20% ownership number we mentioned above. Mercedes will have to ensure that number doesn’t get any higher, and in fact will have to reduce its Chinese ownership by 2030, where the number goes down to 15%.",
-    "Volvo is another story. It’s majority owned by Geely, a Chinese company, so it violates the 20% rule no matter what. In order to sell cars in the US, it would need to find other ownership – or would have to receive an exemption from the Commerce Department, which it currently holds. The bill allows for exemptions under certain circumstances (companies that have operated factories in the US for 5 years and sold in the US for 20 years), and Volvo meets those requirements, so it should be okay for now."
-   ],
-   "lede": "The House moved to ban cars from China because we have failed miserably to keep up on EVs. This will harm US consumers and manufacturing.",
-   "tags": [
-    "china",
-    "industry",
-    "transport"
-   ]
-  },
-  {
-   "url": "https://electrek.co/2026/12/10/heybike-christmas-sale-e-bike-anker-solocam-e42-4k-solar-camera-more/",
-   "title": "Heybike offers up to $858 Christmas e-bike savings + exclusive lows from $799, Anker SoloCam E42 4K solar camera/kits, more",
-   "source": "Electrek",
-   "desk": "news",
-   "published": "2026-12-10T19:00:00+00:00",
-   "seen": "2026-12-11T03:31:25+00:00",
-   "cats": [
-    "News"
-   ],
-   "description": "Leading our pack of today’s deals is the Heybike Christmas Sale with up to $858 savings on e-bikes, including the...",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://electrek.co/wp-content/uploads/sites/3/2026/12/Heybike-Anker-eufy-Autel-Greenworks-GDs-FI.jpg?quality=82&strip=all&resize=1200,628",
-   "paragraphs": [
-    "Head below for other New Green Deals we’ve found today and, of course, Electrek’s best EV buying and leasing deals. Also, check out the new Electrek Tesla Shop for the best deals on Tesla accessories.",
-    "You can browse the full Heybike Christmas e-bike Sale lineup here, including the five exclusive deals.",
-    "The savings this week are also continuing to a collection of other markdowns. To the same tune as the offers above, these all help you take a more energy-conscious approach to your routine. Winter means you can lock in even better off-season price cuts on electric tools for the lawn while saving on EVs and tons of other gear."
-   ],
-   "lede": "Head below for other New Green Deals we’ve found today and, of course, Electrek’s best EV buying and leasing deals. Also, check out the new Electrek Tesla Shop for the best deals on Tesla accessories.",
-   "tags": [
-    "power",
-    "transport"
-   ]
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1vbFN2d1NhR3FPeUs4bVNSZ3JfUnV4QV9jSURmcVZhd19RNlFqWUpnRVJXVHN6UXNjQWQxYVZ0dldlMEYxZTd6OWZsXzVKOFpka0FYZ01ONXhpYmp3MFJTMnkyWUhJMDZiNXloblpKQm4?oc=5",
-   "title": "Why Trump’s targeted tariffs are needed",
-   "source": "Financial Times",
-   "desk": "news",
-   "published": "2026-12-10T18:49:07+00:00",
-   "seen": "2026-12-12T11:09:10+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true,
-   "tags": [
-    "policy"
-   ]
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPT1d3V0lTMi1YYVFOcmtwUENUOXV5cVBPdF9VWHdJaEx2N096bW5DdnVFNEh3Z3p2NnRmYXN1bnUzVm9VX0dKUjFkS1E2RExQTDBQN3d3MUFwU0VnYU9GYjh2MWs4VFJOU0JrMnBIVnp4ang1MnI2Vk5YaFpDMjY0TnE3QzVRNS1sdU1yNzhMUmNCNy1IcDBtS3hLdDU?oc=5",
-   "title": "Trump says US will extend trade truce with China",
-   "source": "Reuters",
-   "desk": "news",
-   "published": "2026-12-10T18:48:06+00:00",
-   "seen": "2026-12-13T17:47:27+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true,
-   "tags": [
-    "china",
-    "policy"
-   ]
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiqwNBVV95cUxPTjFlNnVmYklVbGJvZ3U3dkFTRE9OaW9SUjRiOTNwaUJEZVhZcGxpYTAyM2tUa1BQcDhLNThYVjgxRmg4NDNmNjNvN1NsUDlxdkJXLWk4TWZpM2xWRHY0MFprenVsbTJqemN2aTVuTVFMWXh4V2hMVVRiTXkzaG10YXRYRTU2OTVXNU9icDhVNlZYNmdGcXF6aGFraHBPZUxLazRzWGh4X2k4ZEd1Yl9WeFZDdUVhb0UtMVF5dmI2WXNNOW5XbjRMaEZ5czZ4WFVOV3pSY3NUeTB4VTJLWjRDMWEwSkJfcHp0UkZJeWxQMDlXSDFlV2JONzRUNnN4bzM2Y01lNHBTNVZIWjFJRHNBRlp4N2NVaUhtaGt6UjFCdlUySnBROXdJTllfYU9yRVprMUhVVm9FVnd0ZHc1dVZrQkxiN2RfSWdjRkxfc2w0RU90RlhLQU94dGExa2ZVb1hJS285dTFJYlpuS2c5SUdEMkI0dmpFWlRnN3h0NWxuZXpKRnJKbl9BSmNsUU9lQW5hYkJ2N0d5VHRkSlFKeXQzcU5ZdnBCY1JNMFBZ?oc=5",
-   "title": "Search",
-   "source": "IRENA",
-   "desk": "analysis",
-   "published": "2026-12-10T18:10:45+00:00",
-   "seen": "2026-12-11T03:31:25+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://electrek.co/2026/12/10/byd-launches-controversial-defender-clone-cheaper-price-uk/",
-   "title": "BYD launches its controversial ‘Defender clone’ in the UK at a cheaper price",
-   "source": "Electrek",
-   "desk": "news",
-   "published": "2026-12-10T17:36:58+00:00",
-   "seen": "2026-12-11T03:31:25+00:00",
-   "cats": [
-    "News"
-   ],
-   "description": "Although it’s banned from sale in Europe, BYD launched the Ti 7, its alleged “Defender clone,” in the UK, starting...",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://electrek.co/wp-content/uploads/sites/3/2026/12/BYD-Ti-7-launch-UK.jpeg?quality=82&strip=all&resize=1200,628",
-   "paragraphs": [
-    "The Ti 7 is currently banned from sale across Europe, but that hasn’t stopped BYD from introducing it next door in the UK.",
-    "Last month, a Dutch court ruled that the Ti 7 infringes on Jaguar Land Rover’s registered EU design for the Defender, specifically the shoulders, wheel arches, and boxy, upright proportions.",
-    "Despite this, BYD held a launch event for the Ti 7 in the UK, making its official debut in Manchester City this week.",
-    "As the first vehicle based on its plug-in hybrid DM-p (Dual Mode performance) powertrain, BYD boasted that the Ti 7 “vastly exceeds the closest competition,” in an apparent jab at JLR.",
-    "Based on its Super Hybrid DM technology, the setup consists of three electric motors and a 1.5-liter turbocharged engine that packs a combined 402 hp (408 PS). BYD said the boxy seven-seat SUV can sprint from 0 to 62 mph in 4.8 seconds.",
-    "The engine is primarily used to power a 35.6 kWh BYD Blade Battery, which provides a pure-electric WLTP driving range of up to 74 miles. In the city, it has an electric range of up to 102 miles.",
-    "Inside, the Ti 7 features a seven-seat layout and includes a 15.6″ infotainment screen, 10.25″ driver display, leather upholstery, and an 18-speaker sound system as standard.",
-    "The middle-row seats can be adjusted in four directions to open up interior space. With the second and third rows folded, the SUV offers a total boot capacity of 1,830 liters.",
-    "BYD added acoustic glass to the windscreen and front windows for a quieter ride, and even added a built-in refrigerator and drink warmer in between the driver and front passenger.",
-    "The Ti 7 measures 5,146 mm long, 1,995 mm wide, and 1,865 mm tall, which is slightly longer than the Land Rover Defender 110 PHEV."
-   ],
-   "lede": "The Ti 7 is currently banned from sale across Europe, but that hasn’t stopped BYD from introducing it next door in the UK.",
-   "tags": [
-    "china",
-    "transport"
-   ]
-  },
-  {
-   "url": "https://electrek.co/2026/12/10/tesla-loses-california-robotaxi-secrecy-fight-cpuc/",
-   "title": "Tesla loses California robotaxi secrecy fight, but the rules don’t even apply to it yet",
-   "source": "Electrek",
-   "desk": "news",
-   "published": "2026-12-10T17:24:38+00:00",
-   "seen": "2026-12-11T03:31:25+00:00",
-   "cats": [
-    "News",
-    "robotaxi",
-    "Tesla",
-    "Tesla Robotaxi",
-    "Waymo"
-   ],
-   "description": "California's CPUC rejected Tesla's push to keep robotaxi operating zones secret, but Tesla still isn't in any of the state's autonomous vehicle programs.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://electrek.co/wp-content/uploads/sites/3/2026/04/Tesla-Robotaxi-hero.webp?resize=1200,628",
-   "paragraphs": [
-    "California’s utility regulator now requires more robotaxi operators to publish where and when their vehicles can drive themselves, brushing aside Tesla’s argument that this information is a trade secret.",
-    "But Tesla doesn’t have to publish anything. Nearly two years after getting a ride-hailing permit in California, it still isn’t in any of the state’s four autonomous vehicle passenger programs, and its Bay Area “Robotaxi” still has a human behind the wheel.",
-    "The California Public Utilities Commission adopted Decision 26-12-001 on December 3 and formally issued it this week. It’s the first batch of rules out of the proceeding the CPUC opened in August 2025 to rewrite how it regulates autonomous ride-hailing.",
-    "For riders, the big change is airports. Until now, only carriers in the CPUC’s Driverless Deployment program could offer driverless rides there, which in practice meant Waymo. All four programs can now serve airports, including the Driverless Pilot, as long as the airport itself has signed off. The carrier emails CPUC staff a notice for each airport and can start service as soon as it’s sent.",
-    "The second change is the one Tesla fought. Operators in the Driverless Pilot and Drivered Deployment programs now have to publicly disclose their operational design domain (ODD): a service area map, cities and counties, time of day, road types, weather conditions, and speed range. Any DMV-approved change has to be reported within one business day.",
-    "Tesla told the CPUC that no new disclosure was needed, and that ODDs contain trade secrets the Commission shouldn’t force companies to make public.",
-    "The CPUC never addressed that argument by name. It limited the disclosure to those six high-level fields and wrote that the decision “does not require public disclosure of underlying technical information beyond the specified fields.”",
-    "On almost everything else, Tesla got its way. It backed airport access and got it. It didn’t want airport approvals posted publicly, so the CPUC made posting optional. It opposed new airport-specific datasets, and none were added. And it fought a requirement for riders to give separate consent before riding in a purpose-built vehicle like Cybercab, which the CPUC left out.",
-    "The rest of the decision cuts paperwork for the whole industry: no more annual re-attestation of exemptions, no new 30-day attestation when an operator expands its ODD, and staff-level reinstatement of permits suspended over DMV issues that didn’t involve passenger safety.",
-    "While Tesla had a lot to say about the rules, technically none of it applies to Tesla right now."
-   ],
-   "lede": "California's CPUC rejected Tesla's push to keep robotaxi operating zones secret, but Tesla still isn't in any of the state's autonomous vehicle programs.",
-   "tags": [
-    "policy",
-    "power",
-    "transport"
-   ]
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOVmdxb3M5QUpuVEZiTlMtaGJNVlhYMko4eDhvdG1MXzhveXF5VkxGZVEwNlhNNEQya2poejZhN296TzEzdnRZbVE2MDZnSXV0VmV6RHhMQWR4a2J0N2hIazgtQnh6QXFDMTk3elhvQkJxTTlmMWVwdjBYR2kxb1RuQVhKUWpRU213WThEWU9iNUZuYVh0Tno2d2M1ZEU5cThQdXZFVTMxYUFDYW1qWFFIbg?oc=5",
-   "title": "EDF Approves $79 Billion French Reactors in Boon for Builders",
-   "source": "Bloomberg",
-   "desk": "news",
-   "published": "2026-12-10T17:19:41+00:00",
-   "seen": "2026-12-13T17:47:27+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true,
-   "tags": [
-    "power"
-   ]
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQbEd2ZVg4YjcyOWsxdFRiQlAtNlpsMXV0WXdrdG5yYjhxQzA3Qjh0ZjhUZkhrOVRvRkhVTUZBaHRsZG83RFFFeXJNMnp3Z1NobGJUWjh0TDFFVXppellTTDRFRUpMeWZzZS1Tanl3SWF1QV9LcXhmbGpQYV9kbm5GdGwxN25ZTThpMG5KM2lCT18wQnhZUEhFRmlnUzJ6T0w5LWEwR2tFM2gxU2FjN0dlWEhLaXBYQklnZ29sT3dXNVdXRVRPdkhzcw?oc=5",
-   "title": "IEA convenes government and industry leaders to address key issues in fast-moving field of energy and AI",
-   "source": "IEA",
-   "desk": "analysis",
-   "published": "2026-12-10T17:17:27+00:00",
-   "seen": "2026-12-11T03:31:25+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true,
-   "tags": [
-    "policy"
    ]
   }
  ],
