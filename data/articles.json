@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T02:13:38+00:00",
+ "updated": "2026-12-19T07:58:22+00:00",
  "briefing": {
   "headline": "The grid, battery storage and solar",
   "period": "Dec 12–18",
@@ -44,6 +44,101 @@
   ]
  },
  "articles": [
+  {
+   "url": "https://www.pv-magazine.com/2026/12/19/active-surfaces-raises-8-million-to-bring-ultralight-solar-to-weight-restricted-roofs/",
+   "title": "Active Surfaces raises $8 million to bring ultralight solar to weight-restricted roofs",
+   "source": "pv magazine",
+   "desk": "news",
+   "published": "2026-12-19T07:00:00+00:00",
+   "seen": "2026-12-19T07:58:22+00:00",
+   "cats": [
+    "Research & Development",
+    "Manufacturing",
+    "Modules"
+   ],
+   "description": "MIT spinout Active Surfaces has raised $8 million to scale ultralight solar modules that weigh 0.3 pounds per square foot, targeting buildings and surfaces too weight-constrained for conventional solar panels.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://www.pv-magazine.com/wp-content/uploads/2026/12/Screenshot-2026-12-15-161623.png",
+   "paragraphs": [
+    "The round drew participation from Safar Partners, the Pershing Square Foundation, QVT Family Office, LocalGlobe, SeaX Ventures, New Climate Ventures, Umami Capital, MET Ventures, Alumni Ventures, GForce Holdings, and One World Impact Investments. Strategic backers in the round include J-POWER alongside existing strategic investors Lendlease and Sabanci Climate Technologies.",
+    "Conventional solar arrays typically require roofs or structures engineered for around 6 pounds per square foot once glass, frames, racking, and ballast are factored in, leaving many commercial buildings out of reach. Active Surfaces says its modules weigh just 0.3 pounds per square foot, roughly one-twentieth the weight of traditional arrays, and attach directly to surfaces such as EPDM, TPO, and steel roofing without racking, glass, or ballast.",
+    "“We bring solar projects to the 70% of buildings the rest of the industry rules out,” said Shiv Bhakta, chief executive officer of Active Surfaces. “On them, our only competitor is the utility bill, and every rate increase widens the savings we can offer the owner.”",
+    "Earlier thin-film solar makers such as Solyndra and Nanosolar struggled when competing head-to-head on module price per watt against falling silicon costs or running out of capital before reaching massive scale. Active Surfaces aims to avoid both pitfalls by serving weight-restricted roofs where retail power savings create room for margins, and by using roll-to-roll equipment that the company says cuts capital requirements for its first commercial plant to one-tenth that of an equivalent silicon facility while targeting installed system costs competitive with silicon at 35 MW of annual output.",
+    "“Solar hardware is hard. Competitors keep bidding the margins down, which is why a lot of investors have avoided it,” said Vera Schroeder, partner at Safar Partners. “Active Surfaces is building a business with real margins on buildings no one else can serve. Its modules held up through a hard Northeast winter, and strategic investors and customers are already behind it. That is the caliber of companies we back.”",
+    "Active Surfaces plans to use the new capital to refine its process and manufacturing on pilot lines, validate modules for its first commercial plant, and convert commitments from strategic investors and customers into signed offtake agreements.",
+    "This content is protected by copyright and may not be reused. If you want to cooperate with us and would like to reuse some of our content, please contact: [email protected]."
+   ],
+   "lede": "MIT spinout Active Surfaces has raised $8 million to scale ultralight solar modules that weigh 0.3 pounds per square foot, targeting buildings and surfaces too weight-constrained for conventional solar panels.",
+   "tags": [
+    "industry",
+    "power"
+   ]
+  },
+  {
+   "url": "https://www.pv-magazine.com/2026/12/19/celloraa-energy-commits-inr-3000-crore-to-solar-manufacturing-in-gujarat/",
+   "title": "Celloraa Energy plans $325 million solar manufacturing investment in India",
+   "source": "pv magazine",
+   "desk": "news",
+   "published": "2026-12-19T06:30:00+00:00",
+   "seen": "2026-12-19T07:58:22+00:00",
+   "cats": [
+    "Markets & Policy",
+    "India",
+    "solar cells",
+    "wafers"
+   ],
+   "description": "The proposed investment will support the development of 1.2 GW of solar cell manufacturing capacity, alongside plans to establish ingot and wafer manufacturing capacity.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://www.pv-magazine.com/wp-content/uploads/2026/12/Cell.png",
+   "paragraphs": [
+    "The investment includes plans for ingot and wafer production alongside the company’s 1.2 GW TOPCon solar cell manufacturing facility in Surat, which is under construction and expected to be commissioned by the end of 2027.",
+    "The company expects the investment to create more than 1,500 direct and indirect jobs but has not disclosed the planned ingot and wafer production capacities, their commissioning timelines or a breakdown of the investment.",
+    "The company has not clarified how the latest investment commitment relates to its previously announced expansion plans.",
+    "This content is protected by copyright and may not be reused. If you want to cooperate with us and would like to reuse some of our content, please contact: [email protected]."
+   ],
+   "lede": "The proposed investment will support the development of 1.2 GW of solar cell manufacturing capacity, alongside plans to establish ingot and wafer manufacturing capacity.",
+   "tags": [
+    "industry",
+    "policy",
+    "power"
+   ]
+  },
+  {
+   "url": "https://www.pv-magazine.com/2026/12/19/storage-takes-center-stage-in-italy/",
+   "title": "Storage takes center stage in Italy",
+   "source": "pv magazine",
+   "desk": "news",
+   "published": "2026-12-19T05:00:00+00:00",
+   "seen": "2026-12-19T07:58:22+00:00",
+   "cats": [
+    "Markets & Policy",
+    "Energy Storage",
+    "Italy"
+   ],
+   "description": "Italy’s day-ahead market recorded negative electricity prices in some zones for the first time on Oct. 14, 2026, marking a milestone for a country that – unlike other European markets – had not previously experienced negative prices at the national level, partly due to its slower pace of renewable energy deployment.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://www.pv-magazine.com/wp-content/uploads/2026/12/23569.jpeg",
+   "paragraphs": [
+    "The arrival of negative prices in Italy’s day-ahead market opened new prospects for battery energy storage systems (BESS). The national wholesale price (PUN), calculated as the weighted average of zonal prices, reached zero for 14 hours between May and July 2026, out of approximately 6,900 analyzed hours. In 2025, there were 10 such instances, all in May. “So there are few, but they are on the rise,” said Valerio Covicchio, country manager at Weiheng Energy Storage (WHES).",
+    "Italy currently has approximately 19 GWh of battery storage capacity, including 7 GWh of utility-scale systems. A further 14 GWh is expected to enter the market, having already been contracted through the first MACSE auction (10 GWh by 2028) and the capacity market (4 GWh yet to be delivered). MACSE is Italy’s mechanism for procuring long-term energy storage capacity, and it is focused on the south. The Italian capacity market aims to guarantee available capacity and ensure the security and reliability of Italy’s electricity system throughout the country.",
+    "Italy’s solar capacity could reach 137 GW by 2040. According to transmission system operator Terna, this growth will require an additional 50 GWh of utility-scale storage.",
+    "Giorgio Perico, senior consultant at Key to Energy, explained that renewable integration will not only require 50 GWh of new utility-scale storage between 2024 and 2030, but approximately the same amount over the subsequent decade.",
+    "Project availability is not the main constraint. “Already today, even restricting the analysis to authorized BESS projects, it is possible to map more than 20 GW of projects, with a corresponding estimated capacity of over 130 GWh, more than sufficient to reach the 2040 targets and beyond,” said Perico.",
+    "Matteo Coriglioni, head of Italy at Aurora Energy Research, agrees that the project pipeline is sufficient to exceed targeted additions. The challenge, he said, will be finding viable routes to market that make investments profitable and bankable. MACSE will contribute, with another 16 GWh planned across this year’s and next year’s auctions. Other projects will need to combine merchant revenues with contracted income through mechanisms such as the capacity market or private offtake agreements.",
+    "Diego De Lucia, BESS business development manager at TAB Italia, expects centralized procurement mechanisms to favor relatively large projects. A total capacity of 50 GWh could correspond to approximately 50 to 100 installations, assuming individual project sizes of 500 MWh to 1 GWh.",
+    "He also sees significant potential for smaller projects of 5 MWh to 40 MWh, particularly through retrofitting or repowering existing solar installations with capacities of approximately 1 MW to 10 MW.",
+    "De Lucia said he expects contracted or hybrid business models to dominate large-scale installations, while merchant models could gain traction among smaller projects and investors with greater risk tolerance.",
+    "In the commercial and industrial (C&I) segment, growth opportunities are also emerging through the integration of batteries into existing PV systems."
+   ],
+   "lede": "Italy’s day-ahead market recorded negative electricity prices in some zones for the first time on Oct. 14, 2026, marking a milestone for a country that – unlike other European markets – had not previously experienced…",
+   "tags": [
+    "policy",
+    "power"
+   ]
+  },
   {
    "url": "https://electrek.co/2026/12/18/evs-could-cost-2900-less-than-gas-cars-without-tax-credits/",
    "title": "EVs could cost $2,900 less than gas cars",
@@ -512,6 +607,17 @@
    "tags": [
     "china"
    ]
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOQjY3VGZaWXE5U2dyU0dFakZmelJYSHVKXzZremRZbWo2LXhUMWEyZnc2UWZ1Q09lS0NxSmZ6dklGUlBiMTkteFRBMHktcmZ0V1hJdUtwT08ybl9Tdk1ERFRJM2RGbWJCX1Q1THN4QUllWjc3Q0JCS2xCeGZQeGtTQmx3RGVhMlhkVDEtSnlpSGJWVGVreGllZFd2QWlhakZpSk9QRTRrdDJkM3JIQVZ0WjVmbDBFR0lKVWFhOHdpb0VrLWtSWFg2YjBLaFRKRzlFMEVkNw?oc=5",
+   "title": "IEA dialogue explores renewables’ potential to strengthen electricity security in the Middle East and North Africa",
+   "source": "IEA",
+   "desk": "analysis",
+   "published": "2026-12-18T15:36:26+00:00",
+   "seen": "2026-12-19T07:58:22+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
   },
   {
    "url": "https://electrek.co/2026/12/18/lexus-finding-footing-evs-3-row-tz-could-be-biggest-hit-yet/",
@@ -1887,6 +1993,20 @@
    "fetched": true
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOS2dnLWE1RUV3TGZ5TVNEcW5sSm82SzZhUVlzdWtfeXZKSzhPcTdsQzVXdzIxVnFGRDhLa3cxNVFkZlhpVEt5SzFGSjN2MHVOYm1vSGxWSnFudUtLMFFNbGEyTG5WVFZLRE82dXI4eEhPNU9ucDJ2UGVLYmtYS0gwcmRjcktFTzltOFhBWWZnV2pSbURfalYzNy1iUUZZOXJvdUNEUkdtZGNVZktPNU4wMDJCaXhsbDYzcXYxWVpxN2QwNUtOWTk1ZQ?oc=5",
+   "title": "Brazil tax cut on low-cost imports a boon for online vendors amid EU, US curbs",
+   "source": "Reuters",
+   "desk": "news",
+   "published": "2026-12-17T17:32:13+00:00",
+   "seen": "2026-12-19T07:58:22+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true,
+   "tags": [
+    "policy"
+   ]
+  },
+  {
    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPbDhjd1NSNUhYdVZEbU1fOG1LMXc2czI5Y3J4ZnlRVGc3enFZb1o1U1VUa2VIM2JuUjI4cmt1LV9IWERIeGZFNERoOTZnZWRrOU8wMEc1MUVUU05FNnNUald4aE1YM2J4Q3g0ZTJOcjhUS21LSl9XTm9TanA1SHlBVy0xdEhOZFZDZUc2UW5BcmhzME5Gdkw4M3RpUmF2RHN4akh1NHpiMnVISG8?oc=5",
    "title": "Italy's Enel completes $355 million deal to buy US wind farm",
    "source": "Reuters",
@@ -2650,6 +2770,17 @@
    ]
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOcVVhbnpxb0k2RnZwVlRLbzI0TG5EOS13ZmxCdS1rbHBKMGg4MmpEUEYyZnRmQUVPYXBRQmw3SS1iTzluMGgtVkduXzgteGNjTVZOQy1GLWo3azQ1UjB0QXJ4d21VOFVKRVBaUUFwdWl3ajBZOXd0M0pYb0FTQ1JzcWpONkNKMTc4NVdoOXdveXQ0RHVxZ2VkRmtURWlTU09ocGJXRXVRVklPb2ZpUFpiVkNLblFPdw?oc=5",
+   "title": "India's Tata Motors PV to raise vehicle prices next year as input costs rise",
+   "source": "Reuters",
+   "desk": "news",
+   "published": "2026-12-17T11:22:17+00:00",
+   "seen": "2026-12-19T07:58:22+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE02TWJzN0oyc09NMTUxbGdJcDJnV2I4NERjcUxoWWJsQnpfMjlnOElKZXV2VlpPMHllc1lNT2QxRWh1U2c1d3dkVlpwQzRkNWJsWk9JT3g5dlJnWl9sQW81Ql9jZHc?oc=5",
    "title": "Prices and costs",
    "source": "IEA",
@@ -2727,6 +2858,20 @@
    "lede": "Energy-Storage.news speaks with Roger Lin of XL Batteries at RE+ 2026.",
    "tags": [
     "power"
+   ]
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQbEI3bVVXVWJnNWEyTUZNRDVUWWhMWXUxMnA4TEhCT3dEMGZSbU5HZmJWZmdWcVJhOEM5emp0d1E1eHJFeUQyTWUtS2lRSzhqbzZUMGExckNJUXB5RFUxWlFOdVRqQTVJSzJUOTlnSnd3VXRob05xWUgyS0NWbEs2NTVWZ0IyUWJWWEZKUWFMOVd4NC03WnhweXlfVUZnaDQ3ZGg5bnBObUpkRjA?oc=5",
+   "title": "China and US will work to extend trade truce, Chinese ministry says",
+   "source": "Reuters",
+   "desk": "news",
+   "published": "2026-12-17T09:43:45+00:00",
+   "seen": "2026-12-19T07:58:22+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true,
+   "tags": [
+    "china"
    ]
   },
   {
@@ -3602,6 +3747,20 @@
    ]
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQcWlOdUxGRVEyQzFvbmJITVNrVjBGRDhSY0lzT3pjeU5ud2dDUmtOdlRyZEZ4RFREY3VUMWZtOGd1azBSajQtTW51OUs4RmFxV3p6azA1b0hzVlNEaGJwNVVNa2t0NDlrMWtLS0tXSmRILUlSYTczNmkyQ0JFMHpNaUlxQmN2aUFFN3VtOTI2RFpXVlNmNnhjTTZpQVVIMlpUQWp3SmxtQ3FPa1k?oc=5",
+   "title": "Planned US data center gas plants surge 76%, report says",
+   "source": "Reuters",
+   "desk": "news",
+   "published": "2026-12-16T21:13:00+00:00",
+   "seen": "2026-12-19T07:58:22+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true,
+   "tags": [
+    "power"
+   ]
+  },
+  {
    "url": "https://www.latitudemedia.com/news/a-hotly-contested-auction-caps-off-a-messy-year-at-pjm/",
    "title": "A hotly contested auction caps off a messy year at PJM",
    "source": "Latitude Media",
@@ -3775,6 +3934,20 @@
    "via_google": true,
    "ftries": 1,
    "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOc0Q1SWFIS0lwWERrSEZoWHpZQkdkRWw5R3JJV2hyX19STWZsTTNXRlNjeFY4WnhxSEdNc3JKaVVBUGJaQUN3dWVzZmdjaTdYaFhoNHc1aFJyLWk3RDV5RkljM2M5SWI4WHp4bDhTai1za2djMS1xamktQ1ZCMkNDbFNiOFo?oc=5",
+   "title": "US extends $5bn loan to geothermal group with ties to energy secretary",
+   "source": "Financial Times",
+   "desk": "news",
+   "published": "2026-12-16T19:38:02+00:00",
+   "seen": "2026-12-19T07:58:22+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true,
+   "tags": [
+    "power"
+   ]
   },
   {
    "url": "https://electrek.co/2026/12/16/kias-new-ev9-eclipse-adds-stealthy-styling-premium-upgrades/",
@@ -4495,6 +4668,20 @@
     "industry",
     "policy",
     "power"
+   ]
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOU1RmR1ZMb3hwd2FsWFktZ1RZV0o4VXVhUTVLMG5XV05mVTJSelI1S1dVSVVzeUROcFRLVHc4dGl3UjRGTTF6Ny1JZmkwRXNIU2IxckFUblhQV05DRklCMTVwS04xODQ0T0FFSHRlQ0ZQaGxyMFBNSHhJYjNpSVNtMnFqdVAtVk1TTHk5RHRxTWpRbzJ4VklwNzBTeHo5c1Y4WVVwT0xiVXdsS29LQ2QtU3I2eVNTQQ?oc=5",
+   "title": "Poland Sets Up Joint Venture With Foxconn to Build Electric Cars",
+   "source": "Bloomberg",
+   "desk": "news",
+   "published": "2026-12-16T12:51:03+00:00",
+   "seen": "2026-12-19T07:58:22+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true,
+   "tags": [
+    "transport"
    ]
   },
   {
@@ -5655,6 +5842,20 @@
    "fetched": true
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNaUlsUDlmRnZtb3lVQlFnMkRuZk9xd1k0OUNvYnFtNUl6VGhRb2U0WWhDRGpnVHhhRnFEY2hpcE1WVHBNbGtUeE9FTHFOUHBublBRaVoxOFc1aFI5QWFuWlhRTE1CUDZfYTFfSGZiek9iNWdyeW1qVzRkRWJrNG1QRTJmVUVudmVtLVU0aC1qT0R3UXZzQ1o2VEhFcWNUSHkyaHR4azdUMjRVT2MxeFZkcURMbVllM1V2TTAzdWxVNURQbFg4eEtnbQ?oc=5",
+   "title": "European Commission proposes new recycling rules to boost industry, security",
+   "source": "Reuters",
+   "desk": "news",
+   "published": "2026-12-15T17:10:11+00:00",
+   "seen": "2026-12-19T07:58:22+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true,
+   "tags": [
+    "policy"
+   ]
+  },
+  {
    "url": "https://www.latitudemedia.com/news/the-missing-piece-of-battery-storage/",
    "title": "The missing piece of battery storage",
    "source": "Latitude Media",
@@ -6165,6 +6366,17 @@
     "china",
     "transport"
    ]
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQZ3JzeW5PTDNlYUh5SDdfcmYwWWVEWXo1MjJYMW92c191MXNLTFkyY3hVM19lR05wQlRhbUxvbFBrNkRfRnJfUWJvcUw2dnB5bXkxOXNhbHVrWmN0VVNOSmNTYVo4SThzb0dwaG9uWi1fTHBsX2w5anlDRUhhNlIzeWFMbDctRzZGV0hTaTA1dE9zQm5rQ01HYllnclhsalctNTlDQ3pHUEV4dXRBdGVVVjd5OUwtTk1hYXRUaVF0RGlNTENiY1RuTE0xMDRiVTc3WWc?oc=5",
+   "title": "Ecuador's Jambato toad returned from the dead, now a highway threatens its second extinction",
+   "source": "Reuters",
+   "desk": "news",
+   "published": "2026-12-15T12:43:45+00:00",
+   "seen": "2026-12-19T07:58:22+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
   },
   {
    "url": "https://electrek.co/2026/12/15/tesla-assisted-driving-fsd-eu-approval-vote/",
@@ -10605,209 +10817,6 @@
    "fetched": true,
    "tags": [
     "policy"
-   ]
-  },
-  {
-   "url": "https://www.canarymedia.com/articles/sea-transport/republicans-go-after-clean-port-rules",
-   "title": "Republicans go after California’s clean ports rules",
-   "source": "Canary Media",
-   "desk": "news",
-   "published": "2026-12-10T17:00:00+00:00",
-   "seen": "2026-12-11T03:31:25+00:00",
-   "description": "The Trump administration and Congress want California to stop curbing pollution from ships at port — a legally dubious attack on behalf of fossil fuel…",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://img.canarymedia.com/content/uploads/16-x-9.jpg?auto=compress%2Cformat&crop=focalpoint&fit=crop&fp-x=0.5&fp-y=0.5&h=630&q=82&w=1200&s=c2fc26e6177654618539b2c68417aed8",
-   "paragraphs": [
-    "Welcome to California Wire! Let’s get right into this week’s topic: The Republicans in Congress and the Trump administration are going after California again, this time trying to kill the state’s nation-leading regulations curtailing air pollution at its massive seaports.",
-    "Last week, Senate Republicans passed resolutions under the Congressional Review Act to undo the California Air Resources Board’s 2020 Ocean-Going Vessels At-Berth Regulation, which expands the classes of ships that must use electricity from shore instead of running their engines when docked, and its 2022 Commercial Harbor Craft Regulation, which requires ferries, tugboats, and similar vessels to convert to cleaner engines over time.",
-    "The resolutions target only the recent amendments to the regulations, which have been in place for decades and have significantly reduced harmful pollution for the nearly 10 million Californians who live near ports.",
-    "This nautical attack mirrors last year’s land-based one by congressional Republicans and the Environmental Protection Agency against California’s clean cars and trucks regulations. For that maneuver, Republicans and the EPA also used the Congressional Review Act, which the U.S. Government Accountability Office and the Senate Parliamentarian determined isn’t applicable to California’s special waivers to federal emissions laws. In response, California filed legal challenges that are ongoing, even as state regulators work to craft replacement rules.",
-    "The Republicans’ effort to weaken maritime regulations is only possible because in June the EPA moved to reclassify those Clean Air Act waivers provided to California. In September, a federal district court granted California a preliminary injunction against that attempt, but Congress proceeded to pass its resolutions anyway.",
-    "Meanwhile, California’s biggest ports, all of which have already invested hundreds of millions of dollars in shore power and related electrification upgrades, are not changing course. Port of Los Angeles Executive Director Gene Seroka said in a prepared statement that it ​ “ remains committed to reducing emissions from port-related operations.” Port of Long Beach CEO Noel Hacegaba made similar commitments.",
-    "That investment doesn’t just help clean the air; it also saves money, said Teresa Bui, Pacific Environment’s senior climate campaign director. ​ “ One, it reduces fuel costs. Two, it helps meet requirements in other jurisdictions. Ports in China require ships to plug in, and Europe is not far behind with requiring shore power by 2030 .”",
-    "Since California’s At-Berth Regulation kicked in 12 years ago, the proportion of ships capable of complying has risen to 95 %, she said. And the war in Iran has driven upprices for bunker fuel, used in most ships, by about 75 % and prices for the diesel fuel used by ferries, tugboats, and fishing boats by nearly 70 %.",
-    "According to data shared with Pacific Environment by the Port of Long Beach, as of July 2026, running a cargo ship’s engines while docked was between 38 % and 45 % more expensive than turning off the engines and plugging into shore power. And while soaring fuel prices have shot up the cost of goods shipped across the world, complying with the rules has cost little overall, Bui said."
-   ],
-   "lede": "Welcome to California Wire!",
-   "tags": [
-    "policy"
-   ]
-  },
-  {
-   "url": "https://www.utilitydive.com/news/the-most-detailed-utility-data-ever-made-public-could-change-everything/876834/",
-   "title": "‘The most detailed utility data ever made public’ could change everything",
-   "source": "Utility Dive",
-   "desk": "news",
-   "published": "2026-12-10T17:00:00+00:00",
-   "seen": "2026-12-11T03:31:25+00:00",
-   "description": "Virginia is the first state to require utilities to report detailed grid utilization data. Publishing such data could inform better decision-making by utilities, experts say, but it’s also a powerful tool of public scrutiny and potentially a threat to their profits.",
-   "ftries": 3,
-   "lede": "Virginia is the first state to require utilities to report detailed grid utilization data.",
-   "tags": [
-    "power"
-   ]
-  },
-  {
-   "url": "https://www.pv-magazine.com/2026/12/10/publishers-pick-building-a-global-brand/",
-   "title": "Publisher’s pick: Building a global brand",
-   "source": "pv magazine",
-   "desk": "news",
-   "published": "2026-12-10T17:00:00+00:00",
-   "seen": "2026-12-11T03:31:25+00:00",
-   "cats": [
-    "Technology & Products",
-    "Energy Storage"
-   ],
-   "description": "After announcing our 2026 pv magazine Award winners last week, we’re taking a closer look at the winners and runners up in each category. Today the Publisher's Pick category, chosen by pv magazine Managing Director Eckhart K Gouras is up. Keep an eye out for the other categories being shared this week.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://www.pv-magazine.com/wp-content/uploads/2026/12/23701.jpeg",
-   "paragraphs": [
-    "Winner: Fox ESS In 2019, pv magazine Asia representative Calvin Chong and I made one of our frequent China road trips to meet leading Chinese battery and PV manufacturers and a few startups as well. One of these startups was based in the entrepreneurial city of Wenzhou in the eastern province of Zhejiang. Just seven …"
-   ],
-   "lede": "After announcing our 2026 pv magazine Award winners last week, we’re taking a closer look at the winners and runners up in each category. Today the Publisher's Pick category, chosen by pv magazine Managing Director Eckhart K Gouras is up.",
-   "tags": [
-    "china",
-    "industry",
-    "power"
-   ]
-  },
-  {
-   "url": "https://www.utilitydive.com/news/nypa-renewable-storage-strategic-plan/876979/",
-   "title": "NYPA proposes 3.8 GW of new renewables projects, mostly storage",
-   "source": "Utility Dive",
-   "desk": "news",
-   "published": "2026-12-10T16:59:31+00:00",
-   "seen": "2026-12-11T20:56:05+00:00",
-   "description": "Renewables development is facing “significant obstacles and financial challenges as crucial tax credits expire, competition for qualified labor grows stronger, and supply chain issues persist,” the power authority said.",
-   "ftries": 3,
-   "lede": "Renewables development is facing “significant obstacles and financial challenges as crucial tax credits expire, competition for qualified labor grows stronger, and supply chain issues persist,” the power authority said.",
-   "tags": [
-    "industry",
-    "policy"
-   ]
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNWHljZlZlQkNwZ2R3RmFtckphaUlHT1JjOU94U2k0U3BsemVKTVFQX29sR1ZBbVZ5UldRc2NJOVp6bTI5ZEV6M2pqTU9wM0haaWVjZDVxYlpjTzcwNFRQalpEcVlRMGdqYzJZODJEaEpROElTQ0laQ2xiVURZRnNMdHhiZGVZYkNvenZ6a1RsX0k0ajVDWlFiRnFkdGI3blZFSmd5N2Y3ZDB0Q0laTGFwQ3JRRlNGTXpiZmZqeW9KRjRNdw?oc=5",
-   "title": "Harley-Davidson's electric motorcycle unit LiveWire files for bankruptcy",
-   "source": "Reuters",
-   "desk": "news",
-   "published": "2026-12-10T16:16:25+00:00",
-   "seen": "2026-12-13T02:58:08+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://www.pv-magazine.com/2026/12/10/rystad-forecasts-159-gw-of-new-battery-storage-and-462-gw-of-solar-in-2027/",
-   "title": "Rystad forecasts 159 GW of new battery storage and 462 GW of solar in 2027",
-   "source": "pv magazine",
-   "desk": "news",
-   "published": "2026-12-10T16:15:00+00:00",
-   "seen": "2026-12-11T03:31:25+00:00",
-   "cats": [
-    "Markets & Policy",
-    "Energy Storage",
-    "Utility-scale"
-   ],
-   "description": "Rystad Energy says it expects 159 GW of new battery storage and 462 GW of solar capacity additions worldwide in 2027, while rising battery penetration reshapes electricity price patterns and data centers drive two-thirds of new US power demand.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://www.pv-magazine.com/wp-content/uploads/2026/12/KyonEnergy_Projekt_Weingarten-1.jpg",
-   "paragraphs": [
-    "Rystad Energy expects 2027 to be marked by growth in renewable energy, battery storage and electricity demand from data centers. The consultancy also anticipates changes in electricity price formation, with the traditional “duck curve” gradually giving way to a new “icicle curve” as battery penetration increases.",
-    "It said increasing battery penetration in power grids will gradually reduce daily price fluctuations associated with solar generation surpluses. This will cause the traditional “duck curve,” characterized by a sharp drop in prices during periods of high photovoltaic generation, to evolve into an “icicle curve.”",
-    "The new pattern will be characterized by lower, more balanced prices between spring and fall, while the largest price spikes will be concentrated in winter. Rystad considers this shift relevant to investment decisions in electricity markets in 2027.",
-    "Rystad Energy said it expects solar capacity growth to recover in 2027, with 462 GW of new installations, up 4% from 2026. Wind capacity is forecast to increase by almost 7% year over year.",
-    "Battery storage capacity additions are expected to reach 159 GW in 2027, overtaking onshore wind to become the second-fastest-growing technology by capacity.",
-    "The consultancy expects the combination of renewables and batteries to maintain a long-term upward trajectory. By 2037, annual additions of renewable energy and storage capacity could exceed 1,100 GW.",
-    "Rystad anticipates strong activity in offshore wind, with continued growth in installed capacity worldwide. Europe is expected to reach a record, driven by record new installations in the United Kingdom, while the United States will connect its largest-ever annual volume of new offshore wind capacity to the grid.",
-    "At the same time, the consultancy expects the market to slow toward the end of the decade because of failed auctions, a limited number of final investment decisions, rising costs and high interest rates.",
-    "New auction designs offering more favorable conditions for developers could prepare the market for a recovery in the early 2030s. Rystad identifies 2027 as an opportunity for developers to contract capacity at slightly lower prices and secure positions in the supply chain.",
-    "Data centers will account for two out of every three additional kilowatt-hours of electricity demand in the United States in 2027. Their annual consumption is expected to reach approximately 400 TWh, close to 10% of total US electricity demand and equivalent to the consumption of one-quarter of US households."
-   ],
-   "lede": "Rystad Energy says it expects 159 GW of new battery storage and 462 GW of solar capacity additions worldwide in 2027, while rising battery penetration reshapes electricity price patterns and data centers drive…",
-   "tags": [
-    "policy",
-    "power"
-   ]
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNck1FdEYzZTU0eGUtTmNoUE0zS3Rqd1VzTThrTUtOZ203TzVwaU5UR2FUanNNYnBPZWJtOTRpb2pMRklBRXlVUWRwV2hmeWJnZ242aVMteWVfZTBSVXVta0FCSVp1MzJ3c3FvbU9ySFBKU3JuSUNBS3RNbnRfNmtvSW5fMUMwbVo4WUwtVlhtZERtdWw3ZXZwNm1RcGtGV1UxWnlNd0l3OXpvdWhUSkNfX2h3?oc=5",
-   "title": "BepiColombo spacecraft successfully separates into two in Mercury orbit",
-   "source": "Reuters",
-   "desk": "news",
-   "published": "2026-12-10T16:09:43+00:00",
-   "seen": "2026-12-13T17:47:27+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5Cd3M2UXVDOVhjaFNackczTnVQcVd3MU5KaW96ZVJOZzBJcHh0TjF4dUhsU2ZrVFJnRmtibW1xcDBZRGtZT3ZLTkhwdVdMZk5Wb0xDU1NUdjE2aW8?oc=5",
-   "title": "with Facebook",
-   "source": "Heatmap",
-   "desk": "news",
-   "published": "2026-12-10T16:09:38+00:00",
-   "seen": "2026-12-12T11:09:10+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://electrek.co/2026/12/10/luxury-brand-isnt-giving-up-on-lower-priced-evs/",
-   "title": "This luxury brand isn’t giving up on its lower-priced models",
-   "source": "Electrek",
-   "desk": "news",
-   "published": "2026-12-10T15:58:10+00:00",
-   "seen": "2026-12-12T11:09:10+00:00",
-   "cats": [
-    "News"
-   ],
-   "description": "Porsche isn’t known for affordable vehicles, but the luxury brand isn’t giving up on the entry-level segment entirely. Porsche’s entry-level...",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://electrek.co/wp-content/uploads/sites/3/2026/12/Porsche-entry-level-EVs.jpeg?quality=82&strip=all&resize=1200,628",
-   "lede": "Porsche isn’t known for affordable vehicles, but the luxury brand isn’t giving up on the entry-level segment entirely."
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5MVVRWaTdkaVJMeWRLZ21CeVdEczkyMnhXcjRXZ0JqbHduMkxzNFc1NDBZR01LRVYtaVJCbmtOdzdMU1lXSGlQN2w0N3d2LVF2MGpOMA?oc=5",
-   "title": "Julian Brave NoiseCat",
-   "source": "Heatmap",
-   "desk": "news",
-   "published": "2026-12-10T15:48:07+00:00",
-   "seen": "2026-12-11T03:31:25+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9acC1GNTY0NUtBOTNtV3M2Z3dNZDZMaHFEOUZGZWgxOVZBX29iTl9ZVWdRczM0R21tUzFHTmFxMDZ4MlIwbjRXMWcxQW1yY3FWamx5My0zaw?oc=5",
-   "title": "What the Permitting Fight Was Really About for Tribes",
-   "source": "Heatmap",
-   "desk": "news",
-   "published": "2026-12-10T15:47:56+00:00",
-   "seen": "2026-12-11T03:31:25+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true,
-   "tags": [
-    "policy"
-   ]
-  },
-  {
-   "url": "https://www.utilitydive.com/news/ap1000-ready-no-one-wants-to-go-first-after-vogtle/875502/",
-   "title": "The AP1000 Is ready. No one wants to go first after Vogtle.",
-   "source": "Utility Dive",
-   "desk": "news",
-   "published": "2026-12-10T15:47:45+00:00",
-   "seen": "2026-12-11T03:31:25+00:00",
-   "description": "The AP1000 is ready. No one wants to go first after Vogtle because the financial risk is lopsided, writes Joy Jiang, a nuclear energy innovation analyst at the Breakthrough Institute.",
-   "ftries": 3,
-   "lede": "No one wants to go first after Vogtle because the financial risk is lopsided, writes Joy Jiang, a nuclear energy innovation analyst at the Breakthrough Institute.",
-   "tags": [
-    "power"
    ]
   }
  ],
