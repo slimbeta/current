@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-20T06:22:16+00:00",
+ "updated": "2026-12-20T13:21:35+00:00",
  "briefing": {
   "headline": "The grid, solar and battery storage",
-  "period": "Dec 13–19",
-  "made": "2026-12-19T14:13:35+00:00",
+  "period": "Dec 14–20",
+  "made": "2026-12-20T13:21:35+00:00",
   "bullets": [
    {
-    "text": "The European Union has extended its grant action period supporting the Celtic Interconnector electricity cable until September 2029, French and Irish grid operators confirmed.",
-    "source": "pv magazine",
-    "url": "https://www.pv-magazine.com/2026/12/18/france-ireland-electricity-interconnector-retains-late-2028-delivery-target-after-eu-grant-action/",
+    "text": "Shipping containers are one of the most useful pieces of international standardization of the last century, going far beyond their original intended purpose of global cargo.",
+    "source": "Electrek",
+    "url": "https://electrek.co/2026/12/19/i-turned-a-shipping-container-into-an-off-grid-solar-powered-shed-heres-how-easy-it-was/",
     "theme": "the grid"
    },
    {
-    "text": "On Friday, the Senate passed the Farm Bill, a sweeping piece of legislation that governs crop insurance, ethanol regulations, food assistance, and more.",
-    "source": "Canary Media",
-    "url": "https://www.canarymedia.com/articles/food-and-farms/farm-bill-restores-rural-energy-for-america-program",
+    "text": "Researchers have developed a performance metric that evaluates pole-mounted PV systems based on energy yield per unit of horizontal footprint rather than installed capacity.",
+    "source": "pv magazine",
+    "url": "https://www.pv-magazine.com/2026/12/19/new-metric-assesses-pole-mounted-solar-performance-based-on-footprint/",
     "theme": "solar"
    },
    {
@@ -24,9 +24,9 @@
     "theme": "battery storage"
    },
    {
-    "text": "Heavy-duty powertrain specialists Janus have made a name for themselves with clever engineering and great-looking trucks – this week, they...",
-    "source": "Electrek",
-    "url": "https://electrek.co/2026/12/18/janus-battery-swap-system-for-electric-semi-trucks-gets-government-funding/",
+    "text": "On Friday, the Senate passed the Farm Bill, a sweeping piece of legislation that governs crop insurance, ethanol regulations, food assistance, and more.",
+    "source": "Canary Media",
+    "url": "https://www.canarymedia.com/articles/food-and-farms/farm-bill-restores-rural-energy-for-america-program",
     "theme": "clean-energy finance"
    },
    {
@@ -44,6 +44,38 @@
   ]
  },
  "articles": [
+  {
+   "url": "https://electrek.co/2026/12/20/million-pound-monster-cats-new-2682-hp-mining-machine-can-move-mountains/",
+   "title": "Million pound monster: Cat’s new 2,682 hp mining machine can move mountains",
+   "source": "Electrek",
+   "desk": "news",
+   "published": "2026-12-20T12:59:06+00:00",
+   "seen": "2026-12-20T13:21:35+00:00",
+   "cats": [
+    "News",
+    "caterpillar",
+    "heavy equipment",
+    "mining"
+   ],
+   "description": "Fighting out of Irving, Texas and weighing in at nearly 1.3 million lbs. with 2,682 hp and nearly half a...",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://electrek.co/wp-content/uploads/sites/3/2026/12/cat-6060_MAIN.jpg?quality=82&strip=all&resize=1200,628",
+   "paragraphs": [
+    "Fighting out of Irving, Texas and weighing in at nearly 1.3 million lbs. with 2,682 hp and nearly half a million pounds of crowd force, the new Caterpillar 6060 Electric mining shovel is the zero-emission metal suit Ellen Ripley would pick – to fight Godzilla!",
+    "While many Americans continue to debate whether electric vehicles can handle the occasional road trip, heavy equipment manufacturers are busy electrifying machines that weigh more than 600 tons and spend their days literally moving mountains. The latest such machine is the Caterpillar 6060 Electric mining shovel, helping mine operators lower emissions, reduce exposure to volatile fuel costs, and boost job site productivity.",
+    "That productivity is boosted even further thanks to Cat’s new-and-improved hydraulic hose organization, which the company claims have resulted in more than 10,000 operating hours without a single major leak in testing.",
+    "“Compared to conventional hydraulic systems, the 6060 has proven to be up to 15% more efficient by dynamically delivering exact oil flow and pressure required by each hydraulic function,” offered Ryan Mitchell, Hydraulic Mining Shovel Product Manager at Caterpillar. “That efficiency helps mines put more energy toward productive work by reducing waste, eliminating metering losses, and limiting excess heat in the system.”",
+    "Caterpillar’s 6060 Electric is powered by a pair of 1,000 kW squirrel-cage electric motors that pull electrons from the mine’s electrical grid rather than relying on onboard batteries or diesel fuel. The way the powertrain is designed allows each motor to operate independently, which the company claims allows the big mining shovel to run at up to 65% of its full production capacity if one motor needs servicing – a pretty useful trick, as driving one of these back to the dealer for service isn’t always easy.",
+    "For its next trick, the 6060 uses a “closed-loop swing circuit” like a regenerative brake, recovering energy as the machine decelerates and putting it back to work while Cat’s trademarked TriPower face shovel design maintains mechanical leverage and bucket control throughout the digging cycle. Even the slewing ring has been redesigned, with Cat claiming up to 33% longer service life than the previous generation – enhancements that are mirrored in the company’s newest diesel machines, as well.",
+    "“The Cat 6060 electric shovel allows customers to choose an electric powertrain while benefitting from the same platform advancements introduced across the next generation 6060 family,” adds Mitchell. “By combining those enhancements with proven electric shovel technology, the machine helps customers improve operating efficiency (and) extend service intervals and manage lifecycle costs while helping to meet Scope 1 GHG emissions commitments .”",
+    "The new machine is even easier on the operators, with a next-generation cab designed to deliver 35% more visibility than the previous 6060, with clear views of the track, digging, and loading areas for improved confidence and safety."
+   ],
+   "lede": "Fighting out of Irving, Texas and weighing in at nearly 1.3 million lbs. with 2,682 hp and nearly half a million pounds of crowd force, the new Caterpillar 6060 Electric mining shovel is the zero-emission metal suit…",
+   "tags": [
+    "industry"
+   ]
+  },
   {
    "url": "https://electrek.co/2026/12/19/frances-new-100-mph-electric-sleeper-trains-dont-quit-when-the-cables-end/",
    "title": "France’s new 100-mph electric sleeper trains don’t quit when the cables end",
@@ -691,6 +723,20 @@
    ]
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOMGlQVlVPa2JEd0RpeFMyOHREYWJRWGlhZGZTWU1iQ21fY2NLWkdwWHZOOFNNQ0xBTWNGcklaaWRMTzczaTdvSWNiY0tVcDZNY3M1TXhzSFlRMlNTVnM5RU1LUGp6RTU3bVQzanZZWDRtZElnM0NTcG9lcEFzRTZ5ZVF2U0NlaDJtQW9zZDVFMFlmaGFHTVZrYWFFTkE5T1dacFBEMVpOQnVkOGZkUFJXblU2QV8?oc=5",
+   "title": "Congress Is Poised to Take the Lead on AI Regulation in 2027",
+   "source": "Bloomberg",
+   "desk": "news",
+   "published": "2026-12-18T21:23:19+00:00",
+   "seen": "2026-12-20T13:21:35+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true,
+   "tags": [
+    "policy"
+   ]
+  },
+  {
    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWlloOFFBa2NiMXdkVGRCUGFfS1ZUNGFFd09LZWlzOXdIYzRpOWM3MkhTU1A0UzZIOUNhUUUxLUtkN25JQ1RMTlA4VmJrR2ZxTk1lMDZLUkNZa2lueXpRSGdzTDM5WllESmZUQTV6UmI1SDI2LW9LLWFGaXh1SFpmdWhxbVBnV19HTzRpa3JScEw2eTl1THB2UXhISTBrcWYxWUh6dXUwc191c05iUjByb0lkeWtHeHpF?oc=5",
    "title": "US EPA finalizes rules easing Biden-era heavy-truck requirements",
    "source": "Reuters",
@@ -1091,6 +1137,17 @@
    ]
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9GNldwaV9DLVI2MERTOC1uenkxOW52cE9YbDc1RU9jZjBWUEU5OTNiLUpMUENEaFY2bU1yN09ETFJkUEVUcVUwcEs3TEsyN2pIMEs1SEF1VGxWUE9uaERpdy1vMlBGbGEybURjVHE0aFJjZWRiVlkw?oc=5",
+   "title": "The 2026 climate wrap",
+   "source": "Reuters",
+   "desk": "news",
+   "published": "2026-12-18T15:51:10+00:00",
+   "seen": "2026-12-20T13:21:35+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOQjY3VGZaWXE5U2dyU0dFakZmelJYSHVKXzZremRZbWo2LXhUMWEyZnc2UWZ1Q09lS0NxSmZ6dklGUlBiMTkteFRBMHktcmZ0V1hJdUtwT08ybl9Tdk1ERFRJM2RGbWJCX1Q1THN4QUllWjc3Q0JCS2xCeGZQeGtTQmx3RGVhMlhkVDEtSnlpSGJWVGVreGllZFd2QWlhakZpSk9QRTRrdDJkM3JIQVZ0WjVmbDBFR0lKVWFhOHdpb0VrLWtSWFg2YjBLaFRKRzlFMEVkNw?oc=5",
    "title": "IEA dialogue explores renewables’ potential to strengthen electricity security in the Middle East and North Africa",
    "source": "IEA",
@@ -1334,6 +1391,20 @@
    ]
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPZk9tZnVUYmdtR1VIUzBjOWNoT3hGNUY4U0VKODZ2dWtpZUtTNDdXS2d1RUFyR0ItbW5oV2kzbHVLSHBkZVFXNkJJNXR0ZVVNVWNhejZEUGJlRzNxWkJ6aUlwa1FZaG9fa0dBTDJ0OWRTUTkyd3VORjlRRHEwOXhpSkpETGNqNi0tMjVOalI3cW1mVnBjcElIU0k5Zml4RHJKYmtDbXJiZnpiUWU2dWlyQkNYRThSWjdXVmc?oc=5",
+   "title": "Orsted divests its 50% stake in Baltica offshore wind farm to Poland's PGE",
+   "source": "Reuters",
+   "desk": "news",
+   "published": "2026-12-18T13:15:55+00:00",
+   "seen": "2026-12-20T13:21:35+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true,
+   "tags": [
+    "power"
+   ]
+  },
+  {
    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9jQjRZOVE3ZTBYT0tuNGhnMTRKa1ZUWUxzRmNIVi1fQnhvd2NJa0l5MXg2T3NlY3VPQXF2X0dfcE1HaWFvSGFVcml5WVNQWUFS?oc=5",
    "title": "Congress Bans Chinese Cars Until 2042",
    "source": "Heatmap",
@@ -1346,6 +1417,20 @@
    "tags": [
     "china",
     "policy"
+   ]
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQbG9DUVZTQ0JxYTJDeWJLV21ETm5DR1hNODd1cDdPbkR1Rmh3S0hvSGtFd1NjVHRDeGFCWEIwWHl0VnJFNUNvOWhOMldFLXlmWHh1TUFvRlRJekZSZkdyVFA3UkQyY0NacGExNzJSWEExY3V4MmhPTTdmeEo3c2lGRmhiemo5ZmYxeUUxVU5VQ2M5NUlzWFlCREtmSEJ3UzVDQllLREFHeF8wUVVQaTVNQmotVTROUEMzUW9zTjVFWExmampOUVp3ZmZQeWd3Zw?oc=5",
+   "title": "Reindeer Herders Are in the Path of Europe’s Quest for Critical Minerals",
+   "source": "Bloomberg",
+   "desk": "news",
+   "published": "2026-12-18T13:10:21+00:00",
+   "seen": "2026-12-20T13:21:35+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true,
+   "tags": [
+    "industry"
    ]
   },
   {
@@ -1670,6 +1755,17 @@
    ]
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZm51ZTc2TVRCdmxTQkN4MF9Kd0JzRjlUdV9UZ0h4NUdUcDE3b0FsN3duejZFYUpaZmlncF9jRHhabERWQWFYelFhcnJsd0lCZWNsS09EeU1DUGpKRzFYQnBLa0g1ZElpeVR0el9oU3A4d2NnR2pJNy1Ldm5abURzeTczUUpWbVhWOGIzNE1EWkVtcGxEM0JlSDVJY05zd21nTThtaVlhMjVUMUdiQThsYkl6VQ?oc=5",
+   "title": "India on Track to Meet Asset Sales, Dividend Goal, Official Says",
+   "source": "Bloomberg",
+   "desk": "news",
+   "published": "2026-12-18T10:52:59+00:00",
+   "seen": "2026-12-20T13:21:35+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://www.pv-magazine.com/2026/12/18/ampyr-distributed-energy-acquires-controlling-stake-in-ortus-energy-ireland/",
    "title": "Ampyr Distributed Energy acquires controlling stake in Ortus Energy Ireland",
    "source": "pv magazine",
@@ -1703,6 +1799,17 @@
     "policy",
     "power"
    ]
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOSUx5Q3lWZFFvRnJpeHJjRlNSNWI4eF8yci1uQU9lZzRTRFpHeE9KVkJmMmhMbk5rSlIyaklYR1BhU040U0RHeTgwd0R6bW5OR3lXNDl1c0FVX3lycDZtQllxZ2haY2dTcl90X1RuSlgxUm44X1NsT1E4am5jUzJzN2VITFh1LThNUVpKUkRVOVVoNTBMTjdJRzJVU2VLNHVSUl9mTm1lb1p2MktSSU5FcUZHb2M?oc=5",
+   "title": "Singapore Banks Suffer $44 Billion Rout as AI Lending Fears Grow",
+   "source": "Bloomberg",
+   "desk": "news",
+   "published": "2026-12-18T10:05:21+00:00",
+   "seen": "2026-12-20T13:21:35+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
   },
   {
    "url": "https://www.energy-storage.news/gigawatt-hour-scale-projects-and-growth-outside-of-china-defined-2026-in-battery-storage-benchmark-says/",
@@ -3341,6 +3448,17 @@
     "policy",
     "power"
    ]
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQdFZkeTllUUhBUHdLalJkbmQtcXRxeFh2ZTIyc1RfaHdGekNmUWIwRHlIYkJzOFpnV1dzeXdncXNqYU1VQTIyRlJTU01UN292YjZyYkhWVGk5Znc0dW5BdHM4WFpvV3owQnhYaHdva2dzQ093ODVaOHNiX3JrVlM2OF9TQkQ?oc=5",
+   "title": "Is the market too bearish on oil?",
+   "source": "Financial Times",
+   "desk": "news",
+   "published": "2026-12-17T12:00:02+00:00",
+   "seen": "2026-12-20T13:21:35+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
   },
   {
    "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOMTI5YW5rS01rRWI0X044ZUowd29kZEVjakx5bURQV282c05ZbWFlWDFPZUpidXdycURVUmJoYlAzMlNKb0tUeTRsZHdCRHlBRDBuN1JZdVVOYnNfZjRTcGhIR3FSQm00VERMOHA2cm1Zb3NnNmhmVHB4S05Wck9GMkptMk96SUUzWjRtZm5yUmZBRW13TkMxUVlELVg5c2gtRTY1REpvbmR2cFYyTjFwU3BuSU5pZjlXZWhjT1h5dnB6X2c2alFUUGwwcGJsZHYzbjhlcXZwbzRoTU5ZWE82Z1dB?oc=5",
@@ -10364,146 +10482,6 @@
    "tags": [
     "policy"
    ]
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPbEU3RTZ5Vmp6bjdrX1YwYUV1ZjJhNVdjRC1zUTRJOVlEbUJhclJFcXZoYkFXUi1pUlpWaTZDd3ctcVYwN2pPNnpqVmMwVnU3RmNZZVhTbTg0d1V2c1dkTHFSUUUwaG1sOWxoak9zeFh4ak5FLWtmVmZxVHYxRGhkNkNTaEItb1EwLVRMS2pkNVE0M0xxOGduZ0FYLVFlcm8yUHNuRHlady1GdzBEbkxfS2NPYkFlMl9sd1pj?oc=5",
-   "title": "Kosovars face rolling power cuts as cold weather strains energy supply",
-   "source": "Reuters",
-   "desk": "news",
-   "published": "2026-12-11T14:59:13+00:00",
-   "seen": "2026-12-14T07:57:16+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNeEdyTEVJaFpFUVQwb3duZ3ZTSmZOVnpkZEYxcnE0ZTVGOGp3Wk5UUXc2akcwTllsY3o2b3REa3FPbS1SbmZzaURjS0JSa3dmbHIxT3kwZkl6NlIzVFBRS1ZkWFNYbVVCaGJXTWVFS0trSG1DS3RVQk5mcERXbHVXNENoMVZhQjRUeXY2cUtEOVNZcTVmTHFoTDBiYklFVElXeTlnTmhrUQ?oc=5",
-   "title": "Small and Medium Enterprises",
-   "source": "IEA",
-   "desk": "analysis",
-   "published": "2026-12-11T14:32:02+00:00",
-   "seen": "2026-12-13T02:58:08+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPYXRNQXoxQ2VubFhfekE2aHBta3hzZ1ZOTmdkWnFYbHptZGRZQUd1aGJIVG53X0tXSmVlWllDRUNuMVJZcjJZN19aQy1zNDltSTV0U2V3eThVVDZFbkcyTkZjZnVJclVSM3Exa2dnNFhaTEx3U2x5WGtTSkhFeEhSb1IySTBodjl5a3RuYmpRM2l2X1dUWThkNnpjZWlKNmc3?oc=5",
-   "title": "Clean Efficient Cooking",
-   "source": "IEA",
-   "desk": "analysis",
-   "published": "2026-12-11T14:10:53+00:00",
-   "seen": "2026-12-13T17:47:27+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://www.utilitydive.com/news/most-data-centers-planned-texas-no-end-use-customer-under-contract-ercot/877057/",
-   "title": "Most data centers planned in Texas ‘have no end-use customer under contract’",
-   "source": "Utility Dive",
-   "desk": "news",
-   "published": "2026-12-11T14:07:04+00:00",
-   "seen": "2026-12-11T20:56:05+00:00",
-   "description": "The Texas grid operator’s much-anticipated audit of data center projects paints a picture of a speculative buildout that will largely depend on grid-supplied power.",
-   "ftries": 3,
-   "lede": "The Texas grid operator’s much-anticipated audit of data center projects paints a picture of a speculative buildout that will largely depend on grid-supplied power.",
-   "tags": [
-    "power"
-   ]
-  },
-  {
-   "url": "https://www.pv-magazine.com/2026/12/11/sri-lanka-plans-1-2-gw-of-batteries-as-storage-bid-drops-11/",
-   "title": "Sri Lanka plans 1.2 GW of batteries as storage bid drops 11%",
-   "source": "pv magazine",
-   "desk": "news",
-   "published": "2026-12-11T13:45:00+00:00",
-   "seen": "2026-12-11T20:56:05+00:00",
-   "cats": [
-    "Markets & Policy",
-    "Energy Storage",
-    "Policy"
-   ],
-   "description": "Sri Lanka's government says a bid in its second battery tender came in about 11% below the first round's selected price, as it plans to expand grid-connected storage from 160 MW to 1,245 MW by 2029.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://www.pv-magazine.com/wp-content/uploads/2023/11/yunesh-shalika-qL8AJbj4M5A-unsplash-2048x1536-1.jpg",
-   "paragraphs": [
-    "“Accordingly, through competitive bidding, it has been possible to reduce the price by around 11% within this year itself,” said Dissanayake, who is also finance minister, in the speech to parliament on Nov. 12.",
-    "The Ceylon Electricity Board (CEB) issued the first tender in July 2025. It covered 16 standalone projects of 10 MW/40 MWh each, totaling 160 MW/640 MWh, under 15-year build-own-operate contracts paid through a flat capacity charge. The National System Operator (NSO) launched the second tender in July 2026, seeking 25 projects of 10 MW/40 MWh each, totaling 250 MW/1,000 MWh, on the same model. The government has not published the successful bidders for either round.",
-    "The budget says the system receives 160 MW through BESS in 2026 and plans to raise that to 560 MW in 2027 and 1,245 MW by 2029. The interim report of the long-term power system development plan, published by the Public Utilities Commission of Sri Lanka (PUCSL) in July, sets a slightly higher 2027 figure of 645 MW, rising to 945 MW in 2028 and 1,245 MW in 2029. Its pipeline includes 150 MW/600 MWh of batteries at existing ground-mounted solar plants, 100 MW/100 MWh at Kolonnawa and 100 MW/400 MWh at Siyambalanduwa in 2028, and a 300 MW/1,200 MWh procurement in 2029.",
-    "The report says that “during the 2027-29 period, new capacity additions will be largely limited to solar generation and BESS primarily due to transmission network constraints that cannot be overcome in next three years and project lead time.”",
-    "The budget also proposes a 30 MW BESS at the Lakvijaya coal plant in Norochcholai to provide emergency backup power.",
-    "For households, the budget offers a subsidy of LKR 25,000/kW of battery storage capacity, the unit used in the budget text, to consumers newly installing rooftop solar with storage under the Net Plus scheme, which sends all rooftop generation to the grid in exchange for a feed-in tariff. It is capped at 10 kW, or LKR 250,000 per household, with LKR 3.5 billion allocated. The government will also remove the 10% Ports and Airports Development Levy on imported solar storage batteries from Jan. 1, 2027.",
-    "The subsidy does not unlock premium battery tariffs for typical homes, which have had to use Net Plus since the Ministry of Energy ended net metering for systems connected after March 5. Under PUCSL’s feed-in tariffs effective Aug. 25, new rooftop systems up to 10 kW receive a flat LKR 23.11/kWh with no separate solar-plus-storage rate. Higher solar-plus-BESS rates apply only to systems above 250 kW.",
-    "Sri Lanka gets about 62% of its installed capacity from renewables and targets 69% by 2029, according to the budget. Rooftop solar reached about 2.5 GW as of June 30, with 2,120 MW connected to CEB and 379 MW to Lanka Electricity Co. (LECO), PUCSL data show.",
-    "The budget allocates LKR 26.5 billion to strengthen the grid after national blackouts in February 2025 and October 2026. The plan includes two 75 MVA synchronous condensers at New Habarana and Mannar and a 300 MVAr STATCOM at the Padukka 220 kV substation. The NSO’s preliminary report on the Oct. 17 blackout identified the sudden loss of 187 MW from Unit 1 of the Lakvijaya coal plant as the initiating event."
-   ],
-   "lede": "Sri Lanka's government says a bid in its second battery tender came in about 11% below the first round's selected price, as it plans to expand grid-connected storage from 160 MW to 1,245 MW by 2029.",
-   "tags": [
-    "policy",
-    "power"
-   ]
-  },
-  {
-   "url": "https://www.utilitydive.com/news/ferc-to-flex-new-transmission-powers-but-staffing-limits-pose-challenge-o/876930/",
-   "title": "FERC to flex new transmission powers, but staffing could pose challenge",
-   "source": "Utility Dive",
-   "desk": "news",
-   "published": "2026-12-11T13:44:26+00:00",
-   "seen": "2026-12-11T20:56:05+00:00",
-   "description": "The new law requires FERC to take actions in the coming months on rulemaking, coordination with other federal agencies and collecting data from transmission providers.",
-   "ftries": 3,
-   "lede": "The new law requires FERC to take actions in the coming months on rulemaking, coordination with other federal agencies and collecting data from transmission providers.",
-   "tags": [
-    "policy",
-    "power"
-   ]
-  },
-  {
-   "url": "https://electrek.co/2026/12/11/nissan-1-4-billion-us-manufacturing-investment-no-evs/",
-   "title": "Nissan invests $1.4 billion in US factories",
-   "source": "Electrek",
-   "desk": "news",
-   "published": "2026-12-11T13:43:06+00:00",
-   "seen": "2026-12-11T20:56:05+00:00",
-   "cats": [
-    "News",
-    "ev sales",
-    "Nissan"
-   ],
-   "description": "Nissan is investing $1.4 billion in US plants for gas and hybrid SUVs, trucks, and a V6 Xterra, with no EVs, while most of the world goes electric.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://electrek.co/wp-content/uploads/sites/3/2026/12/nissan_trio_teaser_JPEG.jpg?quality=82&strip=all&resize=1200,628",
-   "paragraphs": [
-    "The headline product is a V6-powered Xterra, built in Canton, Mississippi. That’s the same factory Nissan once picked to be the heart of its American EV production.",
-    "In Tennessee, Smyrna starts building the next-generation gas Rogue in summer 2027, then adds a Rogue e-POWER hybrid a year later. A new INFINITI midsize hybrid SUV joins it in 2028. Nearby, the Decherd powertrain plant will make the engines and e-POWER units for those vehicles, plus a new V6 and V6 hybrid.",
-    "Canton gets the bigger overhaul. Nissan is turning it into the factory for five body-on-frame vehicles: the all-new Xterra, the next Frontier pickup, a new Nissan SUV, and two new INFINITI SUVs. Each will come with either the new V6 or the V6 hybrid.",
-    "The Xterra goes first, in summer 2029. Christian Meunier, chairman of Nissan Americas, called Canton “the center of our future frame-based vehicle strategy.”",
-    "You won’t find “EV” or “battery” anywhere in the release. “Electrified” shows up exactly once, and it describes the hybrid powertrains coming out of Decherd.",
-    "In April, we reported that Nissan scrapped the off-road EV that turned out to be the next-gen Xterra. It was going to use locally sourced batteries from SK On. Now it gets a gas V6 first, with a hybrid built off that engine later.",
-    "In May, Nissan killed the last two EVs planned for the plant. “Canton does have a future that will include diverse powertrains, but it will not include EVs,” a Nissan spokesperson told Bloomberg at the time.",
-    "The rest of the world is going the other way. Electric cars took 25% of global car sales in 2025, and the IEA expects close to 30% this year. China, the world’s biggest car market, was near 55% electric last year and is heading past 60% in 2026. The EU was just under 27%.",
-    "And it’s not only the rich markets anymore. EVs reached 44% of new car sales in Vietnam in the first half of this year, according to the ICCT. In Norway, 96% of new cars sold last year were fully electric.",
-    "Last year, the IEA projected that EVs would take more than 40% of global car sales by 2030 under current policies. We expect it will be over 50%."
-   ],
-   "lede": "Nissan is investing $1.4 billion in US plants for gas and hybrid SUVs, trucks, and a V6 Xterra, with no EVs, while most of the world goes electric.",
-   "tags": [
-    "industry",
-    "transport"
-   ]
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQX3p6SmlaSFJ0UlQ0Mzk1SDc2SWdMcEJUbC1hOVVpSGQ4M0UzNjZtUDBHMlNuTkNGSkszbFNJRk92aWtDbk1zV04zSWd0cDJQb3FCbHRDanpOSTJYMENVOEYybjRzaHRhSGpRQnRxSmFVVXZVYVBJTGNrc3ZuYjRNS3pFeDN1SU1CbUV4VmFlRjA1ZGo2c0ZwQUNPdEg3cjd3ZHhWNDRMUWlTUVZs?oc=5",
-   "title": "Raamdeo Agrawal’s Bull Case for India’s Unloved Stocks",
-   "source": "Bloomberg",
-   "desk": "news",
-   "published": "2026-12-11T13:18:33+00:00",
-   "seen": "2026-12-15T05:11:45+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
   }
  ],
  "dropped": []
