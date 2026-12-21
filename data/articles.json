@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T02:08:02+00:00",
+ "updated": "2026-12-21T08:57:16+00:00",
  "briefing": {
   "headline": "The grid, solar and battery storage",
   "period": "Dec 14–20",
@@ -44,6 +44,161 @@
   ]
  },
  "articles": [
+  {
+   "url": "https://www.canarymedia.com/articles/clean-energy-manufacturing/decarbonize-factories-states-blueprints",
+   "title": "It’s hard to decarbonize factories. These states have blueprints.",
+   "source": "Canary Media",
+   "desk": "news",
+   "published": "2026-12-21T08:30:00+00:00",
+   "seen": "2026-12-21T08:57:16+00:00",
+   "description": "Colorado and Michigan released first-of-their-kind strategies that could guide companies and lawmakers as they work to curb emissions from manufacturing.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://img.canarymedia.com/content/uploads/Molson-Coors-steam_AP05013007323.jpg?auto=compress%2Cformat&crop=focalpoint&fit=crop&fp-x=0.5&fp-y=0.5&h=630&q=82&w=1200&s=c87bc92e38b8a940d063f40f040afd3b",
+   "paragraphs": [
+    "The Trump administration has scrapped many of the most promising federal programs to decarbonize factories and other energy-hungry facilities over the past two years — but states are pushing ahead anyway.",
+    "About a quarter of the nation’s planet-warming pollution comes from the industrial sector, largely as a result of burning fossil fuels to make heat for processes like beer brewing, papermaking, and chemical refining.",
+    "In 2026, a handful of major manufacturing states took steps to clean up industries in their own backyards. Pennsylvania awarded over $ 267 million for 31 manufacturing projects through its Rise PA program, with funding for initiatives like electrifying cheesemaking, capturing waste heat at a pet-food plant, and installing geothermal heating and cooling at a pharmaceutical facility. California expanded its Indigo incentive program, which helps manufacturers install industrial heat pumps, thermal batteries, and other clean technologies.",
+    "Colorado and Michigan each took things further by releasing first-of-a-kind roadmaps for curbing manufacturing emissions. The studies may help guide the states’ incoming Democratic governors starting in January.",
+    "Colorado in 2021 became the first state to adopt a law that targets emissions from smokestacks, boilers, furnaces, and kilns. As part of that effort, the state also created grant programs and tax incentives for industrial decarbonization, and it’s awarded over $ 73 million to companies and institutions since 2023.",
+    "The nearly two dozen sites covered by the climate regulations are well ahead of schedule, having already surpassed the state’s goal of reducing planet-warming pollution to 20 % below 2015 levels by 2030.",
+    "“ What we’ve seen is that setting some achievable targets and then creating incentives for further action seemed to really spur a lot of real-world technology upgrades that were driving down emissions,” said Will Toor, executive director of the Colorado Energy Office.",
+    "This fall, the office released a report that describes different pathways for slashing industrial emissions even further — by 60 % by 2040 and reaching net zero by 2050. It emphasizes energy efficiency and electrification across the board, outlining how companies can waste less steam and optimize energy use, adopt electric heat pumps and compressors, and deploy thermal batteries to make industrial heat. The blueprint explores using carbon capture and storage for high-temperature processes like ethanol refining and cement making.",
+    "State policies will be key to driving down the costs and hastening adoption of those technologies, the office said. That could mean modifying utility rates and offering production tax credits to make it easier for companies to switch to electrified processes — since industrial electricity remains more expensive than natural gas in Colorado and many other states. Colorado could also evaluate a cap-and-invest program that taxes major emitters to help fund carbon-cutting projects.",
+    "The reporting effort has already inspired work on tangible solutions, said Wil Mannes, the Colorado Energy Office’s senior program manager for industrial-decarbonization initiatives."
+   ],
+   "lede": "Colorado and Michigan released first-of-their-kind strategies that could guide companies and lawmakers as they work to curb emissions from manufacturing.",
+   "tags": [
+    "industry",
+    "policy"
+   ]
+  },
+  {
+   "url": "https://www.canarymedia.com/articles/data-centers/virginia-rggi-data-centers-carbon-allowances",
+   "title": "Could Virginia make data centers pay for their carbon pollution?",
+   "source": "Canary Media",
+   "desk": "news",
+   "published": "2026-12-21T08:30:00+00:00",
+   "seen": "2026-12-21T08:57:16+00:00",
+   "description": "State leaders are considering requiring data centers to buy allowances under the RGGI carbon market for CO2 emissions from their diesel and gas generators.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://img.canarymedia.com/content/uploads/GettyImages-2250204930-copy.jpeg?auto=compress%2Cformat&crop=focalpoint&fit=crop&fp-x=0.5&fp-y=0.5&h=630&q=82&w=1200&s=4ca6744f9757f2b009a66ca16d86f450",
+   "paragraphs": [
+    "Virginia is considering requiring data centers to pay for the carbon emitted by their diesel backup generators and on-site gas and fuel-cell units — a novel approach not yet adopted anywhere in the U.S.",
+    "The idea is for the payments to be made through the Regional Greenhouse Gas Initiative, a carbon market of 11 Eastern states that requires electricity producers to buy allowances for their emissions. Currently, only units that generate more than 25 megawatts of electricity need to buy allowances under RGGI. That excludes data centers, even though they can have hundreds of diesel emergency generators, or gensets, running at a time, as well as on-site gas or fuel-cell generators serving as primary sources of power.",
+    "Virginia could start making data centers buy allowances under RGGI if their generators have a combined total capacity of at least 25 MW, even if the generators run infrequently.",
+    "Democratic Gov. Abigail Spanberger listed this idea as a ​ “ priority action” in her energy plan released in October. The Energy Commission of Virginia, a body composed mostly of state lawmakers, discussed potential legislation on the topic at two meetings in the fall. And last week, the state’s Air Pollution Control Board passed a resolution asking the Department of Environmental Quality ( DEQ) to ​ “ be prepared” to lay the regulatory groundwork to bring data centers’ generators under RGGI, but declined to take more decisive action yet.",
+    "“ Let’s give the General Assembly the time to have first crack at it,” said air board Chair Cale Jaffe.",
+    "Spanberger’s administration is also encouraging the legislature to move on the issue. The governor’s chief energy officer, Josephus Allmond, shared a presentation at a Senate budget committee meeting last week making the point that ​ “ legislation needs to address” the RGGI loophole for data center generators.",
+    "As of Dec. 14, data centers in Virginia in aggregate had nearly 14, 000 backup generators with a total capacity of 33. 9 gigawatts, according to the DEQ, and pending applications could add another 2, 500 generators totaling 7. 2 GW.",
+    "Use of emergency generators has been increasing as energy demands from clustered data centers in northern Virginia strain the grid. Over the summer, a transmission line failure led to 3. 8 GW of data centers dropping off from the grid, leaving them reliant on their emergency gensets. In September, the DEQ fined Microsoft $ 2. 5 million for blowing through its genset permit limits for seven days after a nearby substation caught fire in June 2025.",
+    "Things could get worse next year. PJM, the grid operator that serves Virginia, warned last week that it may cut power to data centers in northern Virginia and other areas around Washington, D.C., during hot days that stress the grid this coming summer. That would likely lead to data centers running their diesel gensets more often. Earlier this year, the U.S. Department of Energy told PJM and other grid operators that they could order data centers to switch to backup power sources when the grid is overtaxed. That hasn’t happened yet, but PJM is now anticipating that it could in 2027."
+   ],
+   "lede": "State leaders are considering requiring data centers to buy allowances under the RGGI carbon market for CO2 emissions from their diesel and gas generators.",
+   "tags": [
+    "policy",
+    "power"
+   ]
+  },
+  {
+   "url": "https://www.pv-magazine.com/2026/12/21/spain-loses-33-of-available-grid-capacity-for-new-demand/",
+   "title": "Spain loses 33% of available grid capacity for new demand",
+   "source": "pv magazine",
+   "desk": "news",
+   "published": "2026-12-21T07:30:00+00:00",
+   "seen": "2026-12-21T08:57:16+00:00",
+   "cats": [
+    "Markets & Policy",
+    "Grid",
+    "Utility-scale"
+   ],
+   "description": "Spain's distribution grid had 6,777.6 MW of capacity available for new demand as of Dec. 1, down 33.1% since October 2025. A new analysis found that 86.9% of 6,134 substations have no firm capacity available, while 95.1% have less than 5 MW for new connections.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://www.pv-magazine.com/wp-content/uploads/2026/12/Captura-de-pantalla-2026-12-18-a-las-10.09.28-2048x1593-1.jpeg",
+   "paragraphs": [
+    "The Foro Industria y Energía (FIE), in collaboration with Opina 360, has updated its national map of electricity substation access capacity as of Dec. 1, 2026. The analysis covers 6,134 distribution substations and shows that 5,333, or 86.9%, have no firm capacity available to meet new demand, the highest proportion since monitoring began in October 2025.",
+    "Available capacity currently stands at 6,777.6 MW, a reduction of 341 MW compared with September 2026. The decline recorded over the past three months exceeds the 282.2 MW accumulated during the previous six months.",
+    "Since October 2025, available capacity for new demand has fallen by 3,356.7 MW, or 33.1% of the initial total.",
+    "Availability is particularly limited when a minimum power threshold is applied. Some 95.1% of the substations analyzed, or 5,835 of 6,134, have less than 5 MW available for new projects. At a 1 MW threshold, the proportion reaches 90% of installations.",
+    "The data therefore distinguish between the existence of available capacity and the availability of sufficient capacity to connect new industrial projects. A substation may retain some connection capacity while lacking enough power to meet the needs of process electrification, industrial expansions or new facilities.",
+    "Available capacity continues to decline despite the approval in March 2026 of Article 11 of Royal Decree-Law 7/2026, which introduced measures to prevent the reservation of grid access capacity when the corresponding activity has not begun. Since these measures were approved, available capacity has decreased by 623.2 MW.",
+    "According to the trend tracked by FIE and Opina 360, grid saturation has increased in all six updates since monitoring began in October 2025.",
+    "By region, Navarra has joined the Basque Country among the autonomous communities where 100% of the substations analyzed are saturated and have no available capacity. La Rioja, Aragon, Castile and León, the Valencian Community and Andalusia also report saturation rates above 90%.",
+    "In terms of available power, Aragon recorded the largest reduction compared with September, losing 214.3 MW, followed by Madrid, with a decline of 163.1 MW.",
+    "This content is protected by copyright and may not be reused. If you want to cooperate with us and would like to reuse some of our content, please contact: [email protected]."
+   ],
+   "lede": "Spain's distribution grid had 6,777.6 MW of capacity available for new demand as of Dec. 1, down 33.1% since October 2025.",
+   "tags": [
+    "policy",
+    "power"
+   ]
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPVzM3c2tCLWhkYzhJZElUY0xBaUFXNlp3elpNUnd3VTJqM2tYOGxCWk9FajltMGRuTXF0ZFluS1Y1ODZrNlVjbkV6OHhxUzNfNDEtaGtnSXRydjhmOC1mU0dHS1dUVXNrLWFGZi1EX2R3c1VVaUVBN1AyYks2bjJUTTdkTzY?oc=5",
+   "title": "EU to review free trade agreements to root out hidden barriers",
+   "source": "Financial Times",
+   "desk": "news",
+   "published": "2026-12-21T05:00:42+00:00",
+   "seen": "2026-12-21T08:57:16+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true,
+   "tags": [
+    "policy"
+   ]
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPbW9HYlJQNW1OS1hZdm53NnkyeDd6eXVVaDFPV29Qb0l3cThfZVFzbGU5Z0Fsc3R3TEJsX1ZXZi1kSnVCVXpoQkhOeHY4akpYQWZ0cGhxdTRwWDRmTE1RYUlydTRjSl82Q3NjeVpQMzlOSHEyY3IwMHY4Z1pqTFpqQnZTNEs?oc=5",
+   "title": "MoD in talks to salvage UK’s £200mn battery facility with drone orders",
+   "source": "Financial Times",
+   "desk": "news",
+   "published": "2026-12-21T05:00:12+00:00",
+   "seen": "2026-12-21T08:57:16+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOcjRXbnM3Rllaa1A1ZGhyWmo5ckVhRHNraU5Ma0V4Ui1wakFOTXJRUHJCMmlRVDY3R3g5ckstUWtEYXlIc3N4c2NxbEFBRi0xZ2pQd3RXQ3UtQ0taWlVoTDRZenJ3RXNaQjZDY0lvQS1JUDR0RXpOTlVzMmxLX25UaEVRMWw?oc=5",
+   "title": "UK-US trade pact has ‘stalled’ in crucial areas, warns business group",
+   "source": "Financial Times",
+   "desk": "news",
+   "published": "2026-12-21T05:00:12+00:00",
+   "seen": "2026-12-21T08:57:16+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://www.pv-magazine.com/2026/12/21/sungrow-brings-the-world-to-china/",
+   "title": "Sungrow brings the world to China",
+   "source": "pv magazine",
+   "desk": "news",
+   "published": "2026-12-21T05:00:00+00:00",
+   "seen": "2026-12-21T08:57:16+00:00",
+   "cats": [
+    "Technology & Products",
+    "China",
+    "Energy Storage",
+    "Europe",
+    "Utility-scale"
+   ],
+   "description": "One of the first things Sungrow guests saw at the manufacturer’s November summit in Hefei, China, was a 400 kW diesel genset. This was not a mistake, but the big reveal would come later. More than 1,200 guests from 80 countries made the trip to...",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://www.pv-magazine.com/wp-content/uploads/2026/12/23712.jpeg",
+   "paragraphs": [
+    "One of the first things Sungrow guests saw at the manufacturer’s November summit in Hefei, China, was a 400 kW diesel genset. This was not a mistake, but the big reveal would come later. More than 1,200 guests from 80 countries made the trip to Sungrow’s home at the heart of Anhui province. Welcoming guests …"
+   ],
+   "lede": "One of the first things Sungrow guests saw at the manufacturer’s November summit in Hefei, China, was a 400 kW diesel genset. This was not a mistake, but the big reveal would come later.",
+   "tags": [
+    "china",
+    "industry",
+    "power"
+   ]
+  },
   {
    "url": "https://electrek.co/2026/12/20/ev-sales-are-surging-in-canada-up-nearly-50-through-q3/",
    "title": "EV sales are SURGING in Canada, up nearly 50% through Q3",
@@ -759,6 +914,20 @@
    "lede": "On today’s snow-capped episode of Quick Charge, we check out Santa’s new, 800 hp Mercedes-Benz, ZET Scale’s plans to put 2,500 new Tesla electric semi trucks on the road, and talk about how to charge them with Greenlane…",
    "tags": [
     "transport"
+   ]
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNNWpHZm11dEM4MFktU1c0RzBIVTJnVVNjSmIzYnhTTEt3OG9yVWZxVHhZeW02dlhDTTZpMXp1dmxYSkVBRzZDRWNJdEFpMkdRc2VVZ3diaU9JUmZucGpKc1g2Z1VQeGRseVUxcENpOE5zRHJnd0I5SlBlZ0Z0TU94dVdKcVRLYVFoeFdyVGxNQXVma0gyQnZyWngyeWVyMlNOYTJIRjN3TnJUcHZidHdZRG5vNkFNd2JkdTU1azF2cDBfRkhjTnRDQlUzX2JSZw?oc=5",
+   "title": "Trump administration maintains oil, gas leasing ban near New Mexico's Chaco Canyon",
+   "source": "Reuters",
+   "desk": "news",
+   "published": "2026-12-18T22:37:28+00:00",
+   "seen": "2026-12-21T08:57:16+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true,
+   "tags": [
+    "policy"
    ]
   },
   {
@@ -1559,6 +1728,17 @@
    "tags": [
     "industry"
    ]
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOUDB5d3VjV0FKbkN1WlVvUEdzRGF4bWhEa3JMWmVpVW9jN0ZrTVJPSDhsM1ZMenRSR1ZmTDRSeHc4WThHbnJwOFZBZnRWeE03bGNOTFk5LW81c3hvUzBnSFVOakxlSmFCM0hpc29lUkZZQnkxYWJDMTRVa3ZPZVJIUnNvTEY?oc=5",
+   "title": "FT People of the Year: Dario and Daniela Amodei",
+   "source": "Financial Times",
+   "desk": "news",
+   "published": "2026-12-18T13:00:10+00:00",
+   "seen": "2026-12-21T08:57:16+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
   },
   {
    "url": "https://www.pv-magazine.com/2026/12/18/the-hydrogen-stream-hydro-x-ships-first-commercial-hydrogen-storage-units-to-japan/",
@@ -2659,6 +2839,21 @@
    "image": "https://electrek.co/wp-content/uploads/sites/3/2026/12/Volvo-home-EV-charging-cheaper.jpeg?quality=82&strip=all&resize=1200,628",
    "lede": "Volvo wants to make charging your EV or PHEV at home more affordable by offering drivers cashback for plugging in....",
    "tags": [
+    "transport"
+   ]
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQNm12dHNGQVNVNzVWTms5SXJsdXFzQko4ajJXb09rbFRpd2V5bVpLeFFrLXVtYmFIakR2M2xqcGRmRTVDRGs1Y2JaUUVRRWxzcjduQXRsWHExVUtyQ3NLTVAzNHROYVZMVGwzcTNGSHllMDl2WlZvbXJ1blVtQzhmZzJEb05DSkZxd1JiNmZ5M2pUNGJvVmRCQm5WOXItS3hGS2ln?oc=5",
+   "title": "Ban on Chinese cars makes US auto market envy of the world",
+   "source": "Reuters",
+   "desk": "news",
+   "published": "2026-12-17T19:46:00+00:00",
+   "seen": "2026-12-21T08:57:16+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true,
+   "tags": [
+    "china",
     "transport"
    ]
   },
@@ -10301,195 +10496,6 @@
    "desk": "news",
    "published": "2026-12-11T22:42:43+00:00",
    "seen": "2026-12-12T11:09:10+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true,
-   "tags": [
-    "power"
-   ]
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPV3p0U3Y5d1h0dE90ZVZrVl9fdDNSa3hrQ25HcTZLUmJpcThUTlF2Wm1xQWRCTmNYOWhkMDJxSldSU0U1T0llMWNSRV9HYUdGNkFhcnF0Mm1POTY5Y2dsWDJFdV9rS3Y1U01LSXQxSktKTlpNMThTZE5RcjM4TFFQeUtMbUhEZVI0Zmdjd19Hb2hWNVNpVEhhVmF4dW5pR0NJVFlPaVUySFQ1N1dNZHBacmJnd01ZTFZpR21F?oc=5",
-   "title": "Stellantis Deal Envisions Canada Assembling European EVs, Minister Says",
-   "source": "Bloomberg",
-   "desk": "news",
-   "published": "2026-12-11T22:14:07+00:00",
-   "seen": "2026-12-13T02:58:08+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true,
-   "tags": [
-    "transport"
-   ]
-  },
-  {
-   "url": "https://electrek.co/2026/12/11/toyotas-bigger-electric-suv-up-to-6500-off/",
-   "title": "Toyota’s bigger electric SUV gets up to $6,500 off in some places",
-   "source": "Electrek",
-   "desk": "news",
-   "published": "2026-12-11T21:55:49+00:00",
-   "seen": "2026-12-12T11:09:10+00:00",
-   "cats": [
-    "News"
-   ],
-   "description": "Toyota is sweetening the deal on its larger bZ Woodland, with discounts reaching up to $6,500 in some areas. Toyota...",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://electrek.co/wp-content/uploads/sites/3/2026/12/Toyota-bZ-Woodland-offers-December.jpeg?quality=82&strip=all&resize=1200,628",
-   "lede": "Toyota is sweetening the deal on its larger bZ Woodland, with discounts reaching up to $6,500 in some areas."
-  },
-  {
-   "url": "https://electrek.co/2026/12/11/idaho-turns-to-solar-storage-to-ease-a-looming-power-shortfall/",
-   "title": "Idaho turns to solar + storage to ease a looming power shortfall",
-   "source": "Electrek",
-   "desk": "news",
-   "published": "2026-12-11T21:48:01+00:00",
-   "seen": "2026-12-12T11:09:10+00:00",
-   "cats": [
-    "News"
-   ],
-   "description": "Idaho Power signed deals for 200 MW of solar and 100 MW of battery storage to help close a power shortfall the utility expects in 2028.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://electrek.co/wp-content/uploads/sites/3/2026/12/Blacks-Creek-Energy-Center-Pic-1.jpg?quality=82&strip=all&resize=1200,628",
-   "lede": "Idaho Power signed deals for 200 MW of solar and 100 MW of battery storage to help close a power shortfall the utility expects in 2028.",
-   "tags": [
-    "power"
-   ]
-  },
-  {
-   "url": "https://www.latitudemedia.com/news/is-the-transparency-tide-turning-on-techs-energy-use/",
-   "title": "Is the transparency tide turning on tech’s energy use?",
-   "source": "Latitude Media",
-   "desk": "news",
-   "published": "2026-12-11T20:29:29+00:00",
-   "seen": "2026-12-12T11:09:10+00:00",
-   "cats": [
-    "Artificial intelligence",
-    "Corporates",
-    "AI",
-    "big tech",
-    "disclosure",
-    "emissions",
-    "energy use",
-    "transparency"
-   ],
-   "description": "For years, the energy impact of Big Tech, and especially of AI, has been a black box.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://www.latitudemedia.com/wp-content/uploads/2026/12/Latitude-1920px-32-Image-2026-12-11T151858.269.jpg",
-   "paragraphs": [
-    "Researchers and policymakers have been probing into the proverbial black box of AI’s energy impact for years. Tech companies have withheld specifics on the electricity needed to train and operate the models, and data center deals often include non-disclosure agreements limiting public information.",
-    "All of the above have hidden a full view of AI’s enormous energy consumption. And while hyperscalers release annual sustainability reports that profess to offer transparency on their energy and resource footprint and on their progress toward net zero, each has historically taken a different approach to the data.",
-    "As my colleague Maeve Allsup wrote in 2024, “the wide range of reporting approaches allowed for by the Greenhouse Gas Protocol has meant that these reports are virtually impossible to directly compare and contrast. And in most cases, it’s unclear how much of a company’s energy consumption comes specifically from data centers.” The rise of AI labs has complicated things even further.",
-    "But both the federal government and tech companies themselves have taken some recent steps that could — maybe, finally — shed more light on the exact nature of Big Tech’s energy appetite.",
-    "This week, OpenAI opened up, at least a little, with a report on the energy and water used when people send prompts to its ChatGPT and Codex tools. Veteran AI researcher Sasha Luccioni told me the company had “set the bar” for greater disclosure.",
-    "“OpenAI went from one of the least transparent companies to one of the most detailed,” Luccioni said.",
-    "Luccioni worked on the issue at Hugging Face before launching her own research company, Sustainable AI Group, earlier this year. She said OpenAI’s measure of energy use per query is “a real improvement” over the status quo, although she identified several areas where users will still need more information to fully understand the energy costs, and other AI researchers had a less charitable take on OpenAI’s report (more on that in a moment).",
-    "To account for the differing demands from various types of queries, OpenAI reported numbers for the average, median, and 90th percentile use cases. One big takeaway: A small number of heavy-duty queries — from “power users,” as the company called them — requires much more juice, driving up the overall energy use metrics.",
-    "Luccioni said that skewed distribution of energy use is a big deal given the push for agentic AI tools that pursue objectives on their own with minimal human supervision. “Agentic AI makes those heavy, long-running queries common,” she said.",
-    "Luccioni and her colleagues also got a better understanding of Anthropic’s energy use thanks to the company’s recent IPO. Documents the company filed in the process of going public included audited energy data that allowed the researchers to determine how much electricity went into training and development of AI models. Turns out, it’s a lot more than once thought: Model development accounts for about 62% of the energy that went into any type of AI output."
-   ],
-   "lede": "For years, the energy impact of Big Tech, and especially of AI, has been a black box.",
-   "tags": [
-    "policy",
-    "power"
-   ]
-  },
-  {
-   "url": "https://electrek.co/2026/12/11/kalmar-electric-straddle-carriers-get-to-work-at-new-zealand-port/",
-   "title": "Kalmar electric straddle carriers get to work at New Zealand port",
-   "source": "Electrek",
-   "desk": "news",
-   "published": "2026-12-11T19:37:10+00:00",
-   "seen": "2026-12-11T20:56:05+00:00",
-   "cats": [
-    "News",
-    "heavy equipment",
-    "kalmar",
-    "logistics",
-    "ports"
-   ],
-   "description": "The greening of global container ports continues at Port of Tauranga Limited in New Zealand, where the nation’s first-ever electric...",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://electrek.co/wp-content/uploads/sites/3/2026/12/kalmar_carriers.jpg?quality=82&strip=all&resize=1200,628",
-   "lede": "The greening of global container ports continues at Port of Tauranga Limited in New Zealand, where the nation’s first-ever electric..."
-  },
-  {
-   "url": "https://electrek.co/2026/12/11/byds-new-suv-looks-like-defender-cheaper-more-power-and-ev-range/",
-   "title": "BYD’s new SUV looks like a Defender, but it’s cheaper with more power and EV range",
-   "source": "Electrek",
-   "desk": "news",
-   "published": "2026-12-11T19:22:20+00:00",
-   "seen": "2026-12-11T20:56:05+00:00",
-   "cats": [
-    "News"
-   ],
-   "description": "Although it’s banned from being sold in Europe, BYD launched the Ti 7, its alleged “Defender clone,” in the UK...",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://electrek.co/wp-content/uploads/sites/3/2026/12/BYD-cheaper-Defender-SUV.jpeg?quality=82&strip=all&resize=1200,628",
-   "lede": "Although it’s banned from being sold in Europe, BYD launched the Ti 7, its alleged “Defender clone,” in the UK...",
-   "tags": [
-    "china",
-    "transport"
-   ]
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBPZWxNR0VGT1puVnRVYkV2RlVZd3kzdk5kZnM5VWVTTWZLMGc0cDVDU3NHYjlMUlB1NHpqaS01V2s5d2c3UnVXRnJFSElfNTVPaFRjYS1nbDZnYTVHM21aUXYzUE5teWxaMWlV?oc=5",
-   "title": "What If Data Centers Were Smaller?",
-   "source": "Heatmap",
-   "desk": "news",
-   "published": "2026-12-11T19:07:46+00:00",
-   "seen": "2026-12-11T20:56:05+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true,
-   "tags": [
-    "power"
-   ]
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBqc0o1M25qWWlRbFNNX2p4dGdYUExNaUZSZ2dJeURFNWY4NDdPUnZFZ0p5UnFkd18zVXZJelRycHRzZWZRemlya2x0aUJoc2JJdGdXLS12VXF1eVJHVHdWLURyZXYycm1oaHFfc0FIb0M?oc=5",
-   "title": "The Fish Standing in the Way of an Alabama Data Center",
-   "source": "Heatmap",
-   "desk": "news",
-   "published": "2026-12-11T19:07:45+00:00",
-   "seen": "2026-12-11T20:56:05+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true,
-   "tags": [
-    "power"
-   ]
-  },
-  {
-   "url": "https://electrek.co/2026/12/11/navee-nt5-ultra-x-scooter-anker-security-devices-yozma-in-10-pro-e-dirt-bike-more/",
-   "title": "Navee NT5 Ultra X scooter $850 low ($1,150 off), Anker security devices 61% off, Yozma IN 10 Pro e-dirt bike low ends soon, more",
-   "source": "Electrek",
-   "desk": "news",
-   "published": "2026-12-11T19:00:00+00:00",
-   "seen": "2026-12-11T20:56:05+00:00",
-   "cats": [
-    "News"
-   ],
-   "description": "Closing out this week’s collection of deals is the Navee Christmas EV Sale with up to 60% savings and two...",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://electrek.co/wp-content/uploads/sites/3/2026/12/Navee-Anker-eufy-Yozma-EcoFlow-GDs-FI.jpg?quality=82&strip=all&resize=1200,628",
-   "lede": "Closing out this week’s collection of deals is the Navee Christmas EV Sale with up to 60% savings and two...",
-   "tags": [
-    "transport"
-   ]
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1vcHlhWjJ6U25sSGh3Um0zTUphNTNzdk85SDdvQXowZElYU1FUcW1kUm9XOGZDSndyczhsSi05N2FScW1lNF8zUVg0ZHRsdDFvTV9MTTlNTmR2b2pIWG42RTlDd1VKUEZIUVg5cjBjNTE?oc=5",
-   "title": "These Communities Fought Data Centers. They Might Get Them Anyway.",
-   "source": "Heatmap",
-   "desk": "news",
-   "published": "2026-12-11T18:59:15+00:00",
-   "seen": "2026-12-11T20:56:05+00:00",
    "via_google": true,
    "ftries": 1,
    "fetched": true,
