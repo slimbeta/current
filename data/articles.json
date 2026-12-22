@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T01:27:18+00:00",
+ "updated": "2026-12-22T08:56:22+00:00",
  "briefing": {
   "headline": "The grid, solar and battery storage",
   "period": "Dec 15–21",
@@ -44,6 +44,342 @@
   ]
  },
  "articles": [
+  {
+   "url": "https://www.canarymedia.com/articles/clean-energy/local-solar-wind-development-bans-rural",
+   "title": "Clean power is growing fast in the US. So are local bans on development.",
+   "source": "Canary Media",
+   "desk": "news",
+   "published": "2026-12-22T08:30:00+00:00",
+   "seen": "2026-12-22T08:56:22+00:00",
+   "description": "Over the last decade, state and local communities have put nearly 700 restrictions on solar and wind power — more than half in rural areas.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://img.canarymedia.com/content/uploads/GettyImages-2196458477-copy.jpeg?auto=compress%2Cformat&crop=focalpoint&fit=crop&fp-x=0.5&fp-y=0.5&h=630&q=82&w=1200&s=f6b704e452a99ece5e681c53f8c6ca02",
+   "lede": "Over the last decade, state and local communities have put nearly 700 restrictions on solar and wind power — more than half in rural areas.",
+   "tags": [
+    "power"
+   ]
+  },
+  {
+   "url": "https://www.pv-magazine.com/2026/12/22/brazil-solar-curtailment-forecast-ranges-from-14-to-29-in-2029/",
+   "title": "Brazil solar curtailment forecast ranges from 14% to 29% in 2029",
+   "source": "pv magazine",
+   "desk": "news",
+   "published": "2026-12-22T08:30:00+00:00",
+   "seen": "2026-12-22T08:56:22+00:00",
+   "cats": [
+    "Markets & Policy",
+    "Curtailment",
+    "Policy"
+   ],
+   "description": "Aurora Energy Research forecasts solar curtailment of 14% to 29% and wind curtailment of 6% to 13% in northeastern Brazil in 2029, highlighting revenue uncertainty that could undermine renewable energy investment.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://www.pv-magazine.com/wp-content/uploads/2026/08/Linha-de-transmissao-Pixabay-Nikiko-1024x633-1.jpg",
+   "paragraphs": [
+    "Solar power curtailment in northeastern Brazil is expected to remain high and volatile over the medium term, according to Aurora Energy Research.",
+    "The consultancy modeled the effects of the new curtailment regulation, REN 1170, alongside other critical factors affecting renewable generation, including climate variations and battery deployment scenarios. It identified significant volatility in medium-term curtailment forecasts.",
+    "This variation creates uncertainty around project revenue projections, putting renewable energy investments at risk, Aurora warned.",
+    "Taking various factors into account, the consultancy forecasts curtailment rates of 14% to 29% for solar and 6% to 13% for wind in northeastern Brazil in 2029. This significant uncertainty will affect renewable energy project financing.",
+    "In October 2026, Brazil’s National Electric Energy Agency (Aneel) approved REN 1170, which requires curtailment losses to be shared among power plants. Aurora notes that, alongside Chile, Brazil is one of the few countries worldwide with rules that socialize these costs among generators. The regulation also includes hydropower plants with turbinable spill, starting with a 25% share in 2028 and reaching 100% in subsequent years.",
+    "Although the new rule has positive effects, some details remain open to interpretation, creating uncertainty. Forecasts vary according to possible interpretations of REN 1170 regarding which hydropower plants participate – whether only run-of-river plants or reservoir-based plants as well – and during which hours they participate, only during hours with turbinable spill (EVT) or all hours. Another point of uncertainty is whether the gradual transition factor also applies to EVT, in addition to potential generation.",
+    "All this is happening at a time when Brazil needs a robust market design to support a new investment cycle. To meet growing demand, Aurora estimates that BRL 307 billion in renewable energy investment will be needed by 2040. This requires greater revenue predictability.",
+    "Although the regulation represents progress on curtailment, the market still sends limited economic and locational signals, observes Aurora’s Brazil executive director and market lead, Rodrigo Borges. “And several rules are being defined separately, from curtailment to capacity auctions and subsidies,” he said. “Since these elements are interconnected, there may be value in analyzing them together. A broader discussion among the sector, regulators and policymakers could help give investors the predictability needed for the next investment cycle.”",
+    "In this context, market-driven changes alone, such as restructuring PPAs, may not be sufficient, the consultancy warns. In Aurora’s assessment, predictability would depend on a market redesign that considers price signals, locational pricing, the capacity market, subsidies and curtailment rules together.",
+    "This content is protected by copyright and may not be reused. If you want to cooperate with us and would like to reuse some of our content, please contact: [email protected]."
+   ],
+   "lede": "Aurora Energy Research forecasts solar curtailment of 14% to 29% and wind curtailment of 6% to 13% in northeastern Brazil in 2029, highlighting revenue uncertainty that could undermine renewable energy investment.",
+   "tags": [
+    "policy",
+    "power"
+   ]
+  },
+  {
+   "url": "https://www.pv-magazine.com/2026/12/22/ecoer-unveils-r32-residential-heat-pumps-with-cop-of-up-to-3-3/",
+   "title": "Ecoer unveils R32 residential heat pumps with COP of up to 3.3",
+   "source": "pv magazine",
+   "desk": "news",
+   "published": "2026-12-22T08:08:07+00:00",
+   "seen": "2026-12-22T08:56:22+00:00",
+   "cats": [
+    "Technology & Products",
+    "Heat pumps",
+    "Residential"
+   ],
+   "description": "The US heating specialist has unveiled two series of inverter-driven air-source heat pumps with heating capacities ranging from approximately 10 kW to 15.8 kW. The systems feature a seasonal energy efficiency ratio of up to 18 and can operate in heating mode at temperatures as low as −20 C.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://www.pv-magazine.com/wp-content/uploads/2026/12/Screenshot-2026-12-22-090723.png",
+   "paragraphs": [
+    "Dallas-based heating, ventilation and air conditioning (HVAC) specialist Ecoer has announced two new series of residential air-to-air heat pumps that it plans to showcase at the AHR Expo 2027 trade show in the United States.",
+    "Dubbed Element and Vantage, the new products rely on variable-speed rotary compressors and use difluoromethane (R32) as the refrigerant, which has a global warming potential (GWP) of 675.",
+    "The Element series features a conventional top-discharge outdoor unit, while the Vantage range uses a side-discharge configuration designed to reduce installation space requirements.",
+    "According to the manufacturer’s preliminary technical specifications, the Element series comprises two models with rated heating and cooling capacities of 9.96 kW and 15.83 kW, respectively.",
+    "The smaller unit has a coefficient of performance (COP) of 3.2 and a seasonal energy efficiency ratio (SEER2) of 17, while the larger system has a COP of 3.3 and a SEER2 of 16.5. Both models have a heating seasonal performance factor (HSPF2) of 8.5.",
+    "The systems can operate in heating mode at outdoor temperatures as low as −20 C and in cooling mode at temperatures of up to 54 C.",
+    "The smaller Element outdoor unit measures 710 mm × 710 mm × 664 mm and weighs 62.5 kg, while its larger counterpart measures 710 mm × 710 mm × 849 mm and weighs 81 kg. Their noise levels are rated at 59 dB and 63 dB, respectively.",
+    "The Vantage series comprises two models with rated heating and cooling capacities of 9.96 kW and 15.53 kW, respectively. Both systems have a COP of 3.3 and a SEER2 of 18, while their HSPF2 ratings stand at 8.3 and 9, respectively.",
+    "The heat pumps can reportedly operate in heating mode at outdoor temperatures as low as −15 C and in cooling mode at temperatures of up to 48 C.",
+    "The smaller Vantage outdoor unit measures 921 mm × 427 mm × 746 mm and weighs 56.7 kg, while the larger unit measures 900 mm × 413 mm × 1,260 mm and weighs 97.1 kg. Their noise levels are rated at 60 dB and 63 dB, respectively."
+   ],
+   "lede": "The US heating specialist has unveiled two series of inverter-driven air-source heat pumps with heating capacities ranging from approximately 10 kW to 15.8 kW.",
+   "tags": [
+    "industry"
+   ]
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOeDFqT2FwbzJXXzREQ2ZWTDZDbXhHdDRFc3B4dDBId3dGUjFDbGE4b3ZjS0dORnV5QW9CRnJJU2NLYTgzQ0tCU0hNWEpUWTNFTTFCTWlCaXpodXRkQVVCQ2FxYVZHZFgxQXkxTFktUU5qNFZSX0UyaDRRbkZ3TE5mUzlYZzVpMEpsajhVbk56VUI3RlR3NEtvUWJjelFPaElKM19oSjhILWdWTFBUbjdXOWVSSQ?oc=5",
+   "title": "Cash Was the Place to Be for Bond Investors Again This Year",
+   "source": "Bloomberg",
+   "desk": "news",
+   "published": "2026-12-22T07:55:48+00:00",
+   "seen": "2026-12-22T08:56:22+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://www.pv-magazine.com/2026/12/22/more-accurate-ai-models-do-not-always-deliver-better-heat-pump-control/",
+   "title": "More accurate AI models do not always deliver better heat pump control",
+   "source": "pv magazine",
+   "desk": "news",
+   "published": "2026-12-22T07:45:00+00:00",
+   "seen": "2026-12-22T08:56:22+00:00",
+   "cats": [
+    "Applications & Installations",
+    "Artificial Intelligence",
+    "Heat pumps"
+   ],
+   "description": "Researchers have compared three predictive heat pump control approaches under varying weather conditions and electricity prices. They found that the most accurate predictive model did not consistently deliver the lowest operating costs.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://www.pv-magazine.com/wp-content/uploads/2026/12/1-s2.0-S0378778826017329-gr1_lrg-scaled.jpg",
+   "paragraphs": [
+    "A team of researchers from Norway and Denmark has compared different heat pump (HP) control strategies using one year of operational measurements from a CO₂ heat pump. They compared three model predictive control (MPC) approaches to see whether physics-based, artificial intelligence-based, or hybrid predictive models deliver better results.",
+    "“We compared three different modeling approaches not only in terms of prediction accuracy, but also in terms of their performance when used in heat pump MPC,” corresponding author Ge Song told pv magazine. “We found that the most accurate prediction model was not always the best for control. Each approach had advantages under different operating conditions.”",
+    "Song added that in further research, her team “would like to explore AI-based heat pump control further using more detailed system models and realistic operating conditions.”",
+    "In their current study, the researchers compared three MPC controllers with a conventional rule-based control (RBC) strategy. The first MPC controller used physics-based equations to predict the return water temperature from a heating system. In contrast, the second uses a neural network (NN) to predict the temperature directly from operational data. The third combines both approaches, using an NN to correct the physics-based model’s prediction errors.",
+    "The study relied on operational measurements collected throughout 2024 from the Voldsløkka school in Oslo, Norway. The building has a heated floor area of 9,267 m² and uses a borehole-connected CO₂ heat pump coupled with a 400-liter water storage tank. The dataset comprised 41,253 operational data points, with outdoor temperatures ranging from -22.9 C to 28 C. The researchers conducted 36 two-week simulations, testing the four controllers under nine combinations of outdoor temperature conditions and electricity price volatility.",
+    "The researchers tested the controllers under three weather scenarios: a moderately cold period in November, a colder period in January with an average temperature of -8 C, and an extreme cold snap with sustained temperatures below -10 C. Each weather scenario was combined with three levels of electricity price volatility, with daily price fluctuations scaled to 0.3, 1, and 2.5 times those of 2024 Nord Pool prices.",
+    "All three MPC controllers used a 24-hour prediction horizon and updated their control decisions every hour, while the RBC switched the heat pump on and off based on buffer tank temperature. The controllers were compared in terms of electricity expenditure, thermal comfort, unmet heating demand, and total operating costs.",
+    "According to the findings, under the full-data training setting, the pure NN achieved the highest aggregate prediction accuracy, with a coefficient of determination (R2) of 0. 867, compared with R2 of 0. 851 for the hybrid model and R2 of 0. 721 for the physics model. Under the original fixed split with only approximately three days of training data, however, the pure NN yielded an R2 of -31. 08, whereas the hybrid model retained an R2 of 0. 65."
+   ],
+   "lede": "Researchers have compared three predictive heat pump control approaches under varying weather conditions and electricity prices. They found that the most accurate predictive model did not consistently deliver the lowest operating costs.",
+   "tags": [
+    "industry",
+    "power",
+    "transport"
+   ]
+  },
+  {
+   "url": "https://www.pv-magazine.com/2026/12/22/australian-utilities-take-online-portals-offline-amid-cyber-risks/",
+   "title": "Australian utilities take online portals offline amid cyber risks",
+   "source": "pv magazine",
+   "desk": "news",
+   "published": "2026-12-22T07:15:00+00:00",
+   "seen": "2026-12-22T08:56:22+00:00",
+   "cats": [
+    "Markets & Policy",
+    "Cybersecurity",
+    "Utility-scale"
+   ],
+   "description": "Australian electricity distributors Energex and Ergon Energy Network have temporarily shut down customer, retailer and contractor portals as a precaution amid heightened global cybersecurity risks. The companies say the electricity network has not been affected.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://www.pv-magazine.com/wp-content/uploads/2026/12/transmission-towers-2.jpg",
+   "paragraphs": [
+    "Queensland government-owned electricity distributors Energex and Ergon Energy Network, which operate under Energy Queensland, confirmed the shutdown in a public notice citing heightened global cybersecurity risks.",
+    "“As a precautionary measure in response to the current heightened global cyber risk environment, Ergon Energy Network and Energex have temporarily taken our Electrical Partner, Customer Self Service and Retailer Portals offline to safeguard our systems,” the companies said in a statement.",
+    "The move affects online services used by customers, electricity retailers and electrical contractors across Queensland.",
+    "Energex, which operates the electricity distribution network across southeast Queensland, and Ergon, which serves regional and remote communities throughout the state, said there was currently no impact on the electricity network.",
+    "“This is a precautionary measure to protect your privacy, which is our priority,” a notice on Ergon’s customer portal said. “We continue to actively monitor and review our systems to manage potential risks. Importantly, there currently is no impact to the electricity network.”",
+    "Electrical contractors have been asked to defer non-urgent applications and requests while the online systems remain unavailable. Energy Queensland has confirmed interim manual arrangements while the portals stay offline.",
+    "Neither public notice indicated that the companies had suffered a confirmed cyberattack or that customer information had been compromised.",
+    "The precautionary shutdowns come amid a succession of cybersecurity incidents affecting some of Australia’s largest companies, raising concerns about the exposure of essential services and critical infrastructure.",
+    "Woolworths, Australia Post, Bunnings and National Australia Bank are among the organizations that have disclosed cybersecurity incidents in recent weeks.",
+    "Origin Energy, one of Australia’s largest electricity retailers, confirmed last week that it was investigating a breach involving its online customer portal, separate from an earlier incident affecting its subsidiary 1Bill."
+   ],
+   "lede": "Australian electricity distributors Energex and Ergon Energy Network have temporarily shut down customer, retailer and contractor portals as a precaution amid heightened global cybersecurity risks.",
+   "tags": [
+    "policy",
+    "power"
+   ]
+  },
+  {
+   "url": "https://www.energymonitor.ai/news/sonnedix-ten-year-energy-deal-bondalti/",
+   "title": "Sonnedix signs ten-year renewable energy deal with Bondalti",
+   "source": "Energy Monitor",
+   "desk": "news",
+   "published": "2026-12-22T06:18:58+00:00",
+   "seen": "2026-12-22T08:56:22+00:00",
+   "cats": [
+    "News"
+   ],
+   "description": "Sonnedix has signed a ten-year power purchase agreement supplying 1.02TWh clean power to Bondalti operations in Spain and Portugal.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://www.energymonitor.ai/wp-content/uploads/sites/2/2026/12/Sonnedix-X-Bondalti.jpg",
+   "paragraphs": [
+    "Renewable energy company Sonnedix has entered into a ten-year power purchase agreement (PPA) to deliver 1.02TWh of clean power to Bondalti’s industrial operations in Cantabria, Spain, and Estarreja, Portugal.",
+    "The arrangement will cover up to 25% of the annual energy requirements of these facilities.",
+    "Combine business intelligence and editorial excellence to reach engaged professionals across 36 leading media platforms.",
+    "Sonnedix will supply the electricity from its Iberian portfolio, integrating solar photovoltaic (PV) and energy storage technologies.",
+    "The agreement is tailored to the operational requirements and consumption patterns of Bondalti, a Portuguese chemical producer with significant electricity demand.",
+    "The company aims to ensure that by 2030, all electricity used in its chemical production comes from renewable sources through a mix of self-consumption and long-term agreements.",
+    "In 2025, renewables accounted for approximately 40% of Bondalti’s group-wide electricity use, increasing to 44% at the Estarreja Chemical Complex.",
+    "The group plans to halve its direct emissions and eliminate those associated with purchased electricity by the end of this decade, using 2005 levels as a baseline.",
+    "The newly signed agreement with Sonnedix is expected to raise the proportion of renewable energy at Bondalti’s sites.",
+    "This is particularly the case in Estarreja, where a 30MWp solar facility for self-consumption and a 12MW battery energy storage system (BESS) are already operational."
+   ],
+   "lede": "Sonnedix has signed a ten-year power purchase agreement supplying 1.02TWh clean power to Bondalti operations in Spain and Portugal.",
+   "tags": [
+    "power"
+   ]
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPazBsN3RXSG9raUExeGZXQTE3Zmx2YzlmWW9TTVV5ak9wTEJJTy1iWWVQZklPdDRxOXN4LURYM0R6TEdjYzJmZXpvUEp4MWk5TWRvZkhFZlcwNWkyZ05zSm11OTA1MngzQ2ZJTG5qalFuQXpOcmlpV0c0aFhidVpOODVldU0?oc=5",
+   "title": "The factories building China’s new world order",
+   "source": "Financial Times",
+   "desk": "news",
+   "published": "2026-12-22T05:01:11+00:00",
+   "seen": "2026-12-22T08:56:22+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true,
+   "tags": [
+    "china"
+   ]
+  },
+  {
+   "url": "https://www.pv-magazine.com/2026/12/22/a-smaller-stronger-solar-pipeline/",
+   "title": "A smaller, stronger solar pipeline",
+   "source": "pv magazine",
+   "desk": "news",
+   "published": "2026-12-22T05:00:00+00:00",
+   "seen": "2026-12-22T08:56:22+00:00",
+   "cats": [
+    "Markets & Policy",
+    "Energy Storage",
+    "Modules",
+    "United Kingdom",
+    "Utility-scale"
+   ],
+   "description": "Great Britain has overhauled its grid connection process, replacing a congested first-come, first-served queue with one based on project readiness and system needs. For solar developers, investors and suppliers, the reforms provide greater certainty for projects that make the cut, creating a sharper divide between capacity in early development and capacity likely to commission.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://www.pv-magazine.com/wp-content/uploads/2026/12/23501-pdf.jpg",
+   "paragraphs": [
+    "Britain has 10 GW of utility-scale solar operating today, while 210 GW was registered in the grid connection pipeline before the recent reform. The grid connection queue had grown far beyond either expected deployment or Britain’s likely solar capacity requirements, with the pre-reform queue 20 times S&P Global Energy’s expected additions between 2026 and 2035. The problem …"
+   ],
+   "lede": "Great Britain has overhauled its grid connection process, replacing a congested first-come, first-served queue with one based on project readiness and system needs.",
+   "tags": [
+    "policy",
+    "power"
+   ]
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOXzlDXzZVUzZhU3QwQVU5WDR5ck8zNU5GWWc4N25fdHRTc3hvSVI5UXFCSVdEN2ZYcmFKcDVESzJxMEE2bVVXZ3RmOHJsZmlMQ3dNSlBlYVVkT0NqVURBcktjTWx4Y0ZUaVJMQzNhTlBLX1NEZk5qLTdYekdPd201eFhoSVR1NHRvdURKc1Q2dDAyYmFsc1NFYm5tcmVCUEdtdkJPY3NrNUJYVGJxUTU5a1NSRF9LUQ?oc=5",
+   "title": "Europe Car Sales Extend Gains as Chinese Rivals Turn Up Pressure",
+   "source": "Bloomberg",
+   "desk": "news",
+   "published": "2026-12-22T05:00:00+00:00",
+   "seen": "2026-12-22T08:56:22+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true,
+   "tags": [
+    "china"
+   ]
+  },
+  {
+   "url": "https://www.energy-storage.news/catl-sues-pentagon-over-chinese-military-company-designation/",
+   "title": "CATL sues Pentagon over ‘Chinese military company’ designation",
+   "source": "Energy-Storage.news",
+   "desk": "news",
+   "published": "2026-12-22T04:23:18+00:00",
+   "seen": "2026-12-22T08:56:22+00:00",
+   "cats": [
+    "News",
+    "battery",
+    "bess",
+    "catl",
+    "china",
+    "department of defense",
+    "donald trump",
+    "evs"
+   ],
+   "description": "Leading China-based battery manufacturer CATL has filed a lawsuit against the US Department of Defense (DoD).",
+   "ftries": 1,
+   "lede": "Leading China-based battery manufacturer CATL has filed a lawsuit against the US Department of Defense (DoD).",
+   "tags": [
+    "china",
+    "industry",
+    "policy",
+    "power",
+    "transport"
+   ]
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQcjZBa2duU01TTHJLVVlST0tWaUpRWE9zMmdNMmVOWFlWbXdyZlVYZmRzaTd3UUtjZzhxQUNXRHFvbjUyQ3V2QmZUMzhpc1JxRWU2ejVxdFFoZjNOZGxGWVUxN2o3VFFmdkZPSlFzdWc3cVVYcFlGQ3R4SFJmRmRacC1Ya0tKWUpjeGZqRHZHeG1jeUY0ZDFBN2xfai1RdF9LMVROeE1oMU9BbGxtZmhqNlpHUEs3dw?oc=5",
+   "title": "China’s Rare-Earth Magnet Exports to US Highest Since Early 2025",
+   "source": "Bloomberg",
+   "desk": "news",
+   "published": "2026-12-22T02:36:00+00:00",
+   "seen": "2026-12-22T08:56:22+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true,
+   "tags": [
+    "china"
+   ]
+  },
+  {
+   "url": "https://electrek.co/2026/12/21/made-in-america-toyotas-new-100-million-electric-forklift-factory/",
+   "title": "Made in America: Toyota’s $100 million electric forklift factory",
+   "source": "Electrek",
+   "desk": "news",
+   "published": "2026-12-22T02:02:26+00:00",
+   "seen": "2026-12-22T08:56:22+00:00",
+   "cats": [
+    "News",
+    "forklifts",
+    "heavy equipment",
+    "logistics",
+    "toyota"
+   ],
+   "description": "Toyota Material Handling “officially” kicked off production at its new $100 million electric forklift factory in Indiana to much fanfare...",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://electrek.co/wp-content/uploads/sites/3/2026/12/toyota_forklift.jpg?quality=82&strip=all&resize=1200,628",
+   "paragraphs": [
+    "Toyota may have gotten off to a slow start when it comes to road-going EVs, but on the equipment side? Nearly one out of three forklifts sold in the US today is made by either Raymond or Toyota Material Handling – both Toyota brands and both established leaders in the evolving market for electric manual and automated lift trucks.",
+    "“In 2023, 66% of all lift trucks sold in North America were electric-powered, and currently the market is approximately 70% electric,” stated Brett Wood, president and CEO of Toyota Material Handling, during the opening ceremony. “Electric forklift demand is likely to reach 80% before 2035, and our new factory is poised to address this electrification trend.”",
+    "The first products rolling off Toyota’s new Columbus, Indiana assembly lines are electric Class I stand-up counterbalanced forklifts, including Toyota’s CORE electric forklift. Previously manufactured at Raymond’s facility in Greene, New York (fun fact: I married a Greene girl!), the production shift will free up capacity at the New York plant for other equipment, including Raymond-branded reach trucks, order pickers, and autonomous material-handling systems.",
+    "The Toyota CORE Electric Turret Forklift is a standout model in the CORE series, designed for narrow-aisle storage and high-density warehouse operations. With a lifting capacity of up to 2,500 lbs. and a maximum lift height of nearly 20 feet, it helps warehouses maximize vertical storage while working in aisles as narrow as seven feet. Its 36/38-volt battery-electric powertrain, high-torque AC motors, and regenerative braking to help it deliver efficient performance to handle the most demanding logistical operations.",
+    "Investing in more American manufacturing could ultimately pay off for Toyota, particularly as domestic sourcing becomes an increasingly important consideration for equipment buyers. Federal Build America, Buy America (BABA) requirements can favor domestically manufactured equipment in qualifying federally funded infrastructure projects, while utility programs across the country offer rebates to businesses replacing propane- and diesel-powered forklifts with battery-electric alternatives. The EPA’s Diesel Emissions Reduction Act (DERA) program also makes federal funding available for replacing older diesel-powered cargo-handling equipment with zero-emission alternatives.",
+    "Rising energy costs mean more people than ever are considering home batteries and solar, and it’s always a good idea to get quotes from a few installers. To make sure you find a trusted, reliable installer near you at a competitive price, check out EnergySage, a free service that makes it easy for you to manage your home’s energy. It has hundreds of pre-vetted solar installers competing for your business, ensuring you get high-quality solutions and up to 30% compared to going it alone. Plus, it’s free to use, and you won’t get sales calls until you select an installer and share your phone number with them.",
+    "Your personalized home solar and battery quotes are easy to compare online and you’ll get access to unbiased Energy Advisors to help you every step of the way. Get started here."
+   ],
+   "lede": "Toyota may have gotten off to a slow start when it comes to road-going EVs, but on the equipment side?",
+   "tags": [
+    "industry",
+    "transport"
+   ]
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOVWZFYndTSHBMR1NSQmZqdk5YMlhWWjlPRHdvX3dzU25DeGpqUTdDejZMM2ludnBMbXdXM19aWGdVNUJfSjBhWlRLWWFwQVdMLXUxQlNUaU1KRkRfNEpwczRjM2Q5YTQ1OXk3djV0QU9BbFlwXzllUDJfN1pFSHlua2g1cXB5Zk8tOTZRVWtHVG9ZUmM?oc=5",
+   "title": "Exclusive: Over 850 Local Laws Now Restrict Data Centers in U.S.",
+   "source": "Heatmap",
+   "desk": "news",
+   "published": "2026-12-22T01:31:34+00:00",
+   "seen": "2026-12-22T08:56:22+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true,
+   "tags": [
+    "power"
+   ]
+  },
   {
    "url": "https://electrek.co/2026/12/21/maybe-robots-should-steal-some-jobs-minings-most-explosive-gigs-go-electric/",
    "title": "Maybe robots SHOULD steal some jobs: mining’s most explosive gigs go electric",
@@ -174,6 +510,21 @@
    "fetched": true
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNRVkwWk5FWGxQdVlpZzVxa1E5b3JIMjFkRS01Z0owYUtLNnJuSVhvdHRFXzJGX3dGalpZTVk2UWhMcWRvbl9iXzlEYUI1UEhkZ1RWNTVKdVF3SC1HUXU1QzBWR1ZFenlCU1Rnbi1STFBPR1RjZnRkbzdtWVZtNk1sQmVOWkd4QVhBT0JKXzJyWWtZSXZHNm9OVmFNaVdJV1dxYlREU0x2TmU0a3VScjdkSA?oc=5",
+   "title": "Why New York’s Governor Vetoed the State’s Plug-In Solar Bill",
+   "source": "Bloomberg",
+   "desk": "news",
+   "published": "2026-12-21T22:01:49+00:00",
+   "seen": "2026-12-22T08:56:22+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true,
+   "tags": [
+    "power",
+    "transport"
+   ]
+  },
+  {
    "url": "https://electrek.co/2026/12/21/kia-takes-electric-hatch-dark-side-new-black-edition/",
    "title": "Kia takes its electric hatch to the dark side with the new Black Edition",
    "source": "Electrek",
@@ -199,6 +550,17 @@
     "Inside, the EV4 features a nearly 30″ panoramic display stretching across the dash, combining a 12.3″ digital instrument cluster, a 12.3″ infotainment screen, and a 5.3″ climate control touchscreen."
    ],
    "lede": "The EV4 is the affordable electric hatchback we’d love to see in the US, but it’s one of those Kia models we’ll have to admire from afar."
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNWkpTTHZKTUx3aGVJQmgwLWphSVpWOEJuUHJwYm1hS3NWS3V4NHB1NDlZN3ZZeTdEMkFUWG1WT1lLa1Z0N2w1Q0dNZDRZeTJSX2dBV2FudkNaQjR5Q0JDX0NpZFZERmxJSDFSTm55NFF2cXlsVzFWQnJJZmlBTE5UWHJBSnFTRkJYNmJyOVFQeXpyMTdqdVRIcEpvRWZ6c1BJZVpMcFNBU21nYkpXN1JtWUZ3WEh2QQ?oc=5",
+   "title": "SpaceX Lands Starship Booster, Aims for First Double Catch",
+   "source": "Bloomberg",
+   "desk": "news",
+   "published": "2026-12-21T21:45:09+00:00",
+   "seen": "2026-12-22T08:56:22+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
   },
   {
    "url": "https://electrek.co/2026/12/21/the-chevy-silverado-ev-starts-at-65k-but-300-miles-costs-more/",
@@ -402,7 +764,7 @@
    "published": "2026-12-21T17:23:47+00:00",
    "seen": "2026-12-21T18:59:25+00:00",
    "description": "The new provisions go into effect in May and are the second set of state codes to create incentives for building owners to transition to heat pumps when they need to replace central air conditioning.",
-   "ftries": 2,
+   "ftries": 3,
    "lede": "The new provisions go into effect in May and are the second set of state codes to create incentives for building owners to transition to heat pumps when they need to replace central air conditioning.",
    "tags": [
     "industry",
@@ -662,7 +1024,7 @@
    "published": "2026-12-21T15:05:16+00:00",
    "seen": "2026-12-21T18:59:25+00:00",
    "description": "The Bipartisan American Affordability and Jobs Act will make building energy infrastructure easier, but states ultimately determine cost and pollution outcomes, writes Arjun Krishnaswami at Unlock the Grid.",
-   "ftries": 2,
+   "ftries": 3,
    "lede": "The Bipartisan American Affordability and Jobs Act will make building energy infrastructure easier, but states ultimately determine cost and pollution outcomes, writes Arjun Krishnaswami at Unlock the Grid.",
    "tags": [
     "power"
@@ -683,7 +1045,7 @@
     "storagegermany"
    ],
    "description": "Power firm LEAG and system integrator HyperStrong have partnered for a 400MW/1.6GWh BESS in Germany, the Mehrum Power Plant, their second project of that size.",
-   "ftries": 2,
+   "ftries": 3,
    "lede": "Power firm LEAG and system integrator HyperStrong have partnered for a 400MW/1.6GWh BESS in Germany, the Mehrum Power Plant, their second project of that size.",
    "tags": [
     "power"
@@ -707,7 +1069,7 @@
     "lfp"
    ],
    "description": "The Everett City Council of Massachusetts has approved an agreement with developer Jupiter Power for its 700MW/2,800MWh Trimount energy storage project in the US state.",
-   "ftries": 2,
+   "ftries": 3,
    "lede": "The Everett City Council of Massachusetts has approved an agreement with developer Jupiter Power for its 700MW/2,800MWh Trimount energy storage project in the US state.",
    "tags": [
     "power"
@@ -748,7 +1110,7 @@
     "project awards"
    ],
    "description": "The New Jersey Board of Public Utilities (NJBPU) has approved 810MW of battery energy storage system (BESS) capacity across five projects in the US state.",
-   "ftries": 2,
+   "ftries": 3,
    "lede": "The New Jersey Board of Public Utilities (NJBPU) has approved 810MW of battery energy storage system (BESS) capacity across five projects in the US state.",
    "tags": [
     "power"
@@ -904,7 +1266,7 @@
     "storagelatam"
    ],
    "description": "The first large-scale battery energy storage system (BESS) to connect to the Dominican Republic’s main power grid has gone into commercial operation.",
-   "ftries": 2,
+   "ftries": 3,
    "lede": "The first large-scale battery energy storage system (BESS) to connect to the Dominican Republic’s main power grid has gone into commercial operation.",
    "tags": [
     "power"
@@ -1007,6 +1369,20 @@
    "fetched": true,
    "tags": [
     "policy"
+   ]
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOVEoycVNKN3h3ckRubUhjX2plT2NFSXBpeURXZEJBeW8teHQyMDBYejI1aWlFYWhJajFUelJzaGVzc0lWMFdDTm9LVzZCQkJCdVZBVHFQcllvV2FjcjlMZ2RaelFIc3I1MmZDTHE2anRtdmM5S05qOUx4WkFIR0g1VzUtSXpCT0FaQlROcHRpT1JjaE1sbHFVMXRzY053YVFoX0NISXZJV21nR19nLUE?oc=5",
+   "title": "Washington and Beijing Already Have an Energy Deal That Works",
+   "source": "Bloomberg",
+   "desk": "news",
+   "published": "2026-12-21T12:16:05+00:00",
+   "seen": "2026-12-22T08:56:22+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true,
+   "tags": [
+    "china"
    ]
   },
   {
@@ -1214,7 +1590,7 @@
     "primary reserve"
    ],
    "description": "Türkiye's renewables developers were handed an energy storage-shaped 'golden ticket' for grid access that could hold lessons for other regions reshaping their grid connection processes, writes Ihsan Bahadir.",
-   "ftries": 2,
+   "ftries": 3,
    "lede": "Türkiye's renewables developers were handed an energy storage-shaped 'golden ticket' for grid access that could hold lessons for other regions reshaping their grid connection processes, writes Ihsan Bahadir.",
    "tags": [
     "power"
@@ -3890,6 +4266,20 @@
    "via_google": true,
    "ftries": 1,
    "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNbkJITU8taTU4UnZ4eGZ5Ry1odWNyem5lcWtfakRqVktsREI5dW1CSThQTm4yanVkWGtfRzFPTWpZVER5R2M3NUpWV3VoSG9qZk9QaU5jQ1BZUWxZNlRtajFuUVJsRF9VSlRIWTNHOHZKQmF6MHlJbmtmamdWTjFpLXdVOF8?oc=5",
+   "title": "How China is winning the car wars. With Michael Dunne",
+   "source": "Financial Times",
+   "desk": "news",
+   "published": "2026-12-18T05:00:00+00:00",
+   "seen": "2026-12-22T08:56:22+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true,
+   "tags": [
+    "china"
+   ]
   },
   {
    "url": "https://www.pv-magazine.com/2026/12/18/recovery-remains-elusive/",
@@ -9299,6 +9689,20 @@
    ]
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPMEdHZVBucXdTaFNUbV9BbkdYLV9XMmVROXk1TFBncDhvM2h3al9PU3NRNGVhcUNyQ0dJbXlKcEhEdUZvTlllV0sxMy1XOU5wcHpnaDVLcTFpLW1tb2Q4NTgtNU9Ja1BCdjVSQWVTU2tkU0RxUUFZNWhObGNHRTNqdlUxVW5ESl9jTTcxV0hQbkpHejJFdHRaX1VyYzFLNG5CVVFkUkZEcnVKUVh0WE9qV0Jxcm5HNHNvNVpwempna185eUs0WnpJZFIwT2VKaGRnZUEybUlObjRLb1U5alVzblczZ3haMkZT?oc=5",
+   "title": "Transmission line investment in the Accelerating Clean Cooking and Electricity Services Scenario, 2015-2035",
+   "source": "IEA",
+   "desk": "analysis",
+   "published": "2026-12-15T10:40:35+00:00",
+   "seen": "2026-12-22T08:56:22+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true,
+   "tags": [
+    "power"
+   ]
+  },
+  {
    "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQY0xjVVFnYzkzUmJQdXg2N2VPQkEzUmxSaEQtandjUEx5VVVaekF0TVVNbXZFdFIwdi1ZMmRLU1p6NzRoWDJ1SmhNdXl5Nmp0VmhCWHY5Y0RJVlNXbU8wZlFna3pjZS1UTmJ4NGcyWi12SlBSOFZBX1o0R2hrSmNrWE10WVJsYkU5b05tMEZXa3V6N0o5Zm5nakphY1VUa1liQmVlUGZGUTR1SmpqUUxPb2FtVmQ3VG50SUpRbG1FdUtIUy0wVFdMZXcxWEJGcVFJeTV5TUdHam5QY0xsUUR3MmJQRThVUDA?oc=5",
    "title": "Transmission line additions in the Accelerating Clean Cooking and Electricity Services Scenario, 2015-2035",
    "source": "IEA",
@@ -10107,486 +10511,6 @@
    "fetched": true,
    "tags": [
     "policy",
-    "power"
-   ]
-  },
-  {
-   "url": "https://www.canarymedia.com/articles/solar/california-tax-hike-for-solar-batteries",
-   "title": "California homes and businesses face tax hike for solar and batteries",
-   "source": "Canary Media",
-   "desk": "news",
-   "published": "2026-12-14T21:30:00+00:00",
-   "seen": "2026-12-15T05:11:45+00:00",
-   "description": "In the latest blow to California’s rooftop solar and storage industry, a decades-old property tax exclusion is about to expire. The industry is pushing to…",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://img.canarymedia.com/content/uploads/Solar-rooftops-in-Thousand-Oaks-March-6_GettyImages-2265193268.jpg?auto=compress%2Cformat&crop=focalpoint&fit=crop&fp-x=0.5&fp-y=0.5&h=630&q=82&w=1200&s=8e1703788024c08adf45f31e81ad7393",
-   "paragraphs": [
-    "Since 1980, California law has protected property owners from paying higher taxes if they install solar or batteries. That protection is about to go away, which could have a devastating effect on the state’s already-struggling rooftop solar market.",
-    "Absent a legislative fix, starting Jan. 1, 2027, every county in the state will have to begin assessing and taxing property owners for their newly installed solar and batteries, solar advocates said at a press briefing last week. Depending on the size of those systems, these property taxes could add up to hundreds or thousands of dollars per year, eroding the savings that homes and businesses can earn from going solar, advocates said. Systems that are already installed remain exempt.",
-    "County assessors offices and state tax officials will also have to levy taxes on the companies that install third party-owned systems, which make up the majority of home solar-battery projects today, solar installers told Canary Media. To compensate for those additional costs, these companies say they will likely have to increase their lease prices or reduce the savings they offer customers via power purchase agreements.",
-    "The state’s rooftop solar and battery industry is scrambling to find lawmakers willing to reverse the decision during the next legislative session. No lawmakers have come forward yet.",
-    "“ We do not yet have any commitments, but we continue to feel confident that, based on the results of the midterm elections and signals from voters, that folks will be committed to addressing this issue next session,” Erin Kiel, senior director of state policy and government relations at major solar manufacturer Qcells North America, said at the press briefing. ​ “ The bill introduction deadline is in February, and so we are looking for partners to help address this challenge now.”",
-    "These additional costs would come at a bad time for California’s nation-leading rooftop solar and battery market. The California Public Utilities Commission has slashed compensation for customer-sited solar power, eroded the value of solar power stored in batteries, and shifted a larger proportion of utility rates to fixed charges that can’t be reversed by using less energy. Last year’s federal tax and spending bill also eliminated tax credits for homes installing solar and batteries.",
-    "The third quarter of 2026 was the worst for the U.S. residential solar market since 2020, with California installations falling by 22 % from the same quarter last year, according to Josh Buswell-Charkow, deputy director of the trade group California Solar and Storage Association.",
-    "Adding property tax costs to solar and battery systems at this point is ​ “ like adding weight to a bridge that’s already buckling,” he said at the press briefing.",
-    "The additional property tax burdens could hit lower-income households particularly hard, added Emma Searson, managing policy director at Grid Alternatives, a nonprofit that offers free solar installations for income-qualified homes and multifamily properties via state incentive programs."
-   ],
-   "lede": "Since 1980, California law has protected property owners from paying higher taxes if they install solar or batteries.",
-   "tags": [
-    "power"
-   ]
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFAtZnZhNDlQVWVYXzEybi1MRDRDWEo5anVZVThpWlRCbENWczZtQTBqdnRTd1gxRkE1YlBTWnUwcHVRSk9EMzJ3NnpIWUdjQVlZMkZiXzMzVUVZVnNMVVlpRUVlS25jZw?oc=5",
-   "title": "Why This Alaska Town Is Setting Ground Rules for Geoengineering",
-   "source": "Heatmap",
-   "desk": "news",
-   "published": "2026-12-14T21:20:56+00:00",
-   "seen": "2026-12-15T05:11:45+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNWlZyekNIQmFoNzZkUVpUTXA0cVhXeWRmVUdXaWFGLVBCOTdLSnpfLWFaZ1V4MnJsUU96WXpHbVNqVXFBWW5iLTZyOUg3QzhMSnMzdmM3U2dQLVhHekhRQnBpYUo4NTRReHFFd19JSTJ0RUczU1FDZDRodHJOazcwYTEzMmNteF9LeE9pSWNaMWVmV0Yxa2JxOG9TUlR1amxjbmhGT3pGY2hJWVZBaTEtQmZJTnA?oc=5",
-   "title": "BYD’s Longtime California Bus Plant Threatened by China Car Ban",
-   "source": "Bloomberg",
-   "desk": "news",
-   "published": "2026-12-14T21:18:30+00:00",
-   "seen": "2026-12-16T12:29:13+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true,
-   "tags": [
-    "china",
-    "transport"
-   ]
-  },
-  {
-   "url": "https://electrek.co/2026/12/14/next-lexus-lfa-not-100-electric-after-all/",
-   "title": "The next Lexus LFA may not be 100% electric after all",
-   "source": "Electrek",
-   "desk": "news",
-   "published": "2026-12-14T20:36:39+00:00",
-   "seen": "2026-12-15T05:11:45+00:00",
-   "cats": [
-    "News"
-   ],
-   "description": "Despite the fake V-8 engine noises, the next-generation Lexus LFA was expected to be 100% battery electric. Those plans have...",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://electrek.co/wp-content/uploads/sites/3/2026/07/Lexus-LFA-EV-supercar-debut.jpeg?quality=82&strip=all&resize=1200,628",
-   "lede": "Despite the fake V-8 engine noises, the next-generation Lexus LFA was expected to be 100% battery electric."
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxONzBpQVVxeUU0OGVSLVpTYTNTZkdaeUppblRqdENrZHBoT2thbEw1V2cyZkU4SHA5SnZHMVljVHBZdHRjcWZMQ2N2T3hCRlFXMWJWdkswcUp4cm1XVGVpNTM4ZUVORlktRnJiU0RWemtvTWFMOVZKM0VOclhNY2N2SUFnZzF6TEJIUWJ4Q3A3MTdmYVNMZy1wbEN4XzhoS3k0MWxZVjNvT1RUMmJtdEdWeXpraGI?oc=5",
-   "title": "Executive summary",
-   "source": "IRENA",
-   "desk": "analysis",
-   "published": "2026-12-14T19:17:19+00:00",
-   "seen": "2026-12-16T01:13:53+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQSjZUXy1EUEdDWEFvYlYyQVpxUnpsc19VVWx3STdrckxpSER1QjlLa3VWRmp3Z1dSUW5NaEN5V1h0N2c2VEpnMkh0bHRndWZ0OXhYdDdYRnYwUWtyeExDLU11TGtPdzVEMEZyODRERWJLblNUaHhTYVdJdE1tVHIxaXFUNkd2djVMVmVPcDZrU3NKNFo2OXJKNl90NXJRUllrWHBBOWgwc1RBd0YzLV9qVU1wTQ?oc=5",
-   "title": "EU lawmakers back including British EVs, Asian auto parts as 'Made in Europe'",
-   "source": "Reuters",
-   "desk": "news",
-   "published": "2026-12-14T19:00:14+00:00",
-   "seen": "2026-12-15T05:11:45+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true,
-   "tags": [
-    "policy",
-    "transport"
-   ]
-  },
-  {
-   "url": "https://electrek.co/2026/12/14/lucid-lcid-recalls-nearly-28000-air-evs-software-update-wont-fix-this-one/",
-   "title": "Lucid (LCID) recalls nearly 28,000 Air EVs, and a software update won’t fix this one",
-   "source": "Electrek",
-   "desk": "news",
-   "published": "2026-12-14T18:58:58+00:00",
-   "seen": "2026-12-16T12:29:13+00:00",
-   "cats": [
-    "News"
-   ],
-   "description": "Lucid Motors (LCID) issued a recall affecting nearly 28,000 Air sedans due to a potentially faulty front passenger airbag, but...",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://electrek.co/wp-content/uploads/sites/3/2026/12/Lucid-Air-EV-recall-airbag.jpeg?quality=82&strip=all&resize=1200,628",
-   "paragraphs": [
-    "Lucid Motors (LCID) issued a recall affecting nearly 28,000 Air sedans due to a potentially faulty front passenger airbag, but this one will require a visit to a service center.",
-    "This marks the fifth recall for Lucid’s luxury electric sedan this year. However, this one will require a visit to a service center and cannot be fixed through an over-the-air (OTA) software update.",
-    "In a letter sent to the National Highway Traffic Safety Administration (NHTSA) on December 10, Lucid said it was recalling certain 2022 to 2026 Air vehicles because a potentially faulty front passenger airbag may not deploy properly.",
-    "The recall affects 27,826 Lucid Air vehicles, covering all model years since the luxury EV first launched as a 2022 model, excluding the latest 2027MY.",
-    "Lucid said the recall affects certain Air models produced between October 11, 2021, and July 23, 2026, that may have a faulty front passenger airbag system.",
-    "The front airbag system was manufactured by Joyson Safety Systems between May 2021 and June 2026 and may have an internal retention joint with excess residual stud length, which could lead to improper deployment during a crash.",
-    "In other words, the front passenger airbag may have been manufactured incorrectly and may not deploy when needed. Lucid said drivers will receive a warning light before the issue occurs.",
-    "The issue only affects the front passenger airbag, not the driver or rear passengers. Lucid is unaware of any warranty claims, field service reports, or any accidents or injuries related to the recall.",
-    "While only about 16% of the affected vehicles are estimated to have the defect, Lucid is issuing the recall out of an abundance of caution.",
-    "Owners of vehicles in the recall will be notified by first-class mail with directions on how to contact Lucid Customer Care or a Lucid Service Center."
-   ],
-   "lede": "Lucid Motors (LCID) issued a recall affecting nearly 28,000 Air sedans due to a potentially faulty front passenger airbag, but this one will require a visit to a service center.",
-   "tags": [
-    "transport"
-   ]
-  },
-  {
-   "url": "https://electrek.co/2026/12/14/energy-dept-again-forces-was-last-coal-plant-open-costing-43m-for-nothing/",
-   "title": "Energy Dept has forced WA to pay $43m to keep a nonworking coal plant open",
-   "source": "Electrek",
-   "desk": "news",
-   "published": "2026-12-14T18:53:46+00:00",
-   "seen": "2026-12-16T12:29:13+00:00",
-   "cats": [
-    "News"
-   ],
-   "description": "The Centralia coal plant doesn't even produce energy, but is costing ratepayers tens of millions. The order has already been ruled illegal.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://electrek.co/wp-content/uploads/sites/3/2021/08/Johnsonville-TN-coal-plant-demolition.jpg?quality=82&strip=all&resize=1200,628",
-   "paragraphs": [
-    "One of the Department of Energy’s recent tactics has been to issue “emergency orders” forcing coal plants to stay open, even when nobody wants them open.",
-    "The DoE has used this on six coal plants (and one oil-and-gas plant) in six states, claiming that the plants need to be kept open for “reliability.”",
-    "The problem, of course, is that coal is the least reliable form of energy we have available to us. It’s also expensive and polluting, which is why coal use has been plummeting in recent years, dropping from a high of around half of US electricity generation in the early 2000s, down to 17% now.",
-    "So everyone is trying to get off coal, for good reason. And when I say “everyone,” I mean everyone – even the owners of the plants subject to these orders have made filings opposing the orders.",
-    "The only person trying to keep these coal plants open is fossil shill Chris Wright, posing as head of the Department of Energy, whose main goal is to make American energy supply more expensive and less secure, and ensure that Americans suffer as much harm as possible from it, both to their lungs and pocketbooks.",
-    "In 2011, Centralia coal plant produced around 10% of Washington state’s electricity. But as we all know, coal is tremendously bad for the environment, so a law was passed in 2011 ushering in a planned retirement date for the plant of 2025.",
-    "Now, as both Washington and the rest of the country have been moving away from coal, it is the last remaining coal plant open in the state. It shuttered one of its two units in 2020, and the other was planned to close last December.",
-    "But then, the Department of Energy stepped in, and issued an “emergency order” stating the coal plant must stay open for “reliability” reasons.",
-    "In exchange for those millions of dollars, Washingtonians have received nothing. Centralia hasn’t produced any energy over the course of the last year, while renewables and hydro have handled 77% of Washington state’s energy demand. As a result of high hydro and renewable penetration, Washington typically has one of the cheapest average electricity rates of any state.",
-    "These high costs are due to the inherent dirtiness of coal power. Burning coal produces toxic pollution in the air including arsenic, mercury, sulfur dioxide, NOx, and others. It also pollutes water, and its mining destroys ecosystems. The mine associated with the Centralia plant was closed in 2006 due to high costs."
-   ],
-   "lede": "The Centralia coal plant doesn't even produce energy, but is costing ratepayers tens of millions. The order has already been ruled illegal."
-  },
-  {
-   "url": "https://electrek.co/2026/12/14/faraday-future-exits-ev-manufacturing-sells-car-business/",
-   "title": "Faraday Future calls it quits on EVs after $4 billion, tries to sell car business",
-   "source": "Electrek",
-   "desk": "news",
-   "published": "2026-12-14T17:52:26+00:00",
-   "seen": "2026-12-16T12:29:13+00:00",
-   "cats": [
-    "News",
-    "faraday future",
-    "humanoid robots"
-   ],
-   "description": "Faraday Future is selling its car business and exiting EV manufacturing after 12 years, nearly $4 billion, and fewer than 20 FF 91s delivered.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://electrek.co/wp-content/uploads/sites/3/2023/08/Faraday-FF91-2.0-Futurist-Alliance-3.jpg?quality=82&strip=all&resize=1200,628",
-   "paragraphs": [
-    "All that money got fewer than 20 FF 91s into customers’ hands. Now Faraday wants to be a “Physical AI” robotics company. We heard that one before.",
-    "Faraday Future (FFAI) says its board approved the plan and that it hired a US investment bank to run a global competitive sale. The company claims “several companies” have already expressed interest. It didn’t name any of them or say what the business is worth.",
-    "There isn’t much left to sell. In its latest quarterly report to the SEC, Faraday says vehicle assembly at its Hanford, California, factory “slowed and stopped” during the third quarter. It also cut staff and temporarily reduced salaries in July to save cash.",
-    "The FX Super One minivan, which was supposed to be the volume play, is in the same state. Sales and delivery preparation in the UAE were paused, and the original engineering services deal for the program was suspended. As we reported when it was unveiled, the Super One is basically a rebadged Great Wall Motors Wey Gaoshan meant to be assembled from kits in Hanford.",
-    "As recently as January, the company was promising 400,000 to 500,000 cumulative vehicle sales over five years, mostly from the Super One, with US deliveries starting in Q2 2026. That didn’t happen.",
-    "So the robotaxi plan lasted about two and a half months. Faraday now says it will focus on “AI technologies across the robotics value chain,” its “AI VisiCabin” software, and a “Physical AI investment holding business,” while FFR builds the robots. It even claims it came up with the concept of the “car robot” back in 2018.",
-    "Faraday Future was never really a car company. It was a fundraising machine with a car attached to it, and now it doesn’t even want the car.",
-    "The list of failures will soon be joined by Aptera with honorable mention of Elio Motors. The business model as always is to fake it until you can't make it anymore and file for bankruptcy while founders/fraudsters start another company or retire into oblivion.",
-    "I doubt the sale brings in much either. What’s on the block is a factory where assembly has stopped, a flagship nobody bought, and a minivan program that’s a Great Wall van with a screen on its nose. Whoever buys it is getting some IP and equipment, not a car company.",
-    "What gets me is how closely Faraday chased whatever story was hot at the time. It was a Tesla killer, then a “co-creation” ecosystem, then a Web3 “flywheel,” then a robotaxi operator hoping to plug into Tesla’s Cybercab network, and now a Physical AI holding company. Every pivot came with a new press release and more dilution. And “carmaker rebrands as an AI and robotics company” isn’t unique to Faraday anymore. Tesla is selling the same story with Optimus. The difference is that Tesla still sells more than a million cars a year to pay for it. Faraday delivered fewer than 20 cars, total."
-   ],
-   "lede": "Faraday Future is selling its car business and exiting EV manufacturing after 12 years, nearly $4 billion, and fewer than 20 FF 91s delivered.",
-   "tags": [
-    "industry",
-    "transport"
-   ]
-  },
-  {
-   "url": "https://electrek.co/2026/12/14/bmws-smallest-ev-suv-getting-rid-of-feature/",
-   "title": "BMW’s smallest electric SUV looks like it’s getting rid of this one controversial feature",
-   "source": "Electrek",
-   "desk": "news",
-   "published": "2026-12-14T17:43:43+00:00",
-   "seen": "2026-12-17T02:27:43+00:00",
-   "cats": [
-    "News"
-   ],
-   "description": "The second-generation BMW iX1 is a smaller, more affordable sibling to the new iX3, but it appears to be ditching...",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://electrek.co/wp-content/uploads/sites/3/2026/12/BMW-new-iX1-SUV.jpeg?quality=82&strip=all&resize=1200,628",
-   "paragraphs": [
-    "The second-generation BMW iX1 is a smaller, more affordable sibling to the new iX3, but it appears to be ditching this one controversial design feature.",
-    "The iX1 first went on sale in 2022 as BMW’s smallest entry-level electric SUV based on the gas-powered X1.",
-    "A little over four years later, BMW is preparing to introduce the second-generation iX1 as part of its updated Neue Klasse lineup.",
-    "The new BMW iX1 was recently spotted testing with a near-production design. Although it was still covered, the updated version looks like a more compact “baby iX3,” with BMW’s minimalist Neue Klasse design.",
-    "It appears to adopt a similar upright silhouette to the new iX3 while retaining the iX1’s front and tail end designs.",
-    "The latest spy images from BMWBlog, however, suggest the second-generation iX1 will have traditional door handles, rather than the flush-style that most EVs use to maximize aerodynamics, including BMW’s latest Neue Klasse models like the iX3 and i3.",
-    "Previous spy images showed the new iX1 with flush-style handles, but the latest test vehicle also appeared to have production headlights and taillights, suggesting it’s near its final form.",
-    "According to BMWBlog’s sources, the new iX1 will enter production in November 2027 and go on sale as a 2028 model year.",
-    "Why is BMW using traditional door handles? BMW hasn’t confirmed it, but it’s likely because of China’s ban on hidden, flush, or retractable door handles, which takes effect on new vehicles sold in the country starting January 1, 2027.",
-    "The new iX1 is expected to use a shortened version of BMW’s Neue Klasse platform, which underpins the iX3 and i3."
-   ],
-   "lede": "The second-generation BMW iX1 is a smaller, more affordable sibling to the new iX3, but it appears to be ditching this one controversial design feature."
-  },
-  {
-   "url": "https://electrek.co/2026/12/14/tesla-model-y-l-price-64000-wait-spring-2027/",
-   "title": "Tesla Model Y L now costs $64,000, and you’ll wait until spring for one",
-   "source": "Electrek",
-   "desk": "news",
-   "published": "2026-12-14T16:20:05+00:00",
-   "seen": "2026-12-17T02:27:43+00:00",
-   "cats": [
-    "News",
-    "Model Y L",
-    "Tesla",
-    "Tesla Model Y"
-   ],
-   "description": "Tesla's six-seat Model Y L Launch Series now costs $63,990 in the US, up $2,000, and new orders show delivery between March and May 2027.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://electrek.co/wp-content/uploads/sites/3/2026/12/tesla-model-y-l-configurator-63990.jpg?quality=82&strip=all&resize=1200,628",
-   "paragraphs": [
-    "What you get hasn’t changed much. It’s AWD with a 2+2+2 seating layout, 0-60 mph in 4.4 seconds, a tow hitch, and 12 months each of FSD (Supervised) and free Supercharging. Range is now EPA-rated at 332 miles, up from the 325-mile estimate Tesla listed at launch.",
-    "Tesla's lead in EVs was built on the fact that they had the battery supply chain locked-down at a time when other brands claimed to be working on EVs, but had no way to get enough cheap batteries.",
-    "Tesla is quoting spring 2027 on every Model Y, so it has no reason to cut the price of the one with the longest wait. When buyers are lining up anyway, raising the price costs Tesla nothing.",
-    "But the Model YL is much cheaper in other markets and I doubt US buyers will sustain the price deep into next year.",
-    "If you’re buying a three-row EV for the family, powering it with home solar can cut your fuel costs to nearly zero. With electricity rates up almost 10% last year and expected to keep climbing, going solar is one of the best ways to protect yourself against rising costs. And with lease and PPA options, you can do it with zero upfront cost and start saving immediately. If you want to find the best deal, check out EnergySage. It’s a free service with hundreds of pre-vetted installers competing for your business, so you save 20 to 30% compared to going it alone. No sales calls until you pick an installer. Get your free quotes here.",
-    "Through Zalkon.com, you can check out Fred’s portfolio and get monthly green stock investment ideas.",
-    "EnergySage helps you get the best price possible on a home solar installation for free and without hassel."
-   ],
-   "lede": "Tesla's six-seat Model Y L Launch Series now costs $63,990 in the US, up $2,000, and new orders show delivery between March and May 2027.",
-   "tags": [
-    "policy",
-    "transport"
-   ]
-  },
-  {
-   "url": "https://www.pv-magazine.com/2026/12/14/http-japan-tests-faster-way-to-mount-flexible-solar-on-weak-roofs/",
-   "title": "Japan tests faster way to mount flexible solar on weak factory roofs",
-   "source": "pv magazine",
-   "desk": "news",
-   "published": "2026-12-14T16:00:00+00:00",
-   "seen": "2026-12-15T05:11:45+00:00",
-   "cats": [
-    "Research & Development",
-    "Commercial & industrial",
-    "Modules"
-   ],
-   "description": "Japanese state research agency NEDO and JGC Holdings say a sheet-based mounting method for flexible solar cells has reached installation speeds of about 150 m² per worker per day in a rooftop trial in Yokohama.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://www.pv-magazine.com/wp-content/uploads/2026/12/800077199.jpg",
-   "paragraphs": [
-    "Engineering company JGC has started testing an installation method for flexible, film-type solar cells on a factory roof in Yokohama, Japan, as part of a government-funded program to put PV on buildings that cannot carry conventional panels.",
-    "The demonstration began in November at industrial group IHI’s Yokohama works and is scheduled to run until March 2027, said JGC and Japan’s New Energy and Industrial Technology Development Organization (NEDO). Installers reached about 150 m² per worker per day, up from about 100 m² previously, after JGC refined its installation tools. The speed is one of the interim targets of NEDO’s fiscal 2025-29 program to expand PV deployment.",
-    "JGC’s “sheet method,” which was first tested at a JGC facility in Yokohama in 2025, fixes flexible solar modules to standing-seam metal roofs with clamping fixtures, rather than bolting racking to the roof, so the existing roof is not damaged and the modules can be removed.",
-    "The trial covers about 100 m² of folded-plate metal roof, with a PV system of several kilowatts plus a mockup. It uses chalcopyrite cells made by Japanese startup PXP Corp. Cells measuring 1 m² are joined into linked modules about 6 m long and 1 m wide, each weighing about 12 kg, or about 2 kg/m². The modules are wired at the factory and can be folded for transport and unfolded on site, which JGC said reduces on-site wiring and installation time.",
-    "The partners will test installability, safety, durability and ease of removal. The power will be used at the IHI site.",
-    "NEDO said earlier indoor tests showed the method’s wind resistance is sufficient for use across Japan, except in some strong-wind areas, and that durability of more than 20 years is expected. NEDO selected the project for funding in 2025.",
-    "JGC plans a larger demonstration across more sites in fiscal 2027 and is considering applying the method to perovskite cells. It began a separate trial of about 16 m² and 1 kW at Honda’s Suzuka plant in Mie prefecture in October, which runs until early February 2027.",
-    "NEDO’s PV Challenges 2025 strategy identifies low-load roofs as a priority market, noting that many factory and warehouse roofs can carry 10 kg/m² or less, while conventional silicon modules weigh about 10 kg/m² to 15 kg/m². Japan’s Next-Generation Solar Cell Strategy, adopted in November 2024, targets 20 GW of next-generation solar, mainly perovskite, by 2040. PXP is building a 25 MW-per-year production plant in Sagamihara, Kanagawa prefecture, with operation targeted for fiscal 2027.",
-    "In March, NEDO published design and construction guidelines for flexible PV on low-load rooftops and walls. Japan’s Ministry of the Environment plans to exclude conventional silicon panels from new subsidy programs from fiscal 2027, prioritizing perovskite and other next-generation technologies. PXP’s modules have also been tested on a terminal roof at Fukuoka International Airport, while electronics maker Kyocera is testing Sekisui Chemical’s perovskite modules at six of its sites in Japan."
-   ],
-   "lede": "Japanese state research agency NEDO and JGC Holdings say a sheet-based mounting method for flexible solar cells has reached installation speeds of about 150 m² per worker per day in a rooftop trial in Yokohama.",
-   "tags": [
-    "industry",
-    "policy",
-    "power"
-   ]
-  },
-  {
-   "url": "https://electrek.co/2026/12/14/hyundai-kia-offer-bigger-ev-incentives-tesla-byd-shake-up-home-turf/",
-   "title": "Hyundai and Kia offer bigger EV incentives as Tesla and BYD shake up their home turf",
-   "source": "Electrek",
-   "desk": "news",
-   "published": "2026-12-14T15:50:29+00:00",
-   "seen": "2026-12-17T02:27:43+00:00",
-   "cats": [
-    "News"
-   ],
-   "description": "Hyundai and Kia are working to make their EVs more affordable in Korea as competition from Tesla and Chinese automakers...",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://electrek.co/wp-content/uploads/sites/3/2026/12/Hyundai-Kia-EV-incentives-Korea.jpeg?quality=82&strip=all&resize=1200,628",
-   "paragraphs": [
-    "Hyundai and Kia are working to make their EVs more affordable in Korea as competition from Tesla and Chinese automakers like BYD intensifies. The automakers are pledging to pass along benefits from Korea’s new domestic EV tax credit as government officials warn the EV industry is facing a “crisis” and the next two to three years could be make-or-break.",
-    "Starting in 2027, Hyundai and Kia will pass on the benefits of the new domestic electric vehicle production tax credit to reduce purchase prices for buyers and suppliers.",
-    "Hyundai Motor and Kia signed an MOU (Memorandum of Understanding) with the South Korean Ministry of Trade, Industry, and Energy on Monday at their headquarters in Seoul for the “implementation of Strengthening the Competitiveness of the Electric Vehicle Ecosystem” initiative.",
-    "The bill, passed on December 2, is a “win-win,” Hyundai said, to strengthen the domestic auto market while laying the groundwork to remain competitive as the industry shifts to electric.",
-    "Korea’s EV industry is in “a crisis situation where even a 50% domestic market share cannot be guaranteed,” Park Dong-il, South Korea’s vice minister of trade, industry, and energy, warned at the event.",
-    "The next two to three years are “a golden time that will determine the future of our electric vehicles,” he added.",
-    "Hyundai Motor Group’s president of strategic planning, Sung Kim, thanked the government for its support, and said the company plans to pass on the EV incentives to “alleviate the burden of purchasing electric vehicles for our customers.”",
-    "Hyundai and Kia also plan to increase investment in advanced technologies such as AI, autonomous driving, software, and robotics to reduce costs, improve quality, and establish a domestic production hub for the future.",
-    "“We must use the domestic production tax credit as a catalyst to create an opportunity for a turnaround,” Park said.",
-    "The agreement is designed to help domestic automakers like Hyundai and Kia compete with low-cost Chinese EVs led by automakers like BYD and China-made Tesla models."
-   ],
-   "lede": "Hyundai and Kia are working to make their EVs more affordable in Korea as competition from Tesla and Chinese automakers like BYD intensifies.",
-   "tags": [
-    "china",
-    "policy",
-    "transport"
-   ]
-  },
-  {
-   "url": "https://electrek.co/2026/12/14/rivian-r1-quad-8000-off-free-autonomy-plus/",
-   "title": "Rivian takes $8,000 off the R1 Quad and throws in its Tesla FSD rival",
-   "source": "Electrek",
-   "desk": "news",
-   "published": "2026-12-14T15:42:43+00:00",
-   "seen": "2026-12-17T02:27:43+00:00",
-   "cats": [
-    "News",
-    "autonomous driving",
-    "rivian",
-    "Self-driving",
-    "Tesla FSD"
-   ],
-   "description": "Rivian is taking $8,000 off 2026 R1 Quad models in December and including Autonomy+ free, as Point to Point reaches its first owners this week.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://electrek.co/wp-content/uploads/sites/3/2025/06/2026-Rivian-R1T-Quad-wide.jpg?quality=82&strip=all&resize=1200,628",
-   "paragraphs": [
-    "The timing is opportunistic. Point to Point, Rivian’s answer to Tesla’s FSD (Supervised), starts reaching its first owners this week, and it only runs on vehicles with Autonomy+.",
-    "There’s a deadline. You have to order in December and take delivery by December 31, and Rivian says supply is limited.",
-    "Rivian is also offering as low as 3.99% APR over 60 months on the 2026 Quad and 1.99% on Dual and Tri models. But the financing fine print says those rates aren’t combinable with other public offers “unless permitted by Rivian,” so ask before assuming you get the discount and the low rate.",
-    "While 2026 inventory is getting cheaper, Rivian made 2027 R1 financing pricier. In November, it advertised 1.99% APR on the 2027 R1 Performance and 2.99% on Premium models with the Power Upgrade.",
-    "Rivian is clearly pushing buyers toward the 2026 trucks and SUVs before the 2027 R1 lineup takes over.",
-    "Rivian announced Point to Point on December 9 at its Autonomy & AI Day. Pick an address, and the R1 or R2 drives the route itself, turns at stoplights and intersections included, with the driver watching the road. Rivian calls it “hands off, eyes on the road.”",
-    "Only invited Early Access owners have it this week. Everyone else with a 2025 or newer R1 or R2 and Autonomy+ should get it as an over-the-air update in mid-2027, according to Rivian.",
-    "Our own Seth Weintraub got a ride and came away saying Rivian’s Point-to-Point is shockingly close to Tesla FSD, though he put Rivian a year or two behind Tesla overall.",
-    "Getting into early access isn’t automatic. Rivian’s program page lists three filters: a paid Autonomy+ plan (trials don’t count), heavy use of Rivian’s existing driver-assist features, and a clean recent safety record. The first invites are going to owners in California and Florida.",
-    "But know what you’re buying. For most December buyers, Point to Point is a mid-2027 feature. Rivian picks early access testers based on how much they’ve used its driver-assist features and on their safety record, and a brand-new owner starts at zero."
-   ],
-   "lede": "Rivian is taking $8,000 off 2026 R1 Quad models in December and including Autonomy+ free, as Point to Point reaches its first owners this week.",
-   "tags": [
-    "transport"
-   ]
-  },
-  {
-   "url": "https://www.utilitydive.com/news/power-groups-call-on-doe-to-avoid-blanket-restrictions-on-foreign-parts/877209/",
-   "title": "Power groups call on DOE to avoid ‘blanket restrictions’ on foreign grid parts",
-   "source": "Utility Dive",
-   "desk": "news",
-   "published": "2026-12-14T14:31:22+00:00",
-   "seen": "2026-12-15T05:11:45+00:00",
-   "description": "A diverse coalition, including renewable energy and oil and gas trade associations, says the federal government must include “sufficient transition periods” in any new restrictions.",
-   "ftries": 3,
-   "lede": "A diverse coalition, including renewable energy and oil and gas trade associations, says the federal government must include “sufficient transition periods” in any new restrictions.",
-   "tags": [
-    "policy",
-    "power",
-    "transport"
-   ]
-  },
-  {
-   "url": "https://electrek.co/2026/12/14/elon-musk-tesla-aws-dojo-compute-spacex/",
-   "title": "Elon Musk promised Tesla shareholders an AWS. He built it at SpaceX instead",
-   "source": "Electrek",
-   "desk": "news",
-   "published": "2026-12-14T14:28:52+00:00",
-   "seen": "2026-12-17T02:27:43+00:00",
-   "cats": [
-    "News",
-    "Dojo",
-    "elon musk",
-    "SpaceX",
-    "Tesla",
-    "xAI"
-   ],
-   "description": "Elon Musk told Tesla investors Dojo could become an AWS-style compute business. Tesla killed it, and SpaceX now rents compute for $7.56B a quarter.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://electrek.co/wp-content/uploads/sites/3/2026/02/elon-musk-tesla-meeting-1.jpg?quality=82&strip=all&resize=1200,628",
-   "paragraphs": [
-    "For five years, Elon Musk told Tesla shareholders that the automaker’s Dojo supercomputer could become an Amazon Web Services-style business, renting compute to other companies. Tesla never launched it, and it shut Dojo down in August 2025.",
-    "This wasn’t one offhand comment. Musk made the pitch on Twitter, on earnings calls and in his opening remarks to investors, over and over:",
-    "In August 2025, Tesla shut down Dojo after about 20 members of the team left to start DensityAI. Musk’s explanation on X: “It doesn’t make sense for Tesla to divide its resources and scale two quite different AI chip designs.”",
-    "The fallback pitch was the fleet. That one needed more powerful computers in the cars, and Musk said last month that “cars will remain at AI4,” with AI5 going to Optimus. So much for 100 GW of inference sitting in parking lots.",
-    "Today, Tesla is a buyer of compute, not a seller. It trains on Nvidia GPUs in its Cortex cluster in Austin and pays Samsung and TSMC to make its AI5 chips.",
-    "Musk founded xAI in March 2023, about a month before that Q1 2023 call where he told Tesla investors Dojo could be the next AWS. SpaceX bought xAI in February 2026.",
-    "SpaceX’s IPO prospectus in May said it intends to sell its excess AI capacity to a limited number of outside customers. That turned out to be an understatement:",
-    "Musk didn’t hide what this is. “SpaceX is offering AI compute as a service at significant scale,” he said in May. And according to The New York Times, he renamed an internal chat of SpaceX AI engineers “Sell compute because we can’t compete” in August.",
-    "Delaware law, which governed Tesla until June 2024 and covers most of this timeline, has a long-standing rule called the corporate opportunity doctrine. An officer or director can’t take a business opportunity for himself when it’s in the company’s line of business, the company can afford it, and the company has an interest or expectancy in it.",
-    "Musk has since announced a joint xAI-Tesla “Digital Optimus” project, after saying in 2024 that Tesla had “no need to license anything from xAI”."
-   ],
-   "lede": "Elon Musk told Tesla investors Dojo could become an AWS-style compute business. Tesla killed it, and SpaceX now rents compute for $7.56B a quarter.",
-   "tags": [
-    "transport"
-   ]
-  },
-  {
-   "url": "https://www.pv-magazine.com/2026/12/14/rooftop-pv-study-finds-snow-frost-can-reduce-winter-solar-yield-by-nearly-17/",
-   "title": "Rooftop PV study finds snow, frost can reduce winter solar yield by nearly 17%",
-   "source": "pv magazine",
-   "desk": "news",
-   "published": "2026-12-14T13:51:45+00:00",
-   "seen": "2026-12-15T05:11:45+00:00",
-   "cats": [
-    "Research & Development",
-    "Modules",
-    "Residential"
-   ],
-   "description": "An international research team has used a paired-module approach to quantify snow and frost-related energy losses in southern Norway. Its findings show that the widely used Marion snow loss model systematically overestimates losses, particularly under partial snow coverage.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://www.pv-magazine.com/wp-content/uploads/2026/12/1-s2.0-S259017452601024X-gr3_lrg.jpg",
-   "paragraphs": [
-    "An international research team led by Norwegian scientists has used two rooftop PV modules to quantify snow and frost losses in southern Norway. The researchers compared their field measurements with estimates from the Marion snow loss model and found that the model systematically overestimated losses.",
-    "“To the best of our knowledge, this study is one of very few to apply a paired-module approach to snow losses and the first to apply it to frost losses,” the group said. “These measurements, combined with documentation of the snow cover type during cleaning of the snow-free reference module, provide a valuable dataset for the validation of snow loss models.”",
-    "The researchers monitored two adjacent 315 W interdigitated back contact (IBC) monocrystalline silicon solar modules installed on a rooftop at the University of Agder’s Grimstad campus between November 2025 and February 2026. Both panels were west-facing and deployed at a tilt angle of 10 degrees. Snow and frost were allowed to accumulate naturally on one module, while the other was manually cleared before midday whenever rooftop access was safe.",
-    "Power optimizers recorded the DC power output of each module at one-minute intervals. The team identified frost-only events through visual inspections and snowfall records from Norway’s SeNorge service. It then compared the measured losses with estimates from a version of the Marion snow loss model adapted for low-tilt rooftop installations, using on-site irradiance and ambient temperature measurements, as well as snowfall and snow depth data from SeNorge.",
-    "“The results demonstrate that snow accumulation represents a significant source of energy loss during winter periods, with losses reaching up to 100% under total module coverage and ranging from 10% to 80% under partial coverage conditions,” the group said. “Fresh snowfall and prior accumulation were identified as the primary drivers.”",
-    "Snow and frost resulted in an AC-equivalent energy loss of 7.66 kWh/kW from November 2025 to February 2026, corresponding to 16.8% of the winter energy yield estimated via the Photovoltaic Geographical Information System (PVGIS).",
-    "Frost alone reduced energy yield by 4% in November, when no snowfall was recorded. The researchers described frost-related losses as “a modest but non-negligible contribution that warrants further attention, particularly in climates where frost events are frequent.”",
-    "In December, frost and light snowfall resulted in combined losses of 9.5%. Monthly losses peaked at 74.4% in January, when snowfall totaled 67.6 cm, before declining to 30% in February, when snowfall decreased to 7.1 cm.",
-    "“Comparison with the Marion model revealed systematic overestimation, most pronounced under partial coverage conditions,” the group concluded. “This is caused by the assumption in the model that all snowfall events cause 100% loss, while partial and high-transmittance snow covers were frequently observed at this site.”",
-    "The scientists presented their findings in “ Field-Based methodology for quantifying snow and frost losses in PV Systems: Case study from Grimstad, Norway ,” published in Energy Conversion and Management: X. The research team included academics from Norway’s University of Agder and Institute for Energy Technology, as well as Bangladesh’s Chittagong University of Engineering and Technology."
-   ],
-   "lede": "An international research team has used a paired-module approach to quantify snow and frost-related energy losses in southern Norway.",
-   "tags": [
-    "power"
-   ]
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQM3BBNmpHazc2V3d6MW5fYVk5c2hOMzhQN1V1bDkyXzBiejNaSDNrcWFCdkdYbVVWRldnM0dRRUVrTlBKVGJCR0FMNnN0dDNSN1dLUHduaVowbm4zaVAxQzdwTEFrV1Z3WERNUHVxOU9mS185ZHZqWlQ3OWtVTFFRTE5NUUVTWFBtSzh4bWVIb3cySE1LSk9zWFQ0RHV0c3Y0WlU1S0Q2dzY1UjQ?oc=5",
-   "title": "Two Colombian pipelines targeted in twin attack, Cenit says",
-   "source": "Reuters",
-   "desk": "news",
-   "published": "2026-12-14T13:47:51+00:00",
-   "seen": "2026-12-18T18:56:49+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://www.pv-magazine.com/2026/12/14/china-huaneng-completes-typhoon-resistant-offshore-wind-solar-demonstration-project/",
-   "title": "China Huaneng completes ‘typhoon-resistant’ offshore wind-solar demonstration project",
-   "source": "pv magazine",
-   "desk": "news",
-   "published": "2026-12-14T13:30:59+00:00",
-   "seen": "2026-12-15T05:11:45+00:00",
-   "cats": [
-    "Applications & Installations",
-    "China",
-    "Utility-scale"
-   ],
-   "description": "The 600 kW fixed offshore PV installation features 960 bifacial double-glass modules and is expected to generate 800 MWh annually. The system has a design lifetime of at least 25 years and is engineered to withstand wind speeds of up to 183 km/h.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://www.pv-magazine.com/wp-content/uploads/2026/12/149b7b0c-f1af-4dfe-a074-d4dc34470f2a.v1.jpg",
-   "paragraphs": [
-    "Chinese state-owned power producer China Huaneng has completed an offshore wind-solar demonstration project in the South China Sea, off the coast of Lingao, in China’s southern Hainan province.",
-    "The fixed offshore PV installation features 960 bifacial double-glass solar modules deployed across a platform covering approximately 3,295 m2.",
-    "The system has an installed AC capacity of 600 kW and is expected to generate around 800 MWh of electricity annually.",
-    "According to China Huaneng, the installation is designed to withstand level-15 typhoons and has a design lifetime of at least 25 years.",
-    "Level-15 typhoons fall within China’s severe typhoon classification, with maximum sustained wind speeds ranging from 166 km/h to 183 km/h. Level 15 is the highest wind-force level below China’s super typhoon classification. Such storms can generate extreme waves and storm surges and impose significant structural loads on offshore infrastructure.",
-    "China Huaneng did not disclose further technical details about the system’s structural design, mounting system or module specifications, nor did it elaborate on the engineering solutions adopted to ensure the installation can withstand level-15 typhoons.",
-    "The project also features a monitoring system that collects data on 15 parameters at 30-second intervals.",
-    "The demonstration project aims to validate the technical feasibility of integrating fixed offshore PV systems with offshore wind power infrastructure under extreme marine conditions.",
-    "In November, the company began construction of a 400 MW offshore solar project in Jiangsu province, featuring fixed-pile foundations and shared grid-connection infrastructure with an operational offshore wind farm.",
-    "In April, it commissioned a 5.43 GW hydro-solar complex in Yunnan province, combining 4.2 GW of hydropower with 1.23 GW of PV capacity."
-   ],
-   "lede": "The 600 kW fixed offshore PV installation features 960 bifacial double-glass modules and is expected to generate 800 MWh annually.",
-   "tags": [
-    "china",
     "power"
    ]
   }
