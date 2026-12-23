@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T10:04:53+00:00",
+ "updated": "2026-12-23T17:20:09+00:00",
  "briefing": {
   "headline": "Solar, the grid and clean-energy finance",
   "period": "Dec 17–23",
@@ -44,6 +44,413 @@
   ]
  },
  "articles": [
+  {
+   "url": "https://electrek.co/2026/12/23/ev-maker-free-e-bike-with-40k-suv/",
+   "title": "This EV maker is throwing in a free e-bike and home charger with its $40K SUV",
+   "source": "Electrek",
+   "desk": "news",
+   "published": "2026-12-23T16:36:03+00:00",
+   "seen": "2026-12-23T17:20:09+00:00",
+   "cats": [
+    "News"
+   ],
+   "description": "Buying an electric SUV is one thing. Bringing home an electric bike and a home charger with it is a...",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://electrek.co/wp-content/uploads/sites/3/2026/12/VinFast-free-e-bike-SUV.jpeg?quality=82&strip=all&resize=1200,628",
+   "lede": "Buying an electric SUV is one thing. Bringing home an electric bike and a home charger with it is a...",
+   "tags": [
+    "transport"
+   ]
+  },
+  {
+   "url": "https://www.utilitydive.com/news/ppl-camus-energy-partner-on-flexible-interconnection-for-data-centers/886730/",
+   "title": "PPL, Camus Energy partner on flexible interconnection for data centers",
+   "source": "Utility Dive",
+   "desk": "news",
+   "published": "2026-12-23T16:01:45+00:00",
+   "seen": "2026-12-23T17:20:09+00:00",
+   "description": "It’s a key “speed to power” lever for data centers, Camus cofounder and CEO Astrid Atkinson told Utility Dive.",
+   "ftries": 1,
+   "lede": "It’s a key “speed to power” lever for data centers, Camus cofounder and CEO Astrid Atkinson told Utility Dive.",
+   "tags": [
+    "power"
+   ]
+  },
+  {
+   "url": "https://www.utilitydive.com/news/vistra-amazon-eye-960-mw-x-energy-smr-deployment-in-pennsylvania/886568/",
+   "title": "Vistra, Amazon eye 960-MW X-energy SMR deployment in Pennsylvania",
+   "source": "Utility Dive",
+   "desk": "news",
+   "published": "2026-12-23T15:34:13+00:00",
+   "seen": "2026-12-23T17:20:09+00:00",
+   "description": "The announcement follows Texas regulators’ approval earlier this month of a net metering arrangement allowing Vistra to supply Amazon with 1.2 GW of power from its 2.4-GW Comanche Peak nuclear plant.",
+   "ftries": 1,
+   "lede": "The announcement follows Texas regulators’ approval earlier this month of a net metering arrangement allowing Vistra to supply Amazon with 1.2 GW of power from its 2.4-GW Comanche Peak nuclear plant.",
+   "tags": [
+    "industry",
+    "policy",
+    "power"
+   ]
+  },
+  {
+   "url": "https://www.pv-magazine.com/2026/12/23/germany-finalizes-grid-tariff-reform-keeps-battery-storage-deadline/",
+   "title": "Germany finalizes grid tariff reform, keeps battery storage deadline",
+   "source": "pv magazine",
+   "desk": "news",
+   "published": "2026-12-23T15:05:00+00:00",
+   "seen": "2026-12-23T17:20:09+00:00",
+   "cats": [
+    "Markets & Policy",
+    "Grid",
+    "Policy"
+   ],
+   "description": "Germany's Federal Network Agency (Bundesnetzagentur) has finalized new electricity network charging rules for 2029, retaining a Dec. 31, 2026, deadline for battery storage projects to reach a final investment decision to qualify for transitional protection.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://www.pv-magazine.com/wp-content/uploads/2026/12/03040-03_Bundesnetzagentur.jpg",
+   "paragraphs": [
+    "Germany’s Bundesnetzagentur has finalized its reform of electricity network charges, known as AgNes. The new system will replace the Electricity Network Tariffs Ordinance (StromNEV) from 2029, with implementation work starting in January 2027.",
+    "The final rules differ only slightly from the September draft. The agency did not extend the deadline for battery storage projects to make a final investment decision (FID), leaving it at Dec. 31, 2026. Protection is meant for advanced projects with substantial investment made in reliance on the previous exemption, and network operators will assess whether each investment qualifies.",
+    "Existing storage will not face the new charges until its exemption periods under the Energy Industry Act expire. Residential batteries connected at low voltage will continue to pay no separate network charge.",
+    "Prosumers will pay a fixed-charge surcharge of 70% to 90% of the standard rate from 2029, which the agency estimates will stay below €100 per year. Plug-in solar is exempt. For customers using more than 100,000 kWh per year, an annual capacity charge replaces the demand charge, with a second energy charge of 250% to 500% of the first applying above contracted capacity. Industrial baseload discounts continue for existing customers until Dec. 31, 2031.",
+    "The German Solar and Battery Industry Association (BSB) said the prosumer surcharge would burden 3.5 million rooftop operators, could reach €165 per year, and faces legal challenges. It also criticized the lack of a binding cap on the capacity charge, as did the German Renewable Energy Federation (BEE), which wants exemptions to last installations’ full lives.",
+    "The German Energy Storage Systems Association (BVES) said the FID test still lacks legal certainty. The agency clarified that qualifying investment may in some cases involve a potential asset loss below 25% of the total, but it set no binding rules on evidence or assessment, BVES managing director Urban Windelen said.",
+    "The agency plans dynamic network charges no earlier than 2030, starting with storage at the highest voltage levels. It also plans to develop rules for flexible connection agreements (FCAs) and generators’ construction cost contributions.",
+    "This content is protected by copyright and may not be reused. If you want to cooperate with us and would like to reuse some of our content, please contact: [email protected]."
+   ],
+   "lede": "Germany's Federal Network Agency (Bundesnetzagentur) has finalized new electricity network charging rules for 2029, retaining a Dec. 31, 2026, deadline for battery storage projects to reach a final investment decision…",
+   "tags": [
+    "policy",
+    "power",
+    "transport"
+   ]
+  },
+  {
+   "url": "https://electrek.co/2026/12/23/tesla-robotaxi-missing-tire-bare-rim-sparks/",
+   "title": "Tesla Robotaxi loses a tire, keeps driving on bare rim as sparks fly",
+   "source": "Electrek",
+   "desk": "news",
+   "published": "2026-12-23T15:02:45+00:00",
+   "seen": "2026-12-23T17:20:09+00:00",
+   "cats": [
+    "News",
+    "Miami",
+    "robotaxi",
+    "Tesla",
+    "Tesla Model Y",
+    "Tesla Robotaxi"
+   ],
+   "description": "A Tesla Robotaxi was filmed with no rear left tire, driving on its bare rim and throwing sparks at night on what looks like a Miami street.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://electrek.co/wp-content/uploads/sites/3/2026/12/tesla-robotaxi-missing-tire-sparks-miami.jpg?quality=82&strip=all&resize=1200,628",
+   "lede": "A Tesla Robotaxi was filmed with no rear left tire, driving on its bare rim and throwing sparks at night on what looks like a Miami street.",
+   "tags": [
+    "transport"
+   ]
+  },
+  {
+   "url": "https://www.energy-storage.news/year-in-review-ipp-contourglobal-on-solar-after-sunset-and-why-europe-needs-a-better-tolling-and-ppa-culture/",
+   "title": "Year in Review: IPP ContourGlobal on ‘solar after sunset’ and why Europe needs a better tolling and PPA culture",
+   "source": "Energy-Storage.news",
+   "desk": "news",
+   "published": "2026-12-23T14:58:51+00:00",
+   "seen": "2026-12-23T17:20:09+00:00",
+   "cats": [
+    "Features",
+    "Interviews",
+    "chile",
+    "contourglobal",
+    "contracted revenues",
+    "ipp",
+    "macse",
+    "ppa"
+   ],
+   "description": "Antonio Cammisecra, president and CEO of developer ContourGlobal, takes part in our annual Q&A series.",
+   "ftries": 1,
+   "lede": "Antonio Cammisecra, president and CEO of developer ContourGlobal, takes part in our annual Q&A series.",
+   "tags": [
+    "power"
+   ]
+  },
+  {
+   "url": "https://electrek.co/2026/12/23/kia-hit-pv5-electric-van-lineup-about-to-grow/",
+   "title": "Kia has a hit on its hands with the PV5, and its electric van lineup is about to grow",
+   "source": "Electrek",
+   "desk": "news",
+   "published": "2026-12-23T14:57:28+00:00",
+   "seen": "2026-12-23T17:20:09+00:00",
+   "cats": [
+    "News"
+   ],
+   "description": "Kia’s first electric van is proving to be a bigger hit than the automaker expected. The PV5 has already topped...",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://electrek.co/wp-content/uploads/sites/3/2026/12/Kia-PV5-sales-2026.jpeg?quality=82&strip=all&resize=1200,628",
+   "lede": "Kia’s first electric van is proving to be a bigger hit than the automaker expected. The PV5 has already topped...",
+   "tags": [
+    "transport"
+   ]
+  },
+  {
+   "url": "https://www.energy-storage.news/year-in-review-organic-flow-battery-tech-startup-cmblu-on-why-the-market-needs-more-than-lithium-ion/",
+   "title": "Year in Review: Flow battery tech startup CMBLU on why the market needs more than lithium-ion",
+   "source": "Energy-Storage.news",
+   "desk": "news",
+   "published": "2026-12-23T13:38:05+00:00",
+   "seen": "2026-12-23T17:20:09+00:00",
+   "cats": [
+    "Analysis",
+    "Features",
+    "Interviews",
+    "battery",
+    "bess",
+    "cmblu",
+    "data centre",
+    "ldes"
+   ],
+   "description": "Year in Review series perspectives, from long-duration energy storage (LDES) to data centres, from Giovanni Damato, President of CMBLU Energy",
+   "ftries": 1,
+   "lede": "Year in Review series perspectives, from long-duration energy storage (LDES) to data centres, from Giovanni Damato, President of CMBLU Energy",
+   "tags": [
+    "industry",
+    "power"
+   ]
+  },
+  {
+   "url": "https://www.energy-storage.news/neovolta-signs-9gwh-supply-agreement-with-us-sk-on-subsidiary/",
+   "title": "NeoVolta signs 9GWh supply agreement with US SK On subsidiary",
+   "source": "Energy-Storage.news",
+   "desk": "news",
+   "published": "2026-12-23T13:19:16+00:00",
+   "seen": "2026-12-23T17:20:09+00:00",
+   "cats": [
+    "News",
+    "battery",
+    "bess",
+    "domestic manufacturing",
+    "feoc",
+    "neovolta",
+    "sk on",
+    "south korea"
+   ],
+   "description": "Battery energy storage system (BESS) manufacturer NeoVolta has signed a 9GWh supply agreement with a US subsidiary of South Korean company SK On.",
+   "ftries": 1,
+   "lede": "Battery energy storage system (BESS) manufacturer NeoVolta has signed a 9GWh supply agreement with a US subsidiary of South Korean company SK On.",
+   "tags": [
+    "industry",
+    "policy",
+    "power"
+   ]
+  },
+  {
+   "url": "https://www.energy-storage.news/best-of-esn-premium-in-2026/",
+   "title": "Best of ESN Premium in 2026",
+   "source": "Energy-Storage.news",
+   "desk": "news",
+   "published": "2026-12-23T13:06:17+00:00",
+   "seen": "2026-12-23T17:20:09+00:00",
+   "cats": [
+    "Editor's blog",
+    "Features",
+    "argentina",
+    "australia",
+    "baaja",
+    "bess prices",
+    "bw ess",
+    "california"
+   ],
+   "description": "2026 has seen huge policy upheaval, critical market development and potentially pivotal technology progress, and we’ve been there at every key juncture to bring you exclusive analysis and commentary as part of ESN Premium.",
+   "ftries": 1,
+   "lede": "2026 has seen huge policy upheaval, critical market development and potentially pivotal technology progress, and we’ve been there at every key juncture to bring you exclusive analysis and commentary as part of ESN Premium.",
+   "tags": [
+    "policy",
+    "power"
+   ]
+  },
+  {
+   "url": "https://www.latitudemedia.com/news/the-state-decisions-that-will-shape-large-load-power-in-2027/",
+   "title": "The state decisions that will shape large load power in 2027",
+   "source": "Latitude Media",
+   "desk": "news",
+   "published": "2026-12-23T13:00:00+00:00",
+   "seen": "2026-12-23T17:20:09+00:00",
+   "cats": [
+    "Data centers",
+    "Regulation",
+    "data centers",
+    "large loads",
+    "SB6",
+    "state policy",
+    "state regulation",
+    "tariffs"
+   ],
+   "description": "The first half of the year is jam-packed with consequential deals and decisions.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://i0.wp.com/www.latitudemedia.com/wp-content/uploads/2026/12/Latitude-1920px-32-Image-2026-12-18T115212.582.jpg?fit=1920%2C1280&ssl=1",
+   "paragraphs": [
+    "After more than a year of debate over how to connect data centers without raising everyone else’s bills — and over which regulators and legislators should set the specific terms — the AI build-out is moving to statehouses and commission dockets in 2027.",
+    "Legislators in the country’s largest data center markets are slated to set rules and establish frameworks that other states around the country will be watching closely. In the wake of midterm elections in which electricity bills and data center opposition were top of mind for voters, elected officials are under pressure to show that data centers will not just pay their own way, but provide benefits to everyone else already on the grid.",
+    "Next year, we’ll be watching both statewide rules in major markets, and individual deals that will set a precedent:",
+    "Virginia will weigh in on data center siting, costs, and onsite power: The General Assembly convenes on January 13, and will take up several data center bills. Governor Abigail Spanberger wants parts of her Data Center Accountability Framework written into law, including a local approval requirement for data centers larger than 25 megawatts, a broader ban on the use of non-disclosure agreements, and limits on on-site gas generation. The assembly is also expected to take up SB850, which would pause state environmental permits for large data centers for a year, and require a separate rate class.",
+    "As the largest data center market in the country, Virginia is already a regulatory test bed, and its rules impact a huge amount of load. They would apply to Dominion’s pipeline, for example, which lists 54.9 GW of contracted capacity, including 12.2 gigawatts under signed service agreements, according to Latitude Intelligence.",
+    "Texas will decide how SB6 gets implemented: The state legislature, which includes Democrat-led House for the first time in decades, convenes on January 12, and will arrive with a slew of data center bills already on the table. They include proposals to create a separate rate class for data center transmission costs, to require a PUC permit for sites of 75 MW or larger, and to put a two-year pause on permits and power hookups for data centers of 20 MW or larger. Another bill would repeal data center sales-tax exemptions.",
+    "The outcome of those bills is far from certain, but the pressure is high, given the hundreds of facilities waiting to connect in the state. Gov.-elect Gina Hinojosa will be the first Democrat to lead Texas in three decades, and has promised to pause new data center construction until lawmakers pass stronger protections on energy and water use.",
+    "The PUC’s ruling on a new large load demand reduction service, expected around the end of January, is more certain, however. Passed in 2025, SB6 gives ERCOT the authority to curtail large loads in emergencies, among other things. Regulators are currently writing the rules that will set how and when large loads in ERCOT are paid to curtail and what happens if curtailment isn’t enough.",
+    "Between both the PUC and Gov.-elect Hinojosa, expect greater certainty on whether willingness to curtail becomes the price of getting grid-connected in ERCOT in 2027."
+   ],
+   "lede": "The first half of the year is jam-packed with consequential deals and decisions.",
+   "tags": [
+    "policy",
+    "power"
+   ]
+  },
+  {
+   "url": "https://www.pv-magazine.com/2026/12/23/italys-capacity-auction-awards-record-new-supply-led-by-batteries/",
+   "title": "Italy awards 12 GW of battery storage in record capacity auction",
+   "source": "pv magazine",
+   "desk": "news",
+   "published": "2026-12-23T13:00:00+00:00",
+   "seen": "2026-12-23T17:20:09+00:00",
+   "cats": [
+    "Markets & Policy",
+    "Batteries",
+    "Energy Storage",
+    "Policy",
+    "Utility-scale"
+   ],
+   "description": "Battery energy storage systems have captured roughly 70% of all newly contracted capacity in Italy's 2028 capacity market auction, though under the new rating rules and award prices, a four-hour battery in the north can earn almost five times as much per megawatt as one in the south.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://www.pv-magazine.com/wp-content/uploads/2026/11/ZCS-Italy-article-image-e1795786289813.jpg",
+   "paragraphs": [
+    "Italian transmission system operator Terna awarded 35.8 GW of existing capacity in its 2028 capacity market auction held Dec. 21 and 22. That figure is derated capacity, or “capacità disponibile in probabilità” (CDP), equal to roughly 57.5 GW of nameplate capacity.",
+    "Battery storage was a major winner, with the auction contracting 12 GW of nominal capacity (4.5 GW of CDP). Terna credited this to “a strong acceleration in permitting procedures.”",
+    "The auction also contracted 6.4 GW of newly permitted CDP (around 14.4 GW nominal) and 1.9 GW of foreign CDP. In a statement, Terna said the volume of new capacity is the highest recorded in any Italian capacity market auction to date.",
+    "In its simplest form, Italy’s capacity market run by Terna is a reliability tender that pays not for electricity generated, but a fixed annual fee paid to generation to be built and available when the grid needs them (for up to 15 years for new projects), while letting owners keep their revenues from trading on the open power market. It is separate from MACSE, Italy’s other major storage tender.",
+    "In terms of paying for actual megawatts, because batteries cannot discharge indefinitely, Terna discounts their nameplate power rating to reflect how much firm capacity they can reliably deliver during a grid crunch. Under Italy’s CDP derating system, the 12 GW figure becomes 4.5 GW of firm capacity, representing roughly 70% of all new capacity contracted in the auction.",
+    "Total demand of 67 GW of CDP was fully met, factoring in capacity already locked in under multi-year contracts from earlier auctions, the 2028 MACSE storage auction, renewables, and distributed generation.",
+    "The contracted facilities are scheduled to enter service in 2028, adding to the battery storage already procured through Terna’s MACSE auctions (10 GWh for 2028 and 16 GWh for 2029 ). According to the grid operator, the influx of new storage helps lay the groundwork for a power fleet capable of absorbing the rapid rollout of renewables driven by Italy’s FerX auctions.",
+    "Terna may hold an adjustment auction by June 30, 2027, which could account for revised demand forecasts for 2028.",
+    "Valeria Viti, a partner at law firm PedersoliGattai, told pv magazine Italia this week that auction disputes and criticism of the rating methodology could lead to legal challenges to the results. Before the results were released, Matteo Coriglioni, head of Italy at Aurora Energy Research, had expected northern Italy to claim “a substantial share of new BESS capacity – potentially over 4 GW – at prices likely at the auction cap (€86,000/MW/year).” He also said he expected other zones to see less new capacity clearing “at or below the cap for existing capacity (€48,000/MW/year).”",
+    "Riccardo Malavolti, a senior lawyer at DLA Piper Italia, said that, given the new rating coefficients and the award premiums, a four-hour battery that wins its full recognized capacity earns gross annual capacity market revenue of €34,400 per nominal MW in the North, against €7,350 in the South, almost five times as much."
+   ],
+   "lede": "Battery energy storage systems have captured roughly 70% of all newly contracted capacity in Italy's 2028 capacity market auction, though under the new rating rules and award prices, a four-hour battery in the north can…",
+   "tags": [
+    "policy",
+    "power"
+   ]
+  },
+  {
+   "url": "https://www.pv-magazine.com/2026/12/23/seg-solar-plans-automated-hjt-module-factory-in-texas/",
+   "title": "SEG Solar plans automated HJT module factory in Texas",
+   "source": "pv magazine",
+   "desk": "news",
+   "published": "2026-12-23T12:00:00+00:00",
+   "seen": "2026-12-23T17:20:09+00:00",
+   "cats": [
+    "Applications & Installations",
+    "Heterojunction",
+    "Modules"
+   ],
+   "description": "SEG Solar plans to invest $350 million in a new 700,000-square-foot module factory in Greater Houston, Texas, as it expands its US manufacturing capacity to a planned 14.6 GW.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://www.pv-magazine.com/wp-content/uploads/2026/08/seg-solar-factory-opening-1024x625-1.jpg",
+   "paragraphs": [
+    "Scheduled for delivery at the end of 2027, the 700,000-square-foot facility will be SEG’s fourth US module factory and first designed for fully automated heterojunction (HJT) module production at its Tomball Industrial Campus. The announcement follows the ramp-up of Tomball #1, while Tomball #2 remains slated to open on June 8, 2027.",
+    "SEG plans to run four automated lines covering cell sorting through packaging, using automated guided vehicles to transfer materials between stations and integrated enterprise, manufacturing execution, and warehouse systems to tie each module’s barcode to batch and material records. Inline inspection and electroluminescence checkpoints will monitor sorting, stringing, lamination, framing, and packaging to flag defects during production.",
+    "“With the new tariffs in place, SEG has doubled down on American manufacturing,” said Jim Wood, chief executive officer of SEG Solar. “The Tomball Industrial Campus is the anchor of our US manufacturing build-out and our move into AI-driven manufacturing. Tomball #3 will give customers a reliable domestic supply chain and US-manufactured products they can trust, as we accelerate toward our goal of becoming the largest crystalline silicon module manufacturer in the United States.”",
+    "Founded in 2021 and headquartered in Houston, SEG reported 6.5 GW of module production capacity and more than 9 GW shipped worldwide by the end of 2026. Reaching 14.6 GW of annual US capacity would depend on timely commissioning of Tomball #2 and Tomball #3, as well as upstream cell and component supply.",
+    "This content is protected by copyright and may not be reused. If you want to cooperate with us and would like to reuse some of our content, please contact: [email protected]."
+   ],
+   "lede": "SEG Solar plans to invest $350 million in a new 700,000-square-foot module factory in Greater Houston, Texas, as it expands its US manufacturing capacity to a planned 14.6 GW.",
+   "tags": [
+    "industry",
+    "power"
+   ]
+  },
+  {
+   "url": "https://www.pv-magazine.com/2026/12/23/hail-damages-up-to-70-of-panels-at-305-mw-argentine-solar-park/",
+   "title": "Hail damages up to 70% of panels at 305 MW Argentine solar park",
+   "source": "pv magazine",
+   "desk": "news",
+   "published": "2026-12-23T10:30:00+00:00",
+   "seen": "2026-12-23T17:20:09+00:00",
+   "cats": [
+    "Markets & Policy",
+    "Extreme weather",
+    "Modules"
+   ],
+   "description": "YPF Luz says daily generation at its 305 MW El Quemado solar park in Mendoza, Argentina, fell 72% after a Dec. 7 hailstorm, with full operating capacity expected to be restored in the first quarter of 2027.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://www.pv-magazine.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-05-14-at-14.09.40-1024x576-1-1.jpeg",
+   "paragraphs": [
+    "A hailstorm on Dec. 7 in the Argentine province of Mendoza damaged a large proportion of the photovoltaic modules at the 305 MW El Quemado solar park, owned by YPF Luz. According to local reports, the provincial Ministry of Energy and Environment estimates that the storm affected 70% of the panels, while the company puts the proportion at around 60%.",
+    "According to data from the Wholesale Electricity Market Administration Company (Cammesa) published by local media outlet MDZ, the plant’s daily generation fell from 2,676 MWh on Dec. 7 to 815 MWh the following day. Average daily production before the storm was 2,517 MWh, compared with 709 MWh recorded afterward.",
+    "Sources at YPF Luz consulted by iProfesional said the company had begun replacing the affected modules with units available in its inventory and expects to restore full operating capacity during the first quarter of 2027.",
+    "Following a technical inspection of the facilities, provincial authorities said YPF Luz must submit a work plan for approval by Mendoza’s Environmental Assessment Unit. The procedure includes removing the damaged panels, transporting them to an authorized site and subsequently processing them to recover materials.",
+    "As previously reported by pv magazine, El Quemado was inaugurated in May 2026. Located in the Las Heras department, the complex covers approximately 620 hectares and has more than 511,000 bifacial PV modules, 5,800 solar trackers, 1,170 inverters and 40 transformer stations.",
+    "The project, originally developed by the Mendoza Energy Company (EMESA) and subsequently acquired and built by YPF Luz, was the first to enter operation under Argentina’s Large Investment Incentive Regime (RIGI). Its first 100 MW received commercial operating authorization in December 2025.",
+    "Electricity supply agreements associated with the plant include contracts signed with Molinos Basile and the British Hospital of Buenos Aires.",
+    "Neither the Mendoza government nor YPF Luz has so far published a statement about the incident on their respective institutional websites. No financial assessment of the damage has been disclosed.",
+    "This content is protected by copyright and may not be reused. If you want to cooperate with us and would like to reuse some of our content, please contact: [email protected]."
+   ],
+   "lede": "YPF Luz says daily generation at its 305 MW El Quemado solar park in Mendoza, Argentina, fell 72% after a Dec. 7 hailstorm, with full operating capacity expected to be restored in the first quarter of 2027.",
+   "tags": [
+    "policy",
+    "power"
+   ]
+  },
+  {
+   "url": "https://www.energy-storage.news/a-year-in-energy-storage-news-exclusive-guest-blogs-part-one-january-to-june-2026/",
+   "title": "A year in Energy-Storage.news exclusive Guest Blogs, Part One: January to June 2026",
+   "source": "Energy-Storage.news",
+   "desk": "news",
+   "published": "2026-12-23T10:16:35+00:00",
+   "seen": "2026-12-23T17:20:09+00:00",
+   "cats": [
+    "Editor's blog",
+    "Features",
+    "Guest blog",
+    "bankability",
+    "commissioning",
+    "data centre",
+    "ercot",
+    "fire safety"
+   ],
+   "description": "From ERCOT and CAISO optimisation analysis to contracting, procurement and much more, here are Energy-Storage.news' Guest Blogs of 2026, Part 1.",
+   "ftries": 1,
+   "lede": "From ERCOT and CAISO optimisation analysis to contracting, procurement and much more, here are Energy-Storage.news' Guest Blogs of 2026, Part 1.",
+   "tags": [
+    "power"
+   ]
+  },
+  {
+   "url": "https://www.energy-storage.news/hithium-announces-new-bess-for-ldes-era-an-analysis-and-comparison/",
+   "title": "Hithium announces new BESS for LDES era: an analysis and comparison",
+   "source": "Energy-Storage.news",
+   "desk": "news",
+   "published": "2026-12-23T10:08:44+00:00",
+   "seen": "2026-12-23T17:20:09+00:00",
+   "cats": [
+    "Analysis",
+    "Features",
+    "hithium",
+    "ldes",
+    "long duration",
+    "new products"
+   ],
+   "description": "Hithium recently announced a BESS designed for long-duration energy storage (LDES) applications, but how does it work and how does it compare to other solutions out there?",
+   "ftries": 1,
+   "lede": "Hithium recently announced a BESS designed for long-duration energy storage (LDES) applications, but how does it work and how does it compare to other solutions out there?",
+   "tags": [
+    "power"
+   ]
+  },
   {
    "url": "https://www.pv-magazine.com/2026/12/23/capturing-silver-from-end-of-life-solar-cells-with-tin-bismuth-alloys/",
    "title": "Capturing silver from end-of-life solar cells with tin–bismuth alloys",
@@ -94,7 +501,7 @@
     "merchant"
    ],
    "description": "Price competition across many gigawatts of tenders has put many projects in India’s required and rapid buildout of battery storage resources at risk of becoming unviable.",
-   "ftries": 1,
+   "ftries": 2,
    "lede": "Price competition across many gigawatts of tenders has put many projects in India’s required and rapid buildout of battery storage resources at risk of becoming unviable.",
    "tags": [
     "policy",
@@ -235,7 +642,7 @@
     "News"
    ],
    "description": "Apollo-managed funds have agreed to purchase Shell's entire equity interest in Silicon Ranch, a US-based developer, for $1.46bn.",
-   "ftries": 1,
+   "ftries": 2,
    "lede": "Apollo-managed funds have agreed to purchase Shell's entire equity interest in Silicon Ranch, a US-based developer, for $1.46bn."
   },
   {
@@ -293,6 +700,42 @@
    "tags": [
     "industry",
     "policy",
+    "power"
+   ]
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNRkhVTlVoUjEwVkliWHhwdHpLUENuYnZyNDVhUTNXTGJVTmJod3dmdXBUYVJGc3BSTWdqYUpTS0ZTNi11SDNsUVZlenNHVzRXWDA2M3hlQXFCTkc4WXBVcHlwcVFtVkNDWWZjZTZ4RXQ0Q3JYZFdNQjdlM01icUlnOXkwWTdvOGRSZEI0MmduaVlsZGszWGo4dUtpeXNOa21qcV9la1gtOA?oc=5",
+   "title": "Ambani’s next ‘Jio moment’ will call for ingenuity",
+   "source": "Breakingviews",
+   "desk": "news",
+   "published": "2026-12-23T07:05:00+00:00",
+   "seen": "2026-12-23T17:20:09+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPMHlUcUFPQ2dzSkFpU0tIdDAtenFVa2NZN1FoSV9jMFI2VThqOXN4QTdIdFpjZmh5aGlaWlQ1SFpLZkNEa2kzaVd6V3haN3JVaTVrTHhrVm5WTDlUM3NyVVk0N1h4cWYxNkhJcXhhVllCRWt0SFJfOVNwQUN6b092bkN3OE1BMzRaVHJ4NDFMOWREdDBRbUJiVFZwUXFOTmJwX2ZnZUNPeDFyRUVsc01oTFZSYw?oc=5",
+   "title": "Toyota Sets 2027 Global Production Target at 10 Million Cars",
+   "source": "Bloomberg",
+   "desk": "news",
+   "published": "2026-12-23T06:25:00+00:00",
+   "seen": "2026-12-23T17:20:09+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQVUJCdk5vdTg4elliaVJhQ0EyVHFraTducWZXd0pJd1UzTjkyZEZxem1kUGNwOHRSYWdrU25QUF95dUJmMElZTHA4Nm5ELTR3UExvUmhWQmxzMFdxaVZCSXhGVmc1dW1CamlPcGtCUm5FM1ByVzNZMmYyREJTVzFMeklDcy1UaUxQTzNiMS1oNTdBUlNjY3RnSFlwWXhubGRyeFNrbjVQVGdvd0V2aU51dmlrcU9peWFRRkE?oc=5",
+   "title": "Citi commits $400 million to India's NaBFID for solar and battery storage financing",
+   "source": "Reuters",
+   "desk": "news",
+   "published": "2026-12-23T05:37:43+00:00",
+   "seen": "2026-12-23T17:20:09+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true,
+   "tags": [
     "power"
    ]
   },
@@ -1687,6 +2130,17 @@
    ]
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNZUxKZ1k1YmhOTmxPSDBtQ2lDV1Vtb0x5WGxBbnhvSUVyazd4MVJFVkxQa0F2amxnTTlURlJxVFJlRENBY0NlQkxsWG1KWWp5YXFtVElwMDNZaWZCOVJEZlYtRnRvd25uclI1T1k0NUdmTl9QZVhiTG1naDJaT0dCdnZrTU5uMmhLejlpR0M5dG9CVTVPcEFwWkZLMnUzMTF0SWRMdjRlRnJsVzRsMWhudjZxdjZXVkxUS1RnT1hacU43QQ?oc=5",
+   "title": "South Korea to cut industrial electricity rates, with bigger cuts away from Seoul",
+   "source": "Reuters",
+   "desk": "news",
+   "published": "2026-12-22T04:16:21+00:00",
+   "seen": "2026-12-23T17:20:09+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNOHo2dERSTzBZVWdDV0NNX3ZHRXpkZDVmdklxX3V4c3dvNTNzYWc2ZVFrWmJBU3VwMjJyR2NxSkVVRjViZDhSaFRva1ktS2dLTHFDem1QeWtRUmxla1NlcFBudGRJS2M5d1kwR21fYlhCSlU4aFhVeTZSOW1XN3N1bW5IU1lCOGh6eUMyT3RMcFpvQmtRWXlYdEsxOWN5N01GU01lRElHNnQ3MnFlT0E5Xw?oc=5",
    "title": "Australia Clears $1.3 Billion Wind Project in Renewables Push",
    "source": "Bloomberg",
@@ -2200,6 +2654,17 @@
    ]
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOeU9ONkFvdlNvSXV0bGNaR2sweDlYZE1kX2ltX091MWo4XzFBWHV0SlFGclJ2aklvRmZRRzBUSUxuVmxDcGdwdXpBMnJxclNTN0EtWWdRajkyMTFsWmNYNUpiakQ0UVk1N2c3ZTNycC04amtBR2x2Z1o1MjgzaGhWNkdwNFJMX1ZKa1Y3X25kXzRaM1RlR2FSLWZwWmZnSXZ1WEw3ekVwNVFNWWZXR053?oc=5",
+   "title": "Ukraine's central bank makes Oliinyk first deputy governor",
+   "source": "Reuters",
+   "desk": "news",
+   "published": "2026-12-21T17:20:30+00:00",
+   "seen": "2026-12-23T17:20:09+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://electrek.co/2026/12/21/sons-illegal-electric-motorbike-landed-his-california-father-in-felony-charges/",
    "title": "Son’s illegal electric motorbike landed his California father in felony charges",
    "source": "Electrek",
@@ -2471,6 +2936,17 @@
    "tags": [
     "power"
    ]
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNN0t0SG0yeVh5OEhRYmxsdXJrUWJEUHQ4WUx5cHlSZTI3c3E0U1lmcTJ5VzJkeUo1M1BVQ3FOeXhvTmlOT1Uwc2RrY21KMTh1aGUyR0hlcWs5ZTd4b2g5cGE4YWd4TmduN1JBZENPUDFpekpsdDFleVpabWRiTDExcmNTblZNLV92bGdIS3Vfa1daVDdIcXBJNmJQZ203WU51LVJTZFVLYnoxMVhZNW9CTkVnLUFiYkE?oc=5",
+   "title": "US wireless carriers' JV names AST as first satellite partner",
+   "source": "Reuters",
+   "desk": "news",
+   "published": "2026-12-21T14:48:21+00:00",
+   "seen": "2026-12-23T17:20:09+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
   },
   {
    "url": "https://www.energy-storage.news/leag-and-hyperstrong-partner-for-second-1-6gwh-bess-in-germany/",
@@ -3527,6 +4003,17 @@
    "tags": [
     "industry"
    ]
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPTDVfWlUtdzFEYWVJbFd2Mm5Sd0xhVFUtMkJ5ZXRLVkhET1Y4czRTTTBZcmRhZGtveHFiOUJqaVcxYlJ6RDFTZVBaNURCVy1teDFsdmhIY2JDa1pXNXprSmwtdk43aUl0OWF3amxfYzFybHFFQy1NRjhadzRib29LU2FpZ3FWYmtyZVdkV2FXZW5yVkM5ajdHTk9GMFJWVzdmS0E?oc=5",
+   "title": "OpenAI faces harsher demands from lenders, FT reports",
+   "source": "Reuters",
+   "desk": "news",
+   "published": "2026-12-20T12:03:00+00:00",
+   "seen": "2026-12-23T17:20:09+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
   },
   {
    "url": "https://electrek.co/2026/12/19/frances-new-100-mph-electric-sleeper-trains-dont-quit-when-the-cables-end/",
@@ -5155,6 +5642,20 @@
    "via_google": true,
    "ftries": 1,
    "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQRE04VXZScGtCckxiYVRuTjFWbXd3cHdJRWVITWJYb085TzZ4ZEhMQTB5WE5mWGM1U3NuT21tSG9SX2FnRFJicDhCY2FKYmg2UmpHN3pYRVg4eTE2NXI0Sm05NGFYdU8zQ2JoNmprcWlwWkFaOE5hVUoyNzU3VzJNRUJOb09xeVNkXzBkdFZKeGUtZnRxVlYxMWFYdjBMQnY1enUxMHlrdjlyQ2lkNlFaTUcxNW5tSlVrTnZqMXRsTHFVQkVrdGE0cHh6TXlxbnVqZEJUX3N3?oc=5",
+   "title": "China confirms first MERS cases since 2015, with one death",
+   "source": "Reuters",
+   "desk": "news",
+   "published": "2026-12-18T11:56:32+00:00",
+   "seen": "2026-12-23T17:20:09+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true,
+   "tags": [
+    "china"
+   ]
   },
   {
    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOUEQybWRQbHFtcWVMRkNUVUc3OGFHN29oZ01zWk1oX1luVnFVMkVuTHZ4V1FReWlXYlRkNlNZd0NEXzlMcGpZS3FXb2hya2txZlNwcEUwU1M1UVZNcFdyWGNVRHBNbkpFaDhtY2NLLS1hSGszcy1vUFhldEdjNERCc0phc29vOXQzOTZDdHF3VDNubTZZWFNzZlBIQWdOZXVXNnlvbGdzZjN0M2NUd3dscUlsenhZYmpSSDU2dExfMnBWdw?oc=5",
@@ -7132,6 +7633,17 @@
    "fetched": true
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBvVS1xVi1nM1l6YWVLbTlIQy1ldkc5VVRHTnJMSERfMDhuM0oxRkV6Ykw4b0xkLU5sMlFyRHYzbmpjWWVxYmtkU1RtQmQ4elk0WHlubHJR?oc=5",
+   "title": "Trade",
+   "source": "IEA",
+   "desk": "analysis",
+   "published": "2026-12-17T10:48:42+00:00",
+   "seen": "2026-12-23T17:20:09+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOeHdPUnFJeHZjU1NXaHpoYm1BVUZxYkNtR28tQUFXWDVCRHAtOTlTQXZFSXNMWEJwVmY1Z1NTS29wSEtJcThHeDRnRHl5Sm1iQjNQU09Idm15SlgybWZDNXpTNldBdWlYbWxqRS1seTNldHJNWlBIMkw3LUttYlJubzd5alNkdDIxQ213V2lYeTF3cll1YzJ5d0F5VzJNQUJ5NUJNT2VHRl85U0hWdTNjUklVRDR3RG16dTNvX3kwalNfQkpya3RxNHZHNjU?oc=5",
    "title": "Middle East conflict to drive global coal demand to new record high this year, IEA says",
    "source": "Reuters",
@@ -7546,6 +8058,32 @@
    "via_google": true,
    "ftries": 1,
    "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOZzdvd0J3ZjBacmkzd2dxRG4zOVV3bldscmhxcklQclZUX2VwaGJmV3Rtd2QwaVdZOFcxbzNITWNGTlV5TzZpTldaM2NDWjRJVVlVWHprTk1ZeUJFd1RyaFdNbnFob1JWQU5wWU9RcjltS1NiYUlRMFhRR2UybV8xTVEyR3VVY2tIWm80RnotMGFxWUlONlE?oc=5",
+   "title": "Delivery models for renewables-based mini-grids",
+   "source": "IRENA",
+   "desk": "analysis",
+   "published": "2026-12-17T08:00:00+00:00",
+   "seen": "2026-12-23T17:20:09+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQOGd2aThobUtDaGhFV0dHd3U5Vm9rV20xSVFnRGVDS3I5aTlMc01pMTFQYmZpTEhMRTNYSU5QQ3lzMERyUTZVSlVSNS1PZW43dXl6TG05Nm4zODNGODJmaDZSSHdnVmZLalJPbG41bDdJdU96UjVLQ1ZvNmlLZ1RVeGgycnMySUR1UHBqcWFvVXZTNkpmSmlVeVZLNjd0VmRYOTlPbkhqNTJlUUk3TGhja19zTFJseWUtUEl2WTk1dFhWSEZwT0xvdzgyM1lrdw?oc=5",
+   "title": "Four Ways Governments and Industry Can Help Achieve the Global Geothermal Ambition",
+   "source": "IRENA",
+   "desk": "analysis",
+   "published": "2026-12-17T08:00:00+00:00",
+   "seen": "2026-12-23T17:20:09+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true,
+   "tags": [
+    "policy",
+    "power"
+   ]
   },
   {
    "url": "https://www.pv-magazine.com/2026/12/17/japanese-utility-enters-battery-retrofit-market-for-curtailed-solar/",
@@ -9960,510 +10498,6 @@
    "via_google": true,
    "ftries": 1,
    "fetched": true
-  },
-  {
-   "url": "https://electrek.co/2026/12/15/hyundais-next-kona-electric/",
-   "title": "Hyundai’s next Kona could bring back the electric version after all",
-   "source": "Electrek",
-   "desk": "news",
-   "published": "2026-12-15T22:09:00+00:00",
-   "seen": "2026-12-16T01:13:53+00:00",
-   "cats": [
-    "News"
-   ],
-   "description": "Hyundai is skipping the typical mid-cycle refresh and giving the Kona a complete overhaul, with a tougher, more SUV-like design...",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://electrek.co/wp-content/uploads/sites/3/2026/07/Hyundai-new-Kona-leaks.jpeg?quality=82&strip=all&resize=1200,628",
-   "paragraphs": [
-    "Hyundai is skipping the typical mid-cycle refresh and giving the Kona a complete overhaul, with a tougher, more SUV-like design and major tech upgrade inside.",
-    "It’s been nearly four years since Hyundai introduced the second-generation Kona, meaning, like most of its models, the compact SUV was expected to receive a mid-cycle refresh.",
-    "Hyundai is apparently going straight to the third-generation model instead. Earlier this year, early-stage prototypes were spotted in Korea that looked much boxier and more rugged than the current Kona.",
-    "Since then, several test mules have been captured testing in the US, Europe, and other regions, confirming the Kona will adopt a more upright, traditional SUV design similar to the new Santa Fe, Palisade, and Tucson.",
-    "The wider, more powerful design appears to draw inspiration from Hyundai’s off-road Crater Concept, revealed at the LA Auto Show last year.",
-    "Hyundai said the off-road SUV Concept was a preview of the “next evolution” of its Extreme Rugged Terrain (XRT) vehicles, such as the IONIQ 5 XRT and Palisade XRT Pro. Is the Kona next in line to receive the XRT treatment?",
-    "Apparent leaked images from a few months ago revealed a design that looked like a mashup of the Crater Concept and IONIQ 5, with pixelated lighting and a clamshell hood.",
-    "More recently, the third-gen Hyundai Kona, codenamed “SX3,” was spotted disguised in a parking garage in Korea. The images were sent to ShortsCar, revealing the new Kona’s wheel design.",
-    "While earlier reports suggested Hyundai planned to drop the all-electric Kona variant and would only offer gas and hybrid versions, the prototype captured in Korea is expected to be the EV model. However, Hyundai has yet to confirm powertrain or battery specs.",
-    "According to South Korean auto YouTuber WoopaTV (via TheKoreanCarBlog ), Hyundai is expected to launch the new gas and hybrid Kona models in Korea around April 2027, while the electric version will follow around September."
-   ],
-   "lede": "Hyundai is skipping the typical mid-cycle refresh and giving the Kona a complete overhaul, with a tougher, more SUV-like design and major tech upgrade inside."
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMi8wJBVV95cUxQR1R6UDZtVFhON0RWOWk2a1VqU240eGlrc01RRnJCSlFiOHZlbXpzcTViYzN1OVlJVE50MUFPN0dlQnZPdXZlc05vcEozLWxOWnF5V0pfM0hxSDVST3dPdHBzeVNCdjZuV0JTUUs5RWVHZ3NYLW1DbnBoZEZHMU5YOVlnMHhjREJIWTFWMFVINmM0dmN0TkprMmxrWThZcXByNWRLeE55bTBLc3BZMlpRbmFrY3k0b3ktTzRXRjlGLVdTWkRuUXpGNGRvdFF3a1RzbEN0NnJGMWE1X2tBYVFOclBNUDNoUmd0cjYwbzFmd2V6aW15aEh5SE9OQUNMQXFrNlg2YnZBT0p5WGJDUnhvbTNpbFJTWkx1YlhhRHhSV1FQdVVLN3N0cVFJSXctZmg1MUVpdTRVNzVpQjlvUHNuenRpZDhiR0kzN3lBWTh3eVVYMU51d1d0cUVCSTY3dGlleUVBTUptcy12UlU4bFJ0bHgzQQ?oc=5",
-   "title": "Search",
-   "source": "IRENA",
-   "desk": "analysis",
-   "published": "2026-12-15T22:04:02+00:00",
-   "seen": "2026-12-16T12:29:13+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://www.latitudemedia.com/news/open-circuit-the-ai-power-outlook-for-2027-can-clean-energy-keep-up/",
-   "title": "The AI power outlook for 2027: Can clean energy keep up?",
-   "source": "Latitude Media",
-   "desk": "news",
-   "published": "2026-12-15T21:48:51+00:00",
-   "seen": "2026-12-16T01:13:53+00:00",
-   "cats": [
-    "Artificial intelligence",
-    "U.S. market",
-    "AI",
-    "artificial intelligence",
-    "Latitude Intelligence",
-    "outlook",
-    "power"
-   ],
-   "description": "After the hype and the backlash, a look at the numbers behind the AI buildout.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://www.latitudemedia.com/wp-content/uploads/2026/12/Latitude-1920px-32-Image-2026-12-15T164804.419.jpg",
-   "paragraphs": [
-    "For the last few years, data centers have set the terms of development. Now everyone else is setting the terms for them.",
-    "Utilities are writing a whole new class of tariffs. Washington passed a permitting law that makes data centers pay for grid upgrades. And voters across the country are rejecting development.",
-    "This has enormous implications for how we build power: how much, how fast, what kind, and who pays for it.",
-    "In this episode, Stephen sits down with Latitude Media senior reporter Maeve Allsup and Latitude Intelligence research director Nick Zenkin for a conversation on the new terms of power. This discussion was recorded live as part of the Latitude Dispatch series.",
-    "We’ll dig into the gap between signed and reported data center load, how much of the supply gap clean energy can fill, why so few data centers want to be flexible, and how market reforms are shaping up around the country.",
-    "Want to see what’s real in the data center pipeline? Explore Latitude Intelligence, our platform tracking data center load and tariff terms, utility by utility. And catch our next Latitude Dispatch live at latitudemedia.com/events.",
-    "Open Circuit is brought to you by EnergyHub. EnergyHub works with more than 230 utilities to coordinate over 2.6 million DERs and more than 3.6 gigawatts of dispatchable flexibility through a single platform designed to perform when it counts most. See what that looks like at EnergyHub.com.",
-    "Open Circuit is brought to you by Everyday Electric. Everyday Electric simplifies savings at home, helping support a more reliable, affordable grid. Operating the country’s largest residential VPP, it coordinates 6+ GW of capacity across connected products. Learn more at everydayelectric.com.",
-    "Stephen Lacey: As we head into 2027, we’ve got a bunch of countervailing forces that are creating a lot of momentum and a lot of whiplash. Starting with the momentum, utilities have now signed contracts to serve something like 130 gigawatts of new data center load. We’ll get the updated numbers from Nick. That’s from our tracking at Latitude Intelligence. That’s several times what’s running today, and these are not announcements, they’re signed agreements. And the big question is how are we going to power them? There’s still an open question about where the power is going to come from for a lot of these facilities. And we have a lot of future commitments for data centers from AI labs and hyperscalers. So there’s a lot more to come, but there’s also a lot happening on the whiplash side.",
-    "And then on top of all that, we’ve got the permitting bill that should make it easier to build the power plants and pipelines to serve data centers, but it’s also going to require data centers to take on much more financial burden to pay for that grid infrastructure. So forces pulling in every direction. Let’s look at how this is going to play out in the months ahead. Maeve, just a state of play to start, how would you characterize where AI power development stands right now? What are the big storylines for you?"
-   ],
-   "lede": "After the hype and the backlash, a look at the numbers behind the AI buildout.",
-   "tags": [
-    "power"
-   ]
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5NaV9VUldqMExLcE1oWWhpeVM5LWNNdFIwTDQzOWx3UEJBRU1zejVuU0RvM21FcVhiY09KMXBwRXZTSjJqcHZmeS1UQk1FT01fY3RHdU1iOUZXMzJQOElXQmw1OVB3c1pZU1FuSGYtNA?oc=5",
-   "title": "Why This Is a Make or Break Week for Anti-Wildfire Policy",
-   "source": "Heatmap",
-   "desk": "news",
-   "published": "2026-12-15T21:27:23+00:00",
-   "seen": "2026-12-16T12:29:13+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true,
-   "tags": [
-    "policy"
-   ]
-  },
-  {
-   "url": "https://electrek.co/2026/12/15/rivians-r2-just-got-6000-cheaper-and-more-range/",
-   "title": "Rivian’s R2 just got $6,000 cheaper",
-   "source": "Electrek",
-   "desk": "news",
-   "published": "2026-12-15T21:25:56+00:00",
-   "seen": "2026-12-16T01:13:53+00:00",
-   "cats": [
-    "News"
-   ],
-   "description": "Rivian opens orders for its $51,990 R2 Premium, which costs $6,000 less than the Performance and goes farther on a charge.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://electrek.co/wp-content/uploads/sites/3/2026/12/R2-Premium-Exterior1.jpg?quality=82&strip=all&resize=1200,628",
-   "paragraphs": [
-    "Rivian estimates that the single-motor, rear-wheel-drive R2 Premium will get up to 345 miles of range.",
-    "Yes, the rear window rolls all the way down. And yes, you still get the Torch Flashlight that pops out of the driver door. Esker Silver comes standard, with five other color options.",
-    "You also get heated and ventilated front seats, heated rear seats and steering wheel, Birch wood trim, a 975-watt premium sound system with nine speakers, and 20-inch wheels with all-season tires.",
-    "If you’ve ever considered going solar, make it easy by finding a trusted, reliable solar installer near you that offers competitive pricing by checking out EnergySage. It has hundreds of pre-vetted solar installers competing for your business, ensuring you get high-quality solutions and save 20-30% compared to going it alone. Plus, it’s free to use, and you won’t get sales calls until you select an installer and share your phone number with them.",
-    "Your personalized solar quotes are easy to compare online, and you’ll get access to unbiased Energy Advisors to help you every step of the way. Get started here."
-   ],
-   "lede": "Rivian opens orders for its $51,990 R2 Premium, which costs $6,000 less than the Performance and goes farther on a charge.",
-   "tags": [
-    "transport"
-   ]
-  },
-  {
-   "url": "https://electrek.co/2026/12/15/mercedes-amgs-new-electric-suv-images/",
-   "title": "Mercedes-AMG’s new electric SUV is anything but your typical family hauler [Images]",
-   "source": "Electrek",
-   "desk": "news",
-   "published": "2026-12-15T21:02:40+00:00",
-   "seen": "2026-12-16T01:13:53+00:00",
-   "cats": [
-    "News"
-   ],
-   "description": "The new electric Mercedes-AMG GLC 53 packs up to 671 hp, rockets to 60 mph in 3.3 seconds, and even...",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://electrek.co/wp-content/uploads/sites/3/2026/12/Mercedes-AMG-GLC-53-electric-rear.jpeg?quality=82&strip=all&resize=1200,628",
-   "paragraphs": [
-    "The new electric Mercedes-AMG GLC 53 packs up to 671 hp, rockets to 60 mph in 3.3 seconds, and even mimics the sound and feel of a six-cylinder AMG.",
-    "After revealing the AMG version of the electric C-Class last week, Mercedes is giving us our first look at the souped-up AMG GLC SUV.",
-    "The Mercedes-AMG GLC 53 4MATIC EV blends AMG’s signature performance with the versatility of an electric SUV.",
-    "This isn’t your average family hauler. It’s powered by dual electric motors, one at the front and the other at the rear, delivering a combined output of up to 671 horsepower.",
-    "BMW claims the electric SUV can sprint from 0 to 60 mph in just 3.3 seconds, which is about on par with most mainstream sports cars.",
-    "To give it a little more “emotion,” the GLC 53 EV features AMGFORCE Sport+, a multi-sensory driving program that recreates the sounds and feel of an AMG V8 engine.",
-    "The electric SUV also comes with standard AMG Performance 4MATIC fully variable all-wheel drive. By intelligently distributing power between the front and rear axles, the system helps improve traction, handling, and control.",
-    "The rear axle motor is also paired with a two-speed transmission to boost performance and efficiency.",
-    "With AMG RIDE CONTROL+, the suspension system adjusts the ride height, lowering it to improve aerodynamics and stability. At the push of a button, it can be raised to drive over rough surfaces.",
-    "The new electric AMG GLC 53 retains the GLC EV’s overall shape, but swaps the standard face for an AMG grille with vertical struts, an AMG front bumper, and AMG wheels, and adds a roof-edge spoiler and diffuser-style rear bumper."
-   ],
-   "lede": "The new electric Mercedes-AMG GLC 53 packs up to 671 hp, rockets to 60 mph in 3.3 seconds, and even mimics the sound and feel of a six-cylinder AMG."
-  },
-  {
-   "url": "https://www.latitudemedia.com/news/will-2027-be-the-year-of-good-vpp-policy/",
-   "title": "Will 2027 be the year of good VPP policy?",
-   "source": "Latitude Media",
-   "desk": "news",
-   "published": "2026-12-15T20:31:19+00:00",
-   "seen": "2026-12-16T01:13:53+00:00",
-   "cats": [
-    "Grid edge",
-    "Policy",
-    "policy",
-    "state policy",
-    "VPPs"
-   ],
-   "description": "After Democrats swept into state office, there’s now a chance to “amp up the ambitiousness.\"",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://www.latitudemedia.com/wp-content/uploads/2026/12/Latitude-1920px-32-Image-2026-12-15T152938.697.jpg",
-   "paragraphs": [
-    "Virtual power plants notched a handful of big wins this year. Aggregators went all in on deals with data centers; Virginia passed a law requiring utilities to formally consider non-wires alternatives; and, in perhaps the biggest win of all, Congress passed a federal law requiring grid operators to open their markets to distributed energy resources, and on a pretty tight timeline.",
-    "And in 2027, there’s room for more, especially at the state level. Democrats won trifectas in several states, and others have already indicated that they’ll prioritize VPP legislation. There were also Democratic wins on the regulatory side.",
-    "John Farrell, co-director of the Institute for Local Self-Reliance, said the new term “opens the door” for significant movement on VPPs. “We’re going to have a lot of really good energy policy making coming from states [in 2027] given the primacy of affordability and connection to utility bills that we saw in a lot of campaigns,” Farrell said.",
-    "The first place to watch will be states that already had legislation pending, where there’s now a chance to “amp up the ambitiousness,” he explained. Many other states now under Democratic leadership certainly have potential, but are starting from a little further back.",
-    "ILSR tracks and measures already-passed state virtual power plant policies around the country. Under their VPP policy scorecard, published this fall, states receive points for things like a defined compensation mechanism; parity among customer-, third party-, and utility-owned resources; low-income incentives; and access for multiple technology types and customer classes, as well as for multiple third-party aggregators.",
-    "According to their data, which assess existing policy, there’s a long way to go: Many states do not yet have policies at all, and those that do are lacking in several key areas that could hold back deployment and scale. No states received an “A” grade. That said, a handful of states with newly elected Democratic trifectas are already ahead of most of the country, and are poised to progress their VPP leadership in 2027.",
-    "Arizona: Democrats swept through Arizona in November. They not only won a trifecta in the state legislature, but two Democratic challengers also won seats previously held by Republicans on the Arizona Corporation Commission (though Republicans maintain a 3-2 majority).",
-    "ILSR’s ranking puts Arizona’s previous VPP work at a C, which is already better than much of the country. Going forward, ILSR would want to see specific language guaranteeing equal footing for customer-, third party-, and utility-owned resources, plus incentives for low-income participation and a ban on exit fees or penalties for participants.",
-    "Michigan: Michigan’s VPP policy also earned a C in 2026. On the upside, regulators approved the state’s first residential battery VPP, a two-year pilot by DTE and sonnen which launched in October with about 100 homes. Getting to an A grade, however, would require a framework for multiple third-party aggregators to participate, among other things."
-   ],
-   "lede": "After Democrats swept into state office, there’s now a chance to “amp up the ambitiousness.\"",
-   "tags": [
-    "policy",
-    "power"
-   ]
-  },
-  {
-   "url": "https://electrek.co/2026/12/15/this-adorable-new-16k-electric-mini-pickup-truck-is-actually-street-legal/",
-   "title": "This adorable new $16k electric mini pickup truck is actually street legal",
-   "source": "Electrek",
-   "desk": "news",
-   "published": "2026-12-15T19:49:57+00:00",
-   "seen": "2026-12-16T01:13:53+00:00",
-   "cats": [
-    "News"
-   ],
-   "description": "The team behind the most adorable electric microcar in the world, the Microlino, is back with another can’t-miss tiny EV....",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://electrek.co/wp-content/uploads/sites/3/2026/12/microverdi-mini-truck-header-1-1.jpg?quality=82&strip=all&resize=1200,628",
-   "paragraphs": [
-    "The team behind the most adorable electric microcar in the world, the Microlino, is back with another can’t-miss tiny EV. This time though, they’re focused squarely on utility. Meet the Microverdi – the smallest electric truck and SUV you’ve ever seen!",
-    "The Microverdi is essentially Micro’s take on a tiny electric off-roader, but its clever modular design means it can transform into several different vehicles.",
-    "There’s a fully enclosed Hard Top version, a fabric Soft Top, an open-air Buggy, and – my personal favorite – the Pickup version with an enclosed cab and an open cargo bed.",
-    "Better yet, these aren’t necessarily separate vehicles. Because they share the same underlying structure, Micro says owners will be able to change configurations after purchase. You could theoretically run your Microverdi as a closed SUV during the winter, then turn it into a pickup or open-air buggy when summer rolls around.",
-    "And of course, each one is designed to be street legal, at least in the vehicle’s home market of Europe.",
-    "There will actually be two different performance levels, depending on how much “car” you want out of your microcar.",
-    "The L6e version will be limited to 45 km/h (28 mph), making it similar to other European light quadricycles and allowing it to be driven with a moped license in many countries.",
-    "But the more interesting L7e version bumps the top speed all the way up to 90 km/h (56 mph). That makes the Microverdi much more useful beyond dense city centers, while still keeping its dimensions hilariously small. Rear-wheel drive will be standard, while Micro is also working toward four-wheel drive for the more powerful L7e.",
-    "And I do mean small. The initial two-seater measures just under three meters (9.8 feet) long. A later 2+2 version stretches the wheelbase by 30 cm, bringing total length to around 3.3 meters (10.8 feet).",
-    "That’s part of what makes the pickup version so wonderfully absurd. It has the basic silhouette of a rugged little work truck, yet its entire length is shorter than plenty of normal cars."
-   ],
-   "lede": "The team behind the most adorable electric microcar in the world, the Microlino, is back with another can’t-miss tiny EV. This time though, they’re focused squarely on utility.",
-   "tags": [
-    "power",
-    "transport"
-   ]
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiN0FVX3lxTE1GWFVCcGlrZjF3NERYTkx0LTNJbmZBOC14ZF96NmJYRWxWb3BmWVRqRTJrSlhCYjQ?oc=5",
-   "title": "- IEA",
-   "source": "IEA",
-   "desk": "analysis",
-   "published": "2026-12-15T19:19:48+00:00",
-   "seen": "2026-12-16T21:45:35+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://www.utilitydive.com/news/energy-storage-up-prices-down-in-q3-woodmacacp/885952/",
-   "title": "Energy storage up, prices down in Q3: WoodMac/ACP",
-   "source": "Utility Dive",
-   "desk": "news",
-   "published": "2026-12-15T19:19:27+00:00",
-   "seen": "2026-12-16T01:13:53+00:00",
-   "description": "Average pricing for utility-scale energy storage systems fell from $938/kW in Q3 2025 to $857/kW in Q3 2026, a year-over-year decline of 9%. But it’s unclear whether the pattern will hold for much longer.",
-   "ftries": 3,
-   "lede": "Average pricing for utility-scale energy storage systems fell from $938/kW in Q3 2025 to $857/kW in Q3 2026, a year-over-year decline of 9%. But it’s unclear whether the pattern will hold for much longer.",
-   "tags": [
-    "power"
-   ]
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPSDNSN3pyNzZqWE9oVERpUEt0OFpvRTVKQk00dlFJQUI1UW1IRy1IWmJCSkVsRTZVMnhxak1ZNGpDMk1QbkV3cWF3VEF3elBGcmhMaExsSWpZaHlBblJTLTBlVkNWeFFqSzlScWVhTFg2ckNiLVhtYkNfWGtMZ3dkTy1yYnQ?oc=5",
-   "title": "Westminster on collision course with devolved governments over EV targets",
-   "source": "Financial Times",
-   "desk": "news",
-   "published": "2026-12-15T19:17:02+00:00",
-   "seen": "2026-12-16T12:29:13+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true,
-   "tags": [
-    "policy",
-    "transport"
-   ]
-  },
-  {
-   "url": "https://electrek.co/2026/12/15/bmws-new-i3-touring-leaks-patent-filing/",
-   "title": "BMW’s new i3 Touring leaks in a patent filing",
-   "source": "Electrek",
-   "desk": "news",
-   "published": "2026-12-15T19:06:26+00:00",
-   "seen": "2026-12-16T01:13:53+00:00",
-   "cats": [
-    "News"
-   ],
-   "description": "Looking for your next luxury wagon? BMW is preparing to launch the i3 Touring, the wagon version of the new...",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://electrek.co/wp-content/uploads/sites/3/2026/12/BMW-i3-Touring-patent-design.jpg?quality=82&strip=all&resize=1200,628",
-   "paragraphs": [
-    "Looking for your next luxury wagon? BMW is preparing to launch the i3 Touring, the wagon version of the new i3. BMW’s new patent filing reveals a good look at what’s coming.",
-    "We knew it was coming. After unveiling the new i3 earlier this year, BMW previewed an upcoming Touring version, briefly teasing a shadowy wagon tail-end",
-    "Over the past few months, several prototypes have been captured testing around the Nürburgring in light camouflage, giving us a sneak peek of the electric wagon.",
-    "It retains the i3’s updated Neue Klasse design, with the same headlights, front end, and slim, horizontal kidney grille. But, as expected, the biggest change comes in the rear, where the i3 Touring swaps the sedan back end for a wagon.",
-    "New design patent filings published last week by China’s National Intellectual Property Administration (via CocheSpias) appear to show the production shape of the upcoming BMW i3 Touring.",
-    "The Touring version is expected to use the same Neue Klasse platform with BMW’s Gen6 eDrive and batteries as the standard i3.",
-    "BMW’s new i3 uses a 108.7 kWh battery that delivers an EPA range of up to 468 miles and a WLTP range of 566 miles (912 km), making it among the longest-range EVs in both markets.",
-    "Thanks to its larger rear end, the Touring variant will likely sacrifice some range for added interior space.",
-    "Inside, the electric wagon will adopt the same updated Neue Klasse cabin design as the standard i3 and iX3 SUV.",
-    "The setup includes BMW’s new Panoramic Vision, a full-length display spanning the base of the windshield, and a 17.9″ central infotainment screen running the latest Operating System X. There’s also an optional BMW 3D Head-Up Display."
-   ],
-   "lede": "Looking for your next luxury wagon? BMW is preparing to launch the i3 Touring, the wagon version of the new i3."
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNdUdzd0xBT2h3UW01YmZXeTdydi1MMHdyYVQxOUZZYW8tcDBPbWZXSmZKRVM3Tk5vYjRXalNxZTFqZk1nZkxBWGJpeVQwLVB4YWIyTEtJNF9Od2VRLXRfZDVnUDhrTFR6aTBidjB6ZGRIaHBJekNzM1Mzb290djR4Um1DcE9BVUFQX0lOdm16WXp0SmhtQm82TmFGdmtMWF9tUkE?oc=5",
-   "title": "BP flags up to $4 billion in share buybacks, likely from end-2027",
-   "source": "Reuters",
-   "desk": "news",
-   "published": "2026-12-15T18:49:53+00:00",
-   "seen": "2026-12-16T12:29:13+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNb3ZOdUpOQThQN2gzSEFfOU1LeXRQYTc1UE9CcEw1Sk13RGo4UHNmeFpWOHRmYVV1S3FWM0I0YzJQUXRtMXFxbmJnY1BKZzRuNENDUi1zSFF2QTVVOEhpNzU0TFZSNjd6X3Buc0ZERUJ0RmJNNFdhanlxN1R2SUxDenRHdi1Xc3A3SkQwZ3B0XzNDeXA5NTd2NUJLMGdCLWNnUGVZ?oc=5",
-   "title": "Transmission networks investment by provider, 2021-2025",
-   "source": "IEA",
-   "desk": "analysis",
-   "published": "2026-12-15T18:39:37+00:00",
-   "seen": "2026-12-16T12:29:13+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true,
-   "tags": [
-    "power"
-   ]
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPeVBUYWFSUE05cGNHQmdkT3pvOGV1ZlpUSXZFQThwek9aa19XbS1aNjJqMmJzbmRnZnhOQXBVNGtyaC1IaVJpTTBjbDRmbl95NXFYaW5HYXpvWlhHSnliNzlVUGxJRDVGcmI5eDJJWHd0Si1lX0w1eDFiUjBjRmN4Q2plOTRZYy1WWFhkdFB5NEVUamx6T1pOTjRlNE1ZOU1MZHpfU0V6bDAzZ29qM21OQWk5U00?oc=5",
-   "title": "GM reshuffles top brass, names Reuss vice chair and Anderson president",
-   "source": "Reuters",
-   "desk": "news",
-   "published": "2026-12-15T18:18:38+00:00",
-   "seen": "2026-12-16T01:13:53+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPMi1qTUp0OENpRk1hdDdWQmJncnM4VVdFRlhzWkhMNm1hVVM2UzlaZFNMdTNJN3RsM19ETUl2a2lEd2NtejFVS0VSbHNrV29fY2JMb0hQSkVGZVFhQzRZbHRReUFacFNKZ05QbGh4bUd4bUNkbzVrekJfSXZQczA0WXBNSVpRT2w3eUhUZkNJMnE4emVVT04zSmd2TUNwMFJtQ1BTXzRaWQ?oc=5",
-   "title": "Ember co-founder Dave Jones steps back to start battery company",
-   "source": "Ember",
-   "desk": "analysis",
-   "published": "2026-12-15T17:59:36+00:00",
-   "seen": "2026-12-16T01:13:53+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1nckJkRkYyTWQ2UzJMdTh0NFVLTkJmLTNVUjlYQ3lZWDNhY2xKcGYta0hieWhiV0NhaGk4UW5weDQ4LUhzbTNYOV9faV9OTWZXakthQjg5eU1pVkxLYk1IMU9QYw?oc=5",
-   "title": "Cadillac’s EV Renaissance",
-   "source": "Heatmap",
-   "desk": "news",
-   "published": "2026-12-15T17:52:54+00:00",
-   "seen": "2026-12-16T01:13:53+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true,
-   "tags": [
-    "transport"
-   ]
-  },
-  {
-   "url": "https://www.utilitydive.com/news/what-a-hydrogen-storage-project-taught-us-about-community-engagement-kit-c/875508/",
-   "title": "What a hydrogen storage project taught us about community engagement: Kit Carson CEO",
-   "source": "Utility Dive",
-   "desk": "news",
-   "published": "2026-12-15T17:32:10+00:00",
-   "seen": "2026-12-16T01:13:53+00:00",
-   "description": "Utilities have a responsibility to not only address specific questions but to understand the concerns behind them, writes Kit Carson Electric Cooperative CEO Luis A. Reyes Jr. A technically accurate presentation can still fall short.",
-   "ftries": 3,
-   "lede": "Utilities have a responsibility to not only address specific questions but to understand the concerns behind them, writes Kit Carson Electric Cooperative CEO Luis A. Reyes Jr. A technically accurate presentation can still fall short.",
-   "tags": [
-    "industry",
-    "power"
-   ]
-  },
-  {
-   "url": "https://electrek.co/2026/12/15/byds-electric-gt-nearly-outsold-luxury-rivals-2026-sales-targets-in-one-day/",
-   "title": "BYD’s electric GT nearly outsold luxury rivals’ 2026 sales targets in one day",
-   "source": "Electrek",
-   "desk": "news",
-   "published": "2026-12-15T17:28:30+00:00",
-   "seen": "2026-12-16T01:13:53+00:00",
-   "cats": [
-    "News"
-   ],
-   "description": "BYD’s Denza Z9 GT has been China’s most popular NEV luxury GT for seven months straight, and is now rolling...",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://electrek.co/wp-content/uploads/sites/3/2026/10/BYD-Denza-Z9-GT-update-2027.jpeg?quality=82&strip=all&resize=1200,628",
-   "paragraphs": [
-    "BYD’s Denza Z9 GT has been China’s most popular NEV luxury GT for seven months straight, and is now rolling out in major auto markets like Europe, the UK, India, and most recently, Australia, where it’s already looking like a hit.",
-    "The new Denza Z9 GT first went on sale in China in March 2026 as one of the first vehicles to debut with BYD’s second-generation Blade Batteries and 5-minute Flash Charging technology.",
-    "Since it hit the market, the Denza Z9 GT has been topping China’s new energy vehicle (NEV) luxury GT sales charts for seven consecutive months through October.",
-    "BYD’s luxury GT is now rolling out in global markets, including Europe, the UK, Thailand, India, and Malaysia.",
-    "Even more impressive, that’s about what the Mercedes S-Class and BMW 7 Series are projected to sell in Australia for the entire year.",
-    "Based on BYD’s e3 platform, the Denza Z9 GT uses three electric motors, one mounted on the front and two in the rear, delivering a combined 1,140 hp (850 kW) and 892 ft-lb (1,210 Nm) of torque. Denza said the setup enables it to accelerate from 0 to 62 mph (0 to 100 km/h) in just 2.7 seconds.",
-    "Underpinned by a 1,000-volt electric architecture, the Z9 GT supports BYD’s ultra-fast Flash Charging, enabling it to charge from 10% to 80% in just five minutes. A full recharge, or going from 10% to 97%, takes just nine minutes.",
-    "The Denza Z9 GT uses a 122.5 kWh BYD Blade Battery 2.0 (second-generation), providing a WLTP range of up to 373 miles (600 km).",
-    "In Europe and the UK, Denza’s luxury electric GT has a WLTP driving range of up to 372 miles (599 km).",
-    "Measuring 5,195 mm long, 1,990 mm wide, and 1,480 mm high, with a 3,125 mm wheelbase, the Denza Z9 GT is about the same size as the Mercedes S-Class and BMW 7 Series, but with a grand-touring rear end."
-   ],
-   "lede": "BYD’s Denza Z9 GT has been China’s most popular NEV luxury GT for seven months straight, and is now rolling out in major auto markets like Europe, the UK, India, and most recently, Australia, where it’s already looking like a hit.",
-   "tags": [
-    "china",
-    "transport"
-   ]
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOT1R3UmtoWFowZFZxWGNhSUh1MmRFeXBfeXFKLWpmaDVwUFc5ZDA1eFd0cy1RSjBHclptZjhuSGI2U2JmRTlCSXUzM1YtNGpTYWlrZ1V6dmZQVVotM2UyRHZBa3hPSmk1Q1dKUGYyMVh5b0JRWVloRFM3MjFHX3VOR3ExY05SQW5WVVNrS0c2aS05aTFRLVNtMGwzY0ZhVWtWelNneTFYZWpsUklLWnBjdmVn?oc=5",
-   "title": "Morgan Stanley, Goldman Data Center Debt Fees Top Energy Deals",
-   "source": "Bloomberg",
-   "desk": "news",
-   "published": "2026-12-15T17:11:03+00:00",
-   "seen": "2026-12-16T21:45:35+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true,
-   "tags": [
-    "power"
-   ]
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPamhKV3VZdDBCemVHTlotaUhqbmNrekFqTjF1Z1gyUnRkZHZTdlBwVlQwdHVJT1RueUFxajl0T0w4SGwyVTVaVjBLa1Y3Smg2eDRXR1V1Q0JaNkoycEUwTmRtNFE0ZGxTY0x0cmN2Mk9lRUFKc2h5ZlBQN3ROc3Vzb2VweVNqZGZsSTk2aUM0YV9rN3dUbWZJU21fTFJIcFFLUThaS1Y1cnJpemJCeV9PUEdoelY0MmZCQVN0UXJ4SlJiZw?oc=5",
-   "title": "European Parliament backs easing car CO2 emissions targets",
-   "source": "Reuters",
-   "desk": "news",
-   "published": "2026-12-15T17:10:41+00:00",
-   "seen": "2026-12-17T21:15:06+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNaUlsUDlmRnZtb3lVQlFnMkRuZk9xd1k0OUNvYnFtNUl6VGhRb2U0WWhDRGpnVHhhRnFEY2hpcE1WVHBNbGtUeE9FTHFOUHBublBRaVoxOFc1aFI5QWFuWlhRTE1CUDZfYTFfSGZiek9iNWdyeW1qVzRkRWJrNG1QRTJmVUVudmVtLVU0aC1qT0R3UXZzQ1o2VEhFcWNUSHkyaHR4azdUMjRVT2MxeFZkcURMbVllM1V2TTAzdWxVNURQbFg4eEtnbQ?oc=5",
-   "title": "European Commission proposes new recycling rules to boost industry, security",
-   "source": "Reuters",
-   "desk": "news",
-   "published": "2026-12-15T17:10:11+00:00",
-   "seen": "2026-12-19T07:58:22+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true,
-   "tags": [
-    "policy"
-   ]
-  },
-  {
-   "url": "https://www.latitudemedia.com/news/the-missing-piece-of-battery-storage/",
-   "title": "The missing piece of battery storage",
-   "source": "Latitude Media",
-   "desk": "news",
-   "published": "2026-12-15T17:00:21+00:00",
-   "seen": "2026-12-16T01:13:53+00:00",
-   "cats": [
-    "Energy storage",
-    "batteries",
-    "battery storage",
-    "energy storage",
-    "Valo"
-   ],
-   "description": "Valo CEO Peter Fath on where the value is shifting in the storage industry.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://www.latitudemedia.com/wp-content/uploads/2026/12/Latitude-1920px-32-Image-2026-12-15T115711.632.jpg",
-   "paragraphs": [
-    "The energy storage market is surging around the world. In 2025, we could see 188 gigawatts of storage, a 45% increase over last year.",
-    "But the battery cell is now a commodity. As projects get bigger and grid requirements get more demanding, the value comes from everything around the cell: the power electronics, software, engineering, and service work to ensure it performs reliably.",
-    "Peter Fath has spent decades building the pieces of the energy transition that others overlooked. He helped engineer some of Germany’s first solar factories, and later turned to the hardware for battery storage.",
-    "Today, Peter is the CEO of Valo, a joint venture between RCT Solutions and Wärtsilä. In this episode, Peter sits down with Stephen Lacey to talk about his path from solar to batteries, and why he believes that integration — not the battery itself — is the most important driver.",
-    "They explore how Australian utilities are replacing coal plants with batteries, why Europe’s storage market is growing slower than it should, and how data centers are shaping demand in the U.S.",
-    "This episode was produced in partnership with Valo. Valo is a global integrator of utility-scale battery storage, jointly owned by Wärtsilä and RCT Solutions, with more than 20 gigawatt-hours of projects across Australia, Europe, Asia, and the Americas. Learn more."
-   ],
-   "lede": "Valo CEO Peter Fath on where the value is shifting in the storage industry.",
-   "tags": [
-    "power"
-   ]
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5fOVZYMkptLWx2a0VzRF9LdjVQOUtHVTBER0g3QWtCQ2ZnSGxQTTFURVpoNnU0aVc0a21wSEdQazBzNll2dVRKbFNn?oc=5",
-   "title": "Ric O’Connell",
-   "source": "Heatmap",
-   "desk": "news",
-   "published": "2026-12-15T16:28:07+00:00",
-   "seen": "2026-12-16T01:13:53+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5ZSENpbzV0MkhkeWU1cjhFclJPZC1vUk82d0ZScUdxdGp4Q0xIdDF2T3I5aHZMMUVFelZsYmZsZG54ZWVQWXhaTERmUGtxQQ?oc=5",
-   "title": "Kasparas Spokas",
-   "source": "Heatmap",
-   "desk": "news",
-   "published": "2026-12-15T16:28:05+00:00",
-   "seen": "2026-12-16T01:13:53+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1PTWMybzhjU0VzZkt0VUhJS204NE1jbUVZekN0QjJveF9KTjdnOEs5TVM5SVhBeV92SUozOVA4REVtTnpDTWd2aGF3?oc=5",
-   "title": "Wilson Ricks",
-   "source": "Heatmap",
-   "desk": "news",
-   "published": "2026-12-15T16:28:01+00:00",
-   "seen": "2026-12-16T12:29:13+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE43clY2Q3Q5QXFjM1BYSGZHb2p3TG03QWplZXBHM3BxS2ZKS25uYVcwWHJEMkh6RDZ3N181VmdRQVJsZXVoZlNuVUloT0R2dlI3b1pFakkwTVBMUVgzUTFZUU5JQVQxVVU?oc=5",
-   "title": "The Grid Revolution Is Here",
-   "source": "Heatmap",
-   "desk": "news",
-   "published": "2026-12-15T16:27:54+00:00",
-   "seen": "2026-12-16T12:29:13+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true,
-   "tags": [
-    "power"
-   ]
   }
  ],
  "dropped": []
