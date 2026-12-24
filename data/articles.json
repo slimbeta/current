@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T18:45:35+00:00",
+ "updated": "2026-12-24T23:28:00+00:00",
  "briefing": {
   "headline": "Solar, the grid and clean-energy finance",
   "period": "Dec 18–24",
@@ -44,6 +44,65 @@
   ]
  },
  "articles": [
+  {
+   "url": "https://electrek.co/2026/12/24/give-your-parents-bluetti-backup-power-this-christmas-and-yourself-peace-of-mind/",
+   "title": "Give your parents BLUETTI backup power this Christmas",
+   "source": "Electrek",
+   "desk": "news",
+   "published": "2026-12-24T23:00:00+00:00",
+   "seen": "2026-12-24T23:28:00+00:00",
+   "cats": [
+    "News"
+   ],
+   "description": "Give your parents peace of mind this winter with BLUETTI portable power stations for power outages, available at Canadian Tire.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://electrek.co/wp-content/uploads/sites/3/2026/12/CTC1.jpg?quality=82&strip=all&resize=1200,628",
+   "paragraphs": [
+    "If your parents have ever called to tell you the power’s out and then promptly gotten off the phone to save their battery, then they gave you a pretty good clue about what to give them for Christmas.",
+    "A BLUETTI portable power station can keep their phones charged, a lamp on, and, depending on which model you choose, even the fridge running. And if you’re a province away when an ice storm hits, hearing, “We’re fine, we’re watching the hockey game,” is a whole lot more reassuring than, “I’m down to 5%.”",
+    "BLUETTI portable power stations are now available at Canadian Tire stores across Canada, including the Premium 100 V2, which is exclusive to Canadian Tire in the Canadian market. including one available only in Canada. They run quietly on battery power, so your parents can use one right in the living room. There’s no gasoline to buy, no exhaust, and no need to bundle up and head outside to get it going.",
+    "If it’s a reading lamp and a couple of phones, you can go pretty small. The BLUETTI Premium 20C has two standard AC outlets and three USB ports. So Mom can plug in the lamp, and Dad can plug in the radio, and they’ve still got room to charge both phones. It stores 204.8 watt-hours (Wh) of energy and delivers up to 300 watts (W) of power.",
+    "Why do both numbers matter? Watt-hours give you an idea of how long the battery will last. Watts tell you how much you can plug in and run at once. The more power those devices draw, the faster they’ll drain it.",
+    "The Premium 30 V2 bumps up the capacity to 320 Wh and doubles the output to 600 W. It has two USB-C ports, so your parents can charge a compatible laptop and phone at the same time. And at 4.3 kg (9.5 pounds), it’s a good pick if they’d like to carry it from the living room to the bedroom at night.",
+    "If they’d like to catch that hockey game, take a look at the AC70P. With 864 Wh of storage and 1,000 W of output, it can power a TV, modem, and wifi router together, provided their internet service is still up. There’s also a wireless charging pad on top for a compatible phone.",
+    "The BLUETTI Premium 100 V2, a Canadian Tire exclusive in Canada, is a good place to start if keeping the groceries cold is high on your parents’ list.",
+    "It stores 1,024 Wh, and its four AC outlets deliver up to 1,800 W in total. If you’ve seen the 2,000 W figure, that’s the maximum combined output across its AC and DC ports.",
+    "One thing to check before you buy is how much power their fridge needs when the compressor kicks on. That can be quite a bit higher than its running wattage. Check both figures against the power station’s ratings."
+   ],
+   "lede": "Give your parents peace of mind this winter with BLUETTI portable power stations for power outages, available at Canadian Tire."
+  },
+  {
+   "url": "https://electrek.co/2026/12/24/one-of-the-us-largest-solar-farms-just-added-2-million-panels-mammoth/",
+   "title": "One of the US’s largest solar farms just added 2 million panels",
+   "source": "Electrek",
+   "desk": "news",
+   "published": "2026-12-24T22:31:06+00:00",
+   "seen": "2026-12-24T23:28:00+00:00",
+   "cats": [
+    "News"
+   ],
+   "description": "Indiana’s Mammoth Solar has added 900 MW of capacity and 2 million solar panels, making it one of the largest solar farms in the US.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://electrek.co/wp-content/uploads/sites/3/2026/12/Mammoth-Solar_5-1.jpg?quality=82&strip=all&resize=1200,628",
+   "paragraphs": [
+    "Indiana’s Mammoth Solar has added another 900 megawatts (MW) of solar capacity, bringing the giant solar farm to 1.3 gigawatts (GW).",
+    "Bechtel announced on December 22 that it’s “substantially completed” construction of the final three phases of Philadelphia-based Doral Renewables’ Mammoth Solar in northern Indiana’s Starke and Pulaski counties.",
+    "The three phases alone – Mammoth South, Mammoth Central I, and Mammoth Central II – will generate enough electricity to power around 200,000 US homes.",
+    "The first phase, the 400 MW Mammoth North, first came online in October 2024 and became commercially operational in March 2026. That made it Indiana’s largest solar farm in its own right.",
+    "American Electric Power subsidiary AEP Energy signed a long-term power purchase agreement with Doral in 2021 to buy the electricity generated by Mammoth North.",
+    "To give you an idea of the sheer scale of this solar farm, Bechtel’s crews installed around 2 million solar panels across the final three phases in just 18 months. At their peak, they installed 20,000 solar panels in a single day.",
+    "Construction created up to 1,600 union jobs, and roughly 90% of the workers were Indiana residents. More than a quarter of those jobs were apprenticeships.",
+    "And there’s going to be a whole lot of farming going on among all those solar panels, too.",
+    "Doral Renewables says it’s working with Purdue University on an agrivoltaics partnership, and looking to grow specialty crops and graze both sheep and cattle across the newly built sections of Mammoth Solar.",
+    "More than 65 families lease land to Doral for Mammoth Solar, which began in 2019 as a grassroots project."
+   ],
+   "lede": "Indiana’s Mammoth Solar has added 900 MW of capacity and 2 million solar panels, making it one of the largest solar farms in the US.",
+   "tags": [
+    "power"
+   ]
+  },
   {
    "url": "https://electrek.co/2026/12/24/hyundai-ioniq-p-ev-spotted-big-screen-high-tech-cabin/",
    "title": "Hyundai’s new IONIQ P EV spotted with a big screen and a high-tech cabin [Video]",
@@ -159,6 +218,17 @@
    ]
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPYmxQZHRjZEJzTGs2dVpZTHlySXZrZ3JYalFOV2dXcEFYVVVTUDZSNFZKZkpXVlllRTNGdUY4R1pQbHB1NV9FdXhpQW4yYkFmaVVmaTVCcU56bGliejV3N25ldlMyMlN2azlXYlJOOEtPc19rMVY5X2owbTljcjV5R0dSOUlzV2t2ejl4VWppamtqLUdXVzJhLW5RODJ2V3pER19IWWZXME5rWjA0emd5eUpIUjdqWkFvVUZhbWZUaldVLThfTWc?oc=5",
+   "title": "Imperial provisionally backs 'final' $38.5 billion Altria, Japan Tobacco takeover offer",
+   "source": "Reuters",
+   "desk": "news",
+   "published": "2026-12-24T15:13:04+00:00",
+   "seen": "2026-12-24T23:28:00+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://www.utilitydive.com/news/doe-draft-rules-for-foreign-grid-parts-avoid-blanket-restrictions-lack-det/886777/",
    "title": "DOE foreign grid equipment draft rules avoid blanket bans but lack detail",
    "source": "Utility Dive",
@@ -166,7 +236,7 @@
    "published": "2026-12-24T14:52:44+00:00",
    "seen": "2026-12-24T18:45:35+00:00",
    "description": "One attorney called the proposal “half-baked.” The National Electrical Manufacturers Association said “it’s clear the details will really matter” in the final rule. The largest trade group for investor-owned utilities said it is reviewing the proposal.",
-   "ftries": 1,
+   "ftries": 2,
    "lede": "One attorney called the proposal “half-baked.” The National Electrical Manufacturers Association said “it’s clear the details will really matter” in the final rule.",
    "tags": [
     "industry",
@@ -239,6 +309,17 @@
    "tags": [
     "power"
    ]
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQWTFtYWlsaVlSR2xuMm55NmRmRkxrUDhoRjU0czV3ODIzM25IVVNxZU1HUDhxOXJYQmRtdV96QUE3WDU1ODVSSDFiU3VwN0J1c1JtWTNjV2FlZGN6WjZwb3V4dko0eF9nTWE0QWpUQmIzWGlLWS00WUtRTXJBOE01dFcwWHp6MGRqS0tNQXBOdS1fLTJ6aVV5UUNCZTk1TjFNVXp4TElrRWJnZGFHdUc5aTVKQm1rc2VGNlE?oc=5",
+   "title": "Ares to acquire XPLR Infrastructure's public units for about $1 billion",
+   "source": "Reuters",
+   "desk": "news",
+   "published": "2026-12-24T14:07:54+00:00",
+   "seen": "2026-12-24T23:28:00+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
   },
   {
    "url": "https://www.latitudemedia.com/news/every-renewable-energy-law-needs-to-be-rewritten/",
@@ -647,7 +728,7 @@
     "battery"
    ],
    "description": "Stephan Rohr, Founder and Co-CEO of TWAICE, discusses how the industry's approach to battery analytics is changing, as part of our annual Year in Review series.",
-   "ftries": 2,
+   "ftries": 3,
    "lede": "Stephan Rohr, Founder and Co-CEO of TWAICE, discusses how the industry's approach to battery analytics is changing, as part of our annual Year in Review series.",
    "tags": [
     "power"
@@ -671,7 +752,7 @@
     "ldes"
    ],
    "description": "It’s Part 2 in our full recap of Energy-Storage.news Guest Blogs, covering the second half of 2026.",
-   "ftries": 2,
+   "ftries": 3,
    "lede": "It’s Part 2 in our full recap of Energy-Storage.news Guest Blogs, covering the second half of 2026.",
    "tags": [
     "power"
@@ -751,7 +832,7 @@
     "thailand"
    ],
    "description": "Major Chinese energy storage players Hithium and Rept Battero have announced deals that advance their position in markets across Asia.",
-   "ftries": 2,
+   "ftries": 3,
    "lede": "Major Chinese energy storage players Hithium and Rept Battero have announced deals that advance their position in markets across Asia.",
    "tags": [
     "china",
@@ -785,6 +866,17 @@
    "tags": [
     "power"
    ]
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNZm5aWmFfTzhsQ3hHQXJZZndaZDNhMHZua0ppQW5XVl9qTEhCWkRPSExtcExaN1ZkdHNPR0libDk1bjlZZE9zaUk1NXlMOXVCUW9hTHl6WjlKYlptT0ZHckhMeXloS1Y3QzNnYWtvSTNtVFNWVUd6Z2Fqd3BRTkZaeXhmZGM?oc=5",
+   "title": "Climate change cost London’s economy £2.5bn this summer",
+   "source": "Financial Times",
+   "desk": "news",
+   "published": "2026-12-24T05:00:09+00:00",
+   "seen": "2026-12-24T23:28:00+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
   },
   {
    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQOGJQRmV4VjJRMEJrZnB6ektia09mR0lnOGVWZ2tPNk1mR3I5QzYxdGppbmdCbV9GV1VnTVYtYVkxNmhvSmI3Q2Z4NnFWYTNXUDRzN3lmZDQ3anJqdnRfQUo4bjZ2RjhTbzRyUWNBYTNLTWpXMUF1eGxfaFRjWVBVc0s1TUpHLU0tMjB2ZDlTZFQtNWRRT09ucDZVQ0k2Y1JtdHBUUXVjclE1SVp0dmlJaXZaQQ?oc=5",
@@ -857,6 +949,17 @@
     "china",
     "transport"
    ]
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQUHoxNGF2TlJ4OFdwdllLTlBIRTY5cjhXSTBjUlRFLTlYTi1BT3hRSlF5aEZrQjBCU25mY2UxSXZoUklvcUktS0QxZGpiWGRKVE9GQjVqTnA3RUhBdmpCbV9JYU5DOWZvOGlFVEV0VHdXV3FPVHFpQ1owQlRCQzh2ZDYxcEpoLWZ2Y2RJYnZJQmJpaTRSd0t1N2xhajltcVVVcDVsVw?oc=5",
+   "title": "Cable One Delisted From NYSE Due to Low Share Price",
+   "source": "Bloomberg",
+   "desk": "news",
+   "published": "2026-12-23T23:26:36+00:00",
+   "seen": "2026-12-24T23:28:00+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
   },
   {
    "url": "https://electrek.co/2026/12/23/sweden-has-a-clever-way-to-get-more-solar-power-when-the-sun-is-low/",
@@ -1349,6 +1452,20 @@
    ]
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOTW5KQnVLcjR5dUtqcm51VE55bVRtX20zckpVOHVQRTlLYTFTaEs4Ul9CYVJtSjhiUnFNTFNiSk9zdU05UEllblRJYVB5NWRuWkxPVnk2QW91VXozY0lhWFJYWUNrUjhHaXk3ZGZfMlhTWVVITjZlVE1xbFlvcUJZM2g0VlE?oc=5",
+   "title": "UK appoints diplomat Alex Ellis to lead EU reset",
+   "source": "Financial Times",
+   "desk": "news",
+   "published": "2026-12-23T14:00:06+00:00",
+   "seen": "2026-12-24T23:28:00+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true,
+   "tags": [
+    "policy"
+   ]
+  },
+  {
    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNX2RiSlRXWnpEU3BRMW1tc1B6T3BWWTRXc1dHX3ZORXhaR3UtWDFySjk4QklCSzRLWHRuZkNVWkplYXVvaWlnUnIyd05xYVR1U256X3pLLUpqM3RmcE1mZWFrSnlqR2NwMkVnaHdUTWN4SDBaN3FjZmUwdjlwT2hVSTNyMnZWd3dyeEtyQ3oxUnZ3VHRuekNHaldUaTllZEN5TWp5dXhlUHhrUWZ4VGhhOUg2Ujk?oc=5",
    "title": "Abu Dhabi’s IRH to Invest $1.25 Billion in Essar Energy Business",
    "source": "Bloomberg",
@@ -1517,7 +1634,7 @@
    "published": "2026-12-23T12:50:43+00:00",
    "seen": "2026-12-24T18:45:35+00:00",
    "description": "The grid operator had signaled that it expected to miss its targets, but the size of the gap was a surprise to some. Total supply cleared was about 7 GW lower than the previous auction, it said.",
-   "ftries": 1,
+   "ftries": 2,
    "lede": "The grid operator had signaled that it expected to miss its targets, but the size of the gap was a surprise to some. Total supply cleared was about 7 GW lower than the previous auction, it said.",
    "tags": [
     "policy",
@@ -1534,6 +1651,20 @@
    "via_google": true,
    "ftries": 1,
    "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxONFpiZUFkbW5RcXRJME9reExyY1FNTlpOSmdGVDg1bElLTlZtM2JocE5URUpuZmNSWmo3ZXZvbUdvNExZbjYwZzRIbm1ZelpCSWRJV0JORUJMOEpkNzhIYTRkZDBfZTdBT2VZd2JJN25oQXh2aWY5X05HT3NiTVVmeHhCbFpIVDFuaVpYSA?oc=5",
+   "title": "US-China Trade Escalation Threats Fly Into the Holidays",
+   "source": "Bloomberg",
+   "desk": "news",
+   "published": "2026-12-23T12:00:01+00:00",
+   "seen": "2026-12-24T23:28:00+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true,
+   "tags": [
+    "china"
+   ]
   },
   {
    "url": "https://www.pv-magazine.com/2026/12/23/seg-solar-plans-automated-hjt-module-factory-in-texas/",
@@ -2012,6 +2143,17 @@
    "tags": [
     "power"
    ]
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZDYydFNIdlVWNkxiSEp5YjRQdE81R3BTOWlQVDVwVWRGWlM5NjNaSUJiMzg2UFk3WFlreXU1MlJTbHhMRlNJMWl3NnktWWdIZUdDb2F5MUdWSkRlcE9Qck1tZkMwSUdfYkNnUWN1Y2htdkZWYVRZMHVHLUdnbnd0cnlmaGRyWEgwVFVpQUN0VnppTF9YSG1wNjJsSHVxRjZyODU5TDIybDQ3cFFBdmxzaXFwMA?oc=5",
+   "title": "Ten Climate Books to Enlighten and Entertain Over the Holidays",
+   "source": "Bloomberg",
+   "desk": "news",
+   "published": "2026-12-23T05:01:00+00:00",
+   "seen": "2026-12-24T23:28:00+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
   },
   {
    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNZERBRU52bVktaV9NenBHSjdzQnJrRmdDMXJDM0QwN2YzeVNqazZ6cG05QXlockJrUmJtSl90MUNlc2FLMFNoS0JBdmN1M0w2WkNTc2xVdmVFMERCX0JMY3JLMThaZWxrZUJzQVhsUTBXYTF0NHRIRTRwbnhHdkJxM2htVzQ?oc=5",
@@ -4001,6 +4143,17 @@
    ]
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQcjdjRmVudVpDSE9wLUdtdmVhOWRSVHFkTkhxLUtHRENIN19pdlFRTWp6RkdSeURFSnl6bS1ESXRqc3BKYW9zbXdsUlU1NlNOMnhYWVZlMFlDd0dvUGZtZi1kc3dUVTg4MFNyUTczVHFFaVh1R2FfdXI1anBORExFdlloNldFZFNINVVmZmIwQ0p5ME1CTTVwVDZoaW9PMzZrUXhpdHNjY1BaSlBhdFFlZw?oc=5",
+   "title": "French Lawmakers Ask Constitutional Council to Review Budget",
+   "source": "Bloomberg",
+   "desk": "news",
+   "published": "2026-12-21T18:13:11+00:00",
+   "seen": "2026-12-24T23:28:00+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOTnJHNDVHN2dZaXk4UHhiMW4tWXVOXzhnWXUwaUdXODZLWTdVbXUyOXdVQW5yaXV5TUZ6T0ZoR0h2V2JlV2dodkdrcXk4a3NVQ1VTUC1RQ1lOd3llR1loSElISEwybmxwbzg3REJiWC02dHNKUmxKR05tVUlnZGt2UWpaS1JoZXJRNUx2cmtCWHBiaEloRGFLUF9EblFhYTNFNGRoSVVudVdWOS1C?oc=5",
    "title": "My $27,000 Chinese EV Won’t Lead to a Mad Max Future",
    "source": "Bloomberg",
@@ -4718,6 +4871,17 @@
    "desk": "news",
    "published": "2026-12-21T13:00:00+00:00",
    "seen": "2026-12-21T18:59:25+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9OckpydUUzZTRRVU81WExNcnJsWWNuS08zMjEzclB4WnRackg2Qkc5UjVYZEN4ZG9MbUNCOFlCeUpXU2locmVhekZTZ3RqemdGd1E?oc=5",
+   "title": "Federal Court Orders Energy Department to Reinstate Terminated Grants",
+   "source": "Heatmap",
+   "desk": "news",
+   "published": "2026-12-21T12:56:33+00:00",
+   "seen": "2026-12-24T23:28:00+00:00",
    "via_google": true,
    "ftries": 1,
    "fetched": true
@@ -10122,283 +10286,6 @@
    "fetched": true,
    "tags": [
     "china"
-   ]
-  },
-  {
-   "url": "https://electrek.co/2026/12/16/byds-new-qin-plus-ev-bigger-offers-more-range-still-starts-at-15000/",
-   "title": "BYD’s new Qin Plus EV is bigger, offers more range, and still starts at $15,000",
-   "source": "Electrek",
-   "desk": "news",
-   "published": "2026-12-16T21:40:25+00:00",
-   "seen": "2026-12-16T21:45:35+00:00",
-   "cats": [
-    "News"
-   ],
-   "description": "BYD upgraded its affordable electric family car for the third generation. The new Qin Plus EV offers more driving range,...",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://electrek.co/wp-content/uploads/sites/3/2026/12/BYD-third-generation-Qin-Plus-EV-debut.jpeg?quality=82&strip=all&resize=1200,628",
-   "paragraphs": [
-    "A little over a year after introducing the second-generation Qin Plus in September 2025, BYD launched the latest version of its compact electric family sedan on Wednesday.",
-    "For a limited time, BYD is offering a “super replacement subsidy” for trade-ins, knocking 3,000 yuan off the starting price.",
-    "The new Qin Plus EV is built on BYD’s e-Platform 3.0 EVO and switches from front-wheel drive to rear-wheel drive. It also adopts a new front MacPherson strut and a five-link independent rear suspension system.",
-    "Both versions use a BYD Blade LFP battery and a 134 hp (100 kW) rear-mounted electric motor, delivering up to 314 miles (505 km) of CLTC range.",
-    "That’s about 53 miles (85 km) more range than the outgoing entry-level variant, which offered up to 261 miles (420 km) of CLTC range.",
-    "The latest Qin Plus EV is 4,840 mm long, 1,900 mm wide, and 1,498 mm tall, with a 2,800 mm wheelbase, which is 45 mm longer and 63 mm wider, with an 82 mm longer wheelbase than the outgoing version.",
-    "BYD said the vehicle has 34 storage spaces, including an added 105-liter extra-large front trunk (frunk).",
-    "Inside, the third-generation Qin Plus EV features “stress-relieving cloud seats” with heating, ventilation, and air conditioning. The rear seat cushions have increased by 21 mm.",
-    "The revamped interior also includes a 15.6″ central touchscreen running BYD’s DiLink 100 Advanced Smart Cockpit system, an 8.8″ driver display, a new two-spoke leather steering wheel, a wood-grain dashboard, a panoramic sunroof, and multicolor ambient lighting.",
-    "BYD updated it with its latest God’s Eye C Assisted Driving system, offering safety and convenience features such as high-speed pilot assistance and all-scenario intelligent parking assist."
-   ],
-   "lede": "A little over a year after introducing the second-generation Qin Plus in September 2025, BYD launched the latest version of its compact electric family sedan on Wednesday.",
-   "tags": [
-    "china",
-    "transport"
-   ]
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQcWlOdUxGRVEyQzFvbmJITVNrVjBGRDhSY0lzT3pjeU5ud2dDUmtOdlRyZEZ4RFREY3VUMWZtOGd1azBSajQtTW51OUs4RmFxV3p6azA1b0hzVlNEaGJwNVVNa2t0NDlrMWtLS0tXSmRILUlSYTczNmkyQ0JFMHpNaUlxQmN2aUFFN3VtOTI2RFpXVlNmNnhjTTZpQVVIMlpUQWp3SmxtQ3FPa1k?oc=5",
-   "title": "Planned US data center gas plants surge 76%, report says",
-   "source": "Reuters",
-   "desk": "news",
-   "published": "2026-12-16T21:13:00+00:00",
-   "seen": "2026-12-19T07:58:22+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true,
-   "tags": [
-    "power"
-   ]
-  },
-  {
-   "url": "https://www.latitudemedia.com/news/a-hotly-contested-auction-caps-off-a-messy-year-at-pjm/",
-   "title": "A hotly contested auction caps off a messy year at PJM",
-   "source": "Latitude Media",
-   "desk": "news",
-   "published": "2026-12-16T20:27:45+00:00",
-   "seen": "2026-12-16T21:45:35+00:00",
-   "cats": [
-    "Data centers",
-    "U.S. market",
-    "data centers",
-    "grid operator",
-    "market",
-    "PJM"
-   ],
-   "description": "The December capacity auction proceeded as normal, in a highly abnormal year for the grid operator.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://www.latitudemedia.com/wp-content/uploads/2026/12/Latitude-1920px-32-Image-2026-12-16T152650.352.jpg",
-   "paragraphs": [
-    "PJM is the nation’s largest grid operator and, at least among energy wonks, a reliable punching bag. Critics say it’s too big, too slow, and too beholden to its stakeholders — namely, entrenched fossil fuel interests.",
-    "(It also happens to be of direct interest to me, a Philadelphia resident with sky-high electricity bills. I’m Rebecca, the newest contributing reporter at Latitude Media, making my AIEN debut today.)",
-    "In the age of data centers, PJM is reforming how it secures capacity to meet sky-rocketing demand. And that process (or processes, given how many proceedings are running in parallel) has also become a favorite target.",
-    "As Oliver Kerr, North America managing director at Aurora Energy Research quipped at the organization’s October conference, the “winner of People’s sexiest man alive should be whoever solves the PJM interconnection queue.” At the same event, Peter Lake, the former senior director of power for the White House National Energy Dominance Council, also took a shot, via a somewhat confusing medical metaphor.",
-    "“PJM had its medicine mixed up the last few years,” he said, adding that the capacity market’s failure last December means that “the patient is in the hospital.” PJM’s market intervention is an opportunity “to get the patient stable.”",
-    "All of this has come to a head this month, in what my colleague Maeve Allsup dubbed PJM’s most awkward capacity auction yet. “It sits in the limbo between the market’s prior form and a significant redesign that is underway but not yet finalized,” she wrote.",
-    "It’s also the last auction under Pennsylvania Gov. Josh Shapiro’s price cap, and likely the last on a three-year forward schedule. Perhaps most importantly: The current auction, which opened last week and closed yesterday, was originally supposed to happen after the one-time backstop reliability procurement auction. The latter is part of PJM’s plan to secure new generation outside the standard capacity market, and close immediate supply gaps created in part by data center demand.”",
-    "Now, as I covered for the site today, it’s getting even messier: Consumer advocates are joining in, asking courts to reconsider the results of the auction.",
-    "The Maryland Office of People’s Counsel, the New Jersey Division of Rate Counsel, and the Office of People’s Counsel for the District of Columbia are together taking the fight to the U.S. Court of Appeals, arguing that the court should find the PJM’s behavior “unlawful, arbitrary, and capricious.”",
-    "Advocates argue that PJM’s emergency plan to sign 15-year contracts in order to cover a power shortage should be thrown out on the basis that the contracts are too long-ranging, the price ceiling is unreasonably high, and that the plan doesn’t ensure that the increased costs land on data centers rather than ratepayers."
-   ],
-   "lede": "The December capacity auction proceeded as normal, in a highly abnormal year for the grid operator.",
-   "tags": [
-    "policy",
-    "power"
-   ]
-  },
-  {
-   "url": "https://electrek.co/2026/12/16/gm-and-hyundai-end-ev-partnership-before-it-bears-fruit/",
-   "title": "GM and Hyundai end EV partnership before it bears fruit",
-   "source": "Electrek",
-   "desk": "news",
-   "published": "2026-12-16T20:24:58+00:00",
-   "seen": "2026-12-16T21:45:35+00:00",
-   "cats": [
-    "News"
-   ],
-   "description": "GM and Hyundai have reportedly ended the electric car partnership they forged two years ago, before it was able to...",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://electrek.co/wp-content/uploads/sites/3/2024/09/GM-Hyundai-alliance.jpg?quality=82&strip=all&resize=1200,628",
-   "paragraphs": [
-    "GM and Hyundai have reportedly ended the electric car partnership they forged two years ago, before it was able to bear any fruit for the two companies.",
-    "In 2024, GM and Hyundai inked a memorandum of understanding committing to a partnership to develop several EV models with combined sales of 800,000 vehicles per year.",
-    "The partnership was intended to produce models not just in the US and Korea, but also in Latin America.",
-    "It would have included both consumer and commercial models, and was intended to start producing vehicles in 2028.",
-    "However, according to a report from Maeil Business, that partnership has now concluded with nothing to show for it.",
-    "The US van market is ripe for electrification, with heavy vehicles producing a disproportionate amount of pollution and with last-mile deliveries being so prominent in the age of online shopping.",
-    "But GM fumbled its entry into that market, the BrightDrop commercial vehicle, which it cancelled last October.",
-    "Maeil Business said there were questions about the commercial van project’s business viability in the US… but it should be noted that the fourth-best-selling EV of any type in the US is the Rivian Commercial Van, so apparently the commercial market is doing quite well, if you actually commit to it.",
-    "Otherwise, the partnership had run into snags about finding a location for a US factory, and had not been able to line up suppliers.",
-    "The report further said that one reason for the partnership’s end is due to competition from China and the speed with which the electric vehicle market has developed globally. Apparently, the companies think that they can make decisions faster if working independently rather than together. This does mean that two years of work gets flushed down the toilet, though, which seems that it must be a setback."
-   ],
-   "lede": "GM and Hyundai have reportedly ended the electric car partnership they forged two years ago, before it was able to bear any fruit for the two companies.",
-   "tags": [
-    "transport"
-   ]
-  },
-  {
-   "url": "https://www.canarymedia.com/articles/emissions-reduction/long-fought-plan-to-burn-wood-dies",
-   "title": "A long-fought plan to burn wood for power finally dies in Massachusetts",
-   "source": "Canary Media",
-   "desk": "news",
-   "published": "2026-12-16T20:00:00+00:00",
-   "seen": "2026-12-16T21:45:35+00:00",
-   "description": "Advocates and local leaders tried for over a decade to slay the “zombie project.\" At last, the developer is throwing in the towel on the polluting plant.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://img.canarymedia.com/content/uploads/2020_Domenic_Sarno_speaking_at_Springfield_Union_Station_Platform_C_Completion.jpg?auto=compress%2Cformat&crop=focalpoint&fit=crop&fp-x=0.5&fp-y=0.5&h=630&q=82&w=1200&s=4c49d67637e56ad7d913f40b7181c5ac",
-   "paragraphs": [
-    "A developer’s 18 -year quest to build a wood-burning power plant in a Massachusetts city known for its high asthma rates has come to an end.",
-    "In November letters posted to the city of Springfield’s website last week, Palmer Renewable Energy and site owner Palmer Paving informed local leadership that they have ​ “ no intention to pursue the project.” The company gave no reason for the cancellation.",
-    "Advocates celebrated the victory, but stressed the importance of protecting the site from any future developments that could also harm the community.",
-    "“ Now it’s time to ensure that this site becomes an asset to the community, not another threat to its health or environment,” said Suhasini Ghosh, staff attorney with the Conservation Law Foundation, which opposed the project.",
-    "Developer Palmer Renewable Energy first proposed the power plant in 2008 for a parcel of land formerly occupied by an asphalt plant. It was pitched as a renewable energy project that would burn woody waste created when utilities trimmed the vegetation near power lines. Early filings estimated the facility would burn as much as 1. 2 million pounds of wood per day.",
-    "The city initially approved the plan, but a public outcry soon followed. Springfield has long struggled with poor air quality and high asthma rates; the Asthma and Allergy Foundation of America twice named the city the asthma capital of the country. Burning woody biomass releases 50 % more carbon dioxide than coal and three to four times as much as natural gas. Wood-burning facilities also emit other air pollutants and particulate matter that can cause or aggravate respiratory conditions.",
-    "Years of debate and litigation followed. A 2015 ruling cleared the way for the project to go ahead. However, when Palmer hadn’t started construction by 2021, both the city and the state rescinded their approvals. The developer challenged these decisions, and in January 2025, the Massachusetts Superior Court ruled in Palmer’s favor, reviving opposition.",
-    "More recent efforts to stop the development targeted the plant’s likely revenue streams. Power generated by burning wood does not count toward the state’s renewable energy standard, which the major utilities must meet by buying electricity from qualified sources. However, a separate standard does allow power from biomass plants to count toward requirements for municipal utilities, creating a possible customer pool for a plant like the one proposed in Springfield. Provisions in energy legislation working its way through the state legislature would close that loophole.",
-    "In Springfield, advocates are relieved that this measure won’t be needed to stop the Palmer plant from going ahead.",
-    "“ We are relieved that common sense has prevailed,” said Katy Eiseman, program manager at the Partnership for Policy Integrity, a longtime opponent of the plant. ​ “ We are pleased that everyone who took part in opposing the Palmer plant can finally celebrate this victory.”"
-   ],
-   "lede": "Advocates and local leaders tried for over a decade to slay the “zombie project.\" At last, the developer is throwing in the towel on the polluting plant.",
-   "tags": [
-    "power"
-   ]
-  },
-  {
-   "url": "https://www.latitudemedia.com/news/the-trump-administrations-4-8-billion-bet-on-fervo/",
-   "title": "The Trump administration’s $4.8-billion bet on Fervo",
-   "source": "Latitude Media",
-   "desk": "news",
-   "published": "2026-12-16T19:53:14+00:00",
-   "seen": "2026-12-16T21:45:35+00:00",
-   "cats": [
-    "Geothermal",
-    "Government funding",
-    "advanced geothermal",
-    "EDF",
-    "Fervo",
-    "geothermal",
-    "LPO",
-    "next-generation geothermal"
-   ],
-   "description": "The capital is intended to help the advanced geothermal company scale up and bring down costs.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://www.latitudemedia.com/wp-content/uploads/2026/12/Latitude-1920px-32-Image-2026-12-16T144821.550.jpg",
-   "paragraphs": [
-    "The loan is a rare example of clean energy support from the Trump administration and could help the company and the emerging industry achieve the sort of scale that will begin to drive down the cost per kilowatt-hour. Energy Secretary Chris Wright has long been a supporter of the sector; in fact, the company that he led before joining DOE, fracking company Liberty Energy, is an investor in Fervo.",
-    "Fervo said the loan will finance its 400-megawatt Cape Station development, now under construction in Utah, and a subsequent 600-MW expansion. Southern California Edison has a contract to buy 320 MW of Cape Station’s output, and Fervo has a partnership with Google to supply 396 MW over 15 years. (The latter deal is the foundation of the clean transition tariff, a novel rate structure allowing large customers to pay a higher rate for power from emerging technologies and avoid passing the costs to ratepayers.)",
-    "On the strength of its order book and the anticipation of data center demand for clean firm power, Fervo went public in May. It closed its first day of trading up about a third from its initial price.",
-    "In the months since its IPO, Fervo has seen its shares drop sharply amid broader concerns about the strength of energy demand, the cost of geothermal power, and the timeline for its development. Some analysts also questioned whether transmission constraints would keep some of the Fervo production sites from getting energy to market.",
-    "In a statement, CEO and co-founder Tim Latimer said the DOE loan will help it overcome some of those barriers. “With this capital, we will be able to bring substantially more power online faster and at the scale this moment demands,” Latimer said.",
-    "In a separate release, DOE said the loan builds on the recently passed permitting reform law, which requires hyperscalers to cover the full cost of contracted power such as that generated by the Cape Station expansion. The new law’s section streamlining permitting for transmission could also help speed the geothermal companies’ ability to deliver power.",
-    "Advanced geothermal uses drilling technology similar to that used in the oil and gas industry to reach hot rock deep beneath the earth, and has long had bipartisan appeal.",
-    "Learn how the quality of the measurements, data, and workflows for solar monitoring impacts performance and protects assets.",
-    "The conditional commitment comes from DOE’s Office of Energy Dominance Financing, which under previous administrations was known as the Loan Programs Office before being renamed as part of a convoluted reshuffle a year ago.",
-    "Shah said Fervo’s more incremental approach “might miss the moment” when hyperscalers are willing to sign power purchase agreements. “Part of my concern is that I think that the potential for geothermal is very high, but their appetite for risk and meeting the moment right now … seems difficult to parse out,” Shah said at the time."
-   ],
-   "lede": "The capital is intended to help the advanced geothermal company scale up and bring down costs.",
-   "tags": [
-    "policy",
-    "power"
-   ]
-  },
-  {
-   "url": "https://www.canarymedia.com/articles/geothermal/fervo-loan-doe-energy-dominance-financing-enhanced-geothermal-utah",
-   "title": "Fervo gets $4.8B boost from Trump’s DOE to expand next-gen geothermal",
-   "source": "Canary Media",
-   "desk": "news",
-   "published": "2026-12-16T19:51:00+00:00",
-   "seen": "2026-12-16T21:45:35+00:00",
-   "description": "The U.S. Department of Energy has made a conditional loan commitment to help Fervo develop up to 1 gigawatt of geothermal power at its flagship project in…",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://img.canarymedia.com/content/uploads/8_ElliotRoss_261112_UT-BeaverCounty_Geothermal_618-2_2026-12-16-175706_vjxr.jpg?auto=compress%2Cformat&crop=focalpoint&fit=crop&fp-x=0.5&fp-y=0.5&h=630&q=82&w=1200&s=0c5a06ad457afae0303bcc354185117f",
-   "paragraphs": [
-    "Fervo Energy has secured a $ 4. 8 billion loan commitment from the U.S. Department of Energy to expand its flagship geothermal power project in southwestern Utah.",
-    "On Wednesday, Fervo said that the DOE’s Office of Energy Dominance Financing had issued a conditional commitment for a loan to help Fervo build up to 1 gigawatt of clean, around-the-clock power at its Cape Station development. The sum includes up to $ 4. 3 billion for eligible project costs and up to $ 500 million in capitalized interest during construction.",
-    "The announcement from the Office of Energy Dominance Financing, previously called the Loan Programs Office, represents the largest financing commitment in the history of geothermal power, according to Fervo. While the office has previously backed three other geothermal projects, this is the program’s first investment in enhanced geothermal — an approach that uses oil-and-gas drilling tools to harness heat in unconventional places.",
-    "“ With this capital, we will be able to bring substantially more power to our customers faster, and at the scale this moment demands,” Tim Latimer, Fervo’s CEO and co-founder, said on a press call.",
-    "The Houston-based company recently inked a major deal to supply 400 megawatts of carbon-free electricity to Google, which is considering building a giant data center near Cape Station in Beaver County, Utah. Fervo also has contracts to sell power to Shell Energy and the utility Southern California Edison.",
-    "Prior to Wednesday’s news, Fervo had already raised more than $ 4 billion in funding, including the $ 2. 2 billion it netted from its initial public offering in May.",
-    "Fervo’s enhanced geothermal system differs from traditional geothermal development in a few key ways.",
-    "Conventional geothermal plants rely on rare and specific geological features like hot springs to gather steam and produce power — that’s why geothermal energy represents less than 1 % of total U.S. electricity generation. However, far more heat is available deep underground in drier, tougher rock conditions. Enhanced systems involve using horizontal drilling and hydraulic fracturing to create artificial reservoirs and bring that heat to the surface.",
-    "Such techniques ​ “ dramatically expand where geothermal energy can be produced, transforming a niche resource into a technology that has the potential to become a significant contributor to the nation’s energy mix,” Gregory Beard, director of the Office of Energy Dominance Financing, said on the press call.",
-    "Many startups have emerged in recent years to pursue next-generation geothermal, and several besides Fervo — including Sage Geosystems, Quaise Energy, and XGS Energy — have struck power deals with data-center developers. But Fervo is by far the most advanced when it comes to building actual power projects."
-   ],
-   "lede": "Fervo Energy has secured a $ 4. 8 billion loan commitment from the U.S. Department of Energy to expand its flagship geothermal power project in southwestern Utah.",
-   "tags": [
-    "policy",
-    "power"
-   ]
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMi-gJBVV95cUxNMmFqS0Q1Q0xpeFJvVTRzaUxRaE5zRloyVEJJanN4aUhsTmpXNlNDclRMNkJaa0Q5SmRwbEVSR2s3eldJNVdkQmFuNzI3dVRHaUpaaVl2aUxSWkxWbF9RT2dma1F2Y3VNRXY3NU1lenh1anRFQXR3UE5UV0puUE13dGFvdnFoQlpNMFlRbk0yR3o5ZDFsMFp1WW1LcE1LY2NOVnQ5N3oyV1dRMEZFUHEzdVN5a2Z4cXh0eXZ6Y0J0UW8wZ045VE5STmxTU2NCajFhUjVVYjZqSGx1a2RiSk9VNlBXTHZhSndicnpXVFJCODllYWxEV2ZxdjFYYThhWFFfdEg2NGVISEdzSE1ZRjl0WTlILUg4STVlaDVCa2xJUkhKSFVCaXFBX01laVdkRmhHYTJxOU9qZl9zY3g1Vm5xYVFtRExLUVZ4cEpmTE01bG1McVlLLWtCS2lhUW1DOU83MmdlclQ0dy04M0tzWDJPQjhmSzNXaFVrcGc?oc=5",
-   "title": "Search",
-   "source": "IRENA",
-   "desk": "analysis",
-   "published": "2026-12-16T19:48:15+00:00",
-   "seen": "2026-12-18T18:56:49+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOc0Q1SWFIS0lwWERrSEZoWHpZQkdkRWw5R3JJV2hyX19STWZsTTNXRlNjeFY4WnhxSEdNc3JKaVVBUGJaQUN3dWVzZmdjaTdYaFhoNHc1aFJyLWk3RDV5RkljM2M5SWI4WHp4bDhTai1za2djMS1xamktQ1ZCMkNDbFNiOFo?oc=5",
-   "title": "US extends $5bn loan to geothermal group with ties to energy secretary",
-   "source": "Financial Times",
-   "desk": "news",
-   "published": "2026-12-16T19:38:02+00:00",
-   "seen": "2026-12-19T07:58:22+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true,
-   "tags": [
-    "power"
-   ]
-  },
-  {
-   "url": "https://electrek.co/2026/12/16/kias-new-ev9-eclipse-adds-stealthy-styling-premium-upgrades/",
-   "title": "Kia’s new EV9 Eclipse adds stealthy styling and premium upgrades",
-   "source": "Electrek",
-   "desk": "news",
-   "published": "2026-12-16T19:09:17+00:00",
-   "seen": "2026-12-16T21:45:35+00:00",
-   "cats": [
-    "News"
-   ],
-   "description": "Kia is giving its three-row electric SUV a stealthy blacked-out new look and a few premium extras with the EV9...",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://electrek.co/wp-content/uploads/sites/3/2026/12/Kia-EV9-Eclipse-front.jpeg?quality=82&strip=all&resize=1200,628",
-   "paragraphs": [
-    "Kia is giving its three-row electric SUV a stealthy blacked-out new look and a few premium extras with the EV9 Eclipse. The EV9 Eclipse is now on sale in the UK, slotted between the GT-Line and range-topping GT-Line S. Could we see something similar make its way to the US?",
-    "Kia launched new variants for the EV9 and Sportage SUVs in the UK, adding a new option to the lineup.",
-    "Positioned between the current GT-Line and top-spec GT-Line S grades, the new Eclipse trim brings a distinct blacked-out look inside and out, plus a few added premium features.",
-    "Instead of the GT-Line’s sporty exterior design, the new Kia EV9 Eclipse features gloss black Kia emblems and bumpers in the front and rear, rear skid plates, and 20″ black alloy wheels with aero covers.",
-    "Inside, the EV9 Eclipse adds black quilted artificial leather upholstery, a tilting and sliding front sunroof, a fixed second-row sunroof with an electric blind, and a 14-speaker Meridean premium sound system with Active Sound Design.",
-    "Like all other EV9 grades, the Eclipse model uses a 99.8 kWh battery, delivering a WLTP range of up to 323 miles (520 km).",
-    "Outside the base Air, which is rear-wheel-drive (RWD), all other EV9 grades, including the new Eclipse, use a dual-motor all-wheel-drive (AWD) powertrain that delivers a combined 378 bhp.",
-    "Kia has sold over 1,500 EV9s in the first 11 months of 2026, and interestingly, most buyers have chosen the top-spec GT-Line S variant.",
-    "Will the new Eclipse trim draw in buyers as a middle option between the GT-Line and GT-Line S? What about those in the US?",
-    "The Nightfall Edition adds more power, gloss black exterior trim, 20″ wheels, and a dark interior theme."
-   ],
-   "lede": "Kia is giving its three-row electric SUV a stealthy blacked-out new look and a few premium extras with the EV9 Eclipse. The EV9 Eclipse is now on sale in the UK, slotted between the GT-Line and range-topping GT-Line S."
-  },
-  {
-   "url": "https://www.utilitydive.com/news/highland-electric-fleets-adding-edge-compute-to-school-bus-yards/886071/",
-   "title": "Highland Electric Fleets adding edge compute to school bus yards",
-   "source": "Utility Dive",
-   "desk": "news",
-   "published": "2026-12-16T18:20:43+00:00",
-   "seen": "2026-12-16T21:45:35+00:00",
-   "description": "“Local processing centers” can roughly quadruple power utilization at 2-5 MW sites without requiring onsite generation or local grid upgrades, the company says.",
-   "ftries": 3,
-   "lede": "“Local processing centers” can roughly quadruple power utilization at 2-5 MW sites without requiring onsite generation or local grid upgrades, the company says.",
-   "tags": [
-    "power"
    ]
   }
  ],
