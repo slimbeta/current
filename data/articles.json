@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T22:58:25+00:00",
+ "updated": "2026-12-24T03:17:13+00:00",
  "briefing": {
   "headline": "Solar, the grid and clean-energy finance",
   "period": "Dec 17–23",
@@ -44,6 +44,39 @@
   ]
  },
  "articles": [
+  {
+   "url": "https://electrek.co/2026/12/23/another-myth-busted-19-of-19-chinese-cars-scored-5-stars-on-euro-ncap/",
+   "title": "Another myth busted: 19 of 19 Chinese cars scored 5 stars on Euro NCAP",
+   "source": "Electrek",
+   "desk": "news",
+   "published": "2026-12-24T00:48:52+00:00",
+   "seen": "2026-12-24T03:17:13+00:00",
+   "cats": [
+    "News",
+    "china",
+    "Euro NCAP",
+    "safety"
+   ],
+   "description": "Somewhere, a guy in Pit Vipers is recording a Facebook video from the front seat of his pickup claiming that...",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://electrek.co/wp-content/uploads/sites/3/2026/12/china_NCAP.jpg?quality=82&strip=all&resize=1200,628",
+   "paragraphs": [
+    "Somewhere, a guy in Pit Vipers is recording a Facebook video from the front seat of his pickup claiming that Chinese EVs are inherently unsafe. Unfortunately for him, of the nineteen Chinese models tested, all nineteen aced the brutally demanding Euro NCAP safety tests.",
+    "The last time we checked in on the Euro NCAP was back in September, when three new models from China have achieved the maximum five-star safety rating from the European New Car Assessment Programme (NCAP). Now the full 2026 annual results are out, and of the 19 Chinese cars tested, all 19 scored top marks – despite the fact that Euro NCAP is significantly stricter than the US’ National Highway Traffic and Safety Administration (NHTSA) tests that allow automakers to self-certify their vehicle’s compliance.",
+    "“The United States was the first country in the world to make vehicle crash test results and comprehensive safety ratings more accessible to consumers, making it easier to buy new cars with the best protection possible and providing the auto industry with a powerful incentive to manufacture better automobiles,” Tanya Mohn wrote for Forbes, back in 2019. “But the once groundbreaking program is now out of date and has not kept pace with safety innovations and advances, and other countries, including Japan and many in Europe, have far surpassed the US, motor vehicle safety experts say.”",
+    "In the seven years since, the situation hasn’t gotten much better. “EU and US standards are not equivalent,” wrote Antonio Avenoso for Financial Times, last March. “During negotiations for the Transatlantic Trade and Investment Partnership deal a decade ago, a study commissioned by the car industry found that EU models were, on average, 33% safer in terms of risk of a serious injury in common front-side crashes.”",
+    "The Chinese models awarded five stars this year span multiple brands and market segments, including the BYD ATTO 2 DM-i, Changan Nevo Q05, GAC Aion UT, Geely E2, GWM ORA 5, JAECOO 5, XPeng X9, Zeekr 7GT, and Leapmotor B03X and B05.",
+    "Euro NCAP introduced major changes to its testing program for 2026, reorganizing its assessments around four categories: Safe Driving, Crash Avoidance, Crash Protection, and Post-Crash Safety. The updated standards also raise the bar considerably for ADAS performance, going well beyond the minimum requirements of current European regulations.",
+    "Crucially, it’s no longer enough for a vehicle to simply offer advanced driver-assistance systems; they must also demonstrate that they work effectively under real-world driving conditions. That includes test across some 2,000 km (over 1,200 miles) of public roads in Spain, Portugal, France, and other European countries, where the vehicles encounter different road signs, traffic conditions, and regulations.",
+    "In its latest release, Euro NCAP highlighted the potential disconnect between crash protection and crash avoidance with the ultra-high-end Hongqi EHS4, which scored an impressive 94% in Crash Protection but just 57% in Safe Driving. The results also illustrate how much standard equipment matters: the Škoda Epiq and Volkswagen ID. Cross both earned four stars in their standard configurations, climbing to five stars only when equipped with optional driver-assistance packages. Renault’s all-new electric Twingo, meanwhile, managed just two stars."
+   ],
+   "lede": "Somewhere, a guy in Pit Vipers is recording a Facebook video from the front seat of his pickup claiming that Chinese EVs are inherently unsafe.",
+   "tags": [
+    "china",
+    "transport"
+   ]
+  },
   {
    "url": "https://electrek.co/2026/12/23/sweden-has-a-clever-way-to-get-more-solar-power-when-the-sun-is-low/",
    "title": "Sweden has a clever way to get more solar power when the sun is low",
@@ -148,6 +181,34 @@
     "Your personalized solar quotes are easy to compare online, and you’ll get access to unbiased Energy Advisors to help you every step of the way. Get started here."
    ],
    "lede": "The US Air Force is using OptiVolt's solar panels, which can generate more electricity even when they're partly shaded or dirty.",
+   "tags": [
+    "power"
+   ]
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNSVBqMk9BT2l5V25Xd01DUXJmR2RFTDhXQV92MjFhZDB6bGk2TEZHMUpFRG9idDdCTkNnU01VaUQ0WVAtSDRocVZRa0tYdEZPbjMtaGJQanZqaXJMV3VuZHZSSkY4SGlYQVYwVDVFcXhwVE1fczNZRlY5OTY0MUc5eU1vZllFR2hYR1dOcEh5eFFTM3RYa0t6SWVWYnN2ekdpdk5YWW1wQlNnSDZQS3dSVHN0TQ?oc=5",
+   "title": "Should Trump Invade, Cuba’s Limited Military Could Still Resist",
+   "source": "Bloomberg",
+   "desk": "news",
+   "published": "2026-12-23T21:50:13+00:00",
+   "seen": "2026-12-24T03:17:13+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true,
+   "tags": [
+    "policy"
+   ]
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNU2t6SUdQQ3FBQVNQR0FRdDh2eDlTaGluRmY1NmNDMFhMOVV1aklKclhvRURlMkJEelVpb3FORWtLYUxmaXp2TTRaSG1DWU5qUXFYZEhzS2dKa2ZhV0E2X3VQSVByRThWVVNzRGZ4Ul9LblN5aXM4cTBtbVZVb3JsLXpoMDBuaGlKLTVZZmJxek5BRHFtZmVHX2VUVUtJZHc5SU5lc1JheUlfQU5KNkt3alBn?oc=5",
+   "title": "US Proposes Rule to Bar Some Imports of Power-Grid Components",
+   "source": "Bloomberg",
+   "desk": "news",
+   "published": "2026-12-23T21:46:01+00:00",
+   "seen": "2026-12-24T03:17:13+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true,
    "tags": [
     "power"
    ]
@@ -321,6 +382,21 @@
    ]
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOaTBXTkM3WEZxWDNkblBlRzhPYUdIb0pPYjhVRE92TWtkcFYwQjJkNUpQWDBSbkNEQThCMHF5M2lsVGxjQzQxYnptUEpqTmRCSjZPSkh6aFZaaV9iQWxMQktrSjNQUTdvZXpVYktzaXIxT25NR0JhdEk3Unc5TmFWRlV0OGF1U3Q5eE5aN1lweDU0Zk10OV9nV19xYnUwM1luaGIzZVFoeDBieTNYMTF3emM3TjZpLW9P?oc=5",
+   "title": "German regulator to charge grid fees for certain storage, solar operators",
+   "source": "Reuters",
+   "desk": "news",
+   "published": "2026-12-23T17:07:53+00:00",
+   "seen": "2026-12-24T03:17:13+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true,
+   "tags": [
+    "policy",
+    "power"
+   ]
+  },
+  {
    "url": "https://electrek.co/2026/12/23/ev-maker-free-e-bike-with-40k-suv/",
    "title": "This EV maker is throwing in a free e-bike and home charger with its $40K SUV",
    "source": "Electrek",
@@ -347,7 +423,7 @@
    "published": "2026-12-23T16:01:45+00:00",
    "seen": "2026-12-23T17:20:09+00:00",
    "description": "It’s a key “speed to power” lever for data centers, Camus cofounder and CEO Astrid Atkinson told Utility Dive.",
-   "ftries": 2,
+   "ftries": 3,
    "lede": "It’s a key “speed to power” lever for data centers, Camus cofounder and CEO Astrid Atkinson told Utility Dive.",
    "tags": [
     "power"
@@ -361,7 +437,7 @@
    "published": "2026-12-23T15:34:13+00:00",
    "seen": "2026-12-23T17:20:09+00:00",
    "description": "The announcement follows Texas regulators’ approval earlier this month of a net metering arrangement allowing Vistra to supply Amazon with 1.2 GW of power from its 2.4-GW Comanche Peak nuclear plant.",
-   "ftries": 2,
+   "ftries": 3,
    "lede": "The announcement follows Texas regulators’ approval earlier this month of a net metering arrangement allowing Vistra to supply Amazon with 1.2 GW of power from its 2.4-GW Comanche Peak nuclear plant.",
    "tags": [
     "industry",
@@ -444,7 +520,7 @@
     "ppa"
    ],
    "description": "Antonio Cammisecra, president and CEO of developer ContourGlobal, takes part in our annual Q&A series.",
-   "ftries": 2,
+   "ftries": 3,
    "lede": "Antonio Cammisecra, president and CEO of developer ContourGlobal, takes part in our annual Q&A series.",
    "tags": [
     "power"
@@ -498,7 +574,7 @@
     "ldes"
    ],
    "description": "Year in Review series perspectives, from long-duration energy storage (LDES) to data centres, from Giovanni Damato, President of CMBLU Energy",
-   "ftries": 2,
+   "ftries": 3,
    "lede": "Year in Review series perspectives, from long-duration energy storage (LDES) to data centres, from Giovanni Damato, President of CMBLU Energy",
    "tags": [
     "industry",
@@ -523,7 +599,7 @@
     "south korea"
    ],
    "description": "Battery energy storage system (BESS) manufacturer NeoVolta has signed a 9GWh supply agreement with a US subsidiary of South Korean company SK On.",
-   "ftries": 2,
+   "ftries": 3,
    "lede": "Battery energy storage system (BESS) manufacturer NeoVolta has signed a 9GWh supply agreement with a US subsidiary of South Korean company SK On.",
    "tags": [
     "industry",
@@ -549,7 +625,7 @@
     "california"
    ],
    "description": "2026 has seen huge policy upheaval, critical market development and potentially pivotal technology progress, and we’ve been there at every key juncture to bring you exclusive analysis and commentary as part of ESN Premium.",
-   "ftries": 2,
+   "ftries": 3,
    "lede": "2026 has seen huge policy upheaval, critical market development and potentially pivotal technology progress, and we’ve been there at every key juncture to bring you exclusive analysis and commentary as part of ESN Premium.",
    "tags": [
     "policy",
@@ -629,6 +705,17 @@
     "policy",
     "power"
    ]
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9Rb295ZjlTcDNMRkxyeXRNOTJwTlQ3bXF4UjVScE9GVXRFTnZQRnpualYzTGY3OEpIWUR1WlZoMmN5Z1BmUjhTcFpoOXl2Sk50azNXOG5pTnBPNWUx?oc=5",
+   "title": "The U.S. Is Preparing to Attack Cuba",
+   "source": "Heatmap",
+   "desk": "news",
+   "published": "2026-12-23T12:46:35+00:00",
+   "seen": "2026-12-24T03:17:13+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
   },
   {
    "url": "https://www.pv-magazine.com/2026/12/23/seg-solar-plans-automated-hjt-module-factory-in-texas/",
@@ -721,7 +808,7 @@
     "fire safety"
    ],
    "description": "From ERCOT and CAISO optimisation analysis to contracting, procurement and much more, here are Energy-Storage.news' Guest Blogs of 2026, Part 1.",
-   "ftries": 2,
+   "ftries": 3,
    "lede": "From ERCOT and CAISO optimisation analysis to contracting, procurement and much more, here are Energy-Storage.news' Guest Blogs of 2026, Part 1.",
    "tags": [
     "power"
@@ -743,7 +830,7 @@
     "new products"
    ],
    "description": "Hithium recently announced a BESS designed for long-duration energy storage (LDES) applications, but how does it work and how does it compare to other solutions out there?",
-   "ftries": 2,
+   "ftries": 3,
    "lede": "Hithium recently announced a BESS designed for long-duration energy storage (LDES) applications, but how does it work and how does it compare to other solutions out there?",
    "tags": [
     "power"
@@ -1038,6 +1125,17 @@
    ]
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNZERBRU52bVktaV9NenBHSjdzQnJrRmdDMXJDM0QwN2YzeVNqazZ6cG05QXlockJrUmJtSl90MUNlc2FLMFNoS0JBdmN1M0w2WkNTc2xVdmVFMERCX0JMY3JLMThaZWxrZUJzQVhsUTBXYTF0NHRIRTRwbnhHdkJxM2htVzQ?oc=5",
+   "title": "Britain’s most powerful woman: Louise Haigh",
+   "source": "Financial Times",
+   "desk": "news",
+   "published": "2026-12-23T05:00:12+00:00",
+   "seen": "2026-12-24T03:17:13+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQM1dNMnJuMnRzZERvTHIxMGtfeEt6VHpnTkRjNmtmdTE3MnFJMGpmMXdoUGxFVW16RGNzTFBPeWd3M1dkWm44SFdENE95elJneDhPLWd6bDh0UlVmbUZFaFVTOTVNNGpYYWtLZVkxbXVVTTJGaHZETVNuWDBRV0dTYm96RGM?oc=5",
    "title": "Energy supply shock from Iran war will cast ‘dark and long shadow’, warns IEA",
    "source": "Financial Times",
@@ -1087,6 +1185,31 @@
    "tags": [
     "china"
    ]
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNX0xMN0hYWUI1d2xTenVPVzBqRl9NbzJaYTZ6bWNYVVRCRC1XaUR6WUJ2QTI4S3NzZEJNU3hKbzF0dVU0b2lja2J5ODE2UjVkWjhKOUdtRm9NWExHMEdWdHJ5VTZ5RVEwMHpPcW1kcFpaRWFnNGFUOTRWT1FvR3o5b1Jzekc?oc=5",
+   "title": "Largest US grid operator fails to secure full power supply it targeted",
+   "source": "Financial Times",
+   "desk": "news",
+   "published": "2026-12-23T01:48:49+00:00",
+   "seen": "2026-12-24T03:17:13+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true,
+   "tags": [
+    "power"
+   ]
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPNHVzMFh4VklaRzU2VEo1SU93YWRUVzN6RWJxYlRHdEd3amp5ZWEzSWlTM2JORjVud2JjZEtvcTl5NWEwRFJkZ2ZtT3gwOEFubWFmamhYa2RfZmFZUHRxM2NfaXFBQjE3S2R6Y2kzcDJDRDF2TFNpbDAtcEtyNGhPb0hETV9aZnI4YXpKNmtlOTBqWEZKZmFGeXFqeVN3M19BQTRiQXpwSlpZZVdKS29NbzFBMWJ5UTR1T0hQSDZ4YVMwUQ?oc=5",
+   "title": "Altria's Imperial Brands gamble offers global reach, but not without risks",
+   "source": "Reuters",
+   "desk": "news",
+   "published": "2026-12-23T01:07:16+00:00",
+   "seen": "2026-12-24T03:17:13+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
   },
   {
    "url": "https://electrek.co/2026/12/22/us-clean-energy-investment-plans-blew-past-2025s-total-in-just-9-months/",
@@ -1507,6 +1630,20 @@
     "Stephen Lacey: I agree. Advent calendars are the unappreciated part of Christmas that I love the most. Jigar Shah is the founding advisory chair of Deploy Action. He’s co-host of Energy Empire. I feel like you leave it all out on the field, so to speak, throughout the year when you socialize at parties and industry events. Do you keep it low-key in the holidays?"
    ],
    "lede": "We break down the numbers, words, and stories of 2026 that put energy at the center of everything.",
+   "tags": [
+    "power"
+   ]
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPTkZUMTdSWi1yUTJYUE5oWENKb1BxTnZhVFdSU3BVWGtRamxoQWhUVW5DTUJDSmtWdmhzd2ltZnJqRTQ3Tzg0Qm9XdDgybk0yck94RWt0enpvQnY3N0dGNGVjMGFSbGtNbjJveFdhYkwyMHJVeDBDblBoaDRvMnhyUzhxTjRaOW1IM2o5bXdJa3JqLS1HU2RMbzVVbDdxa3J5N0NwYnZocEswb3hVSGhz?oc=5",
+   "title": "Brazil Solar Installations to Fall Again in 2027, Group Says",
+   "source": "Bloomberg",
+   "desk": "news",
+   "published": "2026-12-22T16:03:31+00:00",
+   "seen": "2026-12-24T03:17:13+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true,
    "tags": [
     "power"
    ]
@@ -4508,6 +4645,20 @@
    "lede": "Physical AI experts Oxa made a bit of history this week, by becoming the first company in the world to have a Physical AI certified to perform a safety function under the EU’s new TÜV SÜD Machinery Regulation.",
    "tags": [
     "policy",
+    "transport"
+   ]
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPOTVJYjcyZU1NT0p0Sk1mb2tmd3E1TlZSeEFhUEd6X2VSZmlMcnlmakJSRS1VdzVFbTBlLW5aTFZrRHFVUmNtYno0QXIxMmJhRFFWQ01PRGVJVXEzQ2IzU2xsZGJsQ2lOOFlocEU2ZHdldTFJS05ldmppYlNhUlBQSGlaZUVTSi1IV2RKSmVSWThSc1pTSUlsSExaRXY2Tmt2WWRFbXJXUGpQdnVTQlhmM2hLeDk0RFdxMDFlYVNFSU4?oc=5",
+   "title": "Tesla’s Cybertruck Has a Powerful New Mode: Collectible",
+   "source": "Bloomberg",
+   "desk": "news",
+   "published": "2026-12-19T16:00:12+00:00",
+   "seen": "2026-12-24T03:17:13+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true,
+   "tags": [
     "transport"
    ]
   },
@@ -10251,235 +10402,6 @@
    "via_google": true,
    "ftries": 1,
    "fetched": true,
-   "tags": [
-    "power"
-   ]
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQWmVfVVIwbXUwdlRNUmhtYUF3dGJmb182SmZwdEZaRWktZURveDRjOEJXb3owUWJLdWlKSUZQaTI3VzdXMVl5aFJOa2hjWTlpVklNcnNxbVBfRVljcDhHMDl4WmRxaUJwMjB1b1VORUZnMjhfSzQ2NHJmZzkxQ1NTRg?oc=5",
-   "title": "The US has escaped the worst of global heat waves. Here's why.",
-   "source": "Reuters",
-   "desk": "news",
-   "published": "2026-12-16T11:00:00+00:00",
-   "seen": "2026-12-19T18:28:47+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNMkdVLVZ5VlA2Q285ZUpnZ2prV19JQ1J6TWdndlJzX3NaeTg2MUlHdlY0Z2Npd1RuWFN2MjlRb3N5Y005ZjNadW1XbExsU2RwalJucFoyTDktNjVSUlYteThSZDQ2NlNVWmI2dXltR2p2cTJhUFNEbTFUMGhuT1U2cXNPRFJOeEV5S2wtcFE4ajNILTRfakdRTUJ0V3poSTRUcG5XVFdSVFRKNUxPLWZMTmxxZzBrVHZmVDJlOTRycVg1dG1fUHB0bU8teVFoaXVsN2RyS04yWGRRVmxSaGc?oc=5",
-   "title": "Volkswagen weighs adjusting China-made software for European market, source says",
-   "source": "Reuters",
-   "desk": "news",
-   "published": "2026-12-16T10:36:20+00:00",
-   "seen": "2026-12-16T21:45:35+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true,
-   "tags": [
-    "china"
-   ]
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZGNEU0pmYTFPc3FTZWR4Z1JLbkE2dzVreHFucUY3SlRXSWw3UjdYbDZHUDVTa0hvbXNTcjBPRlFZTklsWTkzZ3pJS2Zhb21LQ0trQnpkVUdCUGNjOUFvNmNSd3BZelZnX2w5c3o4Zy1VZkllcEU5WmRRTS01dldhdGJveC1rWTNEUk1jN1NnV0Q5ajVOU2MxNThHZmZsT2RCeWw0aUZn?oc=5",
-   "title": "G20 leaders diverge from Trump before he dines with Xi",
-   "source": "Reuters",
-   "desk": "news",
-   "published": "2026-12-16T10:28:41+00:00",
-   "seen": "2026-12-16T12:29:13+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true,
-   "tags": [
-    "policy"
-   ]
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOSk9WRGlWN0VvcUoxQ3pncnBQMy1TYkRIalc0Rk1udU5JdmhDUlNQSUJMTl9pRHRJTTMwVUpZTFA5OTI1QUtfQUJWQ0tCOElSbnNiTnhTSVdxRlRKR3VkRXliQkxMb1ROaFdZSlRua2xLa1RZTHRKckQ4ampEMDRKX2tuSjhUclNIZVZmbVBnbVdVMmVpSndGajBZbkl4OUtPeDNRenpvM0hjdGF5TkFBVVI1eTJPZU50d29WWlM0MGttZkxG?oc=5",
-   "title": "Getting the price right꞉ how tax changes help EU households electrify and lower bills",
-   "source": "Ember",
-   "desk": "analysis",
-   "published": "2026-12-16T10:27:55+00:00",
-   "seen": "2026-12-16T12:29:13+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true,
-   "tags": [
-    "policy"
-   ]
-  },
-  {
-   "url": "https://www.energymonitor.ai/news/doral-renewables-completes-mammoth-solar/",
-   "title": "Doral Renewables completes 1.3GW Mammoth Solar complex in Indiana",
-   "source": "Energy Monitor",
-   "desk": "news",
-   "published": "2026-12-16T10:27:38+00:00",
-   "seen": "2026-12-16T21:45:35+00:00",
-   "cats": [
-    "News"
-   ],
-   "description": "Doral Renewables announced that its Mammoth Solar complex, located across Starke and Pulaski counties in Indiana, is now fully operational.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://www.energymonitor.ai/wp-content/uploads/sites/2/2026/12/Solar-panels-Power-16-12-26.jpg",
-   "paragraphs": [
-    "Doral Renewables has announced that its Mammoth Solar complex, located across Starke and Pulaski counties in Indiana, US, is now fully operational.",
-    "The facility has reached a total generation capacity of 1.3GW, following the completion of a multi-phase development process.",
-    "Combine business intelligence and editorial excellence to reach engaged professionals across 36 leading media platforms.",
-    "The project was executed in partnership with Kyuden Energy Partners Corporation (KEPC), which provided operations, maintenance, and asset management services throughout development and commissioning.",
-    "Construction at Mammoth Solar began in March 2022 with the Mammoth North phase. Subsequent stages, Mammoth Central I, Mammoth South, and Mammoth Central II, followed.",
-    "The first segment, Mammoth North, started supplying power in July 2024 at a capacity of 400MW.",
-    "The last of the four phases was finished in the fourth quarter of this year, bringing the project’s total output to 1.3GW.",
-    "According to Doral Renewables, this capacity is sufficient to supply electricity to the equivalent of 250,000 homes.",
-    "Doral Renewables asset and performance management vice president Chris Hinton said: “KEPC has been a reliable partner to Doral. Coordinating hundreds of interconnected obligations across a wide range of stakeholders while maintaining compliance with all of our project agreements is demanding work, and KEPC’s asset management team consistently rises to the challenge.”",
-    "Kyuden Energy Partners was involved in all phases of Mammoth Solar, working from construction through to ongoing operations."
-   ],
-   "lede": "Doral Renewables announced that its Mammoth Solar complex, located across Starke and Pulaski counties in Indiana, is now fully operational.",
-   "tags": [
-    "power"
-   ]
-  },
-  {
-   "url": "https://www.pv-magazine.com/2026/12/16/roll-to-roll-printed-tin-oxide-layers-enable-19-52-efficient-perovskite-solar-cells/",
-   "title": "Roll-to-roll printed tin oxide layers enable 19.52%-efficient perovskite solar cells",
-   "source": "pv magazine",
-   "desk": "news",
-   "published": "2026-12-16T09:54:10+00:00",
-   "seen": "2026-12-16T12:29:13+00:00",
-   "cats": [
-    "Research & Development",
-    "Cells & modules",
-    "Module"
-   ],
-   "description": "An international research team has developed a tin oxide ink formulation that prevents nanoparticle agglomeration and ensures uniform deposition on flexible substrates. The researchers validated the ink on a pilot-scale production line operating at 8 m/min and demonstrated further performance gains through interface engineering.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://www.pv-magazine.com/wp-content/uploads/2026/12/Figures-6-and-7.png",
-   "paragraphs": [
-    "An international research team has developed a novel tin oxide (SnO2) ink formulation for the roll-to-roll (R2R) gravure printing of electron transport layers (ETLs) in perovskite solar cells.",
-    "The inks were designed to prevent tin oxide nanoparticles from agglomerating and ensure smooth transfer from the printing cylinder, enabling the formation of uniform layers on flexible substrates.",
-    "“By providing a thorough understanding of the relationships among colloidal stability, rheology, printability, and device performance, this study aims to contribute towards the scalable production of PSCs via gravure and R2R manufacturing,” the group said. “Ultimately, the insights gained herein can inform the broader design of printable metal oxide inks for solution-processed electronics beyond photovoltaics, including displays, sensors, and flexible energy storage devices.”",
-    "The researchers initially diluted a commercial aqueous tin oxide nanoparticle dispersion with water and either isopropanol or a 2:1 mixture of isopropanol and 1-butanol. They varied the solvent ratios and assessed particle size, dispersion stability, viscosity, and wetting properties to identify formulations suitable for gravure printing.",
-    "They then printed the selected inks onto flexible polyethylene terephthalate (PET) substrates coated with indium tin oxide (ITO), characterized the resulting films via optical and scanning electron microscopy, and fabricated laboratory-scale solar cells based on two ink formulations.",
-    "The scientists subsequently transferred both formulations, along with a third formulation with a lower alcohol content, to a pilot-scale R2R production line. They printed 1.8 cm-wide stripes at a speed of 8 m/min on three rolls with lengths of 100 m, 100 m, and 50 m, respectively. The coatings were dried at 120 C for 30 seconds, resulting in tin oxide layers with a thickness of approximately 30 nm. Samples collected near the beginning of each roll were used to fabricate solar cells under laboratory conditions.",
-    "In a separate experiment, the academics used tin oxide layers from the roll that yielded the highest individual cell efficiency to fabricate two sets of eight solar cells with a different device architecture. They deposited a thin layer of phenyl-C61-butyric acid (PCBA) between the tin oxide and perovskite layers via spin coating in one set, while the other served as a reference. The devices were tested under simulated one-sun illumination.",
-    "In the laboratory-scale tests, the ink containing 60% water and 40% isopropanol-butanol blend enabled the solar cells to achieve a maximum power conversion efficiency of 16.32% and an average efficiency of 14.06% across 18 devices. The formulation containing 60% water and 40% isopropanol yielded efficiencies of 14.65% and 10.18%, respectively.",
-    "In the pilot-scale experiment, the solar cells fabricated with tin oxide layers from the three rolls achieved maximum efficiencies of 9.57%, 10.07%, and 9.29%, respectively.",
-    "The researchers used tin oxide layers from the second roll, which relied on the 60:40 water-to-alcohol-blend formulation, for the separate PCBA experiment."
-   ],
-   "lede": "An international research team has developed a tin oxide ink formulation that prevents nanoparticle agglomeration and ensures uniform deposition on flexible substrates.",
-   "tags": [
-    "power"
-   ]
-  },
-  {
-   "url": "https://www.pv-magazine.com/2026/12/16/zambia-explores-financing-options-to-unlock-rural-productive-electricity-use/",
-   "title": "Zambia explores financing options to unlock rural productive electricity use",
-   "source": "pv magazine",
-   "desk": "news",
-   "published": "2026-12-16T09:51:29+00:00",
-   "seen": "2026-12-16T12:29:13+00:00",
-   "cats": [
-    "Applications & Installations",
-    "Africa",
-    "Finance",
-    "Highlights",
-    "Residential"
-   ],
-   "description": "The latest in a series of articles on mini-grid viability in rural Africa looks at how subsidies, enterprise support and lease-to-own arrangements can help bridge the affordability gap of productive-use appliances at Zambia's rural mini-grids.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://www.pv-magazine.com/wp-content/uploads/2026/12/f14336c1-c152-4edd-b91e-063f6b887232.jpg",
-   "paragraphs": [
-    "While productive use appliances, such as irrigation pumps and power tools, can help increase the viability of a mini-grid project in rural Africa, communities can face a series of challenges when investing in this equipment.",
-    "Albert Mwangi, Stakeholder Engagement Officer at nonprofit Sustainable Energy for All (SEforALL), told pv magazine that high equipment costs are the main reason interest in productive-use equipment does not translate into sales, with import costs, lease financing fees and inflation exacerbating affordability challenges.",
-    "High equipment costs are compounded by unreliable supply and limited capacity of productive-use equipment, he explained, in turn creating a thin market.",
-    "“Where supply failures exist and keep happening without being fixed, customers stop trusting the mini-grid,” Mwangi explained. “This can be worse at sites hosting mills, where capacity is already stretched. Nobody will commit to a mill or an agro-processing machine without confidence the power will be there and readily available.”",
-    "Such challenges can suppress demand and weaken the business case for mini-grids, Mwangi added, while making it harder for customers to afford equipment and discouraging distributors from entering the market.",
-    "“At capacity-constrained sites, customers who would add milling or agro-processing can’t, so mini-grid demand stays low,” he added “Cash-strapped farmers can’t buy equipment and also struggle with their electricity bills. This affects the productive-use impact and mini-grid sustainability the programme is aiming for.”",
-    "“With low sales, distributors have little reason to enter rural markets, so choice stays limited and prices stay high.”",
-    "Mwangi identified a capital expenditure subsidy, proposed through the Zambia Energy Demand Stimulation Incentive (ZEDSI), as one approach. The mechanism subsidises part of the equipment cost at the point of purchase.",
-    "“This directly lowers the main barrier and speeds up adoption,” he said. “But it needs ongoing funding and careful targeting to ensure it supports the market development, and does not fix mini-grid reliability or farmers cash-flow problems by itself.”",
-    "Another approach is enterprise development support in the form of business skills, training and market linkages for equipment users, Mwangi said."
-   ],
-   "lede": "The latest in a series of articles on mini-grid viability in rural Africa looks at how subsidies, enterprise support and lease-to-own arrangements can help bridge the affordability gap of productive-use appliances at…",
-   "tags": [
-    "policy",
-    "power"
-   ]
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQy1aN29wYVJ0Z3Fvd0NNejhUU2o2YkNaZVREcjVfd3FhXzlVMnVWVzdaSjVwZEJpZ1drUzBYdGhMQ3dnSV9sVmJyazAwVWJuRkpES0E5RWdGTTExa2VocFc2TEZsbE56VzA5NlRKZjBSbmt4Z1BPemFZQm9Ra1JCT0k5ajRrR0ZnZG9MNDhxWGxuZUVqMmlJcm9SdUxBeHNMbnpUWGJETzk?oc=5",
-   "title": "BYD Warns of Hit From Higher UK Tariffs on Chinese EVs",
-   "source": "Bloomberg",
-   "desk": "news",
-   "published": "2026-12-16T09:47:40+00:00",
-   "seen": "2026-12-16T12:29:13+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true,
-   "tags": [
-    "china",
-    "policy",
-    "transport"
-   ]
-  },
-  {
-   "url": "https://www.pv-magazine.com/2026/12/16/first-international-round-robin-test-validates-wafer-scale-perovskite-silicon-tandem-efficiency-measurements/",
-   "title": "First international round-robin test validates wafer-scale perovskite-silicon tandem efficiency measurements",
-   "source": "pv magazine",
-   "desk": "news",
-   "published": "2026-12-16T09:38:01+00:00",
-   "seen": "2026-12-16T12:29:13+00:00",
-   "cats": [
-    "Research & Development",
-    "Cells & modules"
-   ],
-   "description": "US and German researchers have developed a harmonized measurement framework addressing key challenges in the performance characterization of industrial-scale tandem solar cells. Their findings highlight the importance of device stability, spectral tuning, and electrical contacting in ensuring reliable and reproducible efficiency benchmarks.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://www.pv-magazine.com/wp-content/uploads/2025/01/20240425-nrel-researchers-outline-path-forward-for-tandem-solar-cells-61443.jpg",
-   "paragraphs": [
-    "An international research team has proposed a measurement framework for evaluating the photovoltaic performance of industrial-scale perovskite-silicon tandem solar cells, with the aim of ensuring reproducibility and comparability across different calibration laboratories.",
-    "“While much of the attention in tandem PV has focused on achieving higher efficiencies, our paper highlights the equally important need for reliable and internationally consistent performance benchmarking as tandem technologies advance toward commercialization,” the study’s lead author, Tao Song, told pv magazine.",
-    "“We outlined the challenges associated with reliable efficiency measurements for industrial-scale perovskite-silicon tandem solar cells,” he went on to say. “As part of the work, two independent calibration labs achieved excellent agreement, measuring efficiencies of 31.1% and 31.2% for the same wafer device during a three-month interlaboratory comparison test.”",
-    "The scientists explained that measured efficiencies become increasingly dependent on measurement conditions and device architecture as cell size increases. Conventional characterization methods must therefore be adapted to ensure accurate, reliable, and reproducible performance benchmarking. In particular, spatial irradiance variations must be corrected based on the actual device footprint, especially for industrial wafer formats. Moreover, advanced multi-busbar and busbarless architectures require dedicated contacting strategies to minimize probe-induced shading and resistive measurement artifacts while ensuring accurate determination of short-circuit current and fill factor.",
-    "The proposed framework integrates five interdependent elements: external quantum efficiency (EQE)-based spectral tuning, irradiance nonuniformity correction, architecture-specific electrical contacting, steady-state electrical characterization, and device stability verification. Accurate subcell EQE measurements enable spectral adjustment to achieve current-matching factors within 1% of unity, according to the researchers.",
-    "The scientists also conducted what they describe as the first international round-robin interlaboratory comparison (ILC) of wafer-scale perovskite-silicon tandem solar cells. It involved eight M6-size tandem devices supplied by Chinese manufacturer Longi, including four bare six-busbar wafers with initial efficiencies of approximately 33.5% and four encapsulated wafers with efficiencies of approximately 31%. The devices underwent three measurement rounds over more than three months, following complementary testing sequences at the two laboratories to distinguish interlaboratory discrepancies from device degradation.",
-    "Measurements of the encapsulated devices showed excellent agreement in open-circuit voltage, short-circuit current, maximum power, and efficiency, consistently falling within measurement uncertainties. The reported normalized error values remained below 0.35, demonstrating a high degree of measurement reproducibility. The bare wafers initially exhibited good agreement, but subsequent measurements revealed significant degradation. For the representative device, relative reductions of approximately 2.3% in open-circuit voltage and 6.1% in maximum power were observed, with electroluminescence (EL) imaging providing further evidence of degradation. The encapsulated devices also exhibited reversible metastability during prolonged illumination, primarily affecting the fill factor."
-   ],
-   "lede": "US and German researchers have developed a harmonized measurement framework addressing key challenges in the performance characterization of industrial-scale tandem solar cells.",
-   "tags": [
-    "power"
-   ]
-  },
-  {
-   "url": "https://www.energymonitor.ai/news/arevon-secures-financing-cormorant-project/",
-   "title": "Arevon secures $566m financing for Cormorant Energy Storage Project",
-   "source": "Energy Monitor",
-   "desk": "news",
-   "published": "2026-12-16T09:37:24+00:00",
-   "seen": "2026-12-16T12:29:13+00:00",
-   "cats": [
-    "News"
-   ],
-   "description": "Arevon has closed approximately $566m in financing for the Cormorant Energy Storage Project, a 250MW/1GWh battery storage facility.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://www.energymonitor.ai/wp-content/uploads/sites/2/2026/12/BESS-EM-16-12-26.jpg",
-   "paragraphs": [
-    "Combine business intelligence and editorial excellence to reach engaged professionals across 36 leading media platforms.",
-    "Construction began in March 2026, and the company held an on-site event in September 2026 to mark progress.",
-    "The project, which supported roughly 175 jobs at peak construction, is expected to become fully operational in 2027.",
-    "Once complete, the facility will be capable of supplying power to more than 321,000 homes for up to four hours during periods of high electricity demand, stated the company.",
-    "The Cormorant Energy Storage Project is underpinned by a long-term offtake agreement with MCE.",
-    "Arevon chief investment officer and interim chief financial officer Denise Tait said: “Cormorant’s financial close underscores Arevon’s expertise in executing complex financial transactions and the strength of our longstanding relationships with our financing partners.",
-    "“We appreciate their continued confidence in Arevon as we expand our energy storage portfolio and deliver projects that strengthen America’s electric grid while creating lasting economic benefits for host communities.”",
-    "Canadian Imperial Bank of Commerce (CIBC), Intesa Sanpaolo, Crédit Agricole CIB, and National Bank of Canada acted as coordinating lead arrangers.",
-    "CIBC also served as administrative agent and left lead arranger. Wilmington Trust, National Association is acting as collateral agent and depositary.",
-    "In October 2026, Arevon signed three separate 20-year, indexed renewable energy credit (REC) agreements for its 200MWac/275MWdc Panther Energy Project in Perry County, Illinois, US."
-   ],
-   "lede": "Arevon has closed approximately $566m in financing for the Cormorant Energy Storage Project, a 250MW/1GWh battery storage facility.",
    "tags": [
     "power"
    ]
