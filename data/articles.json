@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-24T03:17:13+00:00",
+ "updated": "2026-12-24T11:30:02+00:00",
  "briefing": {
   "headline": "Solar, the grid and clean-energy finance",
-  "period": "Dec 17–23",
-  "made": "2026-12-23T10:04:53+00:00",
+  "period": "Dec 18–24",
+  "made": "2026-12-24T11:30:02+00:00",
   "bullets": [
    {
-    "text": "Researchers developed an acid-leaching-free method to extract silver from discarded crystalline silicon solar cells using molten tin–bismuth alloys.",
+    "text": "Avalon has revised plans for its Jaulón project in Cádiz, Spain, retaining 130 MW of electrolyzer capacity while increasing nominal solar capacity to 167.7 MW and adding a 916.76 MWh battery energy storage system (BESS).",
     "source": "pv magazine",
-    "url": "https://www.pv-magazine.com/2026/12/23/capturing-silver-from-end-of-life-solar-cells-with-tin-bismuth-alloys/",
+    "url": "https://www.pv-magazine.com/2026/12/24/avalon-revives-130-mw-green-hydrogen-project-in-spain/",
     "theme": "solar"
    },
    {
-    "text": "Equipment costs rising faster than inflation and a shift to utility-initiated projects that receive less regulatory scrutiny are driving the increase, the report said.",
+    "text": "It’s a key “speed to power” lever for data centers, Camus cofounder and CEO Astrid Atkinson told Utility Dive.",
     "source": "Utility Dive",
-    "url": "https://www.utilitydive.com/news/transmission-spending-to-blame-for-20-of-retail-electricity-price-rise-lb/886599/",
+    "url": "https://www.utilitydive.com/news/ppl-camus-energy-partner-on-flexible-interconnection-for-data-centers/886730/",
     "theme": "the grid"
    },
    {
@@ -24,26 +24,536 @@
     "theme": "clean-energy finance"
    },
    {
-    "text": "An oil shock, climate messaging, Google's AI capex, a transmission fight, and solar tech: some of the year’s most popular episodes.",
-    "source": "Latitude Media",
-    "url": "https://www.latitudemedia.com/news/our-top-five-podcast-episodes-of-2026/",
+    "text": "Year in Review series perspectives, from long-duration energy storage (LDES) to data centres, from Giovanni Damato, President of CMBLU Energy",
+    "source": "Energy-Storage.news",
+    "url": "https://www.energy-storage.news/year-in-review-organic-flow-battery-tech-startup-cmblu-on-why-the-market-needs-more-than-lithium-ion/",
     "theme": "AI’s power demand"
    },
    {
-    "text": "Price competition across many gigawatts of tenders has put many projects in India’s required and rapid buildout of battery storage resources at risk of becoming unviable.",
-    "source": "Energy-Storage.news",
-    "url": "https://www.energy-storage.news/indias-standalone-battery-storage-tenders-risk-a-race-to-the-bottom-on-tariffs-ieefa-says/",
-    "theme": "battery storage"
+    "text": "Pending and already approved tariffs have largely missed the mark on flexibility, as well as on clean energy.",
+    "source": "Latitude Media",
+    "url": "https://www.latitudemedia.com/news/the-year-of-large-load-tariffs/",
+    "theme": "tariffs"
    },
    {
-    "text": "The domestic solar manufacturing giant sees room for higher prices as Section 232 duties raise costs for its silicon-based competitors.",
-    "source": "Canary Media",
-    "url": "https://www.canarymedia.com/articles/solar/new-tariffs-first-solar-prices",
-    "theme": "tariffs"
+    "text": "After years of teasers, prototypes, grand openings, and promises of a back-to-basics pickup that won’t cost a fortune, Slate Auto’s electric trucks are finally rolling off the company’s new Indiana assembly line!",
+    "source": "Electrek",
+    "url": "https://electrek.co/2026/12/23/americas-most-affordable-new-ev-is-finally-rolling-off-the-assembly-line-video/",
+    "theme": "power prices"
    }
   ]
  },
  "articles": [
+  {
+   "url": "https://www.pv-magazine.com/2026/12/24/avalon-revives-130-mw-green-hydrogen-project-in-spain/",
+   "title": "Avalon revives 130 MW green hydrogen project in Spain",
+   "source": "pv magazine",
+   "desk": "news",
+   "published": "2026-12-24T10:30:00+00:00",
+   "seen": "2026-12-24T11:30:02+00:00",
+   "cats": [
+    "Applications & Installations",
+    "Energy Storage",
+    "Green Hydrogen"
+   ],
+   "description": "Avalon has revised plans for its Jaulón project in Cádiz, Spain, retaining 130 MW of electrolyzer capacity while increasing nominal solar capacity to 167.7 MW and adding a 916.76 MWh battery energy storage system (BESS).",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://www.pv-magazine.com/wp-content/uploads/2026/12/1798014667082-1.jpg",
+   "paragraphs": [
+    "Cádiz’s Territorial Delegation for Sustainability and Environment has opened a new public consultation period on modifications to the Jaulón project, developed by Jarico Energía 2, S.L.U., a company linked to Avalon Renovables. The Jaulón H2 green hydrogen plant is planned for the El Jaulón area in the municipality of Arcos de la Frontera, Cádiz, while its associated solar installation will extend across land in Arcos de la Frontera and Espera.",
+    "The procedure, under file number AAI/CA/083/23, covers the integrated environmental authorization and health impact assessment. In July 2025, pv magazine reported on the permitting process for Jaulón, Villamartín and San José del Valle, three facilities in the development with combined electrolyzer capacity of 450 MW.",
+    "The revised documentation retains 199.68 MWp of solar capacity but increases nominal capacity from 161.1 MW to 167.7 MW. The project footprint has been reduced from 387.43 hectares to 299.497 hectares compared with the version submitted for public consultation in July 2025, a 22.7% decrease.",
+    "The installation will comprise 283,243 modules rated at 705 Wp, mounted on trackers with two modules in portrait orientation and a north-south axis. The planned inverters are Huawei SUN2000-330KTL-H1 string units or similar equipment.",
+    "The lithium-ion battery system will have a capacity of 916.76 MWh and total conversion power of 261.99 MW, compared with the previously proposed 877.82 MWh and 288 MW. The reference model is the Huawei LUNA2000-4472-2S or equivalent equipment.",
+    "The hydrogen plant will occupy approximately 3.026 hectares. It will have 26 electrolyzers rated at 5 MW each, installed in a single building with auxiliary systems. Planned hydrogen production is 11,404 metric tons per year.",
+    "Electricity consumption is estimated at 650,000 MWh per year at the beginning of the membrane service life, rising to 790,290 MWh after 80,000 operating hours, based on annual degradation of 1%. The solar installation is planned as an off-grid self-consumption system.",
+    "The process will require 190,276 cubic meters of water per year, transported from Bornos reservoir through a pipeline approximately 13.74 kilometers long to the plant.",
+    "The project includes a 4.35-hectare evaporation pond and evaporation systems to manage effluent under a zero-discharge scheme.",
+    "It also includes a hydrogen pipeline branch connecting Jaulón to the main hydrogen transport infrastructure. That infrastructure is being permitted separately, and its route will pass through Espera and Arcos de la Frontera."
+   ],
+   "lede": "Avalon has revised plans for its Jaulón project in Cádiz, Spain, retaining 130 MW of electrolyzer capacity while increasing nominal solar capacity to 167.7 MW and adding a 916.76 MWh battery energy storage system (BESS).",
+   "tags": [
+    "industry",
+    "power"
+   ]
+  },
+  {
+   "url": "https://www.pv-magazine.com/2026/12/24/swatten-unveils-120-kwh-ci-battery-storage-system/",
+   "title": "Swatten unveils 120 kWh C&I battery storage system",
+   "source": "pv magazine",
+   "desk": "news",
+   "published": "2026-12-24T09:30:00+00:00",
+   "seen": "2026-12-24T11:30:02+00:00",
+   "cats": [
+    "Technology & Products",
+    "Batteries",
+    "Commercial & industrial",
+    "Energy Storage"
+   ],
+   "description": "Chinese manufacturer Swatten has introduced an air-cooled battery storage system in 100.45 kWh and 120.54 kWh variants, scalable up to 482 kWh.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://www.pv-magazine.com/wp-content/uploads/2026/12/Swatten-120kWh-outdoor-ESS_product-photo.png",
+   "paragraphs": [
+    "Chinese inverter and battery manufacturer Swatten has unveiled a new battery energy storage system (BESS) for commercial and industrial (C&I) applications.Dubbed the 120kWh C&I Outdoor ESS Cabinet, the product is available in two models, the SieB-C100K-F and SieB-C120K-F, with rated energy capacities of 100.45 kWh and 120.54 kWh, respectively.",
+    "“Unlike all-in-one cabinets with a fixed internal inverter, Swatten uses an external power conversion system (PCS) architecture,” the company explained. “This gives installers flexibility to pair the battery cabinet with different hybrid inverter capacities to match site-specific load profiles.”",
+    "Both models use 314 Ah lithium iron phosphate (LFP) cells with usable energy capacities of 95.42 kWh and 114.51 kWh, respectively. Their maximum charge and discharge current is 157 A. Up to four battery clusters can be connected in parallel.",
+    "Both models support charging and discharging at temperatures ranging from -20 C to 50 C. They measure 690 mm x 1,335 mm x 2,050 mm and weigh 1,050 kg and 1,200 kg, respectively. Both come with a 10-year warranty.",
+    "“Swatten’s IP55 + C4-M rating makes it better suited for coastal, humid, or light industrial environments,” the company added. The products feature door-mounted air-conditioning units, aerosol-based fire suppression systems and active explosion venting.",
+    "This content is protected by copyright and may not be reused. If you want to cooperate with us and would like to reuse some of our content, please contact: [email protected]."
+   ],
+   "lede": "Chinese manufacturer Swatten has introduced an air-cooled battery storage system in 100.45 kWh and 120.54 kWh variants, scalable up to 482 kWh.",
+   "tags": [
+    "china",
+    "industry",
+    "power"
+   ]
+  },
+  {
+   "url": "https://www.energymonitor.ai/news/art-morrison-agl-2gw-australian-green-energy-venture/",
+   "title": "ART, Morrison join AGL in 2GW Australian green energy venture",
+   "source": "Energy Monitor",
+   "desk": "news",
+   "published": "2026-12-24T09:12:19+00:00",
+   "seen": "2026-12-24T11:30:02+00:00",
+   "cats": [
+    "News"
+   ],
+   "description": "Australian Retirement Trust (ART) and Morrison, an infrastructure investment manager, have partnered with AGL Energy to establish a new investment platform focused on delivering over 2GW of renewable energy capacity in Australia.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://www.energymonitor.ai/wp-content/uploads/sites/2/2026/12/EM-24Dec26-shutterstock_2823399567.jpg",
+   "paragraphs": [
+    "The consortium intends the platform to support the nation’s energy security and transition objectives.",
+    "Combine business intelligence and editorial excellence to reach engaged professionals across 36 leading media platforms.",
+    "Under the agreement, ART will own 50% of the platform, while Chrysalis Renewables, supported by Morrison, will hold a 30% share, and AGL will have a 20% interest.",
+    "The projects include the 300MW Barn Hill Wind Farm in South Australia’s Mid-North region, Pottinger Energy Park in New South Wales, and the 600MW Hexham Wind Farm in Victoria.",
+    "Pottinger Energy Park project involves an 850MW wind farm and a 400MW/1,600MWh grid-scale battery storage system and will be delivered as a 50/50 joint venture with a third-party developer.",
+    "Barn Hill Wind Farm and Pottinger Energy Park are anticipated to be the first to reach financial close.",
+    "All three projects have received support from national and state renewable energy programmes.",
+    "ART chief investment officer Ian Patrick said: “Investing in infrastructure is an important part of how we build a diversified portfolio designed to deliver strong long-term returns for our members.",
+    "“As Australia’s energy system evolves, we see opportunities to invest in high-quality infrastructure assets that can deliver long-term value for our members while supporting the country’s future energy needs, underpinning our communities and their economic growth.”"
+   ],
+   "lede": "Australian Retirement Trust (ART) and Morrison, an infrastructure investment manager, have partnered with AGL Energy to establish a new investment platform focused on delivering over 2GW of renewable energy capacity in Australia.",
+   "tags": [
+    "transport"
+   ]
+  },
+  {
+   "url": "https://www.pv-magazine.com/2026/12/24/we-came-up-with-the-recipe-for-the-perfect-solar-panel-in-ireland/",
+   "title": "‘We came up with the recipe for the perfect solar panel in Ireland’",
+   "source": "pv magazine",
+   "desk": "news",
+   "published": "2026-12-24T08:34:14+00:00",
+   "seen": "2026-12-24T11:30:02+00:00",
+   "cats": [
+    "Applications & Installations",
+    "Technology & Products",
+    "Ireland",
+    "residential PV"
+   ],
+   "description": "Irish solar installer Activ8 Solar Energies has developed its own bifacial n-type TOPCon solar panel series, with power outputs of 450 W to 470 W and efficiencies of up to 23.5%. The company has secured production slots in China for the next two years.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://www.pv-magazine.com/wp-content/uploads/2026/12/timeline-2025-march-scaled-1.jpg",
+   "paragraphs": [
+    "Irish solar installer Activ8 Solar Energies worked closely with South Korea-based Qcells on panel procurement until the manufacturer restructured its European business to focus on research and development, as the company told pv magazine in November.",
+    "The move prompted Activ8 to revisit an ambition it had previously pursued with limited success, according to CEO and founder Ciaran Marron: developing its own solar panels.",
+    "“We came up with what we call the recipe for the perfect solar panel in Ireland,” said Marron. “In the early days we tried this and we were laughed at because we weren’t big enough. The demand wasn’t there and no one in Ireland and the UK did this.”",
+    "The result was the Atlas Duo, a 460 W bifacial n-type solar panel with a black frame that can be paired with the company’s Atlas AI software.",
+    "“It’s manufactured in China from one of the top six in the world and we don’t say exactly who, but it’s our brand, our product, our certification,” Marron explained.",
+    "The company does not sell the panel wholesale, he said, adding that it is primarily used in residential installations, although Activ8 has also deployed it in some smaller commercial projects.",
+    "According to the product datasheet, the Atlas Duo N48-Type series comprises five versions with power outputs ranging from 450 W to 470 W and power conversion efficiencies of 22.5% to 23.5%. The bifacial modules feature 96 n-type monocrystalline half-cut cells based on tunnel oxide passivated contact (TOPCon) technology.",
+    "The panels measure 1,762 mm x 1,134 mm x 30 mm and weigh 24.5 kg. They feature 2 mm glass on both sides, a black anodized aluminum frame, and an IP68-rated junction box. They have a bifaciality factor of over 80% and a maximum system voltage of 1,500 V.",
+    "The 460 W version has an efficiency of 23.0%, an open-circuit voltage of 36.91 V, and a short-circuit current of 15.81 A. The modules have a temperature coefficient of -0.29%/C and an operating temperature range of -40 C to 85 C. They can withstand mechanical test loads of up to 6,000 Pa on the front and 4,000 Pa on the rear. The company offers a 25-year product warranty and a 30-year linear power output warranty.",
+    "Marron said the company has booked production slots for the next two years for the panels, which are delivered in “15 to 18 containers at a time.”"
+   ],
+   "lede": "Irish solar installer Activ8 Solar Energies has developed its own bifacial n-type TOPCon solar panel series, with power outputs of 450 W to 470 W and efficiencies of up to 23.5%.",
+   "tags": [
+    "china",
+    "industry",
+    "power"
+   ]
+  },
+  {
+   "url": "https://www.canarymedia.com/articles/most-read-stories-2026",
+   "title": "Canary Media’s most-read stories of 2026",
+   "source": "Canary Media",
+   "desk": "news",
+   "published": "2026-12-24T08:30:00+00:00",
+   "seen": "2026-12-24T11:30:02+00:00",
+   "description": "Balcony solar, heat pumps, and nuclear power dominated the list of our top 10 most popular stories from the past year.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://img.canarymedia.com/content/uploads/Top-10-articles.jpg?auto=compress%2Cformat&crop=focalpoint&fit=crop&fp-x=0.5&fp-y=0.5&h=630&q=82&w=1200&s=42fad94ae87bdd9b9a967f1559e52ba8",
+   "lede": "Balcony solar, heat pumps, and nuclear power dominated the list of our top 10 most popular stories from the past year.",
+   "tags": [
+    "industry",
+    "power"
+   ]
+  },
+  {
+   "url": "https://www.pv-magazine.com/2026/12/24/uk-government-approves-381-mw-solar-plant-with-storage-in-lincolnshire/",
+   "title": "UK government approves 381 MW solar plant with storage in Lincolnshire",
+   "source": "pv magazine",
+   "desk": "news",
+   "published": "2026-12-24T08:30:00+00:00",
+   "seen": "2026-12-24T11:30:02+00:00",
+   "cats": [
+    "Applications & Installations",
+    "Markets & Policy",
+    "Utility-scale"
+   ],
+   "description": "Recurrent Energy and Windel Energy secure development consent order for large co-located site. Approval brings total pipeline solar capacity of Nationally Significant Infrastructure Projects in Lincolnshire to more than 3.6 GW.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://www.pv-magazine.com/wp-content/uploads/2026/12/Screenshot-2026-12-23-104617.png",
+   "paragraphs": [
+    "The UK government has approved Fosse Green Energy, a 391 MW solar array with co-located battery storage in Lincolnshire with. More than 3.6 GW of solar capacity from projects greater than 100 MW has now been approved in Lincolnshire since July 2024.",
+    "Fosse Green Energy is being developed as a joint venture between UK developer Windel Energy and Canadian Solar subsidiary Recurrent Energy. As a project in England with capacity greater than 100 MW, Fosse Green Energy was subject to the more capital and time intensive Nationally Significant Infrastructure Project (NSIP) planning process. NSIP projects are subject to an investigation from the UK Planning Inspectorate, before final approval is granted by a UK government minister.",
+    "Planning documents for the project detail a 381 MW fixed, south-facing array as well as a 480 MWh battery energy storage system (BESS). The project will also involve construction of a new onsite substation and associated infrastructure.",
+    "Fosse Green Energy is the second approved NSIP project that Recurrent Energy and Windel Energy have developed as a joint venture. The pair co-developed the 350 MW Mallard Pass, also in Lincolnshire, while Recurrent Energy has developed the nearby 500 MW Tillbridge Solar project with Tribus Clean Energy.",
+    "Lincolnshire has seen a surge in NSIP approvals for large scale solar projects since the first two NSIP projects its county council area were granted development consent orders in July 2024. The 350 MW Mallard Pass Solar Farm and 500 MW Gate Burton Energy Park were quickly followed by approvals for the 600 MW Cottam Solar Project in September 2024, the 500 MW Heckington Fen and 480 MW West Burton solar projects in January 2025, the 500 MW Tillbridge Solar Project in October 2025, and the 400 MW Beacon Fen Energy Park in August 2026.",
+    "The utility-scale projects have faced some local opposition from campaigners who have raised concerns about their impact on the countryside and agriculture, however the projects are in keeping with the UK government’s clean power deployment targets.",
+    "A rapid increase in solar deployment has been a key pillar of UK government energy policy since 2024 as part of a broader clean power target for 2030 that set an ambition of 95% of electricity on Great Britain’s grid coming from clean sources. A recent report in the Financial Times claimed that this target has been dropped, although the Department for Energy Security and Net zero (DESNZ) claimed the goal remains as a “stretch target.” The original Clean Power 2030 target called for at least 45 GW of UK solar, up from 24.2 GW at the end of November 2026 according to the most recent DESNZ data.",
+    "This content is protected by copyright and may not be reused. If you want to cooperate with us and would like to reuse some of our content, please contact: [email protected]."
+   ],
+   "lede": "Recurrent Energy and Windel Energy secure development consent order for large co-located site. Approval brings total pipeline solar capacity of Nationally Significant Infrastructure Projects in Lincolnshire to more than 3.6 GW.",
+   "tags": [
+    "policy",
+    "power"
+   ]
+  },
+  {
+   "url": "https://www.pv-magazine.com/2026/12/24/3d-printed-lithium-ion-battery-anodes-made-from-waste-solar-cells-household-plastics/",
+   "title": "3D-printed lithium-ion battery anodes made from waste solar cells, household plastics",
+   "source": "pv magazine",
+   "desk": "news",
+   "published": "2026-12-24T08:28:53+00:00",
+   "seen": "2026-12-24T11:30:02+00:00",
+   "cats": [
+    "Research & Development",
+    "Batteries",
+    "Cells & modules",
+    "Modules"
+   ],
+   "description": "Canadian researchers have developed a circular manufacturing process combining recycled silicon with waste-derived carbon nanotubes. The resulting electrodes achieved a specific capacity of up to 1,044 mAh/g and retained 73% of their capacity after 120 cycles.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://www.pv-magazine.com/wp-content/uploads/2026/12/electrochem-07-00040-ag.png",
+   "paragraphs": [
+    "A group of researchers led by Western University in Canada has developed a new method to fabricate lithium-ion battery anodes using silicon recovered from end-of-life PV cells and carbon nanotubes (CNTs) derived from household plastic waste. The proposed technique relies on 3D printing to manufacture the electrodes.",
+    "“This work demonstrates a circular-materials approach to fabricating silicon-based anodes by incorporating waste-derived carbon nanotubes (CNTs) into a recycled-silicon (Si) composite,” the research group said. “The resulting materials were analyzed using scanning electron microscopy, X-ray diffraction, energy-dispersive X-ray and Raman spectroscopy. Electrochemical performance was evaluated through galvanostatic charge–discharge, cyclic voltammetry, and electrochemical impedance spectroscopy analyses.”",
+    "To manufacture the anodes, the scientists mechanically fragmented and ground end-of-life crystalline silicon PV cells before sieving the material through a 32 μm mesh and purifying it via nitric acid leaching. They produced the CNTs by pyrolyzing household plastic waste at 500 C and processing the resulting hydrocarbon gases via catalytic chemical vapor deposition (CVD) at 800 C.",
+    "The recycled silicon and CNTs were then incorporated into a commercial photocurable resin at a mass ratio of 80:20, with a combined solid loading of 20% relative to the resin mass. Using a commercial stereolithography (SLA) 3D printer, the team fabricated coin-shaped electrodes with a nominal diameter of 18.5 mm and a thickness of 0.9 mm.",
+    "The researchers subsequently pyrolyzed the structures at 1,200 C for two hours under a nitrogen flow, converting the polymer matrix into a conductive carbon framework. The resulting electrodes were assembled into CR2032 coin half-cells and tested at a current density of 0.88 A/g within a voltage window of 0.01 V to 1.5 V.",
+    "“The CNT-containing composite delivered a specific capacity of 862 mAh g−1 in the first measured cycle after formation, with a corresponding Coulombic efficiency of 98.88%, and reached 1,044 mAh/g during subsequent cycling,” the scientists said. “The electrode exhibited stability and retained 100% of its capacity after 40 cycles and 73% after 120 cycles.”",
+    "By comparison, a CNT-free electrode developed by the researchers in a previous study achieved a specific capacity of 771 mAh/g at 0.77 A/g and retained 61% of its capacity after 120 cycles.",
+    "The CNT-based electrode also showed a lower interfacial impedance of approximately 12 Ω, compared to 25 Ω for the previous design. At a mass loading of 3.8 mg/cm², its areal capacity increased from 3.3 mAh/cm² in the first post-formation cycle to 4.0 mAh/cm².",
+    "“Beyond electrochemical results, this approach advances the circular economy for lithium-ion batteries by upcycling two waste streams,” the academics concluded. “This strategy is a proof of concept of fabricating anode materials through a simple additive-manufacturing-based process using two waste-derived material streams.”"
+   ],
+   "lede": "Canadian researchers have developed a circular manufacturing process combining recycled silicon with waste-derived carbon nanotubes.",
+   "tags": [
+    "industry",
+    "power"
+   ]
+  },
+  {
+   "url": "https://www.pv-magazine.com/2026/12/24/china-retrofits-coal-plant-with-480-mwh-of-molten-salt-storage/",
+   "title": "China retrofits coal plant with 480 MWh of molten salt storage",
+   "source": "pv magazine",
+   "desk": "news",
+   "published": "2026-12-24T08:25:23+00:00",
+   "seen": "2026-12-24T11:30:02+00:00",
+   "cats": [
+    "Applications & Installations",
+    "Energy Storage"
+   ],
+   "description": "The system enables a coal-fired unit to stop exporting electricity while maintaining heat supplies and remaining connected to the grid.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://www.pv-magazine.com/wp-content/uploads/2026/12/Datang-Wangtan-Molten-Salt-Storage.jpg",
+   "paragraphs": [
+    "hinese state-owned utility China Datang Corp. has commissioned a 120 MW/480 MWh molten salt thermal energy storage system at its Wangtan coal-fired power station in Tangshan, Hebei province.",
+    "The project entered operation on Dec. 5. Datang describes it as China’s first demonstration of a coal-fired generating unit using molten salt storage to reduce its net power export to the grid to zero while remaining in operation.",
+    "Developed with the North China regional branch of State Grid Corp. of China, the project seeks to address a constraint on renewable energy integration in northern China. During the winter heating season, combined heat and power (CHP) plants often have to maintain a minimum electrical output to meet local heat demand, leaving less room for wind and solar generation.",
+    "The system uses 120 MW of electric heating capacity and stores up to 480 MWh of thermal energy. According to project contractor PowerChina, the installation contains 7,300 metric tons of a three-component molten salt mixture, stored in two tanks at temperatures of 390 ℃ and 210 ℃.",
+    "When electricity is abundant, the heaters convert electrical energy into heat. The hot salt then transfers heat to water through a series of heat exchangers to produce steam, before returning to the lower-temperature tank. This allows the plant to regulate its electricity output more independently of heat demand.",
+    "Datang said the unit achieved more than six consecutive hours of zero net power export while the storage system was charging and discharging simultaneously. During this period, it could continue supplying industrial steam at 170 metric tons per hour and 290 ℃. The company said the unit also retained its ability to support grid voltage and provide rotational inertia.",
+    "The Wangtan plant, which has two 600 MW generating units, supplies district heating to approximately 9 million square meters of residential floor space as well as industrial customers. Datang estimates the retrofit could accommodate an additional 263 GWh of renewable electricity annually and reduce annual carbon dioxide emissions by 150,000 metric tons.",
+    "The project comes as China’s National Energy Administration encourages coal plant operators to add thermal storage and electric heating to facilitate greater renewable energy utilization. In October, the agency published guidelines covering the integration of existing coal-fired plants with wind and solar generation. For coal-fired CHP plants, thermal storage offers a way to reduce competition with renewables for grid access while retaining dispatchable capacity.",
+    "This content is protected by copyright and may not be reused. If you want to cooperate with us and would like to reuse some of our content, please contact: [email protected]."
+   ],
+   "lede": "The system enables a coal-fired unit to stop exporting electricity while maintaining heat supplies and remaining connected to the grid.",
+   "tags": [
+    "china",
+    "power"
+   ]
+  },
+  {
+   "url": "https://www.pv-magazine.com/2026/12/24/sunwize-reshores-rugged-small-format-solar-modules-for-off-grid-industrial-applications/",
+   "title": "SunWize reshores rugged small-format solar modules for off-grid industrial applications",
+   "source": "pv magazine",
+   "desk": "news",
+   "published": "2026-12-24T08:19:12+00:00",
+   "seen": "2026-12-24T11:30:02+00:00",
+   "cats": [
+    "Technology & Products",
+    "Commercial & industrial",
+    "Modules",
+    "Offgrid"
+   ],
+   "description": "SunWize Power & Battery is bringing small-format and specialty solar module manufacturing back to the United States as tariff shifts across Asia and customer demand for remote monitoring reshape its business. The company plans to start a 2 MW to 4 MW domestic line, targeting initial product off the equipment by the end of 2026 and ramping toward 2 MW by the end of 2027.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://www.pv-magazine.com/wp-content/uploads/2026/12/UW-PNSN-Mount-Rainier-Sept-2022.png",
+   "paragraphs": [
+    "While much of the U.S. solar industry focuses on utility-scale plants or residential rooftops, SunWize Power & Battery operates in the industrial off-grid niche, building standalone power systems for remote infrastructure where grid extensions are costly or impractical.",
+    "SunWize systems keep equipment running in places far from utility lines, from volcano and earthquake monitoring sites on Mount St. Helens and isolated stretches of the Mojave desert to pipeline sensors, wind projects, and weather stations.",
+    "Aerel Rankin, vice president of information technology at SunWize, told pv magazine at its Solar Manufacturing USA event in Austin, Texas, the company is moving module assembly back to the U.S. after years of navigating trade actions and tariff shifts across China and Southeast Asia.",
+    "“We are this year in the process of bringing manufacturing for a couple different lines of solar modules back to the U.S.,” Rankin said.",
+    "SunWize traces its roots to Sustainable Energy Group in the late 1980s before becoming SunWize Technologies in the early 1990s with early New York State Energy Research and Development Authority funding and work tied to Sandia National Laboratories. After Mitsui acquired the business in 2008 and later divested it, current CEO and majority owner David Eveland bought the industrial off-grid division and its legacy intellectual property around 2014, while wholesale distribution went to Soligent.",
+    "The push to reshore manufacturing began with SunWize’s specialty modules, which skip glass and aluminum in favor of an FR4 fiberglass backing and a poured two-part polyurethane encapsulant. Built for high impact and vibration resistance, the modules originally drew early government and military interest in the 1990s before SunWize revisited the designs from old research files and started producing them in China.",
+    "Tariff pressures and supply-chain disruptions, including tariff impacts involving India and overseas glass sourcing, widened the company’s reshoring plan from specialty units to its broader module lineup.",
+    "Rankin said SunWize plans to stop at module manufacturing rather than pursue cell production for now, given the capital required and the small, single-digit megawatt scale of its niche products. The initial line is targeted at 2 MW to 4 MW, with initial product expected off the machines by the end of 2026 and a ramp toward the 2 MW mark by the end of 2027, followed by potential shift additions toward an 8 MW to 10 MW ceiling.",
+    "Unlike large-scale manufacturers transitioning to newer cell architectures such as TOPCon and heterojunction, SunWize relies on mature, widely available mono PERC cells suited to smaller formats. Rankin noted that small-format module assembly involves more manual precision and semi-automation than high-volume utility lines, requiring SunWize to build in-house technical expertise while lining up domestic flux, ribbon, cells, backsheets, and EVA.",
+    "“We had no interest in moving module manufacturing to the U.S. and just being happy with the status quo with an international supply chain behind it,” Rankin said. “That was never the vision. It wasn’t like we’re going to produce the modules here, and then just buy everything from overseas.”"
+   ],
+   "lede": "SunWize Power & Battery is bringing small-format and specialty solar module manufacturing back to the United States as tariff shifts across Asia and customer demand for remote monitoring reshape its business.",
+   "tags": [
+    "industry",
+    "policy",
+    "power"
+   ]
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQaHU5Vk42RXhya0lEYjZGNVFkYkVrNmJLNWxyLWJvaWZkX2s1TVp5UGd4U2ZuUzZKOVMzVlRYYS1hN3ZkdTVKV084Q3V0RXlFdTJNbzQ3b19oZ2JvN05LMFRBdGxfZWpwSnlNSC1KZVZfSENpd2h0NkNvcUJfRU9ZZVJab2VtSnZncWJtSkRETWg1Y0xNMkozamlhbDFaRzhraGFFZGVCOVZhQ19TTVp6enJFV25YcWJRM0ZFY29IaTU?oc=5",
+   "title": "How Off-Grid Renewables Can Increase Energy Access Where the Grid Cannot Reach",
+   "source": "IRENA",
+   "desk": "analysis",
+   "published": "2026-12-24T08:18:28+00:00",
+   "seen": "2026-12-24T11:30:02+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true,
+   "tags": [
+    "power"
+   ]
+  },
+  {
+   "url": "https://www.pv-magazine.com/2026/12/24/livguard-launches-wall-mounted-lithium-inverter-battery/",
+   "title": "Livguard launches all-in-one wall-mounted energy storage system for homes",
+   "source": "pv magazine",
+   "desk": "news",
+   "published": "2026-12-24T08:16:34+00:00",
+   "seen": "2026-12-24T11:30:02+00:00",
+   "cats": [
+    "Technology & Products",
+    "Energy Storage",
+    "Highlights",
+    "Residential"
+   ],
+   "description": "Livguard's latest addition to the Lithium X Series combines a 1100VA pure sine wave inverter with a 100 Ah lithium battery. It features app-based monitoring and comes with a five-year warranty on backup performance.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://www.pv-magazine.com/wp-content/uploads/2026/12/X-lite.png",
+   "paragraphs": [
+    "Livguard, a part of the SAR Group, has launched the Lithium X Lite, a compact, all-in-one inverter and lithium battery system designed to meet everyday home power backup needs. The product offers an alternative to conventional setups comprising a separate inverter and lead-acid battery. The Lithium X Lite combines a 1100VA pure sine wave inverter with a 100 Ah lithium battery in a single, wall-mounted unit.",
+    "“Lithium-based power backup is built to last longer and perform more consistently than traditional lead-acid solutions. Premium Grade A lithium cells limit backup performance deterioration to just 5-10%, compared with up to 70% in lead-acid batteries. This means the backup time in year five stays close to what it was on day one,” stated the company. “Lithium solutions also last up to 10 years, against 3-5 years for lead-acid, and can lower the overall cost of ownership by up to 25%. The savings come from fewer replacements, higher efficiency, and zero maintenance spend.”",
+    "The Lithium X Lite comes with five-year warranty on backup performance. It recharges in 4-5 hours compared to 8-9 hours for lead-acid batteries. The system features an in-built, made-in-India battery management system (BMS) that guards against overheating and overcharging, automatically cutting off when the charging limit is exceeded.",
+    "Bluetooth-enabled monitoring is available through the Liv Monitor 360 app, allowing users to track load percentage, remaining backup time, power cut prediction and more from their phone. The pure sine wave inverter technology ensures the safe operation of sensitive electronic devices, such as laptops and mobile phones, while delivering low-noise performance.",
+    "“The Lithium X Lite is the newest advent in our X Series, and it incorporates all the technological advancements of the modern era. With its all-in-one design, fast charging, intelligent in-built protection and app-based monitoring, it brings the full strength of lithium technology to Indian homes in a form that is simple, reliable and beautiful to live with. This launch reflects our commitment to making dependable, future-ready power backup accessible to every household,” said Rakesh Malhotra, Founder of Livguard.",
+    "This content is protected by copyright and may not be reused. If you want to cooperate with us and would like to reuse some of our content, please contact: [email protected]."
+   ],
+   "lede": "Livguard's latest addition to the Lithium X Series combines a 1100VA pure sine wave inverter with a 100 Ah lithium battery. It features app-based monitoring and comes with a five-year warranty on backup performance.",
+   "tags": [
+    "industry",
+    "power"
+   ]
+  },
+  {
+   "url": "https://www.energy-storage.news/year-in-review-twaice-on-the-bess-industrys-shifting-approach-to-battery-analytics/",
+   "title": "Year in Review: TWAICE on the BESS industry’s shifting approach to battery analytics",
+   "source": "Energy-Storage.news",
+   "desk": "news",
+   "published": "2026-12-24T07:09:39+00:00",
+   "seen": "2026-12-24T11:30:02+00:00",
+   "cats": [
+    "Analysis",
+    "Features",
+    "Interviews",
+    "ai",
+    "analytics",
+    "analytics software",
+    "asset management",
+    "battery"
+   ],
+   "description": "Stephan Rohr, Founder and Co-CEO of TWAICE, discusses how the industry's approach to battery analytics is changing, as part of our annual Year in Review series.",
+   "ftries": 1,
+   "lede": "Stephan Rohr, Founder and Co-CEO of TWAICE, discusses how the industry's approach to battery analytics is changing, as part of our annual Year in Review series.",
+   "tags": [
+    "power"
+   ]
+  },
+  {
+   "url": "https://www.energy-storage.news/a-year-in-energy-storage-news-exclusive-guest-blogs-part-two-july-to-december/",
+   "title": "A year in Energy-Storage.news exclusive Guest Blogs Part Two: July to December",
+   "source": "Energy-Storage.news",
+   "desk": "news",
+   "published": "2026-12-24T06:58:15+00:00",
+   "seen": "2026-12-24T11:30:02+00:00",
+   "cats": [
+    "Features",
+    "Guest blog",
+    "bankability",
+    "contract negotiation",
+    "data centre",
+    "degradation",
+    "grid-forming",
+    "ldes"
+   ],
+   "description": "It’s Part 2 in our full recap of Energy-Storage.news Guest Blogs, covering the second half of 2026.",
+   "ftries": 1,
+   "lede": "It’s Part 2 in our full recap of Energy-Storage.news Guest Blogs, covering the second half of 2026.",
+   "tags": [
+    "power"
+   ]
+  },
+  {
+   "url": "https://www.energymonitor.ai/news/petrobras-edf-167-4mw-wind-farm-bahia/",
+   "title": "Petrobras and EDF to develop 167.4MW wind farm in Brazil",
+   "source": "Energy Monitor",
+   "desk": "news",
+   "published": "2026-12-24T06:45:14+00:00",
+   "seen": "2026-12-24T11:30:02+00:00",
+   "cats": [
+    "News"
+   ],
+   "description": "Petrobras has partnered with EDF power solutions to construct a 167.4MW wind power plant in the state of Bahia, with commissioning targeted for 2029.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://www.energymonitor.ai/wp-content/uploads/sites/2/2026/12/wind-farm-1.jpg",
+   "paragraphs": [
+    "Brazilian state-controlled oil company Petrobras has partnered with EDF power solutions to construct a 167.4MW wind power plant in the state of Bahia, Brazil, with commissioning targeted for 2029.",
+    "The project has secured final investment decision (FID) approval. It will generate renewable electricity for Transpetro, a Petrobras subsidiary, under a self-production energy model designed to lower the subsidiary’s operating costs.",
+    "Combine business intelligence and editorial excellence to reach engaged professionals across 36 leading media platforms.",
+    "Under the terms of the agreement, Petrobras will acquire a 50% interest in the venture through a co-control arrangement.",
+    "Both partners will contribute equally to the project’s capital requirements, though the final amounts will depend on the financing secured. Completion of the transaction remains conditional on obtaining the necessary regulatory approvals.",
+    "The chosen site in Bahia benefits from strong wind resources and is located in an area with some of the highest capacity factors recorded in the country.",
+    "The wind farm forms part of a broader push by Petrobras into renewable power generation. The company is separately progressing solar energy installations at its refining facilities and has taken a 49.99% stake in Lightsource bp’s subsidiaries in Brazil.",
+    "For EDF power solutions, the partnership builds on recent momentum in the Brazilian market.",
+    "In November 2026, the company brought the Açu Transmissora high-voltage transmission project online in the state of Rio de Janeiro, marking the EDF group’s first transmission asset in Latin America. That system comprises a stepping-down substation and a 40km transmission line, both now integrated into Brazil’s National Interconnected System.",
+    "Experience unmatched clarity with a single platform that combines unique data, AI, and human expertise."
+   ],
+   "lede": "Petrobras has partnered with EDF power solutions to construct a 167.4MW wind power plant in the state of Bahia, with commissioning targeted for 2029.",
+   "tags": [
+    "power"
+   ]
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNeHJ1ZC1wR2xmM2tsNzJfTmhMZHcyWkw4NU8xUGh2dkhybE5nU2pBLVpVNXVHV090MkstNmZyQlBsMGNMOEdFUnhRSW9hNzRZcnFTVU0xdVN3eUxsbm9TUTl2bFJBcVlpcjVvME1LUHRMal9lYlVGTUE4WEQ5dDVtN2hfaVk1ZzRwVjFKR0dRbWQtdlMwbGs2dmw1OGdxUEwyYWNscDNuOWFDcEhqaVprTW13RlVfWDhNc3pkZGpnblpHWWs5Y2NuU0pkdWQ5ME0?oc=5",
+   "title": "Capacity Building on Strategic Energy Planning and Advanced Modelling for BTR Reporting - UAE",
+   "source": "IRENA",
+   "desk": "analysis",
+   "published": "2026-12-24T06:43:48+00:00",
+   "seen": "2026-12-24T11:30:02+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQVVhzQmpMZ0Z2X0xMT3lVblpqNFFNaG5wWU0yd2JWZTNpN09uRDh4NFhQV0Y1emdjVFdocXBWT0JRMEw4a3ZHNVlJUXh1SjVNRE84ZzJqdUEtMHhNTnphSUJYaVNtUEFVam0zU1luSlFKZ2tMY1drcUFyY1JTQTA0TlA4V1VVWlNKYjhwZjdR?oc=5",
+   "title": "Off-grid Renewable Energy Statistics 2026",
+   "source": "IRENA",
+   "desk": "analysis",
+   "published": "2026-12-24T06:17:58+00:00",
+   "seen": "2026-12-24T11:30:02+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true,
+   "tags": [
+    "power"
+   ]
+  },
+  {
+   "url": "https://www.energy-storage.news/hithium-and-rept-battero-sign-bess-deals-in-thailand-and-japan/",
+   "title": "Hithium and Rept Battero sign BESS deals in Thailand and Japan",
+   "source": "Energy-Storage.news",
+   "desk": "news",
+   "published": "2026-12-24T06:07:40+00:00",
+   "seen": "2026-12-24T11:30:02+00:00",
+   "cats": [
+    "News",
+    "energystorageasia",
+    "hithium",
+    "japan",
+    "rept",
+    "StorageAsia",
+    "supply deal",
+    "thailand"
+   ],
+   "description": "Major Chinese energy storage players Hithium and Rept Battero have announced deals that advance their position in markets across Asia.",
+   "ftries": 1,
+   "lede": "Major Chinese energy storage players Hithium and Rept Battero have announced deals that advance their position in markets across Asia.",
+   "tags": [
+    "china",
+    "power"
+   ]
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNTF9YYmtFd3JDcFJZcGhCNm5maEsyUWU5ajdRcGNmR1ZyY2gxTDJJUl9jMFVIbE1uOUhPNThmSk1qbFd4NTdHNlZTbHpVVjdxUGZCSXNrVV9WdEtyVmU4VC1qdDF5WWFKUHA2bkxkbmk0ZUVFeG42bk9mbTB0VFpRMmxmMW5LaUFZZ3RTeFF3TGhwdm0yZXp6TzhhaW1Gd011cHltVW9zNUsxWjU3OVRLVQ?oc=5",
+   "title": "Toyota Car Sales Fall For Tenth Month as China Slump Worsens",
+   "source": "Bloomberg",
+   "desk": "news",
+   "published": "2026-12-24T06:00:00+00:00",
+   "seen": "2026-12-24T11:30:02+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true,
+   "tags": [
+    "china"
+   ]
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNQ0RwX2tsZ1RZd1VjUU5kc0huYWNiQUo1Q0xuanl1ZW9veWZmQ0tCN1pfWl9qbnV6UWZDZ193Q004M1dCLVhBUEFBeEJVcnFWVGNPWkNJeG15a3c4TjlxS3I4bjFmYlFTYlYtTmdGMkZGbHljMnRyY0JoSU50R0ZlV3Vycmg?oc=5",
+   "title": "Britain’s grid operator pays the price for unrealistic green targets",
+   "source": "Financial Times",
+   "desk": "news",
+   "published": "2026-12-24T05:01:52+00:00",
+   "seen": "2026-12-24T11:30:02+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true,
+   "tags": [
+    "power"
+   ]
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQOGJQRmV4VjJRMEJrZnB6ektia09mR0lnOGVWZ2tPNk1mR3I5QzYxdGppbmdCbV9GV1VnTVYtYVkxNmhvSmI3Q2Z4NnFWYTNXUDRzN3lmZDQ3anJqdnRfQUo4bjZ2RjhTbzRyUWNBYTNLTWpXMUF1eGxfaFRjWVBVc0s1TUpHLU0tMjB2ZDlTZFQtNWRRT09ucDZVQ0k2Y1JtdHBUUXVjclE1SVp0dmlJaXZaQQ?oc=5",
+   "title": "Rare-Earth Stocks Retreat After US-China Trade Truce Extension",
+   "source": "Bloomberg",
+   "desk": "news",
+   "published": "2026-12-24T04:36:00+00:00",
+   "seen": "2026-12-24T11:30:02+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true,
+   "tags": [
+    "china"
+   ]
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNLW04d2F0TExiTlRnTFRXZDV2YVMtYjA4OU5iSmhwZW5UX2plaUcwdTVoSjVFQVFZUEZ4OW1hbnpOZmRHRDdlenp1M3JNZDRfX2RfX3BIend1QkR1VGprMHJ4VVFJYmJRZkdxS1RHY3hRVmR4U2dBUERla1ZmSGlmc1lrZFhJSXpVRTlCUC1lRVZzLV81TDA2cnBxVWV6NE5KcHhCX19tNzRfb2tSMHVNZUdvNExuZw?oc=5",
+   "title": "Transport Fuels to Boost Indian Influence Over Global Oil Demand",
+   "source": "Bloomberg",
+   "desk": "news",
+   "published": "2026-12-24T04:14:00+00:00",
+   "seen": "2026-12-24T11:30:02+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
   {
    "url": "https://electrek.co/2026/12/23/another-myth-busted-19-of-19-chinese-cars-scored-5-stars-on-euro-ncap/",
    "title": "Another myth busted: 19 of 19 Chinese cars scored 5 stars on Euro NCAP",
@@ -747,6 +1257,20 @@
    ]
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNeXV2ZDhyNllNME8wUHdPOGVZTHFnYTZjR2JiaFozd3dzQXE4YnE3RlpFWmxXVEZ1YlZuOTBuUFRyNk9uaFRjckx2U1g5alJ0Z0pKNElIVWxqY0NvY3hRcHltYWJraU5Sbjg1Z2NqdEJfazRDYTR5M2p5QUs0cWt2X2RLbGkxRml2blAtMlBTYnBmQW5oRWhGX1kxNW4zSnlkZW9BbEJB?oc=5",
+   "title": "COMMENTARY: AI's power grab is rewiring the US grid",
+   "source": "Reuters",
+   "desk": "news",
+   "published": "2026-12-23T11:02:26+00:00",
+   "seen": "2026-12-24T11:30:02+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true,
+   "tags": [
+    "power"
+   ]
+  },
+  {
    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxONHdFSnk0Y01VU2RIN18yUjMyX3NhV2g4MnJuMEp0cGhuV3BGRmJtSWxpRHBlZkZxQWJ2MGNSNmJzbXNlaTY3ejVsdGZOQS05RzJhX042RzBSU29xVjRGbWlZMVktQlZObmh0T1dRRTFXOWZkQlVVQWNZTlhyTUZSVDlRX2tJcjdUWUlTVDZRT194Q0RRVC1HdlhfZUFnVXVTS2lnQ3ZCdlRtUUpnNm13enlVTkxfYXdlbXVNdw?oc=5",
    "title": "An Energy Battle Is Coming. Here Are 7 Ways to Tell Who’s Winning",
    "source": "Bloomberg",
@@ -837,6 +1361,21 @@
    ]
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOdWs2LWlHcXU4N19OVUp4MjZJWC1IYlQ1Q2VKcWxOTC1WYVEyNDJTN1gtLWV4bmg3ZVkxLWVDZjVkTElNZVRZTmkzblQ0TDVpY3VWS2paeFZkYlJCOVI4a3U2UFE2aVRNOWQxUm9OSHk0US1FaERjM2FrdmM3eU5KQTEtbjFQbHJGSHJvYTYwTEVZRk9ULWxkR0RnWXJxOG1WbHVna0FLVDhBTjRuUXNoag?oc=5",
+   "title": "China Mulls Rare Earth Curbs Over US Chip Bill, Reuters Says",
+   "source": "Bloomberg",
+   "desk": "news",
+   "published": "2026-12-23T10:03:27+00:00",
+   "seen": "2026-12-24T11:30:02+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true,
+   "tags": [
+    "china",
+    "industry"
+   ]
+  },
+  {
    "url": "https://www.pv-magazine.com/2026/12/23/capturing-silver-from-end-of-life-solar-cells-with-tin-bismuth-alloys/",
    "title": "Capturing silver from end-of-life solar cells with tin–bismuth alloys",
    "source": "pv magazine",
@@ -865,6 +1404,37 @@
    "lede": "Researchers developed an acid-leaching-free method to extract silver from discarded crystalline silicon solar cells using molten tin–bismuth alloys.",
    "tags": [
     "china",
+    "power"
+   ]
+  },
+  {
+   "url": "https://www.energymonitor.ai/news/gonzaga-ridge-wind-farm-operations/",
+   "title": "Scout’s 144MW Gonzaga Ridge wind farm begins commercial operations",
+   "source": "Energy Monitor",
+   "desk": "news",
+   "published": "2026-12-23T09:27:56+00:00",
+   "seen": "2026-12-24T11:30:02+00:00",
+   "cats": [
+    "News"
+   ],
+   "description": "Scout Clean Energy said that commercial operations have commenced at the Gonzaga Ridge Wind Farm in Merced County, California.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://www.energymonitor.ai/wp-content/uploads/sites/2/2026/12/Gonzaga-Ridge-wind-farm.jpg",
+   "paragraphs": [
+    "Scout Clean Energy said that commercial operations have commenced at the Gonzaga Ridge Wind Farm, a 144MW wind energy and 50MW battery storage facility located fully within Pacheco State Park, Merced County, California.",
+    "Combine business intelligence and editorial excellence to reach engaged professionals across 36 leading media platforms.",
+    "Gonzaga Ridge holds the distinction of being the only utility-scale wind project sited entirely within a California state park, according to Scout Clean Energy.",
+    "The facility’s output, from both wind generation and battery storage, is contracted under power purchase and energy storage agreements with the San Francisco Public Utilities Commission (SFPUC) for its CleanPowerSF programme.",
+    "Scout Clean Energy undertook the development of Gonzaga Ridge after acquiring the site lease for the former 16.5MW Pacheco Pass Wind Farm, which featured 162 turbines and had operated in the park since 1984.",
+    "The company replaced the older turbines with 25 new units, each reportedly capable of producing 58 times more energy than those used in the original installation.",
+    "Construction of the new wind farm started in 2024 in partnership with Clark Bros., serving as general contractor.",
+    "The project included building 10.7 miles of access roads, with two miles paved to support emergency response, as well as the installation of 19 miles of underground cable.",
+    "Scout Clean Energy reported efforts to recycle blades from the decommissioned turbines, diverting 378t of material from landfill.",
+    "Through its agreements with the SFPUC, Gonzaga Ridge now stands as CleanPowerSF’s largest single source of wind energy, with annual output estimated to power approximately 120,000 San Francisco homes, stated Scout Clean Energy."
+   ],
+   "lede": "Scout Clean Energy said that commercial operations have commenced at the Gonzaga Ridge Wind Farm in Merced County, California.",
+   "tags": [
     "power"
    ]
   },
@@ -1106,6 +1676,17 @@
    "desk": "news",
    "published": "2026-12-23T06:25:00+00:00",
    "seen": "2026-12-23T17:20:09+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQNC1HUHFwVU8zZTBzdTBDQjUtRW9EV3hmLWV1eHpIcWxPYURVbDE2SkRyanQ3WjEwUFBjX0dZajBEUmxVcHRfMzNBaVhVSzNqV3ZZSVlsWUVRMXpCVnhvRUI4SVM5d0djNlpWWDVQNmlCTzFQaXhyaFlLR1dUQnJ5VTJTWmxHaVhieHJ0QTEtMzJfODdyWEtjZS1iRTJYRVNIMFZjX1RLcldXSlEwUUlBb0JodGJEUEw5WHFYMnlnb2VOaU9meXRvSnM4VGJtZw?oc=5",
+   "title": "COMMENTARY: Writing coal's obituary? Asia's three biggest users say not so fast",
+   "source": "Reuters",
+   "desk": "news",
+   "published": "2026-12-23T06:01:46+00:00",
+   "seen": "2026-12-24T11:30:02+00:00",
    "via_google": true,
    "ftries": 1,
    "fetched": true
@@ -1369,6 +1950,20 @@
    "via_google": true,
    "ftries": 1,
    "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE01U0tLamRPWEdVbmxFR0pMc0xSTTNEU3VBVXZoQjZZUDV0NHVnNlN4alhvdm01ZWZnS3dZTUZ1RjZ2MnhLOGtoWXJxLUhHSDRqcjJwRmluWQ?oc=5",
+   "title": "What to Expect From California’s Next Governor on Climate Policy",
+   "source": "Heatmap",
+   "desk": "news",
+   "published": "2026-12-22T17:36:34+00:00",
+   "seen": "2026-12-24T11:30:02+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true,
+   "tags": [
+    "policy"
+   ]
   },
   {
    "url": "https://electrek.co/2026/12/22/geely-e5-canada-1000-shipment-price/",
@@ -1990,6 +2585,17 @@
     "industry",
     "power"
    ]
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQcHRXUVhrUHJOTkdsTGxLWFlLQVp4aGoyN2NUdGFabDRNMWxfdlQySjNMZzdJREdxaWpWN1o0Q294R2FSVUZjQVE1cXJnM3VHdVhaOGFDYUFEeFpjU1dieXNsd0Zaemx3V1EtdHh0UTZsSUJNNmZPcFJ3cG1DUEI5Vkpnd2lSWGI0S2RiMm43TDRtNzZNOEFvenB1andpdDFrOUFNNzhqQzliODQ?oc=5",
+   "title": "Iran’s Caspian Port Routes Show How Trade Skirts US Blockade",
+   "source": "Bloomberg",
+   "desk": "news",
+   "published": "2026-12-22T12:00:01+00:00",
+   "seen": "2026-12-24T11:30:02+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
   },
   {
    "url": "https://www.energy-storage.news/energy-storage-news-most-read-news-stories-of-2026/",
@@ -9839,571 +10445,6 @@
    "lede": "Do you have an e-bike rider in your family, and you’re looking for a few last-minute gifts or stocking stuffers that will bring a smile to their face? These are a few small but incredibly useful pieces of gear that will hit the spot.",
    "tags": [
     "transport"
-   ]
-  },
-  {
-   "url": "https://www.pv-magazine.com/2026/12/16/aurys-develops-3-2-mm-hail-resistant-solar-glass/",
-   "title": "Aurys develops 3.2 mm hail-resistant solar glass",
-   "source": "pv magazine",
-   "desk": "news",
-   "published": "2026-12-16T14:50:02+00:00",
-   "seen": "2026-12-16T21:45:35+00:00",
-   "cats": [
-    "Technology & Products",
-    "Modules"
-   ],
-   "description": "French glass manufacturer Aurys has developed an antimony-free solar glass designed to withstand hailstones measuring up to 55 mm in diameter. The patent-pending product is manufactured in France.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://www.pv-magazine.com/wp-content/uploads/2026/12/marquage-verre-antigrele-1-1.jpg",
-   "paragraphs": [
-    "French glass manufacturer Aurys has developed a new extra-clear tempered glass for solar modules exposed to extreme weather conditions.",
-    "Dubbed OStorm Resist Solar, the 3.2 mm glass has undergone RG5 hail testing in accordance with IEC 61215, using 50 mm hailstones, compared to the conventional 25 mm test diameter.",
-    "The company uses a proprietary tempering process to dissipate impact energy. The glass features an impact resistance of 30 J, a Mohs hardness of 6, a Young’s modulus of 70 GPa, and a Poisson’s ratio of 0.2.",
-    "The product weighs approximately 8 kg/m², enabling the production of 2 m² solar modules weighing less than 25 kg, according to the manufacturer.",
-    "At a reference thickness of 3 mm, the glass offers light transmittance of 91.7%, energy transmittance of 90.3%, and light reflectance of 8.2%.",
-    "Available in conventional and anti-glare versions, the glass is produced without antimony to facilitate end-of-life recycling.",
-    "The product comes in dimensions ranging from 700 mm × 500 mm to 2,000 mm × 1,200 mm and is manufactured at the company’s facility in Carentan-les-Marais, Normandy, France.",
-    "This content is protected by copyright and may not be reused. If you want to cooperate with us and would like to reuse some of our content, please contact: [email protected]."
-   ],
-   "lede": "French glass manufacturer Aurys has developed an antimony-free solar glass designed to withstand hailstones measuring up to 55 mm in diameter. The patent-pending product is manufactured in France.",
-   "tags": [
-    "industry",
-    "power"
-   ]
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPRXZFVkU3djVIUVQ3SC1EWkE0NldlUXFlNFFGWXd3S0t1QnByNG84Uk5hRnN0RVRmSEY2bmJrLTBtVmJ4OExRU0lGbjU5X3d3M3Uyd2N0T1o0SURHYzBjNVpMQ3hCYmVwTWZpdGRwV2FIaFVkaTRfcmZNR2dXUnhGckZRQnM4cHFEZ2g2X0JxN0owbnVKZVprR29FRmJ1LUVtZEh4SFZtSjkybHVwZjZXNEoxRldVcDJ2OWN4X0x4SHI1SUk?oc=5",
-   "title": "G20 Nations Disagree on Climate Change and Underscore Green Divide",
-   "source": "Bloomberg",
-   "desk": "news",
-   "published": "2026-12-16T14:23:46+00:00",
-   "seen": "2026-12-18T13:54:47+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZUktWjRrOTQ2MlgycnhnZ3laZFpkTUZ6aGhlUlBkcWE0eE4zVlIzS2NLQ3JFMU1HbEJKVjVYMFZZMGVhSXB3YVM1UkNfY25uV3dTSmdNTXpzUkpxQUUxd2VsZ0REZ1lJSmhmOU9jWGhnejR4UmYwal8yUEJPcVlwV25Qa1JNbnFjZURMc1ZJeTVFTWg4TTNnRXlFYmJBZE1TS0cwWGNXOEpmRGRzMzhZa2JR?oc=5",
-   "title": "Putin pushes back sale deadline for Exxon's Sakhalin-1 stake to 2028",
-   "source": "Reuters",
-   "desk": "news",
-   "published": "2026-12-16T13:59:06+00:00",
-   "seen": "2026-12-19T22:11:48+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://www.pv-magazine.com/2026/12/16/japanese-company-testing-solar-integrated-materials-for-slope-protection/",
-   "title": "Japanese company testing solar-integrated materials for slope protection",
-   "source": "pv magazine",
-   "desk": "news",
-   "published": "2026-12-16T13:47:19+00:00",
-   "seen": "2026-12-16T21:45:35+00:00",
-   "cats": [
-    "Research & Development",
-    "Modules",
-    "Utility-scale"
-   ],
-   "description": "Japan's Pacific Consultants has begun testing two photovoltaic systems based on concrete blocks and a cement-based slope protection material. The technologies are intended for deployment along roads, rivers, dams, and unused slopes at industrial facilities.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://www.pv-magazine.com/wp-content/uploads/2026/12/20261216_img01.jpg",
-   "paragraphs": [
-    "Japanese engineering consultancy Pacific Consultants has launched a demonstration project to assess the technical feasibility of integrating photovoltaic modules into slope protection materials.",
-    "The company has installed two types of PV systems at its research center in Tsukuba, in Japan’s Ibaraki prefecture. One relies on concrete blocks incorporating solar modules, while the other is based on Concrete Canvas, a cement-based material used for slope protection.",
-    "The concrete blocks feature different geometries and solar module specifications. Pacific Consultants developed them in collaboration with Japanese manufacturers Maruei Concrete Industry and Nihon Kogyo, while it worked with Taiyo Kogyo on the canvas-based system.",
-    "Some of the blocks incorporate Lunapower, a concrete strength-enhancing additive developed by Japanese chemical company Kao Corp. that uses calcium carbonate derived from carbon dioxide.",
-    "The demonstration will assess whether the additive can help reduce the carbon footprint of the concrete while improving its early-stage strength. The researchers will also evaluate the systems’ energy yield, ease of installation, durability, and ability to protect slopes and suppress vegetation growth.",
-    "Pacific Consultants aims to increase the space available for PV deployment within existing infrastructure while reducing maintenance requirements, including grass cutting. Potential applications include river embankments, dams, roads, water treatment plants, and unused sloping land at factories and warehouses.",
-    "The company did not disclose the solar module technology, installed capacity, conversion efficiency, or costs of either system. It plans to present the technologies to infrastructure operators, local authorities, and private businesses between January and February 2027.",
-    "In 2023, a Dutch research consortium including the Netherlands Organisation for Applied Scientific Research (TNO) and the Dutch Foundation for Applied Water Research (STOWA) assessed the technical feasibility and environmental impact of deploying PV systems on dikes. A preliminary assessment identified a potential for 11 GW of solar capacity along the Netherlands’ approximately 17,000 km of dikes.",
-    "In July 2026, German companies Wi Solar, Karl Ditandy, and Diconal developed a mounting system for installing solar modules on gabions. The system is designed to accommodate the irregular geometry of stone-filled wire cages and could be used for retaining walls, noise barriers, and slope stabilization structures.",
-    "This content is protected by copyright and may not be reused. If you want to cooperate with us and would like to reuse some of our content, please contact: [email protected]."
-   ],
-   "lede": "Japan's Pacific Consultants has begun testing two photovoltaic systems based on concrete blocks and a cement-based slope protection material.",
-   "tags": [
-    "industry",
-    "power"
-   ]
-  },
-  {
-   "url": "https://www.pv-magazine.com/2026/12/16/thailand-raises-residential-solar-rebates-by-50-lowers-minimum-system-size/",
-   "title": "Thailand raises residential solar rebates by 50%, lowers minimum system size",
-   "source": "pv magazine",
-   "desk": "news",
-   "published": "2026-12-16T13:33:24+00:00",
-   "seen": "2026-12-16T21:45:35+00:00",
-   "cats": [
-    "Markets & Policy",
-    "Asia-Pacific",
-    "Highlights",
-    "Residential"
-   ],
-   "description": "Thailand’s cabinet has increased the maximum subsidy for household solar installations to THB 75,000 ($2,380) and expanded eligibility to smaller PV systems.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://www.pv-magazine.com/wp-content/uploads/2018/12/city-2108532_1920.jpg",
-   "paragraphs": [
-    "According to an official government announcement, the amendments were proposed by the Ministry of Interior to encourage greater participation in the program.",
-    "The government has also lowered the minimum eligible PV system capacity from 5 kW to 3 kW, while maintaining the maximum capacity at 10 kW.",
-    "The program covers new installations and capacity expansions of existing solar systems, including rooftop, ground-mounted and floating PV installations. Battery storage systems can also qualify for financial support within the revised subsidy ceiling.",
-    "Households will receive subsidies based on actual eligible installation costs, up to a maximum of THB 75,000.",
-    "The cabinet has extended the registration deadline from Jan. 31 to March 31, 2027, while reducing the financial guarantee required from participating installers from THB 50,000 to THB 30,000.",
-    "In September, Thailand paved the way for the deployment of up to 10 GW of residential solar capacity through the launch of its one-million-household solar program.",
-    "Under the initiative, participating households can also sell surplus electricity to the grid at a rate of THB 2.20/kWh over a 20-year period.",
-    "The revised conditions are intended to improve the affordability of residential solar installations and accelerate the uptake of distributed renewable energy generation across the country.",
-    "Thailand had around 3.3 GW of rooftop solar capacity at the end of 2024, according to data from the country’s Department of Alternative Energy Development and Efficiency.",
-    "The country’s cumulative solar capacity reached 6,842 MW at the end of 2025, according to figures from the International Renewable Energy Agency (IRENA), compared to 3,388 MW at the end of 2024."
-   ],
-   "lede": "Thailand’s cabinet has increased the maximum subsidy for household solar installations to THB 75,000 ($2,380) and expanded eligibility to smaller PV systems.",
-   "tags": [
-    "industry",
-    "policy",
-    "power"
-   ]
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFB3T0g1dUlfeHptVVNRUXVSc184V2xpQ3JMWEVqVy1yYjJEZ0ctWXRxSFJpZGJGdmgyd0tvTkx1amUwNjF3OTJBU254QndCSFMydlVBUFZOTlUzQWN1MnRWN3lQWQ?oc=5",
-   "title": "6 Nuclear Deals in 3 Days",
-   "source": "Heatmap",
-   "desk": "news",
-   "published": "2026-12-16T13:27:57+00:00",
-   "seen": "2026-12-16T21:45:35+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true,
-   "tags": [
-    "power"
-   ]
-  },
-  {
-   "url": "https://www.pv-magazine.com/2026/12/16/ukraine-hungary-introduce-cross-border-electricity-auctions/",
-   "title": "Ukraine, Hungary introduce cross-border electricity auctions",
-   "source": "pv magazine",
-   "desk": "news",
-   "published": "2026-12-16T13:18:53+00:00",
-   "seen": "2026-12-16T21:45:35+00:00",
-   "cats": [
-    "Markets & Policy",
-    "Europe"
-   ],
-   "description": "The auctions allow market participants to secure hourly cross-border transmission rights between Ukraine and Hungary. They follow equivalent auctions between Ukraine and Slovakia that commenced last month.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://www.pv-magazine.com/wp-content/uploads/2026/12/nikita-kozlov-dyvwAOULRnA-unsplash.jpg",
-   "paragraphs": [
-    "The auctions began yesterday (December 15) with the first bidding session held the previous day, according to the European Joint Allocation Office (JAO), which operates the capacity allocation platform.",
-    "JAO’s website explains that auctions offer physical transmission rights (PTRs) for electricity transfers from Ukraine to Hungary and from Hungary to Ukraine via two auctions.",
-    "The first auction, known as ID1, covers the 24 hours of the following day, with bidding open from 16:45 to 17:00 CET.",
-    "The second auction, known as ID2, covers the period from noon until midnight on delivery day, with bidding taking place between 08:45 and 09:00 CET.",
-    "Allocated rights operate under a Use-It-Or-Lose-It principle, JAO explains, meaning participants receive no compensation for capacity they secure but do not nominate for use.",
-    "To participate, market participants must register with JAO and meet the relevant balancing requirements. Registration for the intraday auctions originally opened in July.",
-    "Participants operating in Ukraine must have an agreement with transmission system operator (TSO) Ukrenergo for the settlement of imbalances. Those participating through Hungary must hold a valid balancing contract with Hungarian TSO MAVIR.",
-    "Any participants already registered with JAO are required to submit the office’s latest participation agreement, selecting the relevant rules for the Ukraine-Hungary border.",
-    "In July, JAO also opened registrations for planned auctions on the Ukraine-Slovakia border. Auctions between the two countries began on November 11, covering delivery on November 12.",
-    "This content is protected by copyright and may not be reused. If you want to cooperate with us and would like to reuse some of our content, please contact: [email protected]."
-   ],
-   "lede": "The auctions allow market participants to secure hourly cross-border transmission rights between Ukraine and Hungary. They follow equivalent auctions between Ukraine and Slovakia that commenced last month.",
-   "tags": [
-    "policy",
-    "power"
-   ]
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE95OEpqWk9pSDRxRW9ZUlV3MkF5VURodkt6dlpadnZfd09fS1UyT19mMGY3YmFpU3o4YWViNmdwSWNfNGJNV0k2UU1GZUptTmRoVmN2Vnh6bEpYaG9kTEJQS00zMWtMcmZVcHk3aUlhdGE?oc=5",
-   "title": "Tackling the global energy affordability challenge",
-   "source": "Financial Times",
-   "desk": "news",
-   "published": "2026-12-16T13:16:44+00:00",
-   "seen": "2026-12-16T21:45:35+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://www.energy-storage.news/teslas-solid-state-transformer-got-everybodys-attention-how-does-it-compare-to-other-ssts/",
-   "title": "Tesla’s solid-state transformer got everybody’s attention; how does it compare to other SSTs?",
-   "source": "Energy-Storage.news",
-   "desk": "news",
-   "published": "2026-12-16T13:02:05+00:00",
-   "seen": "2026-12-16T21:45:35+00:00",
-   "cats": [
-    "Analysis",
-    "Features",
-    "delta",
-    "enphase",
-    "envision",
-    "heron power",
-    "power electronics",
-    "solid-state transformer"
-   ],
-   "description": "What exactly is Tesla's recent solid-state transformer (SST) product, and how does it compare to those announced by other companies?",
-   "ftries": 3,
-   "lede": "What exactly is Tesla's recent solid-state transformer (SST) product, and how does it compare to those announced by other companies?",
-   "tags": [
-    "transport"
-   ]
-  },
-  {
-   "url": "https://www.latitudemedia.com/news/green-blueprint-modular-generator-power-for-the-hyperscaler-era/",
-   "title": "Modular generator power for the hyperscaler era",
-   "source": "Latitude Media",
-   "desk": "news",
-   "published": "2026-12-16T13:00:00+00:00",
-   "seen": "2026-12-16T21:45:35+00:00",
-   "cats": [
-    "Data centers",
-    "behind-the-meter",
-    "data centers",
-    "Mainspring Energy"
-   ],
-   "description": "Mainspring Energy President Shannon Miller on fuel-flexible linear generators and solving the data center energy bottleneck.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://i0.wp.com/www.latitudemedia.com/wp-content/uploads/2026/12/Latitude-1920px-32-Image-2026-12-07T133901.165.jpg?fit=1920%2C1280&ssl=1",
-   "paragraphs": [
-    "Nearly two decades ago in a lab at Stanford, Shannon Miller and two colleagues helped develop a breakthrough linear generator. The system utilized advanced power electronics instead of traditional mechanical engines to convert fuel into electricity. The goal? To provide flexible, dispatchable power that could back up intermittent solar and wind on the traditional grid.",
-    "After completing her PhD in 2009 (and a brief detour to Tesla), Miller and her co-founders spun the technology out of Stanford’s thermodynamics lab, founding Mainspring Energy in 2010 to commercialize those linear generators. While electric utilities were always the ultimate target, you can’t jump straight into a 300-megawatt utility installation with an unproven technology. Instead, Mainspring deliberately built its linear generators as modular, scalable units designed to prove themselves first with smaller commercial and industrial customers in sectors like cold storage, biogas, and EV charging.",
-    "The company found early success building microgrids for commercial clients like Prologis. But the recent explosion of artificial intelligence dramatically changed the company’s trajectory. Hyperscalers planning gigawatt-scale data centers quickly realized the traditional grid couldn’t deliver power fast enough. Mainspring’s factory-built generators offered a solution. Rather than waiting years for a massive central facility to be completed, developers could plug these modular units in directly, enabling a rolling commissioning process that turns on power and generates revenue in smaller 50-megawatt increments.",
-    "Credits: Hosted by Lara Pierpoint. Produced and edited by Ross Kenyon, Anne Bailey, and Stephen Lacey. Sean Marquand is our technical director. Stephen Lacey is our executive editor."
-   ],
-   "lede": "Mainspring Energy President Shannon Miller on fuel-flexible linear generators and solving the data center energy bottleneck.",
-   "tags": [
-    "power"
-   ]
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNdjVZM0JEWExkTFNJOXpxNUZ1cVVMUzVzR28xV1AyVWlZWUVrT0ZmMVA1NGxMUnNsbGNBRjhYLUR5cktlbkpMWm45emM3cS1fZHRwZDRMc3M4d01TWGx5QVhFTHROS204U29wR09EUHp4c0lUTzFMRlpBV0dzTTJZa2FfdXZaOGpOd0hzT1VQSDhWNzg3OHhiQVJjLVlGdW55cGZVdFRaT2htT2M3Y0JreGwzVVdtdw?oc=5",
-   "title": "SpaceX Veteran Shuns Defense Cash in Bet on Planetary Spacecraft",
-   "source": "Bloomberg",
-   "desk": "news",
-   "published": "2026-12-16T13:00:00+00:00",
-   "seen": "2026-12-16T21:45:35+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOa2ZwVm5KNTY4S0hHUndiM3I2cU9GLWF6STg2UFJickdjUWRYYXpfRHIxZERtM0FLZEstcW9DbzVOUzZ5TmNISmhqX21jY0g3YmdhemppdmVKX2I0SmNHOTVmV0Y2R2dLZmJrSDdiUFV3SXhpcTdXejlKSzZ6Yng5b0o1WVZFN3JpcEYxMERIb0ZxUGpHZXNTTnkxUzE4MDZtQlFHdzBQeXZsaHM4NkRJd2Q2M1M2MFdyM3NYdUtpLVFZc2RVek51eXRXVkg?oc=5",
-   "title": "FIFA slams door on independent review of abandoned investment plan",
-   "source": "Reuters",
-   "desk": "news",
-   "published": "2026-12-16T12:55:45+00:00",
-   "seen": "2026-12-18T22:49:37+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://electrek.co/2026/12/16/4500-evs-later-bakery-giant-bimbo-has-learned-that-the-truck-is-easy-part/",
-   "title": "4,500 EVs later, bakery giant Bimbo has learned that the truck is easy part",
-   "source": "Electrek",
-   "desk": "news",
-   "published": "2026-12-16T12:55:18+00:00",
-   "seen": "2026-12-16T21:45:35+00:00",
-   "cats": [
-    "News",
-    "electric trucks",
-    "ev charging",
-    "fleets",
-    "logistics"
-   ],
-   "description": "Over the last few years, the world’s largest bakery has built one of the world’s largest EV delivery fleets, deploying...",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://electrek.co/wp-content/uploads/sites/3/2026/12/Harbinger_Bimbo_MAIN.jpg?quality=82&strip=all&resize=1200,628",
-   "paragraphs": [
-    "Over the last few years, the world’s largest bakery has built one of the world’s largest EV delivery fleets, deploying more than 4,500 electric trucks across three continents – along the way, Bimbo learned that putting electric trucks on the road was the easy part.",
-    "With more than 2,500 actively deployed electric delivery vehicles in Mexico, Grupo Bimbo’s fleet is bigger than delivery giants DHL or Mercado Libre in the region – and Bimbo’s fleet just keeps growing, with 4,546 EVs deployed across its global fleet at the close of 2025. What’s more, the company claims 100% of the electricity used to charge those vehicles came from renewable sources last year.",
-    "As you can imagine, Bimbo has learned a lot of lessons about operating an electric fleet along the way. And, while the company loves its EVs, Rodolfo Álvarez, the company’s global manager of technical studies, said that some of the biggest challenges had surprisingly little to do with sourcing the trucks, themselves.",
-    "“Using electric vehicles means changing the entire operation,” explains Álvarez (translated from Spanish). “ The transition involves adapting routes, reviewing load capacity, training maintenance personnel, and considering energy availability, in addition to incorporating the vehicles.”",
-    "In electrifying their fleet, Bimbo found that some of its routes could be covered with vehicles of shorter range than initially deemed necessary, while others could be replaced relatively easily provided there was sufficiently accessible charging to power up along the way. In other words, it’s the associated infrastructure, not the vehicle’s range, that makes electrification practical.",
-    "“The speed at which a vehicle is acquired is not the same as the speed at which an infrastructure project is developed,” continues Álvarez. “This is a challenge, and this is an experience that is well worth taking into account. They need to be skillful enough to align the two projects.”",
-    "Bimbo also learned that it didn’t need nearly as much depot charging capacity as it had originally been advised to install. Rather than dedicating a charger to every truck, the company found it could use a single Level 2 charging port to support several trucks, rotating vehicles through available ports throughout the night to give each truck enough juice to complete its next scheduled route the next day.",
-    "It seems that businesses make the same mistakes as domestic users, so that must come down to bad advice from the industry.",
-    "In short, the bakery bought too much battery and too much charging capacity for it’s real needs, much the same as a person who buys a car with 90kWh battery and a 7.5kW home charger for their 10 miles a day commute.",
-    "We all deserve better advice, especially around home or depot charging infrastructure and the availability of public charging."
-   ],
-   "lede": "Over the last few years, the world’s largest bakery has built one of the world’s largest EV delivery fleets, deploying more than 4,500 electric trucks across three continents – along the way, Bimbo learned that putting…",
-   "tags": [
-    "transport"
-   ]
-  },
-  {
-   "url": "https://www.pv-magazine.com/2026/12/16/south-korean-inverter-manufacturers-and-national-utility-kepco-establish-joint-venture/",
-   "title": "South Korean inverter manufacturers and national utility Kepco establish joint venture",
-   "source": "pv magazine",
-   "desk": "news",
-   "published": "2026-12-16T12:53:10+00:00",
-   "seen": "2026-12-16T21:45:35+00:00",
-   "cats": [
-    "Markets & Policy",
-    "Asia-Pacific",
-    "Inverters"
-   ],
-   "description": "The new venture will focus on joint procurement and technology development to strengthen South Korea’s domestic solar inverter supply chain. The initiative comes amid growing concerns over import dependence, industrial competitiveness and cybersecurity.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://www.pv-magazine.com/wp-content/uploads/2026/12/267439a0346909163ee5641e21241a89.png",
-   "paragraphs": [
-    "South Korea’s Ministry of Climate, Energy and Environment (MCEE) has announced the signing of a shareholder agreement to establish K-Inverter, a joint venture involving seven domestic solar inverter manufacturers and Kepco Technology Holdings, a unit of national utility of Korea Electric Power Corp. (Kepco).",
-    "The participating manufacturers include OCI Power, Dass Tech, Inno Electric, DIK, Ecos, Geumbi Electronics, and Dongyang E&P.",
-    "The joint venture will focus on joint procurement, research and development, and improving the competitiveness of domestically manufactured solar inverters.",
-    "The MCEE subsequently established a solar industry competitiveness committee in September to rebuild the country’s solar supply chain, promote industrial cooperation and develop large-scale demonstration sites for next-generation solar technologies, including inverters and tandem cells.",
-    "The initiatives form part of South Korea’s broader renewable energy strategy, which targets 100 GW of installed renewable energy capacity by 2030, including approximately 56.2 GW of additional solar capacity under its First Renewable Energy Basic Plan.",
-    "Details regarding K-Inverter’s initial capitalization, manufacturing capacity and commercial production schedule were not disclosed.",
-    "This content is protected by copyright and may not be reused. If you want to cooperate with us and would like to reuse some of our content, please contact: [email protected]."
-   ],
-   "lede": "The new venture will focus on joint procurement and technology development to strengthen South Korea’s domestic solar inverter supply chain.",
-   "tags": [
-    "industry",
-    "policy",
-    "power"
-   ]
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOU1RmR1ZMb3hwd2FsWFktZ1RZV0o4VXVhUTVLMG5XV05mVTJSelI1S1dVSVVzeUROcFRLVHc4dGl3UjRGTTF6Ny1JZmkwRXNIU2IxckFUblhQV05DRklCMTVwS04xODQ0T0FFSHRlQ0ZQaGxyMFBNSHhJYjNpSVNtMnFqdVAtVk1TTHk5RHRxTWpRbzJ4VklwNzBTeHo5c1Y4WVVwT0xiVXdsS29LQ2QtU3I2eVNTQQ?oc=5",
-   "title": "Poland Sets Up Joint Venture With Foxconn to Build Electric Cars",
-   "source": "Bloomberg",
-   "desk": "news",
-   "published": "2026-12-16T12:51:03+00:00",
-   "seen": "2026-12-19T07:58:22+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true,
-   "tags": [
-    "transport"
-   ]
-  },
-  {
-   "url": "https://www.energy-storage.news/us-roundup-doe-heco-loan-fpl-inaugurates-800mwh-bess-base-powers-us500-million-walmart-commitment/",
-   "title": "US ROUNDUP: DOE HECO loan, FPL inaugurates 800MWh BESS, Base Power’s US$500 million Walmart commitment",
-   "source": "Energy-Storage.news",
-   "desk": "news",
-   "published": "2026-12-16T12:49:24+00:00",
-   "seen": "2026-12-16T21:45:35+00:00",
-   "cats": [
-    "News",
-    "backup",
-    "doe",
-    "finance",
-    "florida",
-    "hawaii",
-    "leasing",
-    "residential"
-   ],
-   "description": "This edition of news in brief spans the US energy storage market from large-scale to residential, but the common theme is perhaps utility participation.",
-   "ftries": 3,
-   "lede": "This edition of news in brief spans the US energy storage market from large-scale to residential, but the common theme is perhaps utility participation.",
-   "tags": [
-    "power"
-   ]
-  },
-  {
-   "url": "https://www.pv-magazine.com/2026/12/16/seci-tenders-1-5-gw-of-pumped-storage-and-1-2-gw-of-solar-plus-storage-in-india/",
-   "title": "India tenders 1.5 GW of pumped storage and 1.2 GW of solar-plus-storage",
-   "source": "pv magazine",
-   "desk": "news",
-   "published": "2026-12-16T12:31:00+00:00",
-   "seen": "2026-12-17T02:27:43+00:00",
-   "cats": [
-    "Markets & Policy",
-    "Energy Storage",
-    "Utility-scale"
-   ],
-   "description": "India's Solar Energy Corp. (SECI) has launched two tenders for 12 GWh of pumped storage and 4.8 GWh of battery storage, including a 1.2 GW solar-plus-storage project in the high-altitude Himalayan region.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://www.pv-magazine.com/wp-content/uploads/2026/07/Ludington-Michigan-pumped-hydro-storage-1200x667-1.jpg",
-   "paragraphs": [
-    "Solar Energy Corp. of India (SECI) has invited bids to develop 12 GWh (1.5 GW/8 hours) of interstate transmission system (ISTS)-connected pumped storage projects (PSPs) for energy storage on an on-demand basis.",
-    "The selected pumped storage plant (PSP) developers will develop the projects on a build-own-operate (BOO) basis and make the storage capacity available to designated buying entities for charging and discharging on demand. The pumped storage plants may be charged using electricity from any source, including conventional energy sources. The buying entities will be responsible for charging and discharging the storage systems.",
-    "SECI will enter into pumped storage purchase agreements with successful bidders and act as an intermediary nodal agency for using the energy storage facility and charging/discharging the PSP in line with agreements signed with the PSP developers and buying entities.",
-    "Identification of land, installation and ownership of the project, along with obtaining connectivity and necessary approvals and interconnection with the interstate transmission system (ISTS), state transmission utility (STU) or intrastate transmission system (InSTS), as applicable, is under the developer’s scope.",
-    "Each bidder may submit a single bid offering a cumulative project capacity of at least 100 MW / 800 MWh and up to 750 MW / 6,000 MWh.",
-    "The pumped storage plants may be charged using electricity from any source, including conventional energy sources. The buying entities will be responsible for charging and discharging the storage systems.",
-    "Separately, SECI has invited bids to develop 1.2 GW of ISTS-connected solar PV capacity integrated with 1.2 GW / 4.8 GWh of battery energy storage systems (BESS) at Pang in Ladakh’s Leh district.",
-    "The projects are to be developed on a build-own-operate (BOO) basis. SECI shall be an intermediary nodal agency for procurement of power supplied by the solar power developers and sale of such power to the buying entities entirely on a back-to-back basis. It will enter into a power purchase agreement (PPA) with the successful bidders for purchase of power for a period of 25 years.",
-    "Land and connectivity fall under the scope of the solar power developer. However, SECI will facilitate the developer in obtaining connectivity at the Pang ISTS substation.",
-    "The buying entities will off-take energy during peak hours at 4 MWh for every 1 MW of contracted capacity from the project, with the energy to be off-taken in any hour being 1 MWh for every 1 MW of contracted capacity. The supply of energy during peak hours by the solar power developer shall be governed by demand, as per the tender."
-   ],
-   "lede": "India's Solar Energy Corp. (SECI) has launched two tenders for 12 GWh of pumped storage and 4.8 GWh of battery storage, including a 1.2 GW solar-plus-storage project in the high-altitude Himalayan region.",
-   "tags": [
-    "policy",
-    "power"
-   ]
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQdEVYWkNYYy1wWHRlaTE1MVBNR2pfazV3TFFWS1N6UzhLSVR3QV9FV3hDWXRqcmdMeC1HTG1tY2pfMWFrbThiVGUwbXhFS01PTkI5Q28wN21HQmh2YzhDRldaOHdMOUcwWGdSeEp6ZThCUDA3THRsdWZPdmt1MUdZR1FkVXlWV21McXRJTmtUajZFR2JZNHc?oc=5",
-   "title": "Germany launches new tender for gas storage",
-   "source": "Reuters",
-   "desk": "news",
-   "published": "2026-12-16T12:06:40+00:00",
-   "seen": "2026-12-17T21:15:06+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQelVqYkhaWEs0TnhEZ0g3VVRmODg2NnB4QWlUc1padFhEa0Y2aTlPeTBaOVpoLVc3MllZNlIzZ05pZk05eXJMOXRyWllZM0RpM3RZSVJncGRBU1A4YldvUi0yZzFsbVNWbDB4Vm0tUVdvZDJCZlljMjQ1cXl3OUlwTjViRS1xNGhKYzRXT1dKR3U2Vy11YkF0aDZuSnJ2OVVZN1M2UXBLQVZfWkc4RlRBQmQ3UTF1VzdDUktUQnI2cXFNb0ZubE5yUUVpdFZYSHlDN0l1YVRzOXNUY1ZTbldiZndZZw?oc=5",
-   "title": "Pfizer drug helps halt disease progression in relapsed multiple myeloma patients",
-   "source": "Reuters",
-   "desk": "news",
-   "published": "2026-12-16T12:02:00+00:00",
-   "seen": "2026-12-18T22:49:37+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOQkIzTFBuRGs1Y1c4OC1vMHpFRURjYnBiZmpOdlRMVC1DeWo0TW4wc2Z6YXg1UDNBNVZ4dkRCWTZ0VGdjc3JqMXhuajEydjlmdHJUYkdnSG1sanZVX3dzOV9TdzFrVGFmVFZpNDZXa1hQMnZpM0xmNE1JTXpJYk1RRWNfZWM?oc=5",
-   "title": "Crunch time for Europe’s carbon market",
-   "source": "Financial Times",
-   "desk": "news",
-   "published": "2026-12-16T12:00:10+00:00",
-   "seen": "2026-12-19T18:28:47+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true,
-   "tags": [
-    "policy"
-   ]
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFAtWnVXTUdGd1g0U1hqNDF3dkxQaC1JZW0tSXpUN1hpbFBVQkprUWxNRE5tdVVQQmxTY3d5dmMzNTZUN2Nua204NHh4MFBZdnYxc003X3JJUG54R2ZIZzhjbkJiZDRfOHRCWGw1QkVSaEZIaU5xZmt1UTJycmc?oc=5",
-   "title": "Greer Signals US-China Trade Truce Headed for Another Short Extension",
-   "source": "Bloomberg",
-   "desk": "news",
-   "published": "2026-12-16T12:00:01+00:00",
-   "seen": "2026-12-19T22:11:48+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true,
-   "tags": [
-    "china"
-   ]
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPd3lFOTBTN0gyNmtYcnBBN2Z6S0JvR0xHRDRJbkFxaEdvZlRaTUliQmYybjhkenN4MDI2OEJvd3FVUS1xTFdyeEVJb0hadTZremFWU1Eyd1BuYU9uWlR1WUNsWnVFVW94RDZUclgwTldZM1A5aFY4bl81MTNuM1NaVlVQT2VBSHlBM2VyajBOdkpFUUg5WFlUd3NvU0ZmcmdmWlMwaHltaFBWb0F2UzUxOG5WM1A?oc=5",
-   "title": "Vestas Plans to Say Less on Broken Blades After $4.9 Billion Hit",
-   "source": "Bloomberg",
-   "desk": "news",
-   "published": "2026-12-16T11:46:37+00:00",
-   "seen": "2026-12-20T06:22:16+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNYVJtamlaeHlTMUtILWNJU1dlMjFjb0FzaU1YdmxoZ3lWeW1aQlFpaXU5NzR3UGFRaVVPdUZSdXZsbjBJN0tSZXN3V0J3Ylh3V0RKOEg3cVpSM2c1UEhfU09md1dZT2pwNTFuVlAxZlNVWmJrbm1mMlBIR05YUTRqZU5mbTQ?oc=5",
-   "title": "France challenges Italy over EU plans for green vehicle industry",
-   "source": "Financial Times",
-   "desk": "news",
-   "published": "2026-12-16T11:40:57+00:00",
-   "seen": "2026-12-17T21:15:06+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true,
-   "tags": [
-    "policy"
-   ]
-  },
-  {
-   "url": "https://www.pv-magazine.com/2026/12/16/moldova-fast-tracks-grid-connections-for-solar-plus-storage-projects/",
-   "title": "Moldova fast tracks grid connections for solar-plus-storage projects",
-   "source": "pv magazine",
-   "desk": "news",
-   "published": "2026-12-16T11:23:58+00:00",
-   "seen": "2026-12-16T12:29:13+00:00",
-   "cats": [
-    "Markets & Policy",
-    "Commercial & industrial",
-    "Energy Storage",
-    "Europe",
-    "Utility-scale"
-   ],
-   "description": "Moldova is allowing grid connections for renewable energy installations paired with battery storage to be accelerated until the end of the year. The measure is not extended to solar installations without storage.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://www.pv-magazine.com/wp-content/uploads/2025/02/sasha-pleshco-HBtWDEzIe6M-unsplash.jpg",
-   "paragraphs": [
-    "Moldova is extending measures to accelerate grid connections for renewable energy installations with accompanying battery storage.",
-    "The country’s National Crisis Management Commission (CNMC) approved the extension, amending a previous decision introduced in November as part of Moldova’s preparations for the winter season.",
-    "Under the revised provisions, system operators must complete connection procedures and issue permits under flexible conditions by the end of the year for eligible renewable electricity generation and storage facilities.",
-    "The measure applies to both new grid connections installations and requests to increase the installed capacity of existing generation or storage facilities, providing they are already progressing through the grid connection process.",
-    "To be eligible, applicants must have submitted an application for a new or amended connection permit, the relevant system operator must have communicated the technical conditions for flexible operation, or sent an agreement on flexible connection for signature, and the applicant must have accepted those conditions and signed and returned the agreement to the operator.",
-    "CNMC has excluded solar installations without battery storage. In a statement, the commission cited the role of batteries in storing electricity generated during daylight hours for use in the evening, when solar generation declines and electricity consumption typically increases.",
-    "“This will allow the Republic of Moldova to use more domestically produced electricity, including during peak hours, and gradually reduce its need to import electricity,” the commission’s statement continues.",
-    "Solar has been playing a growing role in Moldova’s quest for energy independence. In April, the country’s Secretary of State at the Ministry of Energy told pv magazine solar is “ first and foremost, about energy security” in Moldova.",
-    "The country added 315 MW of solar last year, taking cumulative capacity to 710 MW. In August, the government adopted legislative changes to make it quicker for individuals and companies to install solar panels, storage systems and heat pumps",
-    "This content is protected by copyright and may not be reused. If you want to cooperate with us and would like to reuse some of our content, please contact: [email protected]."
-   ],
-   "lede": "Moldova is allowing grid connections for renewable energy installations paired with battery storage to be accelerated until the end of the year. The measure is not extended to solar installations without storage.",
-   "tags": [
-    "policy",
-    "power"
-   ]
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE15VGtVdTNoTnc3TGg0SXZXandDcEdrUlduOUR0bkUwRXg0bFBMeW5tOU56VEtDVlk5M0ZOeGlocXFQcE5COUlsVGZoOEp1NVJZM2UyWFozbUFzN2V0WlNWWGdQSFBwdlV5TmxUenZaQ09SbDRWcGpqR2JXMzNMZw?oc=5",
-   "title": "Efficient Grid-Interactive Buildings in China",
-   "source": "IEA",
-   "desk": "analysis",
-   "published": "2026-12-16T11:06:31+00:00",
-   "seen": "2026-12-17T21:15:06+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true,
-   "tags": [
-    "china",
-    "power"
-   ]
-  },
-  {
-   "url": "https://www.volts.wtf/p/decarbonizing-a-blue-city-in-a-red",
-   "title": "Decarbonizing a blue city in a red state",
-   "source": "Volts",
-   "desk": "analysis",
-   "published": "2026-12-16T11:03:50+00:00",
-   "seen": "2026-12-16T12:29:13+00:00",
-   "byline": "David Roberts",
-   "description": "A conversation with Lauren McLean, mayor of Boise, Idaho.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://substackcdn.com/image/fetch/$s_!xS_1!,w_1200,h_600,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-video.s3.amazonaws.com%2Fvideo_upload%2Fpost%2F225306945%2F969d214f-6e35-47ae-8b91-e9586f953224%2Ftranscoded-1797412457.png",
-   "paragraphs": [
-    "What can a city do about climate when the state writes its building codes, a private utility controls its power, a county highway district owns its streets, and it isn't allowed to raise money for transit? Boise is finding out. Mayor Lauren McLean talks about how a blue city in a red state makes do with the tools it has left, from the country's biggest municipal geothermal system to a new zoning code, and why preemption is preemption, even when she likes the policy.",
-    "What’s it like to try to decarbonize a city when the state legislature writes your building codes, an investor-owned utility decides where your electricity comes from, a separately elected highway district owns your streets, and you’re not allowed to raise your own money for transit?",
-    "Lauren McLean, the mayor of Boise, Idaho, and the current chair of Climate Mayors, is finding out. She’s a Democrat running a city in one of the most Republican states in the country; the state legislature has spent years narrowing what she’s allowed to do.",
-    "But she’s using the tools she has. One is a resource most cities don’t have: the largest municipal geothermal heating system in the country, which has piped hot water into downtown buildings since 1983. Thanks to a recent gift of water rights and a change in state law, it’s expanding, starting with more than 300 affordable apartments.",
-    "Another is land use. Boise recently rewrote its zoning code for the first time since 1966 to allow more housing, and y’all know I’m a sucker for zoning changes.",
-    "I’m excited to have Mayor McLean with me today to talk about how far geothermal can go, what the housing reforms have accomplished, and what a city can do on sustainability when the state holds most of the cards.",
-    "David Roberts: All right. With no further ado, Mayor Lauren McLean, welcome to Volts. Thank you so much for coming.",
-    "Lauren McLean: Well, thanks so much for having me, David. I gotta say, I got a big smile on my face as you set the table for what it’s like to be a mayor of Boise. And we live in such a spectacular place and state, and we’ve got these challenges that I’d say so many of us here are just used to working with and through them. But to hear it put together so concisely by you, I really appreciate it, and you got a big smile on my face.",
-    "David Roberts: All right. Well, let’s start off with a big old softball here ’cause I think a lot of listeners might not be intimately familiar with Boise, Idaho. Why don’t you just start by telling us, you’ve been there since 1998?",
-    "Lauren McLean: So my favorite thing about Boise, and this might sound really cheesy but it’s so true, is people. I would say for the most part, Boiseans are intentional in the fact that we’re here. We’re the most isolated city of our size in the country. We live in the high desert at the base of open space foothills that lead into the Rocky Mountains with a beautiful river running through our downtown. And we are here because we want to be here, and Boiseans have this remarkable and deep commitment to each other and to the place we call home."
-   ],
-   "lede": "A conversation with Lauren McLean, mayor of Boise, Idaho.",
-   "tags": [
-    "policy",
-    "power",
-    "transport"
-   ]
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNNGdwRldYVWhGWmtCQUEySk4yTVowT0lMNVRTbDNDZnBtOW5YNDNoamZkNndxNFVNTlVVZnkyN21rcUZ1aWR0M2ZnOHB4SVJKSkdiU1ZxdjNDYmhHRjBPeGVRczVYNEN6Qjlxa1JWY0hlcWJUTzZaSkhkd0s5bzNyc2lkbmZsZzVJYVItQ29nZzQwa3VpTDFqTVJyMGNDQ3F0R0FVRE82QnVXN2V6UVlNaA?oc=5",
-   "title": "Fusion Startup Partners With Colorado Utility on First Plant",
-   "source": "Bloomberg",
-   "desk": "news",
-   "published": "2026-12-16T11:00:12+00:00",
-   "seen": "2026-12-20T00:59:46+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true,
-   "tags": [
-    "power"
    ]
   }
  ],
