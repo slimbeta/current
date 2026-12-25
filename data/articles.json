@@ -1,49 +1,105 @@
 {
- "updated": "2026-12-25T06:03:16+00:00",
+ "updated": "2026-12-25T13:50:45+00:00",
  "briefing": {
-  "headline": "Solar, the grid and clean-energy finance",
-  "period": "Dec 18–24",
-  "made": "2026-12-24T11:30:02+00:00",
+  "headline": "AI’s power demand, solar and the grid",
+  "period": "Dec 19–25",
+  "made": "2026-12-25T13:50:45+00:00",
   "bullets": [
-   {
-    "text": "Avalon has revised plans for its Jaulón project in Cádiz, Spain, retaining 130 MW of electrolyzer capacity while increasing nominal solar capacity to 167.7 MW and adding a 916.76 MWh battery energy storage system (BESS).",
-    "source": "pv magazine",
-    "url": "https://www.pv-magazine.com/2026/12/24/avalon-revives-130-mw-green-hydrogen-project-in-spain/",
-    "theme": "solar"
-   },
    {
     "text": "It’s a key “speed to power” lever for data centers, Camus cofounder and CEO Astrid Atkinson told Utility Dive.",
     "source": "Utility Dive",
     "url": "https://www.utilitydive.com/news/ppl-camus-energy-partner-on-flexible-interconnection-for-data-centers/886730/",
-    "theme": "the grid"
-   },
-   {
-    "text": "Companies announced $57.7 billion of investment in new US clean energy projects through September – 80% more than in all of 2025.",
-    "source": "Electrek",
-    "url": "https://electrek.co/2026/12/22/us-clean-energy-investment-plans-blew-past-2025s-total-in-just-9-months/",
-    "theme": "clean-energy finance"
-   },
-   {
-    "text": "Year in Review series perspectives, from long-duration energy storage (LDES) to data centres, from Giovanni Damato, President of CMBLU Energy",
-    "source": "Energy-Storage.news",
-    "url": "https://www.energy-storage.news/year-in-review-organic-flow-battery-tech-startup-cmblu-on-why-the-market-needs-more-than-lithium-ion/",
     "theme": "AI’s power demand"
    },
    {
-    "text": "Pending and already approved tariffs have largely missed the mark on flexibility, as well as on clean energy.",
-    "source": "Latitude Media",
-    "url": "https://www.latitudemedia.com/news/the-year-of-large-load-tariffs/",
+    "text": "Indiana’s Mammoth Solar has added 900 MW of capacity and 2 million solar panels, making it one of the largest solar farms in the US.",
+    "source": "Electrek",
+    "url": "https://electrek.co/2026/12/24/one-of-the-us-largest-solar-farms-just-added-2-million-panels-mammoth/",
+    "theme": "solar"
+   },
+   {
+    "text": "The system enables a coal-fired unit to stop exporting electricity while maintaining heat supplies and remaining connected to the grid.",
+    "source": "pv magazine",
+    "url": "https://www.pv-magazine.com/2026/12/24/china-retrofits-coal-plant-with-480-mwh-of-molten-salt-storage/",
+    "theme": "the grid"
+   },
+   {
+    "text": "Brimstone, which makes low-carbon cement and alumina, won back its award after the Trump administration gutted industrial decarbonization funding last…",
+    "source": "Canary Media",
+    "url": "https://www.canarymedia.com/articles/clean-industry/trump-doe-reinstates-brimstone-climate-award",
+    "theme": "clean-energy finance"
+   },
+   {
+    "text": "Price competition across many gigawatts of tenders has put many projects in India’s required and rapid buildout of battery storage resources at risk of becoming unviable.",
+    "source": "Energy-Storage.news",
+    "url": "https://www.energy-storage.news/indias-standalone-battery-storage-tenders-risk-a-race-to-the-bottom-on-tariffs-ieefa-says/",
     "theme": "tariffs"
    },
    {
-    "text": "After years of teasers, prototypes, grand openings, and promises of a back-to-basics pickup that won’t cost a fortune, Slate Auto’s electric trucks are finally rolling off the company’s new Indiana assembly line!",
-    "source": "Electrek",
-    "url": "https://electrek.co/2026/12/23/americas-most-affordable-new-ev-is-finally-rolling-off-the-assembly-line-video/",
-    "theme": "power prices"
+    "text": "Petrobras has partnered with EDF power solutions to construct a 167.4MW wind power plant in the state of Bahia, with commissioning targeted for 2029.",
+    "source": "Energy Monitor",
+    "url": "https://www.energymonitor.ai/news/petrobras-edf-167-4mw-wind-farm-bahia/",
+    "theme": "wind"
    }
   ]
  },
  "articles": [
+  {
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQUllVcXlNdml5aXZhQ3VnVmU2QnFydDRvVl9BYzBUWWc1NDdlMzRVdVNJaDBHZ2t0YlhmMFlqcG1YTTFzaThjR0tNNjA4amRuSWJXSzFyU0ZkdjFfVUxYLWFoc1FiTjZyS0gzWm9lanNtWURmalRyVFFFWDVUeEdFN3ZYbG0?oc=5",
+   "title": "Spectacular Northern Lights draw tourists during dark Nordic winter",
+   "source": "Financial Times",
+   "desk": "news",
+   "published": "2026-12-25T10:37:14+00:00",
+   "seen": "2026-12-25T13:50:45+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://www.pv-magazine.com/2026/12/25/agrivoltaic-system-increases-grape-production-at-spanish-vineyard/",
+   "title": "Agrivoltaic system increases grape production at Spanish vineyard",
+   "source": "pv magazine",
+   "desk": "news",
+   "published": "2026-12-25T08:30:00+00:00",
+   "seen": "2026-12-25T13:50:45+00:00",
+   "cats": [
+    "Markets & Policy",
+    "Agrivoltaics",
+    "Policy"
+   ],
+   "description": "A 10.4 kWp pilot agrivoltaic installation at Cortijo El Cura Eco-Bodega in Almería, Spain, increased Merlot grape production by 2.2% compared with an unshaded control area. The study also found higher soil moisture retention and changes in grape composition, including higher sugar content, lower acidity and higher pH.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://www.pv-magazine.com/wp-content/uploads/2026/12/1797595205050-1.jpg",
+   "paragraphs": [
+    "Cortijo El Cura Eco-Bodega, a family-owned business in Laujar de Andarax, in the Alpujarra region of Spain, has commissioned a pilot agrivoltaic installation to study the compatibility of solar power generation and grape cultivation.",
+    "The company has pursued an organic farming project since 1995 and has produced its own organic wines since 1998, in addition to offering wine tourism experiences at its estate. The installation was completed in late 2024 as part of a research project by German institute DLR, in collaboration with Malaga-based company Bettergy.",
+    "Estefanía Sánchez, director of Cortijo El Cura Eco-Bodega, shared the installation’s technical details and the results from two grape harvests in 2025 and 2026 with pv magazine.",
+    "The PV structure covers approximately 120 m² and provides shade for 32 Merlot vines planted in 2003, with a spacing of 2 m by 2 m. The modules are arranged in a checkerboard pattern on a fixed structure elevated 3 meters above the ground, with no solar tracking. The ground coverage ratio (GCR) is 38%.",
+    "The panels face southeast and have a tilt angle of 17 degrees. The structure is supported by ground screws, a solution used to avoid damaging existing vines and minimize soil compaction during installation and operation.",
+    "The system would be classified as category I, use 1A, under the German DIN SPEC 91434 standard. The installation consists of 18 bifacial modules rated at 580 W each, with a combined peak capacity of 10.4 kWp. The system includes a 10 kW inverter.",
+    "Annual generation estimated through simulations based on weather data from 2009 to 2024 is approximately 16,400 kWh, equivalent to 2.6 times the winery’s electricity consumption. The electricity generated is consumed directly at the facility. Surplus power exported to the grid is credited through a virtual wallet system, which can offset consumption at another winery installation.",
+    "According to Cortijo El Cura, this mechanism allows all the generated energy to be used. During the first year of operation, the winery’s dependence on grid electricity fell by approximately 60%.",
+    "The study compares 28 Merlot vines beneath the PV modules with another 28 in an unshaded control area. Instruments record air temperature and humidity, solar radiation, soil temperature and moisture, and leaf wetness every minute.",
+    "Each vine is also harvested and weighed separately to assess crop yield. During grape growth and ripening, photosynthetically active radiation (PAR) beneath the modules was approximately 40% lower than in the control area, although it remained at levels considered adequate for grapevines."
+   ],
+   "lede": "A 10.4 kWp pilot agrivoltaic installation at Cortijo El Cura Eco-Bodega in Almería, Spain, increased Merlot grape production by 2.2% compared with an unshaded control area.",
+   "tags": [
+    "policy",
+    "power"
+   ]
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNc0RnR1c3U2NfM054TWgzV0pUc0x0ZzVzNzE0RG1JWmZzekdmcm9ENE85emFsWEM2TDI0aTAyU29fS0tLUmpraElPS2xEbk45Ql9fR0NaWHNSR0pSZ3RPQlNkTHEzeWx0NnB0UU10Qm1zODJyRmpSYnNpeUUyMjJyRTlrNk5jQ3B6RC1IM0hZN0JSd0ZSN0Rod0JQd0MwRk0?oc=5",
+   "title": "Limited traffic resumes on Crimea bridge, Russia says",
+   "source": "Reuters",
+   "desk": "news",
+   "published": "2026-12-25T08:19:43+00:00",
+   "seen": "2026-12-25T13:50:45+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
   {
    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPQXpPOHU2elpYampkZ1VjekNKMmk2QXpXU2tiaGhZZVN6SUZTOWpsTTVwQUh0dGFwU194WG9QTGN0bXdJMHRieldEYmZ1SkFZQnNhSHZ2Z1haS25jN2JlS0ltWU5WRVFuMHFHb05KWW1kT1E2MmxPUFNmdk9XN1hFYlhQUlY1cFFhemU1eVdzRjVMUTZtLXNDNGJTakd2M2JSeHpYblRIM05DZUhaNXZUTWJfeEE3Mlk?oc=5",
    "title": "Japan plans $2.3 billion rare earth push at remote Pacific island",
@@ -408,6 +464,20 @@
    "tags": [
     "policy",
     "power"
+   ]
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOZ2NzSTFFdUttakFLcTJhaXY3Yjk2a3ZmdVdkVFEzaThfaEZzUGxvZXRfb2tvR3RSYmU2TlJ4UXhzdDl1aXl4MUpMNGY1ZjhZX0JyYXlMTVBQSFRxMmp1VVJZdXJjSk83LVdrRmI4b3lTc3BFeWdOelZZNlYzcmtYb004T2hseG9Md000NV9PYmt1MnZXcTVnTHc4VGc3eHdYeUVYRlRQZkZHUHI4bEdBa004MVM0WFNzMGlPZEF1cGZEQ1hZQTVFZThQYWVJYTA?oc=5",
+   "title": "China competition, software costs push Nissan towards Japanese rivals",
+   "source": "Reuters",
+   "desk": "news",
+   "published": "2026-12-24T11:31:28+00:00",
+   "seen": "2026-12-25T13:50:45+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true,
+   "tags": [
+    "china"
    ]
   },
   {
@@ -1257,6 +1327,17 @@
    ]
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNQ29TVGdBejZFaDJQc2JSLTRaM0tTQjBMREpXT0ZlV1NwYUxLZWVtdzEwa2wwMjhNT0JZUGJOaWNUbU5vV1V2eUVhc1VTSEtaeFNlTldwS1Z1YVBHNDAzaUVHbWtLZ2t5R1UwM01hbl9RRjNTTzFKZUs0ejdCbHdicW5GY1hySmRMeGlyMDlnQ0w4RlVnOHJyaEg3ZWVXem90NHMzMW1yendRX0JJTHdnMXh0WXdINzcwQWxlNTFVZTRWclczNDVMaw?oc=5",
+   "title": "UK watchdog accepts Brink's remedies, clears $6.6 billion NCR Atleos acquisition",
+   "source": "Reuters",
+   "desk": "news",
+   "published": "2026-12-23T18:56:09+00:00",
+   "seen": "2026-12-25T13:50:45+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://electrek.co/2026/12/23/tesla-first-cybercab-delivery-mkbhd-bet-stunt/",
    "title": "Tesla Cybercab ‘delivers itself’ to first buyer",
    "source": "Electrek",
@@ -1397,6 +1478,17 @@
    ]
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9paldUTEJZV1Y3c2gtQ3ByNGVCN2c1TmdZSDVtdG1yUWtScTFJV3hPbXVxNGpCOFFBS3ozdEdKa0VWVzJ6MWpvZWE0ZDlzNTY3cURWd1pESjZmZF9VRzQxVE12blZVSXJ3RUdvek1QN0dJLVp4UExFTDBrc0dYdw?oc=5",
+   "title": "The 5 Biggest Takeaways From a Year of Project Fights",
+   "source": "Heatmap",
+   "desk": "news",
+   "published": "2026-12-23T16:27:19+00:00",
+   "seen": "2026-12-25T13:50:45+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://www.utilitydive.com/news/ppl-camus-energy-partner-on-flexible-interconnection-for-data-centers/886730/",
    "title": "PPL, Camus Energy partner on flexible interconnection for data centers",
    "source": "Utility Dive",
@@ -1525,6 +1617,17 @@
    "tags": [
     "transport"
    ]
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOeVJFY3F1UG82Mm1HOFhEUUNOdE1Wd1RjLUFrX3Y1ZHd2NzFncU5rcjI0TF9xN2drUGlTQjJkbjE2REJ4TlBPMjlGanJKaVpJRVJwck1sNlFVdU5UaENyZm9pNGdpZG5nLW5zRjJkVHBWRVM5MnZvRjZkR2g3dDRsWGZvY0hEdHdTOWdxT2dsalVFUXVtMUlkQno4V012dmpiTmc?oc=5",
+   "title": "Anglo American CEO appears before prosecutors over Los Bronces mine spill",
+   "source": "Reuters",
+   "desk": "news",
+   "published": "2026-12-23T14:50:00+00:00",
+   "seen": "2026-12-25T13:50:45+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
   },
   {
    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOTW5KQnVLcjR5dUtqcm51VE55bVRtX20zckpVOHVQRTlLYTFTaEs4Ul9CYVJtSjhiUnFNTFNiSk9zdU05UEllblRJYVB5NWRuWkxPVnk2QW91VXozY0lhWFJYWUNrUjhHaXk3ZGZfMlhTWVVITjZlVE1xbFlvcUJZM2g0VlE?oc=5",
@@ -1867,6 +1970,17 @@
    ]
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQUWFaX1lDQy1tUmMyUlAzVWFZRGF5QmtjRl9NZkZGcTJUZVF0cmc2dEZ3dkp4YXAwVlBsTWQ1TnlzS0J1Zm1jblg4S0ZVOXg0RFFORjdnVC1TaC00ako1Tlk3cm84YTh0OXYxRzVlV2ZyYmtwd0NGdUJLMlZXY3BWclVlcDYzY1VxN0ZrN2M4SlV4dGZEa1ZzYWlUb0R5OWkzZ1pYQjRiQjZwLUZzX1ppTDAtZkxjU0ZYTWc?oc=5",
+   "title": "Why the Best Vacations Sometimes Last Just 24 Hours",
+   "source": "Bloomberg",
+   "desk": "news",
+   "published": "2026-12-23T10:15:29+00:00",
+   "seen": "2026-12-25T13:50:45+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://www.energy-storage.news/hithium-announces-new-bess-for-ldes-era-an-analysis-and-comparison/",
    "title": "Hithium announces new BESS for LDES era: an analysis and comparison",
    "source": "Energy-Storage.news",
@@ -2157,6 +2271,20 @@
    ]
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPZnRpb1FQMlpyWXE2cGNqcGF6WE84bnFITmZZLTlmeHNWM3RJcTU2STZ0bEppTzVKNGx5R1pieEZWNFBvekY1TzlBRmdSZVBDbWRka2l4QjVucFpFWXZ4SFFCYWVaTXFlbkpkLVBjbE8tRFEyWjgxT0tmMmVRTXNlVFN2OV8?oc=5",
+   "title": "Toyota makes more hybrids than petrol cars for first time",
+   "source": "Financial Times",
+   "desk": "news",
+   "published": "2026-12-23T07:32:52+00:00",
+   "seen": "2026-12-25T13:50:45+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true,
+   "tags": [
+    "transport"
+   ]
+  },
+  {
    "url": "https://www.pv-magazine.com/2026/12/23/silfab-solar-seeks-buyer-under-creditor-protection/",
    "title": "Silfab Solar seeks buyer under creditor protection",
    "source": "pv magazine",
@@ -2232,6 +2360,17 @@
    "tags": [
     "power"
    ]
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBlUlcxdnl2UHJxMUh6Sm02ejlKRUFLbm5RMDExUjFBT0JyQzNVWU56YkJSaUlBNEVsWDRWZWNSclladTJBT2pLZ2IyZHR6X3B5NWlzak5kbEswSWJLam90Y2FXZnk0a1dQQ2xxUWJ5Sl8?oc=5",
+   "title": "Capex is set to slow. That is a potential warning sign for earnings",
+   "source": "Financial Times",
+   "desk": "news",
+   "published": "2026-12-23T05:01:45+00:00",
+   "seen": "2026-12-25T13:50:45+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
   },
   {
    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZDYydFNIdlVWNkxiSEp5YjRQdE81R3BTOWlQVDVwVWRGWlM5NjNaSUJiMzg2UFk3WFlreXU1MlJTbHhMRlNJMWl3NnktWWdIZUdDb2F5MUdWSkRlcE9Qck1tZkMwSUdfYkNnUWN1Y2htdkZWYVRZMHVHLUdnbnd0cnlmaGRyWEgwVFVpQUN0VnppTF9YSG1wNjJsSHVxRjZyODU5TDIybDQ3cFFBdmxzaXFwMA?oc=5",
@@ -2373,6 +2512,17 @@
    "fetched": true,
    "image": "https://electrek.co/wp-content/uploads/sites/3/2026/12/GM-OnStar-AI-Assistant.jpeg?quality=82&strip=all&resize=1200,628",
    "lede": "General Motors is giving drivers another reason to talk to their cars. Its new AI-powered OnStar Assistant is now rolling..."
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBEY2ZUa3cxSnNtNElNc2xyS3ZPTHpCZldwRVY2X2tDOWZUNnlQT3AyeWVoYzNvY1FoVHF0eXBCU3J4SGYwbVNQaUdmUjkwVWZqMk5vN0lmZUlKS0FXTjNF?oc=5",
+   "title": "The History of Ethanol Is More Exciting Than You Think",
+   "source": "Heatmap",
+   "desk": "news",
+   "published": "2026-12-22T21:09:34+00:00",
+   "seen": "2026-12-25T13:50:45+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
   },
   {
    "url": "https://electrek.co/2026/12/22/genesis-gv90-draws-1500-orders-in-20-days-half-want-140k-coach-door-version/",
@@ -5192,6 +5342,20 @@
    "via_google": true,
    "ftries": 1,
    "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPbXU2YkpzNndRZlBaZUY5WU9YUVVHVXo5RnRqT2JZLWkxbVd6cFE3d1g0QUUwUXgteG9lY213Wld1NVlPRmw3U1llMjZHRVFkU3pEOVl4NUFwV1JXY1AtQkZrVHlpa2VpRjF0NUFmRVQ2UmdYVW5LaC1HeHd2cVZwNUNUeWhkZlZLTkxnb3JaWUpkZjNRZllHYVlVM0RMOFJqWnQw?oc=5",
+   "title": "The Role of Geothermal in Unlocking More Solar PV and Wind in East Africa",
+   "source": "IEA",
+   "desk": "analysis",
+   "published": "2026-12-21T10:34:25+00:00",
+   "seen": "2026-12-25T13:50:45+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true,
+   "tags": [
+    "power"
+   ]
   },
   {
    "url": "https://www.pv-magazine.com/2026/12/21/genex-secures-extra-funding-for-250-mw-australian-pumped-hydro-project/",
@@ -10009,173 +10173,6 @@
    "desk": "news",
    "published": "2026-12-17T06:25:44+00:00",
    "seen": "2026-12-17T16:37:18+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true,
-   "tags": [
-    "china"
-   ]
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPUWM0cnhkQ2Zfd0tJZnFoZ1gzWDI5Y0Fsb2lIXzdyRnpXaDl2aVlwVDhNd3ZDbWh2V0xUOGRNaDV3OW41V045dkJhR2JpZzdYXzJfUFRmeDRYalhIREtRWWVKNGdrTWstRkQzdjdaVng5eFM4a2tEaGV1SEdYamhMejRFamFqYXJRT3RrMEl6elBhbkIyOWFGWWJxeXFQUmJaUVRFbGgwNGFTa09wYVoxSGlxVG5yVTdKTXc?oc=5",
-   "title": "As Mark Carney Looks to Europe, Canada’s Banks Are Already Expanding",
-   "source": "Bloomberg",
-   "desk": "news",
-   "published": "2026-12-17T06:15:00+00:00",
-   "seen": "2026-12-19T14:13:35+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNSWVOZjM4TVZfRHVTZ2NyQXBNR0ZncGI4V2dlSDV6U2lhZmh4YklLbVlFc1NTNjlESlRTV1R1QU52Zms4N2o3U3N3SWxBSGNzcThFOERUTEd3NWFrc2xOS0JFMUJVWnRFZEtmSXZGN1RzT094Zy1mT2xWWmJ1WWRHc0phcHAzNE5MQmZ4Sm9ObmpPd0gydS1JTGRDOWpUZTVJUlRsQlhldk9PcGtSYU1fOGgxUDQ5Q3cxRVE?oc=5",
-   "title": "Chinese Solar Panel Prices Double in Singapore, Distributor Says",
-   "source": "Bloomberg",
-   "desk": "news",
-   "published": "2026-12-17T06:01:00+00:00",
-   "seen": "2026-12-17T16:37:18+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true,
-   "tags": [
-    "china",
-    "power"
-   ]
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE14UzYza3p5c3hNNFl4S3NHbDNhMzFiRlJqT21rbWNYYWFTZnZzQ1hNRW9YWFlsUDZGNWJjWU5RQ3R5RExjeFJYeTR4ZENvUQ?oc=5",
-   "title": "Coal 2026",
-   "source": "IEA",
-   "desk": "analysis",
-   "published": "2026-12-17T06:00:00+00:00",
-   "seen": "2026-12-17T16:37:18+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPb0ZEMjhzS053UFlVU1V0U2dSUHhyNlZ1T0lLa1NTNDdnU0FIT0JnRGVucUpHRGl1ZDhla3pHcHc4MFVLN29mQUFiWGtNMllWLWV3djlaT0FuUk83eGxKanVHYVQtWTZiM1EtcTJtZkZNendubTYtbldVVmttcFdzc3ZPay1ubFY5aDUwY3FiSGNUUUt3OTUxMGV1TDdRRVJpS3pQRUdB?oc=5",
-   "title": "Global coal demand rises in 2026 as Hormuz crisis pushes up natural gas prices",
-   "source": "IEA",
-   "desk": "analysis",
-   "published": "2026-12-17T06:00:00+00:00",
-   "seen": "2026-12-17T16:37:18+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://www.energy-storage.news/western-australia-picks-preferred-proponent-for-500mwh-state-supported-flow-battery/",
-   "title": "Western Australia picks Preferred Proponent for 500MWh state-supported flow battery",
-   "source": "Energy-Storage.news",
-   "desk": "news",
-   "published": "2026-12-17T05:34:26+00:00",
-   "seen": "2026-12-17T09:54:11+00:00",
-   "cats": [
-    "News",
-    "energystorageaus",
-    "flow battery",
-    "government contracts",
-    "ldes",
-    "long-duration energy storage",
-    "StorageAus",
-    "vanadium"
-   ],
-   "description": "The government of Western Australia has selected its Preferred Proponent to develop, own and operate Australia’s largest planned flow battery energy storage project.",
-   "ftries": 3,
-   "lede": "The government of Western Australia has selected its Preferred Proponent to develop, own and operate Australia’s largest planned flow battery energy storage project.",
-   "tags": [
-    "policy",
-    "power"
-   ]
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPNFFkdHZKTHhROGV2YWd4NV82UTVCb2xxSFlRanB6SHZyRWM1Uzhaci1sdGNEZ3FUYzM5NFFOUjV6TERNR0EtRmE4Wk50QWx2Nnh4ZzllNEpydjBUWWxZRzJtdXJITHFJQ2o3UjRBSnFtNnlheTNQQy1UWnFJenNOY2gxTWs?oc=5",
-   "title": "Setback for new data centres and power plants as UK grid connections delayed",
-   "source": "Financial Times",
-   "desk": "news",
-   "published": "2026-12-17T05:11:57+00:00",
-   "seen": "2026-12-17T21:15:06+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true,
-   "tags": [
-    "power"
-   ]
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOU0pQeDhKTHdZTFdrZEJlUmZPRW5nWG9kcm5xbUo1dy1UY2pnS08tSFhfdm1ZdjZOSThRS0tXb3pYVUtRa3VDM0F2M1dNdk10dWVEVUZGaVZEYzlvYUpfbVpCTE5xYkJ5UFA2Vmh3UGFHNmtwcjBzTXVCUnBZMVBkaEc5dFd1U2d4OERWQXBaZUxiZWtLZk5iY2NQbnBYY0dJNWdSUGVLYnY4Q2k2?oc=5",
-   "title": "Sweden’s Modvion Raises €11 Million for Wooden Wind Towers",
-   "source": "Bloomberg",
-   "desk": "news",
-   "published": "2026-12-17T05:00:00+00:00",
-   "seen": "2026-12-18T00:44:06+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNQk5vOXJieTN1ZVdVbEVzT09rUGxCUEgyVWJXdE5oeFBScWROejdrcFVROHlLREVDbkNLMnIyRTNnZXh6RFRaV0duYWpnWGN3VExXX1RPaFFJSkRTTGNPMThHZjE4bG1FU1BhNlB3dHViaG1HMHJ3SFFhRklRMGwxdkRIczhod0dKa0dSRkZnZTRoV2d6emEyUUFuYVB4OGUyT1lV?oc=5",
-   "title": "China’s Envision Has a Plan for Green Data Centers",
-   "source": "Bloomberg",
-   "desk": "news",
-   "published": "2026-12-17T05:00:00+00:00",
-   "seen": "2026-12-17T16:37:18+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true,
-   "tags": [
-    "china",
-    "power"
-   ]
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBudnR1ekxCM1pOSmVhWk9CZ2ZlMm45NlBHcE54NmJEdW5mUi0wN3hOcF82eVFhd3lrR1ZpNkRIMGlKaVBBYTBQSldFSTl2YVk?oc=5",
-   "title": "The Big Two?",
-   "source": "Heatmap",
-   "desk": "news",
-   "published": "2026-12-17T01:28:02+00:00",
-   "seen": "2026-12-17T16:37:18+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPb25SVUhJSVM1WlpzSkNJX3pDdk13b0xOWmNwNk9CTzc0NEhaWDBUNFpGbWFacEEyYWpiMGRZVEhTcXNHbG56S0owdVFJR2JSQTBfYWdSM1p0TmE1RWRUdXJybktRZUNwM2U5Q2J2cFFQNVBsX096ZHRjYW12ZHBMTDZGdFo?oc=5",
-   "title": "Engineering nature China-style",
-   "source": "Financial Times",
-   "desk": "news",
-   "published": "2026-12-17T00:36:12+00:00",
-   "seen": "2026-12-20T00:59:46+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true,
-   "tags": [
-    "china"
-   ]
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPbUhwZnhRMzVnX256VUVGenJ4d2tINGJZLXhaUGhETGRSV0pEUnNxZU1ONGJKVnpzSVFIb1BYRTJMZl9XU2c1UG13dXV0VE1xU2lZdU1JYmlqTjIyV3NwQnF1TFppZllZVnRfYnY0bFdIR0VfTjRUd0ltYmthQkJxY2JrRThsU3BIZzNRblY4RlJ1U0dFbDhtQmtCcTBnTVM2VDlSdmpqTFJCNFJQVUlUc2xMa2l0Zw?oc=5",
-   "title": "Trump administration backs Fervo geothermal project with $4.8 billion loan",
-   "source": "Reuters",
-   "desk": "news",
-   "published": "2026-12-17T00:20:21+00:00",
-   "seen": "2026-12-18T00:44:06+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true,
-   "tags": [
-    "policy",
-    "power"
-   ]
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNSmhUZGZpa0ZtZDF5QkNKY04yTW1EWUxPRWVhMGdfYzVZOVMwQ195eU0za2poOVRRSXFSWUg3QmNwd004RkdkZl95dnlsUS14dkRBUVlWN0Y3V2ZvdnZIcGdlZ2ROVzhQTmtXRWhpUkZKWElNNXZzMjQwWjZxLVNjOEw4TmUzSDZaVllESFlJN3V2eDZyRHlkZg?oc=5",
-   "title": "US set to ban Chinese cars despite fears it will backfire",
-   "source": "Reuters",
-   "desk": "news",
-   "published": "2026-12-16T23:59:00+00:00",
-   "seen": "2026-12-20T00:59:46+00:00",
    "via_google": true,
    "ftries": 1,
    "fetched": true,
