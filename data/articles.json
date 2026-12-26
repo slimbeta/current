@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-26T05:55:40+00:00",
+ "updated": "2026-12-26T13:07:16+00:00",
  "briefing": {
   "headline": "AI’s power demand, solar and the grid",
-  "period": "Dec 19–25",
-  "made": "2026-12-25T13:50:45+00:00",
+  "period": "Dec 20–26",
+  "made": "2026-12-26T13:07:16+00:00",
   "bullets": [
    {
     "text": "It’s a key “speed to power” lever for data centers, Camus cofounder and CEO Astrid Atkinson told Utility Dive.",
@@ -30,20 +30,60 @@
     "theme": "clean-energy finance"
    },
    {
-    "text": "Price competition across many gigawatts of tenders has put many projects in India’s required and rapid buildout of battery storage resources at risk of becoming unviable.",
-    "source": "Energy-Storage.news",
-    "url": "https://www.energy-storage.news/indias-standalone-battery-storage-tenders-risk-a-race-to-the-bottom-on-tariffs-ieefa-says/",
-    "theme": "tariffs"
+    "text": "Those who have operated in red states for years are adapting their pitch for the era of affordability and data center backlash.",
+    "source": "Latitude Media",
+    "url": "https://www.latitudemedia.com/news/energy-companies-will-need-to-speak-democrat-in-2027/",
+    "theme": "power prices"
    },
    {
-    "text": "Petrobras has partnered with EDF power solutions to construct a 167.4MW wind power plant in the state of Bahia, with commissioning targeted for 2029.",
-    "source": "Energy Monitor",
-    "url": "https://www.energymonitor.ai/news/petrobras-edf-167-4mw-wind-farm-bahia/",
-    "theme": "wind"
+    "text": "Stephan Rohr, Founder and Co-CEO of TWAICE, discusses how the industry's approach to battery analytics is changing, as part of our annual Year in Review series.",
+    "source": "Energy-Storage.news",
+    "url": "https://www.energy-storage.news/year-in-review-twaice-on-the-bess-industrys-shifting-approach-to-battery-analytics/",
+    "theme": "battery storage"
    }
   ]
  },
  "articles": [
+  {
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPZ0liem1OTWV6bUxmVnZIZUhsVWNHQU5PRjJfLU83T05Vc0JsZFVKWDlOMng5VXZRM2dlNDNyZWJ2OXVFa3dIY1NIM0xxcnc2RWpqbF9hUkl4VDNQa25YUTh5VHVUX0N4a1dTemJlX3VNLW1kQ3hQZ2QxVEl1UmNHNVRLRXNTTTVnQlFxWWdfYnlHZHNQVnRxSHBWdkV1QUNrRkVMVlBFMF9SQlFsQVlCNjZud0Y?oc=5",
+   "title": "EU’s Gas-Buffer Depletion Slows With Stocks Back at 2021 Levels",
+   "source": "Bloomberg",
+   "desk": "news",
+   "published": "2026-12-26T08:46:02+00:00",
+   "seen": "2026-12-26T13:07:16+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true,
+   "tags": [
+    "policy"
+   ]
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPZWRROThHaTJSRWhLTjQxcklIWWxjdzJFVEtITmpHUDh4YXF6RjdpWHpEb1F4QzBoODgwVGZPVy1YVmk1N1FsSXBfM0NGOG9YVkY3X0ZoSVU3cW9rWktVOWJ0Ukx1UVFHYnFYTXBYdFVIZFgtZ0dwSUlySUFkWGlfVGg3c1g?oc=5",
+   "title": "Amazon falls further behind Starlink in satellite internet race",
+   "source": "Financial Times",
+   "desk": "news",
+   "published": "2026-12-26T05:00:10+00:00",
+   "seen": "2026-12-26T13:07:16+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNR1JyRmpHTGhKZXBSSXdRLXV1N1FjNktweERkMEJIakNLV0RoamVFVmhkdzVodnpRQlJpdUs4Y2Vjc1BfYVJYeGJQN2xBeXdGZ0Zlc2RVeGRkaWlMcVdjczJSNDNMOGZhNW1XVnlCZWJKRnZjM1Nkc2s4MV9BRVlOUzZxRlJfTU5ueVpPZlJIRFNKcVp1YnllaEs4clJSbUFpeHY5ZEFDeW1RazBKelA4MWRkNA?oc=5",
+   "title": "China Plans Controls for Solar, Battery Output Capacity in 2027",
+   "source": "Bloomberg",
+   "desk": "news",
+   "published": "2026-12-26T04:13:00+00:00",
+   "seen": "2026-12-26T13:07:16+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true,
+   "tags": [
+    "china",
+    "power"
+   ]
+  },
   {
    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPcC1WVnNjZjV0eEpJTUJfdkNqX3RaZnlWbF92ZjVzc1BCVFZra2drZkNKNklPaEt0LTZLb0RfdkxiZzRpVmZLS3pXc1d0Q2FSbXdIek5LQVlpRVBnVzE5dnNwX2Z1SjAzUksyd0wyc2IxbVAycVVLREFkeW9wbExiWFhPbUlyNFV1RjN5TlFDV1ZiYnZXbHNQQXppZHFDZ2J6dXJDRElOT0x0T2Nmd1ZabDZBdHN2VUo5ZHdHaEhDQnY5SzZGdjhj?oc=5",
    "title": "China's lab-grown diamond boom, fading demand squeeze global industry",
@@ -320,6 +360,20 @@
    "lede": "Indiana’s Mammoth Solar has added 900 MW of capacity and 2 million solar panels, making it one of the largest solar farms in the US.",
    "tags": [
     "power"
+   ]
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQRTRHZmlta2xFTDVJMkZDQTl1eXZnNmZKMlpTb0ZGWlhxSy1UOWhlM1J4aC15dzlIWS0wUDFJSXU3QlhJMEs2ZC1weEw2dF9mMHV4cURUUUc4QnhwVWpNcFRhZXl0YzBBN1pjeXV6ek1CUXN4OE5rZkxsU0VkTUxZR1I0bkdUdEc2VWJTTzE0SW42N1dfaVhTQnVXUkFZeWFMdUpuRUNFTmZQUXN1T1E?oc=5",
+   "title": "EM Stocks, Currencies Gain as US-China Trade Truce Extended",
+   "source": "Bloomberg",
+   "desk": "news",
+   "published": "2026-12-24T21:38:18+00:00",
+   "seen": "2026-12-26T13:07:16+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true,
+   "tags": [
+    "china"
    ]
   },
   {
@@ -701,6 +755,20 @@
    "via_google": true,
    "ftries": 1,
    "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPa3VxNEJJODl4NDVwZ3NHa0YzcmdFZWJtX09KckFwb0tuMEJNeHItdEJBeEdaRF9fbkVzal9YQXRPZXpBM01OamlXQTRzVDZ4em1BT2NQZ21KNEdzTmJ5SVFJeWVHTTE0ZklGd2VzRkZGeHExN2ZlNEN3elhMNmhJNi1DWmZuTWFWLVZucmJYZXlqc0xOY0RVeDJWVEV5UmtMQ2hKbTEzQVpEU1NGM0RvVnNnaw?oc=5",
+   "title": "China Extends US Trade Truce, Delaying Showdown Over Chips",
+   "source": "Bloomberg",
+   "desk": "news",
+   "published": "2026-12-24T09:42:37+00:00",
+   "seen": "2026-12-26T13:07:16+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true,
+   "tags": [
+    "china"
+   ]
   },
   {
    "url": "https://www.pv-magazine.com/2026/12/24/swatten-unveils-120-kwh-ci-battery-storage-system/",
@@ -1212,6 +1280,20 @@
    "fetched": true
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNcV91OW9PLWMyN3NkRWtnR1k0eUpBN3h6YkV4U1B1MDdCMXBtNW0tczYtYTR5eVJUd0xKLUJlUWlZaDR1RENoZ2YtWDNuRTNQQkpaaGVCdHpVXzlhTjl5dmNlZXdYbzhweEIzVFpia0JmNl9DSlphMkVMNFBWb204MmViR3pMdkE0aWlwRTA4Q3lnTkd5TDRyV1dJaG9Pck1ld1lYQlA1clpoSDVv?oc=5",
+   "title": "US and China Agree to Extend Trade Truce by Another Six Months",
+   "source": "Bloomberg",
+   "desk": "news",
+   "published": "2026-12-24T04:45:00+00:00",
+   "seen": "2026-12-26T13:07:16+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true,
+   "tags": [
+    "china"
+   ]
+  },
+  {
    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQOGJQRmV4VjJRMEJrZnB6ektia09mR0lnOGVWZ2tPNk1mR3I5QzYxdGppbmdCbV9GV1VnTVYtYVkxNmhvSmI3Q2Z4NnFWYTNXUDRzN3lmZDQ3anJqdnRfQUo4bjZ2RjhTbzRyUWNBYTNLTWpXMUF1eGxfaFRjWVBVc0s1TUpHLU0tMjB2ZDlTZFQtNWRRT09ucDZVQ0k2Y1JtdHBUUXVjclE1SVp0dmlJaXZaQQ?oc=5",
    "title": "Rare-Earth Stocks Retreat After US-China Trade Truce Extension",
    "source": "Bloomberg",
@@ -1630,6 +1712,20 @@
    ]
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQbGxqSXhIWUZ6eGJwRzgzY1JIUy1EQ1VzXzVLNmhGR08xYnFEM1QzRlM4bjcwaW8tNzJZM1l3a3phdVk1d2lpNmNtcHo0OWJVN040V2o1SS1fWDdQU1J5QWhCd0ZnSmQ4bkZfckE0ckFRWm9kMTdyZU5LaWZaNVpsa1lZZEl2Wlh4aEN6NEY2NjA4Um5Mdk0zOS1mMUYxMWJDS0oyVW8wYzVjc0tLS3hPcGkzb244b3ExOXU5Q19IWHBMUFV3N0tYeA?oc=5",
+   "title": "Tesla delivers first Cybercab to private customer amid US scrutiny",
+   "source": "Reuters",
+   "desk": "news",
+   "published": "2026-12-23T18:11:14+00:00",
+   "seen": "2026-12-26T13:07:16+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true,
+   "tags": [
+    "transport"
+   ]
+  },
+  {
    "url": "https://www.canarymedia.com/articles/clean-energy/california-clean-energy-wins",
    "title": "My year-end gratitude list for California’s clean energy wins",
    "source": "Canary Media",
@@ -1702,6 +1798,20 @@
    "fetched": true
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNc2V1Y0FVRXcyYnpWTk83MXJINmVnc3NCcE9nYVN1ZHhxSXgwSE1IaGs2U2x1eEs4eU5qVHg3TTRmSFNaSVhtUUdFaVAzVEREbmtadjdrLXVuMUlwUGlWVnBER01rbElRRkYyeG5wOV95LTJVOFk2WjNpM09lbzdiTzJiY1ZYOXU3UW1BNDJxemJBUXhjQW5EYUQ4SDlYRjFuaUxFVUw2a0ZmN1JqYXZSSTVhdkhBY3p3QnotSzFWV2JwR1Y4Nkhxcm00bw?oc=5",
+   "title": "Toyota recalls over 146,000 hybrid vehicles in US over possible engine stall, NHTSA says",
+   "source": "Reuters",
+   "desk": "news",
+   "published": "2026-12-23T16:02:37+00:00",
+   "seen": "2026-12-26T13:07:16+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true,
+   "tags": [
+    "transport"
+   ]
+  },
+  {
    "url": "https://www.utilitydive.com/news/ppl-camus-energy-partner-on-flexible-interconnection-for-data-centers/886730/",
    "title": "PPL, Camus Energy partner on flexible interconnection for data centers",
    "source": "Utility Dive",
@@ -1730,6 +1840,17 @@
     "policy",
     "power"
    ]
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5NQ3MzZlRHRTlHUzZQNWxpLU5kc1U1bnkzUGdhQndzNzYxdTRxN2xhd1pWenktRmdfZzJSMjVlUFV1ck9ra0FraXptOXBaQ2FDRGlR?oc=5",
+   "title": "Now Is the Time to Prepare for 2027’s Extreme Heat",
+   "source": "Heatmap",
+   "desk": "news",
+   "published": "2026-12-23T15:31:39+00:00",
+   "seen": "2026-12-26T13:07:16+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
   },
   {
    "url": "https://www.pv-magazine.com/2026/12/23/germany-finalizes-grid-tariff-reform-keeps-battery-storage-deadline/",
@@ -9787,182 +9908,6 @@
    "via_google": true,
    "ftries": 1,
    "fetched": true
-  },
-  {
-   "url": "https://www.pv-magazine.com/2026/12/17/solar-drives-generation-record-for-uk-renewables/",
-   "title": "Solar drives generation record for UK renewables",
-   "source": "pv magazine",
-   "desk": "news",
-   "published": "2026-12-17T11:58:56+00:00",
-   "seen": "2026-12-17T16:37:18+00:00",
-   "cats": [
-    "Markets & Policy",
-    "Residential",
-    "Utility-scale"
-   ],
-   "description": "Solar accounts for more than 80% of annual renewables capacity additions. Deployment and generation statistics reveal increased role solar plays in UK electricity system, accounting for 12.3% of total generation from July to September.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://www.pv-magazine.com/wp-content/uploads/2026/12/Solar_farm_and_opencast_-_geograph.org_.uk_-_6912339.jpg",
-   "paragraphs": [
-    "UK solar accounting for 12.3% of total generation between July and September in a record quarter for renewables.",
-    "The UK government’s latest energy trends briefing revealed renewables accounted for a record 56.3% of total generation, up 6% on the third quarter of 2025 at 38.2 TWh. The briefing noted that while average wind speeds were lower than 2025, renewable generation benefited from increased average daily sun hours alongside increased capacity, including 2.5 GW of solar capacity and 0.74 GW of new installed wind capacity.",
-    "Solar generation rose by 20% to 8.3 TWh, reaching a share of 12.3 per cent of total generation in the third quarter of 2026. Total wind generation rose by 3.7 per cent to 18.5 TWh.",
-    "Total UK installed renewables capacity reached 67.7 GW in the third quarter of 2026, up 3.2 GW on Q3, 2025. Solar accounted for 82% of that growth with 2.6 GW of added capacity. New capacity included 24 solar farms accredited under the UK government’s contracts for difference (CfD) scheme.",
-    "The pace of UK solar installations is accelerating. There was a record number of new solar installations in 2025, driven by domestic rooftop growth, and there were more installations in the first three quarters of 2026 than in any previous year.",
-    "Deployment statistics to the end of November 2026 record a total of 2.2 million UK solar installations, with a total deployed capacity of 24.2 GW. This was an increase of 2.2 GW since November 2025. There were 286,000 installations in the first 11 months of 2026, a record year for solar deployment with one month still remaining.",
-    "On a monthly basis, there were 28,411 installations in November accounting for 152 MW. The November data is provisional and subject to revision in future months.",
-    "Domestic arrays account for the majority of UK solar installations but only account for 31% of total capacity. There were 19,037 domestic installations in November 2026 according to government data, adding 105 MW of capacity. Domestic solar accounted for 1.1 GW of new installed capacity in the 12 months to the end of November, with installations across more than 200,000 homes",
-    "Utility-scale continues to drive capacity additions and at the end of November 2026, at least 37% of capacity came from ground-mounted or standalone solar installations, including 44 projects operating with a CfD with a combined capacity of 1.2 GW. More than half of the CfD projects were commissioned in 2026.",
-    "This content is protected by copyright and may not be reused. If you want to cooperate with us and would like to reuse some of our content, please contact: [email protected]."
-   ],
-   "lede": "Solar accounts for more than 80% of annual renewables capacity additions. Deployment and generation statistics reveal increased role solar plays in UK electricity system, accounting for 12.3% of total generation from July to September.",
-   "tags": [
-    "policy",
-    "power"
-   ]
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOcVVhbnpxb0k2RnZwVlRLbzI0TG5EOS13ZmxCdS1rbHBKMGg4MmpEUEYyZnRmQUVPYXBRQmw3SS1iTzluMGgtVkduXzgteGNjTVZOQy1GLWo3azQ1UjB0QXJ4d21VOFVKRVBaUUFwdWl3ajBZOXd0M0pYb0FTQ1JzcWpONkNKMTc4NVdoOXdveXQ0RHVxZ2VkRmtURWlTU09ocGJXRXVRVklPb2ZpUFpiVkNLblFPdw?oc=5",
-   "title": "India's Tata Motors PV to raise vehicle prices next year as input costs rise",
-   "source": "Reuters",
-   "desk": "news",
-   "published": "2026-12-17T11:22:17+00:00",
-   "seen": "2026-12-19T07:58:22+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE02TWJzN0oyc09NMTUxbGdJcDJnV2I4NERjcUxoWWJsQnpfMjlnOElKZXV2VlpPMHllc1lNT2QxRWh1U2c1d3dkVlpwQzRkNWJsWk9JT3g5dlJnWl9sQW81Ql9jZHc?oc=5",
-   "title": "Prices and costs",
-   "source": "IEA",
-   "desk": "analysis",
-   "published": "2026-12-17T10:48:44+00:00",
-   "seen": "2026-12-18T22:49:37+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBvVS1xVi1nM1l6YWVLbTlIQy1ldkc5VVRHTnJMSERfMDhuM0oxRkV6Ykw4b0xkLU5sMlFyRHYzbmpjWWVxYmtkU1RtQmQ4elk0WHlubHJR?oc=5",
-   "title": "Trade",
-   "source": "IEA",
-   "desk": "analysis",
-   "published": "2026-12-17T10:48:42+00:00",
-   "seen": "2026-12-23T17:20:09+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOeHdPUnFJeHZjU1NXaHpoYm1BVUZxYkNtR28tQUFXWDVCRHAtOTlTQXZFSXNMWEJwVmY1Z1NTS29wSEtJcThHeDRnRHl5Sm1iQjNQU09Idm15SlgybWZDNXpTNldBdWlYbWxqRS1seTNldHJNWlBIMkw3LUttYlJubzd5alNkdDIxQ213V2lYeTF3cll1YzJ5d0F5VzJNQUJ5NUJNT2VHRl85U0hWdTNjUklVRDR3RG16dTNvX3kwalNfQkpya3RxNHZHNjU?oc=5",
-   "title": "Middle East conflict to drive global coal demand to new record high this year, IEA says",
-   "source": "Reuters",
-   "desk": "news",
-   "published": "2026-12-17T10:28:29+00:00",
-   "seen": "2026-12-19T02:13:38+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://www.pv-magazine.com/2026/12/17/eu-warns-member-states-over-transposing-building-energy-rules/",
-   "title": "EU warns member states over transposing building energy rules",
-   "source": "pv magazine",
-   "desk": "news",
-   "published": "2026-12-17T10:11:07+00:00",
-   "seen": "2026-12-17T16:37:18+00:00",
-   "cats": [
-    "Markets & Policy",
-    "Commercial & industrial",
-    "Europe"
-   ],
-   "description": "The European Commission has issued reasoned opinions to ten EU member states for failing to fully transpose the revised Energy Performance of Buildings Directive, which includes requirements for solar installations on buildings.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://www.pv-magazine.com/wp-content/uploads/2026/01/alexandre-lallemand-Pcs3mOL14Sk-unsplash-scaled-1.jpg",
-   "paragraphs": [
-    "The European Commission has urged ten member states to complete the transposition of the revised Energy Performance of Buildings Directive (EPBD).",
-    "Belgium, Denmark, Germany, Estonia, Greece, Italy, Latvia, Malta, Portugal and Romania have all received reasoned opinions.",
-    "The revised EPBD directive, adopted in 2024, aims to accelerate the decarbonisation of Europe’s buildings, with the goal of achieving a zero-emission building stock by 2050.",
-    "The directive includes provisions to increase the deployment of solar energy on buildings, with requirements for the installation of solar systems on certain new and existing buildings, where technically suitable and economically and functionally feasible.",
-    "Member states were originally required to notify the commission of their national transposition measures by May 29 this year. The commission previously sent letters of formal notice to all 27 member states in July over incomplete transposition.",
-    "It now says, following examination of the responses, that the ten member states receiving reasoned opinions have not yet fully incorporated the directive into national law.",
-    "These countries now have two months to respond and take the necessary measures. If they fail to do so, the commission could refer the cases to the Court of Justice of the European Union (CJEU), alongside a request to impose financial sanctions.",
-    "The commission has also issued reasoned opinions to Italy and Slovakia for failing to fully transpose Directive (EU) 2024/1711, which updates the EU’s electricity market design. The commission says that in both cases, the main transposition gaps concern provisions related to consumers.",
-    "The latest infringement package also includes action against Estonia and Luxembourg over incomplete transposition of the revised energy efficiency measures under Directive (EU) 2023/1791.",
-    "The directive forms part of Fit for 55, a climate and energy law package designed to cut net greenhouse gas emissions by at least 55% by 2030 when compared to 1990 levels."
-   ],
-   "lede": "The European Commission has issued reasoned opinions to ten EU member states for failing to fully transpose the revised Energy Performance of Buildings Directive, which includes requirements for solar installations on buildings.",
-   "tags": [
-    "policy",
-    "power"
-   ]
-  },
-  {
-   "url": "https://www.energy-storage.news/a-shock-absorber-xl-batteries-makes-the-case-for-its-long-duration-organic-flow-batteries-in-data-centre-applications/",
-   "title": "‘A shock absorber’: XL Batteries makes the case for its long-duration organic flow batteries in data centre applications",
-   "source": "Energy-Storage.news",
-   "desk": "news",
-   "published": "2026-12-17T10:05:39+00:00",
-   "seen": "2026-12-17T16:37:18+00:00",
-   "cats": [
-    "Analysis",
-    "Features",
-    "Interviews",
-    "a123",
-    "battery",
-    "bess",
-    "data centres",
-    "flow batteries"
-   ],
-   "description": "Energy-Storage.news speaks with Roger Lin of XL Batteries at RE+ 2026.",
-   "ftries": 3,
-   "lede": "Energy-Storage.news speaks with Roger Lin of XL Batteries at RE+ 2026.",
-   "tags": [
-    "power"
-   ]
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQbEI3bVVXVWJnNWEyTUZNRDVUWWhMWXUxMnA4TEhCT3dEMGZSbU5HZmJWZmdWcVJhOEM5emp0d1E1eHJFeUQyTWUtS2lRSzhqbzZUMGExckNJUXB5RFUxWlFOdVRqQTVJSzJUOTlnSnd3VXRob05xWUgyS0NWbEs2NTVWZ0IyUWJWWEZKUWFMOVd4NC03WnhweXlfVUZnaDQ3ZGg5bnBObUpkRjA?oc=5",
-   "title": "China and US will work to extend trade truce, Chinese ministry says",
-   "source": "Reuters",
-   "desk": "news",
-   "published": "2026-12-17T09:43:45+00:00",
-   "seen": "2026-12-19T07:58:22+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true,
-   "tags": [
-    "china"
-   ]
-  },
-  {
-   "url": "https://www.energy-storage.news/chinese-energy-storage-players-dyness-hithium-target-market-segments-with-ci-ldes-and-pv-storage-products/",
-   "title": "Chinese energy storage players Dyness, Hithium target market segments with C&I, LDES and PV-storage products",
-   "source": "Energy-Storage.news",
-   "desk": "news",
-   "published": "2026-12-17T09:39:05+00:00",
-   "seen": "2026-12-17T09:54:11+00:00",
-   "cats": [
-    "News",
-    "china",
-    "co-location",
-    "commercial & industrial",
-    "dyness",
-    "hithium",
-    "hybrid",
-    "ldes"
-   ],
-   "description": "Carrie Xiao reports on new developments at Dyness and Hithium as the Chinese energy storage companies target their technologies at an increasingly segmented market.",
-   "ftries": 3,
-   "lede": "Carrie Xiao reports on new developments at Dyness and Hithium as the Chinese energy storage companies target their technologies at an increasingly segmented market.",
-   "tags": [
-    "china",
-    "power",
-    "transport"
-   ]
   }
  ],
  "dropped": []
