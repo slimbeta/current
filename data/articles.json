@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T13:07:16+00:00",
+ "updated": "2026-12-26T18:06:04+00:00",
  "briefing": {
   "headline": "AI’s power demand, solar and the grid",
   "period": "Dec 20–26",
@@ -44,6 +44,37 @@
   ]
  },
  "articles": [
+  {
+   "url": "https://electrek.co/2026/12/26/the-worlds-largest-offshore-wind-farm-just-generated-its-first-power/",
+   "title": "The world’s largest offshore wind farm just generated its first power",
+   "source": "Electrek",
+   "desk": "news",
+   "published": "2026-12-26T15:00:00+00:00",
+   "seen": "2026-12-26T18:06:04+00:00",
+   "cats": [
+    "News"
+   ],
+   "description": "Hornsea 3 is sending power to the UK grid for the first time and will generate enough electricity for more than 3.3 million homes.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://electrek.co/wp-content/uploads/sites/3/2026/12/First-turbines-on-Hornsea-3-Credit-rsted.jpg?quality=82&strip=all&resize=1200,628",
+   "paragraphs": [
+    "Hornsea 3, which will be the world’s largest single offshore wind farm, is now sending clean electricity to the UK’s grid.",
+    "Danish offshore wind giant Ørsted announced that the 2.9-gigawatt (GW) offshore wind farm in the North Sea has generated its first electricity. Once all 197 wind turbines are online, it’ll generate enough electricity to power more than 3.3 million UK homes.",
+    "And to put into perspective just how big Hornsea 3 is, it’ll have more than twice the generating capacity of its neighbor, Hornsea 2, which came online in August 2022 and was named by the Guinness Book of World Records as the world’s largest offshore wind farm in the 2024 edition. Yet Hornsea 3 will have just 32 more wind turbines.",
+    "Hornsea 2’s 165 wind turbines each have a capacity of 8 megawatts (MW). Hornsea 3’s SG 14-236 turbines are 15 MW apiece – the largest Ørsted has ever installed at any of its European offshore wind farms.",
+    "Made by Omterra (formerly Siemens Gamesa), the turbines will tower more than 912 feet (278 meters) above sea level, or around twice the height of the London Eye. Each blade alone is 377 feet (115 meters) long – longer than an American football field, including the end zones.",
+    "More than 310 miles (500 km) of underwater cables will connect the turbines to two offshore converter stations. From there, the electricity will travel another 99 miles (160 km) under the sea and 33 miles (53 km) underground before reaching the UK grid.",
+    "Ørsted developed Hornsea 3 and jointly owns it with funds managed by US investment firm Apollo.",
+    "“This is a journey which has taken more than 10 years, so it’s a great achievement and testament to the work of a huge team, including our contract partners,” said Luke Bridgman, managing director of Hornsea 3 at Ørsted.",
+    "The offshore wind farm’s output will increase as more turbines come online. Ørsted’s latest quarterly investor presentation (page 9) puts full commercial operation in Q4 2027 or Q1 2028.",
+    "Once Hornsea 3 is fully operational, Ørsted says its 13 UK offshore wind farms will collectively generate 10% of the country’s electricity."
+   ],
+   "lede": "Hornsea 3 is sending power to the UK grid for the first time and will generate enough electricity for more than 3.3 million homes.",
+   "tags": [
+    "power"
+   ]
+  },
   {
    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPZ0liem1OTWV6bUxmVnZIZUhsVWNHQU5PRjJfLU83T05Vc0JsZFVKWDlOMng5VXZRM2dlNDNyZWJ2OXVFa3dIY1NIM0xxcnc2RWpqbF9hUkl4VDNQa25YUTh5VHVUX0N4a1dTemJlX3VNLW1kQ3hQZ2QxVEl1UmNHNVRLRXNTTTVnQlFxWWdfYnlHZHNQVnRxSHBWdkV1QUNrRkVMVlBFMF9SQlFsQVlCNjZud0Y?oc=5",
    "title": "EU’s Gas-Buffer Depletion Slows With Stocks Back at 2021 Levels",
@@ -221,6 +252,20 @@
    "via_google": true,
    "ftries": 1,
    "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOQmx6V3owaUtWcHBTYktiZjJZRjc4eGl3dHVCYjQ5U3ZKRXlabTdVcFJGX2d3b0pFdERXTzVVRF9rVXh4d0NZVmtfbXk5aXVpYVJ4c2l3VmMyZVlHb0hKTmhEaEFSRC1vMHlPOVRwbC01eGdUSVlxRGZPVVVKTnRySGdSbjJEdEhVRzN4NmwtT2VZQ21DaTU4UXpWYXk4OEw0WEE2TnhPZEZ2WVJxdll3eG1ud2s?oc=5",
+   "title": "China Stocks Erase Rally Sparked by Authorities’ Rare Midday Vow",
+   "source": "Bloomberg",
+   "desk": "news",
+   "published": "2026-12-25T05:21:00+00:00",
+   "seen": "2026-12-26T18:06:04+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true,
+   "tags": [
+    "china"
+   ]
   },
   {
    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQczR1TWZQb3NlcGQ1cUdiVlVYUWRJbG1CNXFoajM3a2J4WmVSYmtKSkVLWFlFbFlvMlNqdUh1cmpaYm1wRDItUlpkVzVrLUh2NEFfZmxKWVZ2QVNIbXlXbzBjai1TZUM3UUFZWFhSdGNjTDF5SGl2MWRMM0JIV2pHai1GTHpocml4ZHQ0dWwwUVFqREdPR080QTJ1eGhBMUFfcExMdnVvenhRemViRU8xdlM3OWU?oc=5",
@@ -1325,6 +1370,20 @@
    "desk": "news",
    "published": "2026-12-24T04:12:00+00:00",
    "seen": "2026-12-24T18:45:35+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true,
+   "tags": [
+    "china"
+   ]
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNMnBhMy10LUZEM0IxQ2RZUHl6M3NQZ21qYjNwbXhtdE5VSXBqWldGWHZTTUNmMGhjQXF0U3lYRDVXZW1aYTNVRm5tUElfVFh6c0dnV3UyUEVYdFVzNEZmUUdvVXduVWN6Vk9RTkpITTlTTkN0aFVTa2ZYQ251RUtNZFVnM0RIaFBDeTVfWUZRcWNpaUlwWWxGMDhOejZlUW50UjlnVk9HMUpXS1FlWnc?oc=5",
+   "title": "Fortescue Strikes Deal to End Iron Ore Standoff With China",
+   "source": "Bloomberg",
+   "desk": "news",
+   "published": "2026-12-24T04:05:00+00:00",
+   "seen": "2026-12-26T18:06:04+00:00",
    "via_google": true,
    "ftries": 1,
    "fetched": true,
@@ -6394,6 +6453,17 @@
    ]
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBJYTFjNnJjWkJJS1NJdzE5Z0V6TE43Q1NzekFzUnd6NDZULWVPenVpbVpwSDJ4LWV3Qy1TbXYzYlg5WTZ4RkQ1Yng5ZEkwd1hkSmpLTTV5UHVXQk56dWc?oc=5",
+   "title": "with Google",
+   "source": "Heatmap",
+   "desk": "news",
+   "published": "2026-12-19T21:00:05+00:00",
+   "seen": "2026-12-26T18:06:04+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://electrek.co/2026/12/19/cincinnati-ohio-deploys-its-first-ever-battery-electric-transit-bus/",
    "title": "Cincinnati, Ohio deploys its first ever battery electric transit bus",
    "source": "Electrek",
@@ -9840,74 +9910,6 @@
    "tags": [
     "power"
    ]
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQZEZuU3ViV2c3VHZJVzRkWDFEb2lFMjhJRDlvQzRMSkMtUGc5ZDVmcWR4VXZ0N1psdTBzNjhCSFNjcWh5TjlvMl9FZG5Hd2RUaThOdXBacUlSVGZGYW1wY2VlY3BranNqS1JMQ0V0dGtTRllZTHlKTkNKV3J4aGR0WWFLdzB3RlNhbG1qSGd5T25BOFhmeU5SZzlIeHVfa0RWX3RJcXNSZm9iZjJnaVFRNVN1TmRpZw?oc=5",
-   "title": "AfDB approves $400 million loan to bring power to 7.5 million Nigerians",
-   "source": "Reuters",
-   "desk": "news",
-   "published": "2026-12-17T12:09:07+00:00",
-   "seen": "2026-12-18T13:54:47+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://www.pv-magazine.com/2026/12/17/irish-solar-capture-rates-plummet-to-record-low-of-81-in-2026/",
-   "title": "Irish solar capture rates plummet to record low of 81% in 2026",
-   "source": "pv magazine",
-   "desk": "news",
-   "published": "2026-12-17T12:01:19+00:00",
-   "seen": "2026-12-17T16:37:18+00:00",
-   "cats": [
-    "Applications & Installations",
-    "Electrification",
-    "Ireland",
-    "Residential"
-   ],
-   "description": "New data shared with pv magazine by Kilowatt.ie shows Irish solar capture rates have trended downwards since 2024 which suggests that the solar cannibalization other more mature European markets are experiencing will become a problem. But is the Irish market sufficiently equipped? More storage and electrification combined with competitive dynamic tariffs to incentivize load shifting could make better use of solar.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://www.pv-magazine.com/wp-content/uploads/2026/12/Irish-solar-capture-rate-by-year.png",
-   "paragraphs": [
-    "Solar capture rates in Ireland have been trending downwards between 2024 and 2026, with a record low set in April 2026 at 81%, according to analysis by Dominic Ó Gallachóir, the founder of Irish electricity price comparison website Kilowatt.ie.",
-    "“Irish solar capture rates hovered around 100% until 2024, but have trended downward since then,” Ó Gallachóir told pv magazine. Following the 2025 launch of its online tracker for small-scale solar in Ireland, Kilowatt.ie is adding a solar capture rate monitor showing what residential solar is worth on Ireland’s wholesale electricity market based on factors like the installation’s orientation or panel tilt.",
-    "For south-facing systems with a 35-degree tilt, the tool found that the capture rate was above 100% for all months before April 2023. Ó Gallachóir’s analysis also found that other orientations, especially east/west vertical have held their capture rates much better than conventional south-facing installations.",
-    "These findings have several implications for the Irish market. First, the economics of solar-coupled energy storage are likely to become increasingly attractive. Second, load-shifting towards times of high solar generation could also start to become attractive said Ó Gallachóir.",
-    "While he said households don’t need to take any immediate action, the data is something to keep in mind for anyone planning infrastructure and investments for the long term.",
-    "The Irish Solar Capture Rate Monitor “is not really designed for the average domestic solar panel owner,” he continued. “It’s intended mainly for people in the solar industry or those otherwise have a special interest in renewable energy economics, whether professional or personal.”",
-    "But he acknowledged that the real audience could end up being broader, which is why he has added information explaining what solar capture rates mean for a person’s home “and other non-technical notes to give context and simple explanations to members of the general public who many come across the tracker.”",
-    "The tool has a dashboard where users can track their system’s performance by putting in their installation’s orientation and panel tilt and then selecting the capture rate in percentage value or the solar value in euros per megawatt-hour. They can also see the price of solar versus the average wholesale price.",
-    "Using half-hourly weather data from the European Centre for Medium-Range Weather Forecasts (ECMWF) weather model, the tool simulates solar output and takes the average value for each of these across 26 Irish locations. Each half-hour of solar output is matched with the corresponding day-ahead and wholesale electricity price at that time.",
-    "The solar capture rates data is also significant in the context of Ireland’s emerging dynamic pricing market, which has been in place since June 1, 2026."
-   ],
-   "lede": "New data shared with pv magazine by Kilowatt.ie shows Irish solar capture rates have trended downwards since 2024 which suggests that the solar cannibalization other more mature European markets are experiencing will…",
-   "tags": [
-    "policy",
-    "power"
-   ]
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQdFZkeTllUUhBUHdLalJkbmQtcXRxeFh2ZTIyc1RfaHdGekNmUWIwRHlIYkJzOFpnV1dzeXdncXNqYU1VQTIyRlJTU01UN292YjZyYkhWVGk5Znc0dW5BdHM4WFpvV3owQnhYaHdva2dzQ093ODVaOHNiX3JrVlM2OF9TQkQ?oc=5",
-   "title": "Is the market too bearish on oil?",
-   "source": "Financial Times",
-   "desk": "news",
-   "published": "2026-12-17T12:00:02+00:00",
-   "seen": "2026-12-20T13:21:35+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOMTI5YW5rS01rRWI0X044ZUowd29kZEVjakx5bURQV282c05ZbWFlWDFPZUpidXdycURVUmJoYlAzMlNKb0tUeTRsZHdCRHlBRDBuN1JZdVVOYnNfZjRTcGhIR3FSQm00VERMOHA2cm1Zb3NnNmhmVHB4S05Wck9GMkptMk96SUUzWjRtZm5yUmZBRW13TkMxUVlELVg5c2gtRTY1REpvbmR2cFYyTjFwU3BuSU5pZjlXZWhjT1h5dnB6X2c2alFUUGwwcGJsZHYzbjhlcXZwbzRoTU5ZWE82Z1dB?oc=5",
-   "title": "To fight Ebola, pressure Rwanda, Uganda to end Congo war, Nobel laureate Mukwege says",
-   "source": "Reuters",
-   "desk": "news",
-   "published": "2026-12-17T12:00:00+00:00",
-   "seen": "2026-12-18T22:49:37+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
   }
  ],
  "dropped": []
