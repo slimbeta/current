@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T21:51:35+00:00",
+ "updated": "2026-12-27T01:30:26+00:00",
  "briefing": {
   "headline": "AI’s power demand, solar and the grid",
   "period": "Dec 20–26",
@@ -44,6 +44,31 @@
   ]
  },
  "articles": [
+  {
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQZDJaTW12YzFGZ1pYNTNKcG85bEE4bGxucVpuTlhEZFFWV1d0Q3pXZWhYT1JkdllaYjViUXAxQ2FXSHZ5Z2d5bU5PUlBiZHZFWUN1eVltNHg2RGszYWY1UW00QjNDczRWOGpYZ0ZyRUktaWViTFU3QTd2ZWZNbUVaNGU4R0MxbFk3YW40QXhOaEt0Q0NybjVUYmpGVDJ1MkhPTjFvUGVfSi1UT1BQVHlXQTRR?oc=5",
+   "title": "Dominican Republic Says it Seized Diesel Fuel Headed for Cuba",
+   "source": "Bloomberg",
+   "desk": "news",
+   "published": "2026-12-26T23:00:39+00:00",
+   "seen": "2026-12-27T01:30:26+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPQzY4MXJkUFRwTVk2UE11cUt0a0JTdmVJbG1iV2tXY0ZpS2tZT0YwdjYyTEFFWkJWcmJuR1h3cFd1QW5uUl9ELXpCMHlfcDFTbXkzTnpDWHVLQ05yLWs3S25mUkdTZG5hQkJicW0yTjctancxLU92WGhmbk53eU1NdndRUVFVT2k1NnM5TWxpV1RJeDhidXN4RldfY3dhb3FQV1pYTklSajVDaG5NQTdheFhTbw?oc=5",
+   "title": "Trump Aide Waltz Says Cuba Is Shaky, Isolated as Pressure Grows",
+   "source": "Bloomberg",
+   "desk": "news",
+   "published": "2026-12-26T22:07:18+00:00",
+   "seen": "2026-12-27T01:30:26+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true,
+   "tags": [
+    "policy"
+   ]
+  },
   {
    "url": "https://electrek.co/2026/12/26/the-worlds-largest-offshore-wind-farm-just-generated-its-first-power/",
    "title": "The world’s largest offshore wind farm just generated its first power",
@@ -509,6 +534,20 @@
    "via_google": true,
    "ftries": 1,
    "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSU9ady1hTzdBNUE3cnp3SXNCd1JhV3BhX2g2RUg5ZG81RXZVTC13V0xTOElyMUNzcUp3bzhxUG8zYWVxX2JtUHU4UnllY3dEVXFMcHRHVEVKaGJjRTFJYlFXM0dINjVUdG0weTRPdE9ZVkp0M2VxTzBRTHBZSXlQOFFKTWJ1STBRS3FnVlpoV1ZUYVk5VXZ5WDJyZEJKZw?oc=5",
+   "title": "US, China agree to extend trade truce for six months despite chip tensions",
+   "source": "Reuters",
+   "desk": "news",
+   "published": "2026-12-24T16:18:21+00:00",
+   "seen": "2026-12-27T01:30:26+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true,
+   "tags": [
+    "china"
+   ]
   },
   {
    "url": "https://electrek.co/2026/12/24/toyotas-egg-shaped-minivan-could-return-as-an-ev/",
@@ -9802,70 +9841,6 @@
     "power",
     "transport"
    ]
-  },
-  {
-   "url": "https://www.energy-storage.news/statkraft-verano-advance-chile-solar-plus-storage-projects-1gwh-bess-capacity/",
-   "title": "Statkraft, Verano advance Chile solar-plus-storage projects with 1GWh of BESS capacity",
-   "source": "Energy-Storage.news",
-   "desk": "news",
-   "published": "2026-12-17T13:12:04+00:00",
-   "seen": "2026-12-17T16:37:18+00:00",
-   "cats": [
-    "News",
-    "americas",
-    "chile",
-    "projects",
-    "solar-plus-storage",
-    "statkraft",
-    "verano energy"
-   ],
-   "description": "Statkraft and Verano Energy announced advancements for two solar-plus-storage projects in Chile yesterday (16 December).",
-   "ftries": 3,
-   "lede": "Statkraft and Verano Energy announced advancements for two solar-plus-storage projects in Chile yesterday (16 December).",
-   "tags": [
-    "industry",
-    "power"
-   ]
-  },
-  {
-   "url": "https://www.energy-storage.news/us-energy-storage-sector-has-another-record-breaking-quarter-10-annual-growth-forecast-through-2031/",
-   "title": "US energy storage sector has another record-breaking quarter, 10% annual growth forecast through 2031",
-   "source": "Energy-Storage.news",
-   "desk": "news",
-   "published": "2026-12-17T13:04:25+00:00",
-   "seen": "2026-12-17T16:37:18+00:00",
-   "cats": [
-    "News",
-    "american clean power association",
-    "data centre",
-    "deployment figures",
-    "forecasts",
-    "installation figures",
-    "market research",
-    "statistics"
-   ],
-   "description": "The US energy storage market deployed the most gigawatts in a quarter so far in Q3 2026 and Q4 looks set to break more records.",
-   "ftries": 3,
-   "lede": "The US energy storage market deployed the most gigawatts in a quarter so far in Q3 2026 and Q4 looks set to break more records.",
-   "tags": [
-    "power"
-   ]
-  },
-  {
-   "url": "https://electrek.co/2026/12/17/candela-raises-another-e25-million-to-scale-its-flying-electric-ferries-around-the-world/",
-   "title": "Candela raises another €25 million to scale its flying electric ferries around the world",
-   "source": "Electrek",
-   "desk": "news",
-   "published": "2026-12-17T13:00:00+00:00",
-   "seen": "2026-12-17T16:37:18+00:00",
-   "cats": [
-    "News"
-   ],
-   "description": "Swedish electric boat maker Candela has raised another €25 million as it prepares to significantly ramp up production of its...",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://electrek.co/wp-content/uploads/sites/3/2026/12/candela-p-12-ferry-header-1.jpg?quality=82&strip=all&resize=1200,628",
-   "lede": "Swedish electric boat maker Candela has raised another €25 million as it prepares to significantly ramp up production of its..."
   }
  ],
  "dropped": []
