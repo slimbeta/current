@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-27T08:50:55+00:00",
+ "updated": "2026-12-27T16:12:24+00:00",
  "briefing": {
   "headline": "AI’s power demand, solar and the grid",
-  "period": "Dec 20–26",
-  "made": "2026-12-26T13:07:16+00:00",
+  "period": "Dec 21–27",
+  "made": "2026-12-27T16:12:24+00:00",
   "bullets": [
    {
     "text": "It’s a key “speed to power” lever for data centers, Camus cofounder and CEO Astrid Atkinson told Utility Dive.",
@@ -30,20 +30,99 @@
     "theme": "clean-energy finance"
    },
    {
+    "text": "Petrobras has partnered with EDF power solutions to construct a 167.4MW wind power plant in the state of Bahia, with commissioning targeted for 2029.",
+    "source": "Energy Monitor",
+    "url": "https://www.energymonitor.ai/news/petrobras-edf-167-4mw-wind-farm-bahia/",
+    "theme": "wind"
+   },
+   {
     "text": "Those who have operated in red states for years are adapting their pitch for the era of affordability and data center backlash.",
     "source": "Latitude Media",
     "url": "https://www.latitudemedia.com/news/energy-companies-will-need-to-speak-democrat-in-2027/",
     "theme": "power prices"
-   },
-   {
-    "text": "Stephan Rohr, Founder and Co-CEO of TWAICE, discusses how the industry's approach to battery analytics is changing, as part of our annual Year in Review series.",
-    "source": "Energy-Storage.news",
-    "url": "https://www.energy-storage.news/year-in-review-twaice-on-the-bess-industrys-shifting-approach-to-battery-analytics/",
-    "theme": "battery storage"
    }
   ]
  },
  "articles": [
+  {
+   "url": "https://electrek.co/2026/12/27/theres-more-than-one-way-to-electrify-trucking-volvo-electric-semis-get-to-work/",
+   "title": "There’s more than one way to electrify trucking: Volvo Electric semis get to work",
+   "source": "Electrek",
+   "desk": "news",
+   "published": "2026-12-27T15:11:22+00:00",
+   "seen": "2026-12-27T16:12:24+00:00",
+   "cats": [
+    "News",
+    "electric trucks",
+    "heavy equipment",
+    "ports"
+   ],
+   "description": "While many American trucking fleets continue to wait for someone else to start delivering its semi trucks at scale, 4...",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://electrek.co/wp-content/uploads/sites/3/2026/12/gen4_20-trucks_MAIN.jpg?quality=82&strip=all&resize=1200,628",
+   "paragraphs": [
+    "While many American trucking fleets continue to wait for someone else to start delivering its semi trucks at scale, 4 Gen Logistics is gettin’ the goods with the deployment of twenty new Volvo VNR Electric semi trucks at Port of Long Beach.",
+    "The California Air Resource Board ( CARB) may have withdrawn its request to enact the proposed Advanced Clean Fleets rule, but California drayage company 4 Gen Logistics is still full speed ahead in its efforts to decarbonize. 4 Gen remains committed to the deployment of a fully zero-emission fleet – and with the deployment of their 20th new Volvo VNR Electric semi truck, it appears they’re well on their way.",
+    "4 Gen Logistics has a long history of serving the ports and terminals of Southern California, handling both imports and exports through its logistics centers in Long Beach and Rialto since 1943, when it was known as Duncan & Sons. With that kind of history under its belt, the company has seen the LA smog build up throughout the fifties and sixties, and eventually dissipate throughout the nineties as stricter emissions rules began to clear things up, so they’re invested in keeping their community’s air clean.",
+    "4 Gen first introduced Volvo VNR Electric trucks in 2022, and has since expanded its fleet to a whopping 109 EVs with support from the Port of Long Beach, Volvo Trucks North America, and local Volvo dealers TEC Equipment and DW Thornburg, Inc.; but – as other in the space have found – getting the trucks turned out to be the easy part.",
+    "“Reaching 109 zero-emission trucks takes much more than purchasing vehicles,” said Brad Bayne, vice president of strategic initiatives at 4 Gen Logistics. “It requires bringing together manufacturers, charging infrastructure, utilities, the Port and our own operations.”",
+    "The company charges its big BEVs at a 30-station private depot located on-site at the Port, and is adding ten more 1.2 MW MCS chargers to the site in a bid to cut back turnaround times for its HDEVs even further and enable round-the-clock zero-emission operations.",
+    "We had a chance to speak with Port of Long Beach CEO Dr. Noel Hacegaba this past summer, and discussed everything from electrification to the Port’s ammonia prize. You can watch that interview, below, then let us know what you think of the greening of truckification in the comments.",
+    "Rising energy costs mean more people than ever are considering home batteries and solar, and it’s always a good idea to get quotes from a few installers. To make sure you find a trusted, reliable installer near you at a competitive price, check out EnergySage, a free service that makes it easy for you to manage your home’s energy. It has hundreds of pre-vetted solar installers competing for your business, ensuring you get high-quality solutions and up to 30% compared to going it alone. Plus, it’s free to use, and you won’t get sales calls until you select an installer and share your phone number with them.",
+    "Your personalized home solar and battery quotes are easy to compare online and you’ll get access to unbiased Energy Advisors to help you every step of the way. Get started here."
+   ],
+   "lede": "While many American trucking fleets continue to wait for someone else to start delivering its semi trucks at scale, 4 Gen Logistics is gettin’ the goods with the deployment of twenty new Volvo VNR Electric semi trucks…",
+   "tags": [
+    "transport"
+   ]
+  },
+  {
+   "url": "https://electrek.co/2026/12/27/electric-when-it-can-be-diesel-when-it-must-be-siemens-big-hybrid-locomotive/",
+   "title": "Electric when it can be, diesel when it must be: Siemens’ big hybrid locomotive",
+   "source": "Electrek",
+   "desk": "news",
+   "published": "2026-12-27T14:19:55+00:00",
+   "seen": "2026-12-27T16:12:24+00:00",
+   "cats": [
+    "News",
+    "logistics",
+    "siemens",
+    "trains"
+   ],
+   "description": "With massively powerful electric drive motors designed to run on overhead catenary power and switch seamlessly to diesel generators on...",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://electrek.co/wp-content/uploads/sites/3/2026/12/siemens_vectron.jpg?quality=82&strip=all&resize=1200,628",
+   "paragraphs": [
+    "With massively powerful electric drive motors designed to run on overhead catenary power and switch seamlessly to diesel generators on non-electrified lines, Siemens’ new Vectron X Dual Mode locomotives are a huge efficiency win, allowing operators move cargo from electrified mainlines on to industrial sidings and branch tracks without changing locomotives.",
+    "Developed by the German power experts at Siemens and first shown this past June, the latest generation Vectron X Dual Power locomotives promise cleaner, more efficient freight operations by using electricity wherever overhead power is available and reserving its diesel generators for the stretches where it isn’t. That means less fuel burned, fewer local emissions, and no need to drag a diesel slug along for an entire journey just because a final few miles of the trip aren’t electrified.",
+    "Conceptually, it works – and as Europe’s rail networks continue to electrify more and more tracks, these hybrid locomotives from companies like Siemens and Stadler offer a practical way to deliver zero-emission freight operations before every last line finally gets wired.",
+    "And global freight operators? They’re buying. The technology is already finding a home with major logistics firms in Europe, with European Locomotive Leasing Group (ELL) ordering up to 60 of the new Siemens Vectron X Dual Mode – 30 firm orders now, and an option to buy 30 more – with the first deliveries expected in 2028.",
+    "“The Dual Mode light is a full-fledged mainline locomotive that can be flexibly deployed on the last mile and on non-electrified routes,” says Christian Kern, CEO of ELL. “The locomotive’s lower weight [compared to battery-electric options] allows it to be used on spur tracks with lighter track structures. Combined with remote control this makes the locomotive a genuine alternative for decentralized shunting services. This increases cost-effectiveness and provides more flexibility for our customers.”",
+    "Despite the sort of “anti-performance” vibe that hybrids are still saddled with in some circles, Siemens’ new locomotive is no slouch, rated at more than 2,960 hp (2,210 kW) at the wheels when connected to 15 kV AC overhead power, while its (relatively) light 84 tonne (92.5 short ton) operating weight allows it to access the sort of commuter, light industrial, and branch lines that are most common across urban cityscapes.",
+    "The Vectron X Dual Mode light also comes equipped with Siemens’ Core digital package, including standardized APIs for third-party rail applications and automation, as well as European Train Control System (ETCS) Baseline 3 Release 2 signaling and Germany’s PZB 90 train protection system. Top speed is 120 km/h (about 75 mph).",
+    "Rising energy costs mean more people than ever are considering home batteries and solar, and it’s always a good idea to get quotes from a few installers. To make sure you find a trusted, reliable installer near you at a competitive price, check out EnergySage, a free service that makes it easy for you to manage your home’s energy. It has hundreds of pre-vetted solar installers competing for your business, ensuring you get high-quality solutions and up to 30% compared to going it alone. Plus, it’s free to use, and you won’t get sales calls until you select an installer and share your phone number with them."
+   ],
+   "lede": "With massively powerful electric drive motors designed to run on overhead catenary power and switch seamlessly to diesel generators on non-electrified lines, Siemens’ new Vectron X Dual Mode locomotives are a huge…",
+   "tags": [
+    "transport"
+   ]
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQLTFLRC11bUg3TF9ub0tmM2NZM21pNFFDcWhLOElhbXZYXzJsYkNzZ1o3TnA4X3dXQzZjMjlFUnlFYTh1ODFGdEVWeUV1SE11cEY4UXdJSmE1ZktpZ25tbG5SUzJpNDgyNEJMUHpfb0pESHBMbjloSWgtZFVpMWZOTTZVaGU?oc=5",
+   "title": "Hydropower crunch opens new faultline in US-Canada relations",
+   "source": "Financial Times",
+   "desk": "news",
+   "published": "2026-12-27T11:00:00+00:00",
+   "seen": "2026-12-27T16:12:24+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true,
+   "tags": [
+    "power"
+   ]
+  },
   {
    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNcG9icGVRVU8tRmxqVDVfMTIxWTc2dE9oRUhrQ21sSmVXb2pZUjJQeVlROHFiZ0wzbWlZbXBnYVhfY1N0X3NnWDBuNUpMdUUzbXRvWG12ZlZWZHlWYWhwRWNpZmFqdWRwT1hIQWlJZ1Z6aVJFbmJDbGo0Q2JBbkZ1Wk5XT2ZjWlJvQkE?oc=5",
    "title": "Singapore and the electrotech revolution",
@@ -556,6 +635,17 @@
    "desk": "news",
    "published": "2026-12-24T17:19:29+00:00",
    "seen": "2026-12-24T18:45:35+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZnNmSEhrZ01sMHZTRkYwSkdqbXYwVmFITFg2N2NNYk5pSGxGQXJ4SVJvS2pQWHRINW10OHkwaHptSzR2LXdlMHgxMFZjRzg0MlNnSkx5ZUZFV3ptMkdlaVVud25ZaDU2N2FiV3hVdk42cU9wdnlvYlZYM09vTUpYaUxSQWFQOUNaLU1zUTd0czJkTVZhRjFIaE1JeGpqQWJKOVpvRFB1VXc4ZUk5UHRTMmJmdw?oc=5",
+   "title": "Corn Edges Higher on Strong US Export Sales and Ethanol Output",
+   "source": "Bloomberg",
+   "desk": "news",
+   "published": "2026-12-24T16:57:11+00:00",
+   "seen": "2026-12-27T16:12:24+00:00",
    "via_google": true,
    "ftries": 1,
    "fetched": true
@@ -3117,6 +3207,17 @@
    "fetched": true
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPVkFpYzVyVkF1cmVXajhMTGdXTUlWU3RFZWVRT1ZUVW5IQ1ZPQVc1QzBSZloxR0VEazNuUElDbXdhaXRJQUhFeEtlc0o1QTZ3a0lFRG4tSnBKR0FrSXNvSk1GVmVYNU5DWUhiMzNyWjJDNGJIOWJRU1NIUlVNVDNIX0tFSllJUW1YWGozVy1HWFhBemg4UlFPMHQ3emd1LXZyLW9rdUNMUlpXRUFJcGpZ?oc=5",
+   "title": "NYC’s Delivery-Driver Deactivation Law Put on Hold by Judge",
+   "source": "Bloomberg",
+   "desk": "news",
+   "published": "2026-12-22T23:40:55+00:00",
+   "seen": "2026-12-27T16:12:24+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOUXNsamowMkI0dUhEMHAyRVRvNFhhblhmTmRBNXgydWticW8wbFJsZjY5VjJ2Y1dfVlc2R2tkRVRFUTZQTXNBVUN1aXZvVnc5QzNJS1oteVA5NnJlNVAzMzdqelE5U0JPZTllemZHZjIxMXdvUlA5VFM3NVFLY0hkQVQyWXYxWUcwUjE5Q0ZlZkpHVnhwSEdDNGg1VGQ0dExvaEMySzZoVTd2OFJ5THc3WmwtT090eDhuY19ac2VsOWc5cU0?oc=5",
    "title": "Brookfield sells stake in Google-linked hydropower plants valued at $3.4 billion",
    "source": "Reuters",
@@ -4576,6 +4677,20 @@
    "desk": "news",
    "published": "2026-12-22T05:00:00+00:00",
    "seen": "2026-12-22T08:56:22+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true,
+   "tags": [
+    "china"
+   ]
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPQXVEQmV3em9PcDdXM0ZKSUF1QXRZbzh3TDBEY1pGd25oWW53MUdkajhRRFZaSzlsWGI5N0wxY2o5MW5HNlc5cGNPcXNhV3g2dFBwSE5oRVg0RnVKRE9uNGl2LTVmNGxqRVEzTWhSNXlfN0lHTnRoQmpsVmdVZWlFekMtWUNrdzVqZ3p5LVd3SWRhOFg3Y3oxcU9mVk1KTmFnWExSM3huTkt6Rm9Ob1djUTFsY2Y?oc=5",
+   "title": "China ETFs Reach Record Sizes as National Team Ramps Up Support",
+   "source": "Bloomberg",
+   "desk": "news",
+   "published": "2026-12-22T04:55:00+00:00",
+   "seen": "2026-12-27T16:12:24+00:00",
    "via_google": true,
    "ftries": 1,
    "fetched": true,
@@ -9621,136 +9736,6 @@
    "ftries": 3,
    "lede": "BESS offtake deals have been announced between Flower and Uniper in Germany, ZE Energy and GazelEnergie in France, and R.Power and Statkraft in Poland, all-in-all covering over 400MW of capacity.",
    "tags": [
-    "power"
-   ]
-  },
-  {
-   "url": "https://www.utilitydive.com/news/louisiana-psc-approves-52-gw-entergy-gas-plants-for-meta-data-center-campu/886172/",
-   "title": "Louisiana regulators greenlight 7 new Entergy gas plants for Meta",
-   "source": "Utility Dive",
-   "desk": "news",
-   "published": "2026-12-17T15:35:00+00:00",
-   "seen": "2026-12-18T18:56:49+00:00",
-   "description": "During a public hearing preceding the vote, some criticized the commission’s expedited process, which bypassed an independent recommendation from an administrative law judge about whether the project was in the public interest.",
-   "ftries": 3,
-   "lede": "During a public hearing preceding the vote, some criticized the commission’s expedited process, which bypassed an independent recommendation from an administrative law judge about whether the project was in the public interest.",
-   "tags": [
-    "policy"
-   ]
-  },
-  {
-   "url": "https://www.pv-magazine.com/2026/12/17/canada-funds-ai-charging-grid-codes-and-community-solar-projects/",
-   "title": "Canada funds AI charging, grid codes and community solar projects",
-   "source": "pv magazine",
-   "desk": "news",
-   "published": "2026-12-17T15:30:00+00:00",
-   "seen": "2026-12-17T16:37:18+00:00",
-   "cats": [
-    "Markets & Policy",
-    "Artificial Intelligence",
-    "Community Solar",
-    "Grid"
-   ],
-   "description": "Canada's federal government says four projects will share nearly CAD 5 million ($3.45 million) to modernize the grid, including AI-managed EV charging in Ontario and a community-owned solar pilot in British Columbia.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://www.pv-magazine.com/wp-content/uploads/2026/12/Screenshot-2026-12-17-at-16.12.13.jpg",
-   "paragraphs": [
-    "Natural Resources Canada (NRCan) has announced CAD 4.8 million in federal funding for four projects covering managed electric vehicle charging, grid code reform, community-owned solar and Indigenous-led energy planning.",
-    "The money comes from the Smart Grids call of the Energy Innovation Program, NRCan said in a statement this week. Federal grant records show the four agreements were signed in February and March 2025, and run to March 2027 or March 2028.",
-    "Ottawa-based BluWave-ai will receive CAD 2.05 million to demonstrate an AI-based energy management system that optimizes charging to reduce peak grid demand from thousands of EVs across Ontario. In July, the company said it was deploying its managed-charging platform with four Ontario utilities: Oshawa Power, Oakville Hydro, Enova Power and Essex Powerlines.",
-    "The University of Toronto will receive CAD 1.44 million to develop recommendations to modernize Canadian grid codes and unlock capacity from resources already connected to the grid, such as heat pumps, EVs, solar-plus-battery systems and other smart devices. The federal grant record lists the project as “Next-Generation Grid Codes for Enhanced Integration of New DER and EV Charging Technologies in Distribution Systems.”",
-    "In British Columbia, the Okanagan Circular Society will receive CAD 558,500 to pilot a community ownership model that lowers financial barriers to solar on multi-unit residential and community buildings in Kelowna and Penticton. Taykwa Tagamou Nation, near Cochrane, Ontario, will receive CAD 750,000 for long-term, community-led energy planning and to build its regulatory knowledge and participation in the energy sector.",
-    "“Building our electricity system is essential to Canada’s economic growth and energy security,” said Energy and Natural Resources Minister Tim Hodgson. “Through our National Electricity Strategy, we are investing to support doubling the grid so Canadians can continue to count on reliable, affordable electricity for decades to come.”",
-    "The national strategy, Powering Canada Strong, was released in May and sets a goal of doubling the size of Canada’s grid by 2050. On Nov. 5, alongside Budget 2026, the government published an action plan under which it says it is investing more than CAD 50 billion to expand and connect the grid, support domestic manufacturing, fill skilled jobs and reduce emissions.",
-    "Demand for smart grid funding far exceeds what the program is handing out. NRCan said the call’s demonstration stream drew 103 eligible submissions requesting a combined CAD 354 million, and its regulatory capacity-building stream drew 46 submissions requesting CAD 39.6 million. A separate call, Smart Grids: Regulatory Innovation for Grid Modernization, is open until Jan. 29, 2027, with caps of CAD 750,000 to CAD 4 million for demonstration projects and CAD 250,000 to CAD 1.5 million for regulatory and capacity projects.",
-    "Canada’s solar sector is fragmented across differing provincial markets, with behind-the-meter installations driving growth. The country added just 57 MW of utility-scale solar in 2025, according to the Canadian Renewable Energy Association (CanREA), while utility-scale storage capacity neared 1 GW. Ontario has since procured 640 MW of eight-hour battery storage. In British Columbia, BC Hydro closed its net metering rate to new customers on July 1, replacing it with a self-generation rate that pays CAD 0.10/kWh for exported power, and introduced a community generation rate."
-   ],
-   "lede": "Canada's federal government says four projects will share nearly CAD 5 million ($3.45 million) to modernize the grid, including AI-managed EV charging in Ontario and a community-owned solar pilot in British Columbia.",
-   "tags": [
-    "policy",
-    "power",
-    "transport"
-   ]
-  },
-  {
-   "url": "https://www.energymonitor.ai/sponsored/can-the-energy-sector-conquer-its-methane-emissions-nemesis/",
-   "title": "Can the energy sector conquer its methane emissions nemesis?",
-   "source": "Energy Monitor",
-   "desk": "news",
-   "published": "2026-12-17T15:25:43+00:00",
-   "seen": "2026-12-17T21:15:06+00:00",
-   "cats": [
-    "Partner Content"
-   ],
-   "description": "Finding hidden valve leaks sooner could help energy operators cut methane emissions, retain valuable gas, and better target maintenance.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://www.energymonitor.ai/wp-content/uploads/sites/2/2026/12/methane_2501608769.jpg",
-   "paragraphs": [
-    "Most methane leaks can be avoided, and a closed valve should stop gas flow, but when its internal seals fail, gas can pass into a flare or vent system without revealing its source. The equipment may appear to be working efficiently while valuable product escapes.",
-    "By downloading this Report, you acknowledge that GlobalData may share your information with Score and that your personal data will be used as described in their Privacy Policy",
-    "For energy operators investing in emissions reduction solutions, this gap between assumed and actual performance can prove costly. Detecting a release is only the beginning, as operators must identify its source, assess its significance, and organise an effective repair. Every delay allows the loss to continue and grow.",
-    "Score is a global provider of advanced engineering technology services in fields such as valve and emissions management, and highlights that tackling these failures offers an opportunity to improve environmental performance and operating efficiency together.",
-    "It should also be noted that flaring and direct methane releases are distinct. Flaring burns gas, converting methane principally into carbon dioxide, whereas venting releases it without combustion. Crucially, the EU’s methane regulation recognises that venting has a greater climate impact and restricts both practices, subject to specified exceptions.",
-    "External leaks can occur at valve packings, flanged joints, gaskets and fittings. Whereas in through-seat leakage, gas passes through a valve that should be closed and then it may travel into connected flare, vent, or drain lines.",
-    "This creates a source-identification problem, as when several valves feed a common line, detecting gas downstream does not reveal the valve that is ultimately responsible for the release. Maintenance teams need evidence that connects each measured release to a specific component.",
-    "Programmes that concentrate on numerous small external leaks can overlook substantial internal losses that remain in the pipe till they meet a vent or flare, further down the process line. Instead, they should prioritise based on the volume being lost and the opportunity to prevent it, rather than relying on the number of leaks detected as a measure of progress. Periodic leak detection and repair inspections remain valuable, but they only provide a snapshot, and an intermittent release may have stopped before an inspector arrives. A fault developing after a survey can remain undetected until the next visit, particularly where equipment is remote or difficult to access. Closing this gap in knowledge requires monitoring that can capture changes as they occur.",
-    "There are two central measures of an emissions reduction programme: mean time to detection and mean time to repair. Together, they influence how long a leak continues and the total volume released. Continuous monitoring can shorten the first interval by providing operators with continuous information about equipment condition. To affect the second, that information must be sufficiently specific to support a maintenance decision."
-   ],
-   "lede": "Finding hidden valve leaks sooner could help energy operators cut methane emissions, retain valuable gas, and better target maintenance."
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNY2tzcURqMjdfdEZOVGhIVEJxdU1UY2lFRDRSN2F4N3FUanRRLVM1RnExSE1kM3ozUHVPQ2Iwa2pHVDVienBhd2VOYjhwM25CZC0wRFl5bGtyTUx1U0VSRk5qZHJtaVZDM3NFcm1pTWJvWGxvSVVxTFl5Um1UVW52TkZzSl9UYVd1MHdWVElNS0ZaYjZlUWxvZFBRejBPc3pHVVNyc0ZJVnhaQWtQdFdIZXg4ejdud28?oc=5",
-   "title": "The Record El Niño Is Posing Widening Risks to Bond Portfolios",
-   "source": "Bloomberg",
-   "desk": "news",
-   "published": "2026-12-17T15:06:04+00:00",
-   "seen": "2026-12-19T22:11:48+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQVDJSMUsxUlNOaEdORGMtTXlWRWVVN2xjdGdYQ2hFT2pjQWMzdTkxaWRNX3ZGNG5FcjJMLTEwX0YwRXVKVjZvZVRHN0Nad3I2a1FtaUFVLWQwaUVxVmlHQjYzamU3WU9WYjJ6U1d5NXIwbFkwYVVKdE16Z2ViNWZvbEVfd1htTHA4Mnh3Sl84b2RPZw?oc=5",
-   "title": "Buy or wait? What an energy crisis means for car markets",
-   "source": "IEA",
-   "desk": "analysis",
-   "published": "2026-12-17T15:05:12+00:00",
-   "seen": "2026-12-17T16:37:18+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://www.pv-magazine.com/2026/12/17/uk-unveils-10-year-plan-to-decouple-electricity-prices-from-gas-costs/",
-   "title": "UK unveils 10-year plan to decouple electricity prices from gas costs",
-   "source": "pv magazine",
-   "desk": "news",
-   "published": "2026-12-17T14:48:26+00:00",
-   "seen": "2026-12-17T16:37:18+00:00",
-   "cats": [
-    "Markets & Policy",
-    "Utility-scale"
-   ],
-   "description": "The UK government has proposed reforms to curb windfall profits for gas-fired generators and introduce location-based criteria for renewable energy auctions. The measures aim to reduce wholesale electricity costs, ease grid constraints, and improve market efficiency.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://www.pv-magazine.com/wp-content/uploads/2026/12/New_gas-fired_power_station_Uskmouth_-_geograph.org_.uk_-_2266752.jpg",
-   "paragraphs": [
-    "The UK government has unveiled a series of proposals aimed at reducing wholesale electricity costs, including reforms to how gas-fired generators are paid and changes to the contracts for difference (CfD) scheme to account for project location when awarding contracts.",
-    "Electricity in Great Britain is traded through a combination of wholesale power auctions and longer-term contractual arrangements, including contracts awarded through CfD auctions. Wholesale auctions operate under a marginal pay-as-clear pricing model, meaning the most expensive generating asset needed to meet demand sets the price for all electricity traded in the auction. This has frequently resulted in exceptionally high wholesale prices, with UK consumers and businesses facing some of the highest electricity costs in Europe.",
-    "The new 10-year plan is expected to lower energy costs and deliver better value for UK consumers. As part of the plan, the government intends to consult industry stakeholders on several options for reforming payments to gas-fired power plants. The government said each option would provide generators with “more stable revenue” in exchange for limits on potential earnings, preventing them from securing “open-ended windfall profits.”",
-    "The proposed measures would restrict gas-fired generators’ ability to earn substantial profits during periods of constrained electricity supply. Options include a cap-and-floor mechanism similar to support schemes for UK interconnectors and long-duration energy storage, as well as fixed-price contracts or agreements incorporating profit-sharing arrangements. The latter model is already available to generators equipped with carbon capture, utilization and storage (CCUS) technology.",
-    "For renewable energy developers, project location will play a greater role in determining success in future CfD auctions. The government plans to redesign the scheme to allow location to be considered when awarding contracts. A new payment mechanism designed to give generators “a stronger incentive to respond to market signals and make better use of their output” is also planned from the ninth CfD allocation round (AR9). The eighth allocation round is currently underway.",
-    "How changes to the CfD will interact with the previously announced Wholesale CfD (WCfD) are under consideration, according to the government, and will influence the final structure of both. The plan to offer a WCfD fixed-price contract option for existing renewables generators is still planned to go ahead.",
-    "The government expects to consult on revised market arrangements for gas-fired generation in 2027. It also plans to outline broader reforms to electricity markets and system operations in a forthcoming Energy White Paper.",
-    "Separately, the government will put forward proposals for a cap-and-floor mechanism covering gas supply infrastructure, including storage facilities and interconnectors.",
-    "This content is protected by copyright and may not be reused. If you want to cooperate with us and would like to reuse some of our content, please contact: [email protected]."
-   ],
-   "lede": "The UK government has proposed reforms to curb windfall profits for gas-fired generators and introduce location-based criteria for renewable energy auctions.",
-   "tags": [
-    "policy",
     "power"
    ]
   }
