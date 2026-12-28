@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T01:07:44+00:00",
+ "updated": "2026-12-28T08:08:29+00:00",
  "briefing": {
   "headline": "AI’s power demand, solar and the grid",
   "period": "Dec 21–27",
@@ -44,6 +44,268 @@
   ]
  },
  "articles": [
+  {
+   "url": "https://www.pv-magazine.com/2026/12/28/stacking-incentives-could-cut-industrial-flywheel-payback-to-three-years/",
+   "title": "Stacking incentives could cut industrial flywheel payback to three years",
+   "source": "pv magazine",
+   "desk": "news",
+   "published": "2026-12-28T08:00:00+00:00",
+   "seen": "2026-12-28T08:08:29+00:00",
+   "cats": [
+    "Research & Development",
+    "Energy Storage",
+    "Utility-scale"
+   ],
+   "description": "US researchers have found that combining demand response, peak shaving and time-of-use arbitrage could significantly improve the economics of flywheel energy storage in industrial facilities. Their modeling showed positive net present values across all 15 facilities analyzed in scenarios without on-site solar generation.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://www.pv-magazine.com/wp-content/uploads/2022/10/ABB_regenerative_drives_and_process_performance_motors_power_S4_Energy_KINEXT_energy-storage_flywheels.jpg",
+   "paragraphs": [
+    "A US research team has developed a novel model to assess the economic viability of flywheel energy storage in industrial settings by stacking multiple financial incentives. The researchers explained that incentive stacking involves combining different incentives to maximize the financial benefits of energy storage.",
+    "“Flywheels are an emerging option for on-site energy storage and demand flexibility, but they have rarely been studied for stacking multiple financial incentives,” lead author Matthew DeHaan told pv magazine. “We modeled incentive stacking by using real 15-minute load data with a range of variability. Because of their long life and low degradation, flywheels are well suited to demand response.”",
+    "DeHaan added that his team plans to expand its research to investigate hybrid energy storage systems in industrial settings, combining short-, medium- and long-duration storage technologies.",
+    "“Flywheels are great for frequent cycling but are geared toward short durations, so the strengths of one technology can offset the weaknesses of another across different facilities and tariffs,” he said.",
+    "For the current study, the researchers developed a MATLAB Simulink model of a flywheel energy storage system and validated it against data provided by an industry partner.",
+    "They applied the model to at least one year of electricity demand data recorded at 15-minute intervals at each of 15 industrial facilities. To isolate the impact of load shape, they normalized each profile to an average demand of 2 MW and divided the profiles into three groups with load factors of 0.25, 0.50 and 0.75, each comprising five profiles.",
+    "The scientists simulated systems comprising between one and 20 flywheels connected in parallel, each with a power rating of 100 kW and a storage capacity of 50 kWh. They also accounted for electrical conversion losses and self-discharge.",
+    "Using Rocky Mountain Power’s electricity tariffs in Utah and demand response events recorded in 2023, the team assessed five standalone applications: peak shaving, time-of-use arbitrage, advance-notice demand response, real-time demand response, and the storage of surplus on-site solar power generation.",
+    "The researchers also modeled two scenarios combining multiple applications, one with on-site solar generation and one without. In the scenario without solar, the controller prioritized real-time demand response, followed by advance-notice demand response, peak shaving and time-of-use arbitrage.",
+    "“Combining demand response with peak shaving and time-of-use arbitrage produced a positive net present value for every facility and system size we modeled without on-site solar, typically within 5 to 10 years at our assumed costs and Utah utility rates,” said DeHaan."
+   ],
+   "lede": "US researchers have found that combining demand response, peak shaving and time-of-use arbitrage could significantly improve the economics of flywheel energy storage in industrial facilities.",
+   "tags": [
+    "power"
+   ]
+  },
+  {
+   "url": "https://www.pv-magazine.com/2026/12/28/sumitomo-offers-zero-upfront-pv-storage-ppa-for-japanese-homes-2/",
+   "title": "Sumitomo offers zero-upfront PV-storage PPA for Japanese homes",
+   "source": "pv magazine",
+   "desk": "news",
+   "published": "2026-12-28T07:24:48+00:00",
+   "seen": "2026-12-28T08:08:29+00:00",
+   "cats": [
+    "Markets & Policy",
+    "Japan",
+    "Residential"
+   ],
+   "description": "Sumitomo says its new SC Smart Energy unit will offer Japanese homebuilders a zero-upfront solar, battery, and home energy management bundle as a battery requirement for higher-tier new detached homes takes effect in April 2027.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://www.pv-magazine.com/wp-content/uploads/2020/02/02014_Residential-syst_opt.jpeg",
+   "paragraphs": [
+    "Sumitomo Corp. has launched SolaTrust, a service that equips homes with rooftop solar, a battery, and a home energy management system at no upfront cost to the occupant. The service is run by SC Smart Energy, a wholly owned subsidiary established in May.",
+    "SC Smart Energy owns the solar system, and the customer pays per kilowatt-hour consumed at home, said Sumitomo. Surplus power is sold to utilities, and the equipment transfers to the customer free of charge at the end of the contract. Sumitomo did not disclose tariffs, contract length, battery size or supplier, partner homebuilders, or volume targets.",
+    "The service uses Panasonic Electric Works’ AiSEG3 home energy management system and FLEXIID smart board, said Sumitomo. J:COM handles relations with homebuilders, system setup, and customer support.",
+    "Sumitomo said the launch responds to Japan’s GX ZEH definition, which applies from April 2027. Under the Ministry of Economy, Trade and Industry (METI) definition, a stationary battery is mandatory for detached houses in the GX ZEH+, GX ZEH, and Nearly GX ZEH tiers, and its charging and discharging must be controllable. The GX ZEH Oriented tier is excluded, and apartment buildings face no battery mandate.",
+    "The final definition sets no minimum battery capacity. A May 2025 ministry committee summary proposed at least 5 kWh of initial effective capacity.",
+    "Osaka Gas is already chasing the same buyers. In July it began selling Kyocera’s Enerezza Plus II home battery to newly built homes with solar, and in November it said a subsidiary would buy residential solar and battery installer Truach. Japanese utilities have also operated third-party ownership models that install residential solar and storage at no upfront cost. A recent survey suggested cost savings may now outweigh disaster preparedness as the main reason Japanese households add batteries.",
+    "This content is protected by copyright and may not be reused. If you want to cooperate with us and would like to reuse some of our content, please contact: [email protected]."
+   ],
+   "lede": "Sumitomo says its new SC Smart Energy unit will offer Japanese homebuilders a zero-upfront solar, battery, and home energy management bundle as a battery requirement for higher-tier new detached homes takes effect in April 2027.",
+   "tags": [
+    "policy",
+    "power"
+   ]
+  },
+  {
+   "url": "https://www.pv-magazine.com/2026/12/28/chinas-tianjin-approves-720-mw-offshore-solar-project-with-800-mwh-of-storage/",
+   "title": "China’s Tianjin approves 720 MW offshore solar project with 800 MWh of storage",
+   "source": "pv magazine",
+   "desk": "news",
+   "published": "2026-12-28T07:19:55+00:00",
+   "seen": "2026-12-28T08:08:29+00:00",
+   "cats": [
+    "Applications & Installations",
+    "China",
+    "Storage",
+    "Utility-scale"
+   ],
+   "description": "The project will supply renewable electricity directly to a chemical complex, covering more than one-third of its annual power demand. Construction is scheduled to begin in 2027, with annual electricity supply expected to reach nearly 1.2 TWh.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://www.pv-magazine.com/wp-content/uploads/2026/12/Chemical-Cluster-in-Tianjin-China.jpg",
+   "paragraphs": [
+    "Tianjin, major port city and one of China’s four directly administered municipalities, has approved a 720 MW offshore solar project that would cover more than one-third of the electricity demand of Tianjin Bohua Chemical Development, a chemical producer in the northern Chinese port city.",
+    "A dedicated transmission line will supply electricity from the solar arrays to Bohua’s existing chlor-alkali production units in the Nangang Industrial Zone. The project also includes a 200 MW/800 MWh energy storage system.",
+    "The Tianjin Economic-Technological Development Area said on Dec. 15 that Bohua’s project was the only one included in the city’s first batch of direct green power projects for 2026. It is Tianjin’s first such project to serve a single customer.",
+    "The developers plan to deploy the solar arrays in coastal waters enclosed by seawalls at Nangang, keeping generation close to the factory without occupying industrial land. Local broadcaster Tianjin Radio and Television reported that China Energy Investment Corp., TEDA Nangang Group, and Bohua plan to start construction in 2027.",
+    "Bohua uses electrolysis to produce caustic soda, chlorine, and hydrogen from brine. The chemical complex has an annual production capacity of 900,000 metric tons of caustic soda and 1.2 million metric tons of polyvinyl chloride (PVC).",
+    "The plant’s electrolysis units operate around the clock. The storage system could shift excess midday solar generation to evening hours, providing four hours of storage at its rated discharge power of 200 MW.",
+    "Bohua will retain its public grid connection to cover supply shortfalls. Under China’s direct green power regulations, the dedicated transmission line will supply solar electricity directly to the factory, bypassing the public grid. Separate meters will track direct solar power consumption and electricity purchases from the grid.",
+    "The regulations require grid-connected projects serving a single customer to consume at least 60% of their available renewable electricity generation on-site. Directly supplied renewable electricity must also cover at least 30% of the customer’s annual electricity demand, rising to 35% by 2030.",
+    "The municipal government expects the project to supply nearly 1.2 TWh of electricity per year, covering more than 34% of Bohua’s electricity consumption and reducing associated annual carbon dioxide emissions by approximately 1.13 million metric tons.",
+    "Bohua also plans to use renewable electricity to produce hydrogen for chemical manufacturing. The project announcements did not disclose the hydrogen production process, the energy storage technology, or the price Bohua would pay for the electricity."
+   ],
+   "lede": "The project will supply renewable electricity directly to a chemical complex, covering more than one-third of its annual power demand.",
+   "tags": [
+    "china",
+    "power"
+   ]
+  },
+  {
+   "url": "https://www.pv-magazine.com/2026/12/28/inter-american-development-bank-funds-honduras-solar-storage-program/",
+   "title": "Inter-American Development Bank funds Honduras solar-storage program",
+   "source": "pv magazine",
+   "desk": "news",
+   "published": "2026-12-28T07:15:00+00:00",
+   "seen": "2026-12-28T08:08:29+00:00",
+   "cats": [
+    "Markets & Policy",
+    "Energy Storage",
+    "Utility-scale"
+   ],
+   "description": "A multilateral regional development bank has approved $81.8 million in financing for solar-powered microgrids, battery storage and electricity distribution infrastructure in northeastern Honduras, targeting improved access for about 8,700 households and 167 schools and health centers.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://www.pv-magazine.com/wp-content/uploads/2026/12/1300_NY_Ave_IDB_DCA_07_2018_9880-1.jpg",
+   "paragraphs": [
+    "The program includes the procurement and installation of electrical microgrids, energy storage systems, solar installations and infrastructure to connect homes and communities.",
+    "It will also support the productive use of electricity by micro, small and medium-sized enterprises, while strengthening the technical capacity of Honduras’ Secretariat of Energy (SEN) and National Electric Power Company (ENEE) to manage and maintain the systems.",
+    "According to IDB data, electricity access in Gracias a Dios stood at 28.8% in 2022. Rural solar electrification initiatives have been underway in the department since 2018.",
+    "One earlier project supported by the IDB is the solar microgrid in Brus Laguna, which began operating in July 2023. It includes a 550 kW solar plant and a battery system serving about 1,100 households.",
+    "The new operation forms part of América en el Centro, an IDB Group regional program aimed at promoting productivity and economic integration in Central America.",
+    "This content is protected by copyright and may not be reused. If you want to cooperate with us and would like to reuse some of our content, please contact: [email protected]."
+   ],
+   "lede": "A multilateral regional development bank has approved $81.8 million in financing for solar-powered microgrids, battery storage and electricity distribution infrastructure in northeastern Honduras, targeting improved…",
+   "tags": [
+    "policy",
+    "power"
+   ]
+  },
+  {
+   "url": "https://www.pv-magazine.com/2026/12/28/secis-1-2-gw-assured-peak-renewable-power-tender-discovers-tariffs-of-inr-6-12-6-15-kwh/",
+   "title": "India awards 1.2 GW of assured peak renewable power at $0.07/kWh",
+   "source": "pv magazine",
+   "desk": "news",
+   "published": "2026-12-28T07:09:25+00:00",
+   "seen": "2026-12-28T08:08:29+00:00",
+   "cats": [
+    "Applications & Installations",
+    "Energy Storage",
+    "Highlights",
+    "Utility-scale"
+   ],
+   "description": "The Solar Energy Corp. of India (SECI) has discovered winning tariffs ranging from INR 6.12 to INR 6.15/kWh in its FDRE-X tender for 1,200 MW of assured peak renewable power supply, backed by four hours of energy storage.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://www.pv-magazine.com/wp-content/uploads/2026/09/ACME-Solar.png",
+   "paragraphs": [
+    "Assured peak renewable power refers to electricity generated from renewable energy sources and supplied during predefined periods of peak demand. Unlike conventional renewable energy procurement, such arrangements require developers to meet specified power delivery commitments rather than supply electricity solely as it is generated.",
+    "KPI Green Energy secured 100 MW with the lowest bid of INR 6.12/kWh. Sembcorp Green Infra, EMIF II (A.P. Moller Capital), and Onward Solar Power secured 200 MW, 150 MW, and 100 MW, respectively, at INR 6.13/kWh.",
+    "ABC Solar India (Gentari) secured 270 MW and Engie won 150 MW, both at INR 6.14/kWh. ACME Solar secured 230 MW at the highest winning tariff of INR 6.15/kWh.",
+    "SECI will sign 25-year power purchase agreements (PPAs) with the successful bidders and sell the procured electricity to distribution companies and other buying entities across India.",
+    "Under the terms of the tender, the winning developers will set up renewable energy projects integrated with energy storage systems to supply the contracted power. The developers will be responsible for securing land and grid connectivity.",
+    "The projects can be located anywhere in India, but the renewable energy generation assets and energy storage systems must be co-located within each project.",
+    "This content is protected by copyright and may not be reused. If you want to cooperate with us and would like to reuse some of our content, please contact: [email protected]."
+   ],
+   "lede": "The Solar Energy Corp. of India (SECI) has discovered winning tariffs ranging from INR 6.12 to INR 6.15/kWh in its FDRE-X tender for 1,200 MW of assured peak renewable power supply, backed by four hours of energy storage.",
+   "tags": [
+    "policy",
+    "power"
+   ]
+  },
+  {
+   "url": "https://www.pv-magazine.com/2026/12/28/australia-mandates-and-subsidises-commercial-solar-it-should-mandate-maintenance-too/",
+   "title": "Australia mandates and subsidises commercial solar, it should mandate maintenance too",
+   "source": "pv magazine",
+   "desk": "news",
+   "published": "2026-12-28T07:04:08+00:00",
+   "seen": "2026-12-28T08:08:29+00:00",
+   "cats": [
+    "Markets & Policy",
+    "Commercial & industrial",
+    "Modules",
+    "Opinion"
+   ],
+   "description": "One in four solar systems that Industrias inspects has a fault affecting its safety or performance, and nothing in federal law requires a commercial system to be inspected again after the day it is commissioned. Now that Canberra subsidises commercial solar up to 1 MW, it should make regular inspection and maintenance of those systems mandatory.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://www.pv-magazine.com/wp-content/uploads/2026/02/industrias-service-group-rooftop.jpg",
+   "paragraphs": [
+    "The 2025 edition of the National Construction Code, released on 1 May, makes on-site solar mandatory for most new commercial buildings, including offices, shops, warehouses, hotels and hospitals, and it is already in force in Victoria with New South Wales (NSW) due to follow in May 2027. Five months later, on 1 October, the federal government expanded the Small-scale Renewable Energy Scheme from 100 kW to 1 MW, which cuts the upfront cost of a mid-scale system by about 20%.",
+    "Neither measure says anything about the 25 years those systems are expected to keep working after the installer has left the roof.",
+    "The gap is widest under the subsidy, because small-scale technology certificates are created up front and, for mid-scale systems, are calculated on a fixed five-year deeming period that rewards the generation a system is assumed to deliver through to 2030. The Clean Energy Regulator says it expects the components of an installed system to “remain connected to the system and generating electricity,” and it has said it will audit and inspect mid-scale installations. Those checks sit alongside a structural engineering report and an as-built electrical diagram at the start of a system’s life, and after that nobody is obliged to look at it again.",
+    "The regulator’s own figures show how much there is to find even at that early stage, because of the 3,129 small-scale solar systems it inspected in 2025-26, 23% were rated substandard and 29 were unsafe, with poor workmanship behind almost all of the problems.",
+    "Industrias inspects systems much later in their lives, and the faults we find concentrate in inverters, cabling and isolators, where the owner gets no visible sign because a system with a degraded cable run or a failing isolator keeps generating and keeps reporting numbers to its monitoring portal. One 99.5 kW system in northern NSW came to us running at 60% to 75% of its expected output because of a string fault that site history traced back to 2021, and in five years nobody had flagged it. A system in that condition under the new mid-scale rules would have collected certificates for five years of full generation while delivering as little as 60% of it.",
+    "On another site an inverter logged an earth fault 263 times and marked it resolved every time, which left a defect capable of causing fire or electrocution sitting in the data on a site that looked healthy.",
+    "The encouraging finding in our data is that one round of inspection and repair roughly halves the fault rate found at the next visit.",
+    "What guidance exists today is advisory and written for households, and it changes at each state border. Energy Safe Victoria tells homeowners to have their solar serviced every two years, Queensland’s Electrical Safety Office suggests an annual inspection, and the owner of a 500 kW system on a warehouse roof is bound by neither.",
+    "That is why Industrias is calling for a federal mandate built on a national inspection baseline, which for commercial systems should mean an on-site inspection by an accredited professional at least once a year. Those inspections need consistent safety and performance protocols so that a report on a Perth warehouse means the same thing as one on a Parramatta shopping centre, and the results belong in a standardised digital record that follows the system from commissioning to decommissioning."
+   ],
+   "lede": "One in four solar systems that Industrias inspects has a fault affecting its safety or performance, and nothing in federal law requires a commercial system to be inspected again after the day it is commissioned.",
+   "tags": [
+    "policy",
+    "power"
+   ]
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOWXNpaS03RkJjRUZKQ1Vrdjczd2pMM01Kd192VG5kUnpHM3ZfemhZRnh6cFBqY01lTUt6Wi04aWlZQmRpNERuZHFidGJudTZVc3dySmdQMFVoWFh3VDR1aFBYeklhNUxzcklJV0I0Ym53QllhaWtVMnE1RlpQYUoyQmxYeDc?oc=5",
+   "title": "The silent epidemic unleashed by heat",
+   "source": "Financial Times",
+   "desk": "news",
+   "published": "2026-12-28T05:01:44+00:00",
+   "seen": "2026-12-28T08:08:29+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxORWVFNWQ5ZkxZaDhFTEV5N3pDemFBa0RWTGFfX0RpQ1VjMkpfYlYxYnN3MjE4ZzRINlNMU2xaTC1XNHp2N0o2SVlpc0hnZ1psMDhMS011Zi1oZFJJcGRoV3NWeWJnOTY2U3JyTWROVUFPam5TYnQyZV9nMWNJUUgzU09DbEw?oc=5",
+   "title": "Grid delays threaten UK’s switch to electric buses and trucks",
+   "source": "Financial Times",
+   "desk": "news",
+   "published": "2026-12-28T05:00:02+00:00",
+   "seen": "2026-12-28T08:08:29+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true,
+   "tags": [
+    "power",
+    "transport"
+   ]
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPS29ETnhud3dyT2tKUTZocFcwZzlqeHJxQk9MN3lVMTZVcGRaZnVJNWtDR1g5X05vSm82anRoamhScE90d2ZaQTlmY1o2N0NwWFhwei1hc3gwcl9pX3FZUU5qekNfUkotdjVJR1o1N0VBMnZkbllfS3FwY0ZObHpTVW1VSms?oc=5",
+   "title": "Rising Chinese import prices threaten Europe’s cheap goods dividend",
+   "source": "Financial Times",
+   "desk": "news",
+   "published": "2026-12-28T05:00:02+00:00",
+   "seen": "2026-12-28T08:08:29+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true,
+   "tags": [
+    "china"
+   ]
+  },
+  {
+   "url": "https://www.pv-magazine.com/2026/12/28/firming-spains-bess-financing/",
+   "title": "Firming Spain’s BESS financing",
+   "source": "pv magazine",
+   "desk": "news",
+   "published": "2026-12-28T05:00:00+00:00",
+   "seen": "2026-12-28T08:08:29+00:00",
+   "cats": [
+    "Markets & Policy",
+    "Commercial & industrial",
+    "Energy Storage",
+    "Spain",
+    "Utility-scale"
+   ],
+   "description": "Energy storage is at a turning point in Spain. Significant regulatory advances have been made in the last few years, but these have not kept pace with the national growth of renewable generation, or with the changing needs of the Spanish electricity...",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://www.pv-magazine.com/wp-content/uploads/2026/11/22958-scaled.jpeg",
+   "paragraphs": [
+    "Energy storage is at a turning point in Spain. Significant regulatory advances have been made in the last few years, but these have not kept pace with the national growth of renewable generation, or with the changing needs of the Spanish electricity network. National politics is adding an additional layer of uncertainty. On Oct. 5, …"
+   ],
+   "lede": "Energy storage is at a turning point in Spain.",
+   "tags": [
+    "policy",
+    "power"
+   ]
+  },
   {
    "url": "https://electrek.co/2026/12/27/new-electric-bmw-m3-proves-to-be-quicker-than-bmw-m4-gt4-video/",
    "title": "New electric BMW M3 proves to be quicker than BMW M4 GT4 [video]",
@@ -5113,6 +5375,20 @@
    ]
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOcm5lSjJuZU9NRG5rQ1Q0VWxTNjVSMjB0ODkwUFNNaUUtRjJPc1RCbnJfMG1sWTA2eDlja2FobmkxYzdPMjlhcmZxVDhpOXFaS2ZsQVBpYTJTMDhpd0Z2NlFaTXlQalVvUEZKdk44MFRxT3Z0RGNGZG5YOS0tbVM5cVV3THlGS2hvRW1IbXZjbHpVbHhLMHpDdVlVYTRtMTIyX1dabUlVZWZEbzhnSXBNYVk3MA?oc=5",
+   "title": "Patients With Nowhere Else to Turn Are Powering China's Drug Boom",
+   "source": "Bloomberg",
+   "desk": "news",
+   "published": "2026-12-21T23:00:31+00:00",
+   "seen": "2026-12-28T08:08:29+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true,
+   "tags": [
+    "china"
+   ]
+  },
+  {
    "url": "https://www.canarymedia.com/articles/clean-industry/trump-doe-reinstates-brimstone-climate-award",
    "title": "Trump DOE reinstates $189M award for clean cement startup",
    "source": "Canary Media",
@@ -9543,193 +9819,6 @@
    "fetched": true,
    "tags": [
     "china"
-   ]
-  },
-  {
-   "url": "https://www.utilitydive.com/news/post-itc-rooftop-solar-nevadas-75-locked-credit-still-workssort-of/876302/",
-   "title": "Post-ITC rooftop solar: Nevada’s 75% locked credit offers lessons for other states",
-   "source": "Utility Dive",
-   "desk": "news",
-   "published": "2026-12-17T18:00:00+00:00",
-   "seen": "2026-12-18T18:56:49+00:00",
-   "description": "A long-duration export credit lock paired with rate design that rewards on-site power consumption can keep residential solar viable without large federal tax credits, writes Zachary Smith, the founder of Nevada Solar Guide.",
-   "ftries": 3,
-   "lede": "A long-duration export credit lock paired with rate design that rewards on-site power consumption can keep residential solar viable without large federal tax credits, writes Zachary Smith, the founder of Nevada Solar Guide.",
-   "tags": [
-    "policy",
-    "power"
-   ]
-  },
-  {
-   "url": "https://www.utilitydive.com/news/states-file-ferc-complaint-over-pjm-governance-citing-permitting-reform-law/886137/",
-   "title": "States file FERC complaint over PJM governance, citing permitting reform law",
-   "source": "Utility Dive",
-   "desk": "news",
-   "published": "2026-12-17T18:00:00+00:00",
-   "seen": "2026-12-17T21:15:06+00:00",
-   "description": "Mary Yang, an energy lawyer who previously worked as external counsel for PJM, told Utility Dive that regulators would likely be receptive to the states’ arguments, but the filing could also be part of a negotiation strategy.",
-   "ftries": 3,
-   "lede": "Mary Yang, an energy lawyer who previously worked as external counsel for PJM, told Utility Dive that regulators would likely be receptive to the states’ arguments, but the filing could also be part of a negotiation strategy.",
-   "tags": [
-    "policy",
-    "power"
-   ]
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNNzh6ZHFRaG53MHVqVnczMWQzWFQ1VXd4UldERE5yY0RJMmpnbjNtNUMwd2V0Zko0OEtfV2VldDNiWm9WcnVwNkZBYzlSaGdxT3RraVptbDBxU2lIZl85T1dXZW1TdGJGTE5sb216UnNhUW0wM2R0WWgwWHFaWlZWRUtsSWYwSEwwellIY0lLUmV1YXVLMm54bTN5NHZ6TTNBTGVFdks5T3ZocGRSSGtmYldLZw?oc=5",
-   "title": "UK Rolls Back Net Zero With Carbon Capture Cut to Fund Homes",
-   "source": "Bloomberg",
-   "desk": "news",
-   "published": "2026-12-17T17:59:59+00:00",
-   "seen": "2026-12-19T18:28:47+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true,
-   "tags": [
-    "industry"
-   ]
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQWG5NVmF4eFNFemlIYmowMGFLYThGV0ZSdl9DV09DQWd2UGFVYU1tVUd5aFAzWm42VTBtVTBxVlVsbGpBNFQxanNHcGxxZlFwblRhbDBHelJOeXp3ZllLY3ZQV083Vnl6bV91MW04NXUxblJYdkRFTHRzSktkRE5FT09lN09GUllsSnlCVmQtcEQ2LU5selY2cjc2WW83dEJTbTFtUVBZbUNPYWEzQTY2LTIxVk1IUms?oc=5",
-   "title": "Spain's Acciona to absorb listed renewables unit Acciona Energia",
-   "source": "Reuters",
-   "desk": "news",
-   "published": "2026-12-17T17:57:58+00:00",
-   "seen": "2026-12-23T10:04:53+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://electrek.co/2026/12/17/house-passes-bill-to-make-cars-more-expensive-hasten-us-autos-demise/",
-   "title": "Congress passes bill that will make cars more expensive, kill US auto industry",
-   "source": "Electrek",
-   "desk": "news",
-   "published": "2026-12-17T17:57:00+00:00",
-   "seen": "2026-12-17T21:15:06+00:00",
-   "cats": [
-    "News"
-   ],
-   "description": "Congress votes to ban cars from China because we have failed miserably to keep up on EVs. This will harm US consumers and manufacturing.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://electrek.co/wp-content/uploads/sites/3/2024/04/Capitol_Building_Full_View-public-domain-e1713472940371.jpg?quality=82&strip=all&resize=1200,628",
-   "lede": "Congress votes to ban cars from China because we have failed miserably to keep up on EVs. This will harm US consumers and manufacturing.",
-   "tags": [
-    "china",
-    "industry",
-    "policy",
-    "transport"
-   ]
-  },
-  {
-   "url": "https://www.carbonbrief.org/qa-what-andy-burnhams-uk-10-year-plan-means-for-climate-energy-and-nature",
-   "title": "Q&A: What Andy Burnham’s UK ‘10-year plan’ means for climate, energy and nature",
-   "source": "Carbon Brief",
-   "desk": "news",
-   "published": "2026-12-17T17:56:27+00:00",
-   "seen": "2026-12-17T21:15:06+00:00",
-   "cats": [
-    "Uncategorized",
-    "ccs",
-    "climate adaptation",
-    "energy bills",
-    "Transport"
-   ],
-   "description": "UK prime minister Andy Burnham’s new 10-year plan says the country will “not turn away from tackling” the “national security”…",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://www.carbonbrief.org/wp-content/uploads/2026/12/3GC1HM1.jpg",
-   "paragraphs": [
-    "UK prime minister Andy Burnham’s new 10-year plan says the country will “not turn away from tackling” the “national security” threat posed by climate change.",
-    "Burnham launched “ Hope for Britain” on 17 December, a 200-page plan including new measures to slash the cost of energy by reducing reliance on gas, cut public transport costs and boost “cheaper nature-based solutions”.",
-    "It also contains plans to scrap future carbon capture and storage projects in favour of “green, energy efficient council homes” – and reduce the ability of environmental regulators to scrutinise new infrastructure projects.",
-    "Despite recognition of the threats posed by climate change, the plan contains few new policies to reduce greenhouse gas emissions.",
-    "There are also “major gaps” in how the government intends to pay for its plan, say analysts.",
-    "Below, Carbon Brief outlines the key aspects of the plan focused on climate, energy, planning reforms, carbon capture and more.",
-    "Climate is mentioned more than 20 times throughout the plan, far less often than other terms such as energy, public control and security. (See: energy .)",
-    "The prime minister briefly referred to energy, criticising a lack of private investment in energy infrastructure and saying businesses “need to see energy costs fall”.",
-    "The 200-page plan predominately refers to climate change as an important issue for national security. It puts comparatively less emphasis on the need to cut emissions.",
-    "It says climate change and nature loss are “core to our and all countries’ national security”, adding:"
-   ],
-   "lede": "UK prime minister Andy Burnham’s new 10-year plan says the country will “not turn away from tackling” the “national security” threat posed by climate change.",
-   "tags": [
-    "industry"
-   ]
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNR2s5ak1sYzA2Q0FwNFk5d2hlclBzTmZjc3RsNU9XelJ2UzJ5OWdzNnREbkZLa2h6VFFHUjQ2ZUVaTjVzSzFXWFBBWjh1RHVqYnJjbi1TZTRISnlXTTVETTlyeVhSamdrWkJvWHJtYVUwOFZ6MFlqUEVKTFJHRlRFWmNaV0c0cG5QZ3V5UkpLVGtWYlhkVGpBRURqRkwyRndKS0swWHdhWHFxUmM?oc=5",
-   "title": "Rare BP disclosure highlights importance of BP trading arm",
-   "source": "Reuters",
-   "desk": "news",
-   "published": "2026-12-17T17:50:04+00:00",
-   "seen": "2026-12-18T13:54:47+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOa2ZXbldhWkthcmVxNkJncm1DbmNMcmdWckRUQzRpenVqWGJkaFU2UmFmT25YeXEtMXZMb1h3WEdOOUhSRnFKcG91WGFYcl85UnRkcFFxU19TZVBQdnl4bW1sODVpc2JqaXc5QnlHRHpoeGUwYnB3MktkdGpZT1NpLW9fS0VrY2lxOHFWclJqZ3hZYi1rc3o1RG9FTl9RZjc5My1uXzgySXRhMUxJajk2Q2JUVVhsX2ZZa1lPVXFaM2NiZ0Jw?oc=5",
-   "title": "Greece's sovereign wealth fund pivots to development vehicle as economy rebounds",
-   "source": "Reuters",
-   "desk": "news",
-   "published": "2026-12-17T17:48:20+00:00",
-   "seen": "2026-12-19T18:28:47+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOS2dnLWE1RUV3TGZ5TVNEcW5sSm82SzZhUVlzdWtfeXZKSzhPcTdsQzVXdzIxVnFGRDhLa3cxNVFkZlhpVEt5SzFGSjN2MHVOYm1vSGxWSnFudUtLMFFNbGEyTG5WVFZLRE82dXI4eEhPNU9ucDJ2UGVLYmtYS0gwcmRjcktFTzltOFhBWWZnV2pSbURfalYzNy1iUUZZOXJvdUNEUkdtZGNVZktPNU4wMDJCaXhsbDYzcXYxWVpxN2QwNUtOWTk1ZQ?oc=5",
-   "title": "Brazil tax cut on low-cost imports a boon for online vendors amid EU, US curbs",
-   "source": "Reuters",
-   "desk": "news",
-   "published": "2026-12-17T17:32:13+00:00",
-   "seen": "2026-12-19T07:58:22+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true,
-   "tags": [
-    "policy"
-   ]
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPbDhjd1NSNUhYdVZEbU1fOG1LMXc2czI5Y3J4ZnlRVGc3enFZb1o1U1VUa2VIM2JuUjI4cmt1LV9IWERIeGZFNERoOTZnZWRrOU8wMEc1MUVUU05FNnNUald4aE1YM2J4Q3g0ZTJOcjhUS21LSl9XTm9TanA1SHlBVy0xdEhOZFZDZUc2UW5BcmhzME5Gdkw4M3RpUmF2RHN4akh1NHpiMnVISG8?oc=5",
-   "title": "Italy's Enel completes $355 million deal to buy US wind farm",
-   "source": "Reuters",
-   "desk": "news",
-   "published": "2026-12-17T17:14:30+00:00",
-   "seen": "2026-12-18T13:54:47+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true,
-   "tags": [
-    "power"
-   ]
-  },
-  {
-   "url": "https://electrek.co/2026/12/17/tesla-cybercab-miami-beach-beachwalk-cyclist/",
-   "title": "Tesla Cybercab drives onto pedestrian-only Miami Beach walkway, cyclist stops it",
-   "source": "Electrek",
-   "desk": "news",
-   "published": "2026-12-17T16:46:38+00:00",
-   "seen": "2026-12-17T21:15:06+00:00",
-   "cats": [
-    "News",
-    "Miami",
-    "Self-driving",
-    "Tesla",
-    "Tesla Cybercab",
-    "Tesla Robotaxi"
-   ],
-   "description": "A driverless Tesla Cybercab drove onto Miami Beach's pedestrian Beachwalk until a cyclist blocked it with his bike. Police now want Tesla to geofence it.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://electrek.co/wp-content/uploads/sites/3/2026/12/tesla-cybercab-miami-beach-beachwalk-featured.jpg?quality=82&strip=all&resize=1200,628",
-   "lede": "A driverless Tesla Cybercab drove onto Miami Beach's pedestrian Beachwalk until a cyclist blocked it with his bike. Police now want Tesla to geofence it.",
-   "tags": [
-    "policy",
-    "transport"
    ]
   }
  ],
