@@ -1,32 +1,32 @@
 {
- "updated": "2026-12-28T08:08:29+00:00",
+ "updated": "2026-12-28T19:03:04+00:00",
  "briefing": {
   "headline": "AI’s power demand, solar and the grid",
-  "period": "Dec 21–27",
-  "made": "2026-12-27T16:12:24+00:00",
+  "period": "Dec 22–28",
+  "made": "2026-12-28T19:03:04+00:00",
   "bullets": [
    {
-    "text": "It’s a key “speed to power” lever for data centers, Camus cofounder and CEO Astrid Atkinson told Utility Dive.",
-    "source": "Utility Dive",
-    "url": "https://www.utilitydive.com/news/ppl-camus-energy-partner-on-flexible-interconnection-for-data-centers/886730/",
+    "text": "How policymakers can prevent behind-the-meter gas generation from undermining climate progress.",
+    "source": "Latitude Media",
+    "url": "https://www.latitudemedia.com/news/state-clean-energy-policies-leave-a-loophole-for-off-grid-data-centers/",
     "theme": "AI’s power demand"
    },
    {
-    "text": "Indiana’s Mammoth Solar has added 900 MW of capacity and 2 million solar panels, making it one of the largest solar farms in the US.",
-    "source": "Electrek",
-    "url": "https://electrek.co/2026/12/24/one-of-the-us-largest-solar-farms-just-added-2-million-panels-mammoth/",
+    "text": "A model pairing rooftop PV with e-bikes and scooters could extend 15-minute city reach in 52 major cities worldwide, say researchers in China and Japan.",
+    "source": "pv magazine",
+    "url": "https://www.pv-magazine.com/2026/12/28/solar-powered-e-bikes-could-expand-15-minute-city-range-by-157-to-242/",
     "theme": "solar"
    },
    {
-    "text": "The system enables a coal-fired unit to stop exporting electricity while maintaining heat supplies and remaining connected to the grid.",
-    "source": "pv magazine",
-    "url": "https://www.pv-magazine.com/2026/12/24/china-retrofits-coal-plant-with-480-mwh-of-molten-salt-storage/",
+    "text": "Hornsea 3 is sending power to the UK grid for the first time and will generate enough electricity for more than 3.3 million homes.",
+    "source": "Electrek",
+    "url": "https://electrek.co/2026/12/26/the-worlds-largest-offshore-wind-farm-just-generated-its-first-power/",
     "theme": "the grid"
    },
    {
-    "text": "Brimstone, which makes low-carbon cement and alumina, won back its award after the Trump administration gutted industrial decarbonization funding last…",
-    "source": "Canary Media",
-    "url": "https://www.canarymedia.com/articles/clean-industry/trump-doe-reinstates-brimstone-climate-award",
+    "text": "Restricting the use of foreign-made grid equipment could delay critical energy projects and drive power costs even higher, writes Andy Klump, executive in residence at Engine Ventures.",
+    "source": "Utility Dive",
+    "url": "https://www.utilitydive.com/news/one-step-forward-two-steps-back-faster-permitting-with-no-hardware-doesn/886011/",
     "theme": "clean-energy finance"
    },
    {
@@ -36,14 +36,613 @@
     "theme": "wind"
    },
    {
-    "text": "Those who have operated in red states for years are adapting their pitch for the era of affordability and data center backlash.",
-    "source": "Latitude Media",
-    "url": "https://www.latitudemedia.com/news/energy-companies-will-need-to-speak-democrat-in-2027/",
-    "theme": "power prices"
+    "text": "Stephan Rohr, Founder and Co-CEO of TWAICE, discusses how the industry's approach to battery analytics is changing, as part of our annual Year in Review series.",
+    "source": "Energy-Storage.news",
+    "url": "https://www.energy-storage.news/year-in-review-twaice-on-the-bess-industrys-shifting-approach-to-battery-analytics/",
+    "theme": "battery storage"
    }
   ]
  },
  "articles": [
+  {
+   "url": "https://electrek.co/2026/12/28/hyundai-ioniq-9-60k-starting-price-fanciest-trim-costs-less/",
+   "title": "The Hyundai IONIQ 9 keeps its $60K starting price, but its fanciest trim costs less",
+   "source": "Electrek",
+   "desk": "news",
+   "published": "2026-12-28T18:42:05+00:00",
+   "seen": "2026-12-28T19:03:04+00:00",
+   "cats": [
+    "News"
+   ],
+   "description": "Hyundai isn’t asking shoppers to pay more for its flagship electric SUV in 2027. In fact, the rang-topping version of...",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://electrek.co/wp-content/uploads/sites/3/2026/12/Hyundai-IONIQ-9-price-2027.jpeg?quality=82&strip=all&resize=1200,628",
+   "lede": "Hyundai isn’t asking shoppers to pay more for its flagship electric SUV in 2027. In fact, the rang-topping version of..."
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOd29NZkd5MEowWFJrTnE0azB4WmlGWDdGVkpjcy10ZzJjZmszWFFXY2tLRkNqdkN5N0pkZlZkS0ZnV1RlODZYQjcxMnJqX0FiczgtNWhiMW1JaVpSQlp4QVo0eW1GSjFmS21DbldWZGFjcm1NaHlQNVJtTkhYMVFBRTVsamNLRl9UaEhaMHdZOEdQYkdLcUVVcUR3R21VSkNzc1ZIcHRoYlFvSU8yLXlla0xMbzI?oc=5",
+   "title": "Quantum Computing Threat Offers Thales Years of Hardware Demand",
+   "source": "Bloomberg",
+   "desk": "news",
+   "published": "2026-12-28T17:37:30+00:00",
+   "seen": "2026-12-28T19:03:04+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://electrek.co/2026/12/28/volkswagens-next-affordable-ev-spotted-images/",
+   "title": "Volkswagen’s next affordable EV has just been spotted for the first time [Images]",
+   "source": "Electrek",
+   "desk": "news",
+   "published": "2026-12-28T17:36:16+00:00",
+   "seen": "2026-12-28T19:03:04+00:00",
+   "cats": [
+    "News"
+   ],
+   "description": "Volkswagen is preparing to introduce the ID. Up, which will be its smallest, most affordable electric car built with Rivian...",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://electrek.co/wp-content/uploads/sites/3/2026/12/Volkswagen-ID-Up-spotted.jpeg?quality=82&strip=all&resize=1200,628",
+   "lede": "Volkswagen is preparing to introduce the ID. Up, which will be its smallest, most affordable electric car built with Rivian...",
+   "tags": [
+    "transport"
+   ]
+  },
+  {
+   "url": "https://electrek.co/2026/12/28/tesla-ai4-self-driving-computer-backup-patents/",
+   "title": "Tesla still doesn’t know how much compute self-driving needs",
+   "source": "Electrek",
+   "desk": "news",
+   "published": "2026-12-28T16:51:36+00:00",
+   "seen": "2026-12-28T19:03:04+00:00",
+   "cats": [
+    "News",
+    "patent",
+    "Tesla",
+    "Tesla FSD",
+    "Tesla Full Self-Driving"
+   ],
+   "description": "Tesla AI4 was supposed to drive on one chip and keep the other as a backup. New patent filings show Tesla is still working on that backup.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://electrek.co/wp-content/uploads/sites/3/2019/04/Screen-Shot-2019-04-22-at-2.48.22-PM-1-e1555961353311.jpg?quality=82&strip=all&resize=1200,628",
+   "lede": "Tesla AI4 was supposed to drive on one chip and keep the other as a backup. New patent filings show Tesla is still working on that backup.",
+   "tags": [
+    "transport"
+   ]
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOTTdYM3hPbThqV242eENrRENZVGNFRHMydldrMU5YaGFCQWlRRmt0bU1VV2h3QzBXRXlFN3lwSUYtOFlQcFRoLVh6b25LM2d3LUdsaERqMHdVazVkX3NtQTdQa2VlY1BjbExaMDltaEtydEJIM2ZVSENzdm1pOXl1bVBlcGxMamM?oc=5",
+   "title": "Key mineral exports from Cuba",
+   "source": "Reuters",
+   "desk": "news",
+   "published": "2026-12-28T16:09:00+00:00",
+   "seen": "2026-12-28T19:03:04+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://electrek.co/2026/12/28/toyota-reveals-closer-look-at-next-corolla-video/",
+   "title": "Toyota reveals a closer look at the next Corolla [Video]",
+   "source": "Electrek",
+   "desk": "news",
+   "published": "2026-12-28T15:39:29+00:00",
+   "seen": "2026-12-28T19:03:04+00:00",
+   "cats": [
+    "News"
+   ],
+   "description": "Toyota’s best-selling vehicle is getting a complete makeover, and the next version looks anything but familiar. Toyota’s new Corolla EV...",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://electrek.co/wp-content/uploads/sites/3/2026/12/Toyota-next-Corolla-EV-video.jpeg?quality=82&strip=all&resize=1200,628",
+   "lede": "Toyota’s best-selling vehicle is getting a complete makeover, and the next version looks anything but familiar. Toyota’s new Corolla EV...",
+   "tags": [
+    "transport"
+   ]
+  },
+  {
+   "url": "https://electrek.co/2026/12/28/these-were-the-absolute-biggest-e-bike-news-stories-of-the-year/",
+   "title": "These were the absolute biggest e-bike news stories of the year",
+   "source": "Electrek",
+   "desk": "news",
+   "published": "2026-12-28T15:26:59+00:00",
+   "seen": "2026-12-28T19:03:04+00:00",
+   "cats": [
+    "News"
+   ],
+   "description": "It’s been another wild year in the world of electric bikes. And while we’ve seen plenty of exciting new e-bike...",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://electrek.co/wp-content/uploads/sites/3/2026/10/amflow-electric-mountain-bikes-emtb-header.jpg?quality=82&strip=all&resize=1200,628",
+   "lede": "It’s been another wild year in the world of electric bikes. And while we’ve seen plenty of exciting new e-bike...",
+   "tags": [
+    "transport"
+   ]
+  },
+  {
+   "url": "https://electrek.co/2026/12/28/elon-musk-2026-scorecard-tesla-predictions/",
+   "title": "Elon Musk’s 2026 scorecard: 7 of 28 Tesla predictions came true",
+   "source": "Electrek",
+   "desk": "news",
+   "published": "2026-12-28T15:00:05+00:00",
+   "seen": "2026-12-28T19:03:04+00:00",
+   "cats": [
+    "News",
+    "elon musk",
+    "Tesla",
+    "Tesla Full Self-Driving",
+    "tesla optimus",
+    "Tesla Robotaxi"
+   ],
+   "description": "We scored 28 Elon Musk Tesla predictions with deadlines in 2025 and 2026. Seven came true, and self-driving is where he missed the most.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://electrek.co/wp-content/uploads/sites/3/2026/02/elon-musk-tesla-meeting-1.jpg?quality=82&strip=all&resize=1200,628",
+   "paragraphs": [
+    "Elon Musk is ending 2026 with a 25% hit rate on his Tesla predictions. We scored 28 claims he made over the last two years with a deadline of December 31, 2026, or earlier. Seven came true.",
+    "And that’s only 2025 and 2026. If we scored everything he said would happen at Tesla over the last decade, it would look even worse.",
+    "Last year, we listed Musk’s top 5 Tesla predictions that didn’t happen in 2025. This time, we went through two years of earnings calls, shareholder meetings, interviews, and X posts, and we checked the quotes against transcripts.",
+    "The rules are simple. Musk had to say it himself in 2025 or 2026, it had to be about Tesla, and it had to come with a date. If it happened by the deadline, it’s a hit, even if it was just barely. If it happened late, it’s a miss.",
+    "Musk repeats himself a lot, so this isn’t every prediction he made. We picked the ones with the clearest quotes and dates, and we left out several repeats that he also missed. He added “hopefully” or “subject to regulatory approvals” to several of them, and we left that in the quotes when we could. There are three days left in the year, and we’ll update this if anything changes.",
+    "The Robotaxi promise kept shrinking. In July 2025, it was half the US population within about five months. In January, it was dozens of major cities. By April, it was a dozen or so states. Tesla is ending the year in two.",
+    "We kept this to two years because that’s already a long list. But most of these promises are older than that.",
+    "In 2015, Musk said Tesla would have “complete autonomy in approximately two years.” In 2016, he promised a self-driving trip from Los Angeles to New York by the end of 2017. In 2019, he said Tesla would have over a million robotaxis on the road in 2020. We’ve been tracking those for years, and none of them happened on time.",
+    "Even one of his hits is an old miss. The Tesla Semi was supposed to be in production in 2019. And the new Roadster, which finally got its demo this year, was promised for 2020. Musk now says 2028.",
+    "Musk once said that “the ability to predict the future is the best measure of intelligence.” By his own measure, he’s at 25%."
+   ],
+   "lede": "We scored 28 Elon Musk Tesla predictions with deadlines in 2025 and 2026. Seven came true, and self-driving is where he missed the most.",
+   "tags": [
+    "transport"
+   ]
+  },
+  {
+   "url": "https://electrek.co/2026/12/28/tesla-q4-2026-deliveries-483900-record/",
+   "title": "Tesla (TSLA) needs 483,900 Q4 deliveries to match its 2023 record",
+   "source": "Electrek",
+   "desk": "news",
+   "published": "2026-12-28T14:14:48+00:00",
+   "seen": "2026-12-28T19:03:04+00:00",
+   "cats": [
+    "News",
+    "Tesla",
+    "Tesla deliveries",
+    "tsla"
+   ],
+   "description": "Tesla Q4 2026 deliveries need to hit 483,900 to match the 2023 record. Wall Street expects 479,600, and Tesla's lineup is shrinking.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://electrek.co/wp-content/uploads/sites/3/2016/03/img_1665-e1457955946161.jpg?quality=82&strip=all&resize=1200,628",
+   "lede": "Tesla Q4 2026 deliveries need to hit 483,900 to match the 2023 record. Wall Street expects 479,600, and Tesla's lineup is shrinking.",
+   "tags": [
+    "transport"
+   ]
+  },
+  {
+   "url": "https://www.pv-magazine.com/2026/12/28/solar-powered-e-bikes-could-expand-15-minute-city-range-by-157-to-242/",
+   "title": "Solar-powered e-bikes could expand 15-minute city range by 157% to 242%",
+   "source": "pv magazine",
+   "desk": "news",
+   "published": "2026-12-28T14:00:00+00:00",
+   "seen": "2026-12-28T19:03:04+00:00",
+   "cats": [
+    "Research & Development",
+    "Commercial & industrial",
+    "Residential"
+   ],
+   "description": "A model pairing rooftop PV with e-bikes and scooters could extend 15-minute city reach in 52 major cities worldwide, say researchers in China and Japan.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://www.pv-magazine.com/wp-content/uploads/2026/12/Rooftop-solar-across-a-cycling-city.png",
+   "paragraphs": [
+    "A research team led by scientists from China’s Peking University has proposed a new urban planning model that combines electric micromobility with rooftop PV systems. Their model builds on the traditional 15-minute city concept, which aims to give residents access to essential services within a 15-minute walk or bike ride from their homes. However, the proposed framework prioritizes electric bicycles and scooters powered by rooftop PV to expand access to amenities while reducing emissions.",
+    "“While the 15-minute city concept has been celebrated for reducing car dependency, it faces criticism for restricting residents to small, potentially resource-poor catchment areas, thereby exacerbating spatial fragmentation,” the group explained. “Unlike the static walking radius, the electric micromobility city (EMC) model creates a dynamic, renewable-energy-driven mobility ecosystem.”",
+    "Among the benefits, the group said that the EMC model improves accessibility for older people and those with limited mobility, reduces reliance on grid electricity, and minimizes transmission losses. “It promotes spatial equity of rooftop PV energy resources by integrating their energy availability with electric micromobility accessibility improvement, as the electricity produced from the roofs of single-family houses can compensate for electricity usage by high-density apartments,” the academics added.",
+    "To assess the feasibility of the proposed model, the researchers analyzed 52 major cities worldwide, dividing them into 1 km² grid cells. They used street network and points-of-interest data to compare accessibility by walking, conventional cycling and electric cycling, assuming an average speed of 20 km/h for the latter.",
+    "Rooftop PV generation potential was estimated using high-resolution 3D building data, solar irradiance data and the pvlib Python package, accounting for shading from surrounding buildings.",
+    "Electric micromobility energy demand was calculated based on population density, trip frequency, travel distance and a baseline electricity consumption of 15 Wh/km, adjusted for ambient temperature. The team then estimated the minimum rooftop PV installation ratios required to achieve annual net-zero energy consumption and monthly energy self-sufficiency.",
+    "“Evaluating 52 global cities, we find the spatial range of this model is 157% to 242% larger than that of the traditional physical 15-minute city,” the results showed. “A rooftop photovoltaic installation ratio of less than 12% is sufficient to satisfy net-zero energy demand, yielding a maximum annual carbon abatement potential of 2.3×107 kilograms per square kilometer. Furthermore, achieving monthly self-sufficiency in high-latitude cities generates a substantial annual energy surplus of up to 12.9 gigawatt-hours per square kilometer, which can be used for other green transport.”",
+    "Moreover, under an annual net-zero scenario, the results show that seven cities, including Melbourne, Dallas, Phoenix, Las Vegas and Los Angeles, required rooftop PV installation ratios of less than 1%, compared to 12% in Hong Kong, 9.5% in Taipei and 8.6% in Moscow."
+   ],
+   "lede": "A model pairing rooftop PV with e-bikes and scooters could extend 15-minute city reach in 52 major cities worldwide, say researchers in China and Japan.",
+   "tags": [
+    "china",
+    "power",
+    "transport"
+   ]
+  },
+  {
+   "url": "https://electrek.co/2026/12/28/powerful-plugboat-new-electric-tug-packs-over-7000-hp-and-a-6-mwh-battery/",
+   "title": "Powerful plugboat: new electric tug packs over 7,000 hp and a 6 MWh battery",
+   "source": "Electrek",
+   "desk": "news",
+   "published": "2026-12-28T13:50:22+00:00",
+   "seen": "2026-12-28T19:03:04+00:00",
+   "cats": [
+    "News",
+    "electric boats",
+    "heavy equipment",
+    "ports"
+   ],
+   "description": "Reporting for duty Monday morning, the specs on the Svitzer Balder electric port tug read like typos or fever dreams....",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://electrek.co/wp-content/uploads/sites/3/2026/12/SvitzerBalder_MAIN.jpg?quality=82&strip=all&resize=1200,628",
+   "paragraphs": [
+    "Reporting for duty Monday morning, the specs on the Svitzer Balder electric port tug read like typos or fever dreams. Its 6 MWh battery pack would be impressive in just about any context – paired 7,100 hp, this wet harbor workhorse that makes even the heaviest heavy mining rigs look like children’s bath toys!",
+    "The world’s largest and most powerful electric tug boat, Svitzer Balder arrived at the Port of Gothenburg Monday following month-long, 4,000 nautical mile voyage from the Turkish shipyard she was built in and reporting for regular duty with versatile escort capabilities, advanced new ADAS-style tech, and instant electric torque, strengthening the port’s ability to meet the demands of any vessel call.",
+    "“With Svitzer Balder and its strong escort capabilities, we can further improve safety when it comes to escorting the largest VLCC tankers in the Gothenburg area,” says Mathias Jonasson, Managing Director of Svitzer in Scandinavia and Germany. “ We can potentially also improve efficiency because it can operate in higher winds. Overall, we just look forward to having a TRAnsverse tug in the port which can deliver safe and reliable towing to any size of vessel from small to the largest.”",
+    "VLCC stands for, “very large crude carriers,” and they’re built to move enormous quantities of crude oil, which is still used in power generation and heating oil across much of Europe. And while, yes, perhaps there’s some irony in deploying the world’s most powerful electric vehicles to help keep those fossil-fuel supply chains moving along a little bit longer, I’d argue that it’s the proper role of the young and strong of any new generation always help the last of the old one limp off into the darkness – often whether they like it or not.",
+    "In that spirit, the Svitzer Balder does pack a pair of onboard diesel generators in case it gets caught out at sea unawares. The ship’s operators are quick to point out that the generators are HVO-compatible to reduce the tug’s carbon footprint, and insist that the system is “methanol ready” once teething issues with that even lower-emission fuel system are ironed out.",
+    "You can check out some of the big battery tug’s wild specs, below, then let us know what you think of Svitzer Balder in the comments.",
+    "Rising energy costs mean more people than ever are considering home batteries and solar, and it’s always a good idea to get quotes from a few installers. To make sure you find a trusted, reliable installer near you at a competitive price, check out EnergySage, a free service that makes it easy for you to manage your home’s energy. It has hundreds of pre-vetted installers competing for your business, ensuring you get high-quality solutions and up to 30% compared to going it alone. Plus, it’s free to use, and you won’t get sales calls until you select an installer and share your phone number with them.",
+    "Your personalized home solar and battery quotes are easy to compare online and you’ll get access to unbiased Energy Advisors to help you every step of the way. Get started here."
+   ],
+   "lede": "Reporting for duty Monday morning, the specs on the Svitzer Balder electric port tug read like typos or fever dreams.",
+   "tags": [
+    "industry"
+   ]
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNbk80bjZSa3VaSUtSd2hsbUZsRmwwOFdrTXpSZm5ndldvVVdTTW5ZckN4Nkk5a0tsajc3VjBVbHRfbUpmY3BFSE5CRWdqZDJjYjRQNU9WdjBUWWROemRGTHhSRnQtU0tvSnluMTROa1c2NUFxdWlZQTEzUnRaMlcya1ByM2o1dlM1Wi1ibGtWREozV21MaHVXYkFyYW9UelJLb24ya0w5aEw3UUd4?oc=5",
+   "title": "Italy asks Stellantis to update national plans ahead of January talks",
+   "source": "Reuters",
+   "desk": "news",
+   "published": "2026-12-28T13:45:23+00:00",
+   "seen": "2026-12-28T19:03:04+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNSUJvaWF1dndqQ0tDdTdFOHVVbzZIRUpiZFl1WTh4TUxHbE5EU3FXdjlsTG1xcFVwM2Fsa0Nud0g4UFRJN3dQcVBqcWpkR01NMVphRURXMm1yMUhpejQ1eTBHaUJIZVhvUlVMSDloSERET1ZtUzdnSG5KYXN5MXF4MXc5VDljN3V4OGYxMWFxS0F3empaemRFQk5OVXNIYU5kQmgwVkVKNlhpeWxmbXJSTA?oc=5",
+   "title": "UK, German Power Prices Turn Negative in Windy Holiday Period",
+   "source": "Bloomberg",
+   "desk": "news",
+   "published": "2026-12-28T13:09:33+00:00",
+   "seen": "2026-12-28T19:03:04+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true,
+   "tags": [
+    "power"
+   ]
+  },
+  {
+   "url": "https://www.latitudemedia.com/news/state-clean-energy-policies-leave-a-loophole-for-off-grid-data-centers/",
+   "title": "State clean energy policies leave a loophole for off-grid data centers",
+   "source": "Latitude Media",
+   "desk": "news",
+   "published": "2026-12-28T13:00:00+00:00",
+   "seen": "2026-12-28T19:03:04+00:00",
+   "cats": [
+    "Data centers",
+    "Policy",
+    "behind-the-meter gas",
+    "BTM",
+    "data centers",
+    "emissions",
+    "policy",
+    "state laws"
+   ],
+   "description": "How policymakers can prevent behind-the-meter gas generation from undermining climate progress.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://i0.wp.com/www.latitudemedia.com/wp-content/uploads/2026/12/Latitude-1920px-32-Image-2026-12-18T162835.549.jpg?fit=1920%2C1280&ssl=1",
+   "paragraphs": [
+    "Wilson Ricks is the electricity program manager at CATF; Anna Cerosaletti is an electricity policy intern at CATF.",
+    "The acceleration of data center construction in the U.S. is creating an ever-larger appetite for electricity that service providers are struggling to meet. To bypass log-jammed interconnection queues, data center developers are increasingly turning to behind-the-meter, gas-powered generation to bring their facilities into operation.",
+    "The scale of this planned BTM buildout is enormous: up to 90 GW, equivalent to more than 10% of national peak electricity demand, by some estimates. The data center boom would have serious consequences for both local air quality and the climate if it relies primarily on unabated gas generation.",
+    "While more than half of U.S. states have flagship clean energy standard policies in place to limit emissions broadly, very few include language on BTM gas generation, leaving a loophole that could lead to avoidable emissions if left unaddressed. But now, after an election where voters made their distaste for data centers known, elected officials have a window of opportunity to close it.",
+    "Twenty-seven out of 50 states in the U.S. currently adhere to renewable portfolio standards (RPSs), clean energy standards (CESs), or both. These standards require states to reduce electricity sector emissions by a certain percentage or to reach a percentage of renewable or clean energy by a particular year.",
+    "In most states with these standards, the point of regulation is retail sales, so retail suppliers (typically utilities) are responsible for demonstrating compliance. Because data centers using their own BTM generation are not considered retail buyers of electricity, their consumption in most states is not covered. And that means states need to fix these loopholes soon — or else risk undermining the progress they have already made in cleaning up their grids.",
+    "There is already significant gas-fired BTM generation under construction to support data centers in states with otherwise ambitious clean electricity goals.",
+    "Project Jupiter in Santa Teresa, New Mexico is among the largest projects under construction in the U.S., with a proposed 2.45 GW of on-site generation powered by natural gas fuel cells. While fuel cells are a cleaner alternative to the conventional gas turbines used in many behind-the-meter projects, with notably lower nitrogen oxide emissions, they are still significant sources of carbon dioxide when not paired with carbon capture and sequestration or configured to run on clean hydrogen fuel.",
+    "If constructed and operated at its full capacity, CATF’s calculations find that this project would emit as much as 8.1 million metric tons of carbon dioxide per year, equivalent to more than 60% of the state of New Mexico’s current annual emissions. Although New Mexico law requires utilities to deliver 50% renewable energy by 2030 and a 100% clean energy by 2045, the retail sales loophole would allow Project Jupiter and projects like it to continue emitting carbon dioxide without limit."
+   ],
+   "lede": "How policymakers can prevent behind-the-meter gas generation from undermining climate progress.",
+   "tags": [
+    "industry",
+    "policy",
+    "power"
+   ]
+  },
+  {
+   "url": "https://www.pv-magazine.com/2026/12/28/safety-lapses-cited-in-fatal-collapse-at-1-05-gw-caes-project-in-china/",
+   "title": "Safety lapses cited in fatal collapse at 1.05 GW CAES project in China",
+   "source": "pv magazine",
+   "desk": "news",
+   "published": "2026-12-28T13:00:00+00:00",
+   "seen": "2026-12-28T19:03:04+00:00",
+   "cats": [
+    "Applications & Installations",
+    "Energy Storage",
+    "Utility-scale"
+   ],
+   "description": "Inspectors flagged rockfalls and delays in reinforcing underground excavations weeks before four workers died at an energy storage project in northern China.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://www.pv-magazine.com/wp-content/uploads/2026/12/unnamed-file.jpg",
+   "paragraphs": [
+    "Delays in securing a cavern roof contributed to a collapse that killed four workers and injured six at a 1.05 GW/6.3 GWh compressed air energy storage (CAES) project in Inner Mongolia, according to Chinese investigators.",
+    "A crew of 10 began installing steel mesh in cavern No. 3 at the construction site in Zhuozi County, Ulanqab, on July 31, 2026. At about 3:25 a.m. (CST), 50 minutes into the job, roughly 50 cubic meters of rock broke away from the right side of the arch, striking workers on a platform and on the cavern floor.",
+    "The project company’s July safety inspection had identified rockfalls and delays in installing supports in a contractor’s section of the site. The company failed to ensure crews addressed those hazards, according to an investigation report published in December by Inner Mongolia’s Department of Emergency Management.",
+    "CRCC Development Group, part of China Railway Construction Corp., is developing the six-hour storage facility through a local project company. Plans call for four steel-lined caverns with a combined volume of about 850,000 cubic meters. Each would have an internal diameter of 18 meters, with the roof about 165 meters below ground.",
+    "The plant would store heat from air compression in molten salt and hot water. During discharge, it would use that heat to warm the stored air before it expands through turbines, eliminating the need to burn fuel.",
+    "Investigators found that two sets of concealed fractures in the marble, together with the excavated surface, had isolated a block of rock. Blasting vibrations and excavation concentrated stress in the surrounding rock, causing it to fracture. The failure showed some characteristics of a rockburst, a sudden release of energy from stressed rock.",
+    "Installation of the initial supports lagged excavation by at least one cycle, the report said. That left the crew working beneath a partially unsupported roof.",
+    "The contractor also failed to monitor blast vibrations in real time. Investigators calculated that blast vibrations exceeded the design limit on four days in the week before the collapse.",
+    "The report said police had taken compulsory measures under criminal procedure against 12 people. Investigators recommended referring three others to judicial authorities.",
+    "Investigators said engineers relied too heavily on railway and water tunnel standards and underestimated the risks of excavating large air storage caverns. They called for mandatory CAES standards, real-time monitoring of rock movement and loads on supports, and clearer enforcement responsibilities for national and local energy authorities."
+   ],
+   "lede": "Inspectors flagged rockfalls and delays in reinforcing underground excavations weeks before four workers died at an energy storage project in northern China.",
+   "tags": [
+    "china",
+    "power"
+   ]
+  },
+  {
+   "url": "https://www.pv-magazine.com/2026/12/28/us-developer-completes-1-3-gw-mammoth-solar-complex/",
+   "title": "US developer completes 1.3 GW Mammoth Solar complex",
+   "source": "pv magazine",
+   "desk": "news",
+   "published": "2026-12-28T12:00:00+00:00",
+   "seen": "2026-12-28T19:03:04+00:00",
+   "cats": [
+    "Applications & Installations",
+    "Agrivoltaics",
+    "Utility-scale"
+   ],
+   "description": "Doral Renewables has completed its four-phase Mammoth Solar project in Indiana, with 1.3 GW of capacity generating enough electricity to power 250,000 homes and supporting agrivoltaics research led by Purdue University.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://www.pv-magazine.com/wp-content/uploads/2026/12/MammothAgrivoltaicsSourceDoralRenewables-1.jpg",
+   "paragraphs": [
+    "Mammoth South is now operational, bringing the 1.3 GW Mammoth Solar complex in Indiana fully online, according to developer Doral Renewables.",
+    "The project broke ground in 2021 and was developed in four phases with Kyuden Energy Partners Corp. (KEPC), a provider of operations and maintenance (O&M), asset management and technical services.",
+    "Construction began in 2022 on the 400 MW Mammoth North, which came online in 2024. Built on 4,500 acres in Starke County, about 20% of the land is used for solar, with the other 80% remaining green and/or used for growing crops.",
+    "Construction of the next three phases, Mammoth South and Mammoth Central I and II, began soon after Mammoth North.",
+    "According to Doral, the project started as a grassroots effort in 2019, culminating in 65 families leasing their land to Doral for the project. Upon decommissioning of the four solar projects, the landowners will receive their land back.",
+    "In 2021, the company executed a long-term power purchase agreement with AEP Energy, a subsidiary of American Electric Power, which is the sole offtaker of Mammoth North and South. Additional offtakers for electricity from Mammoth Central I and II include Bank of America, PNC Bank, CVS Health and Dietz and Watson.",
+    "Agrivoltaics is designed as part of each of the projects as part of a research project led by Purdue University under its Midwest Agrivoltaics for Resilient Communities (MARC) initiative. A demonstration zone is located on the Mammoth sites where crop trials, robotics testing and advanced monitoring will evaluate how agrivoltaics can optimize land use and improve agricultural performance.",
+    "Nextpower is collaborating with the research program by contributing its NX Horizon trackers and proprietary planning software to support agricultural monitoring, performance modeling and resilience testing under challenging weather conditions.",
+    "Under the solar trackers at Mammoth North, the vegetation management team includes more than 2,000 sheep, kunekune pigs, donkeys, alpacas and dogs. The other three projects have livestock grazing but also crop production and pollinator habitat. Doral Renewables reports that these practices are led by local farmers, allowing them to “maximize land use and diversify and expend their revenue stream.”",
+    "Indiana currently has about 7.4 GW of installed solar capacity, receiving nearly 8% of the state’s electricity from the sun, or enough to power nearly 860,000 homes."
+   ],
+   "lede": "Doral Renewables has completed its four-phase Mammoth Solar project in Indiana, with 1.3 GW of capacity generating enough electricity to power 250,000 homes and supporting agrivoltaics research led by Purdue University.",
+   "tags": [
+    "power"
+   ]
+  },
+  {
+   "url": "https://www.pv-magazine.com/2026/12/28/solar-curtailment-in-spain-jumps-130-as-grid-congestion-shifts-south/",
+   "title": "Solar curtailment in Spain jumps 130% as grid congestion shifts south",
+   "source": "pv magazine",
+   "desk": "news",
+   "published": "2026-12-28T11:15:00+00:00",
+   "seen": "2026-12-28T19:03:04+00:00",
+   "cats": [
+    "Markets & Policy",
+    "Curtailment",
+    "Utility-scale"
+   ],
+   "description": "Solar curtailment due to technical grid constraints reached 3.47 TWh in Spain from January to August 2026, up 130% year over year, with Badajoz remaining the main constraint hotspot and Seville emerging as the second-largest.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://www.pv-magazine.com/wp-content/uploads/2026/12/Captura-de-pantalla-2026-12-22-a-las-12.10.20-2048x1883-1.jpeg",
+   "paragraphs": [
+    "Solar power curtailment through downward redispatch due to technical constraints reached 3.47 TWh in Spain from January to August 2026, up 130% from 1.51 TWh in the same period of 2025, according to data from grid operator Red Eléctrica analyzed by Pexapark. The increase is concentrated in the southwest of the country, with Badajoz and Seville emerging as the main constraint hotspots.",
+    "Solar has accounted for around 90% of monthly curtailed energy since May 2025. Until 2024, onshore wind represented most curtailment, but growth in solar generation and grid constraints have shifted the problem toward PV installations.",
+    "Curtailment began increasing again in March 2026 and exceeded the previous summer’s peak in June. July set a new record. Pexapark says the increase is mainly due to a longer period of grid constraints, rather than higher summer peaks. Curtailment volumes in May and June were more than seven times higher than in the same months of 2025, while those in July and August were about 40% higher.",
+    "The geographic distribution has also changed. Badajoz remains the main curtailment hotspot, with a 74% year-over-year increase in July. Extremadura also recorded the highest average curtailment rate among Spain’s autonomous communities in the 12 months through June 2026.",
+    "The second-largest hotspot has shifted from Castilla-La Mancha to Andalusia. Curtailment volumes in Ciudad Real and Toledo fell significantly, while Seville, which was not among the nodes with the highest constraints a year earlier, moved into second place.",
+    "This shift shows that exposure to curtailment increasingly depends on the grid connection node, rather than solely on national electricity market conditions. The movement of the second-largest hotspot in just one year also highlights how quickly grid congestion conditions can change.",
+    "The situation is beginning to affect project financing structures. Pexapark says rising curtailment is influencing power purchase agreement (PPA) structures, while interest is growing in adding battery energy storage systems (BESS) to solar plants to shift some generation that cannot be exported during periods of grid congestion.",
+    "A November analysis by Wood Mackenzie points in the same direction. The consultancy estimates that uncompensated curtailment represented around 4% of available renewable generation in Spain in 2026, although some grid nodes in Extremadura and Murcia already exceeded 25%. It also estimates that grid constraints had cost the renewable energy sector about €140 million in lost revenue.",
+    "Wood Mackenzie expects Spain to add approximately 10 GW of large-scale solar capacity between late 2026 and 2028, putting further pressure on a grid that is already congested. If more than 35 GW of renewable installations capable of providing dynamic voltage control are not adapted to provide the service, the consultancy estimates that curtailment could increase by 18% over the next two years, reaching 6.5 TWh in 2028, compared with 1.3 TWh in 2023.",
+    "In its base-case scenario, however, Wood Mackenzie expects curtailment to stabilize in 2027 and 2028 if the addition of capacity capable of providing dynamic voltage control progresses at the required pace. The consultancy also expects around 10 GW of operational battery storage capacity in Spain by 2030, with a high-case scenario of 20 GW."
+   ],
+   "lede": "Solar curtailment due to technical grid constraints reached 3.47 TWh in Spain from January to August 2026, up 130% year over year, with Badajoz remaining the main constraint hotspot and Seville emerging as the second-largest.",
+   "tags": [
+    "policy",
+    "power"
+   ]
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5zT3l0d3BLWEdZaHV4blBNWE44S0NUNmYtRVdNQVdDZzZHRFI0Umlrb1k3bEhLajFCZHhURXJxamtGUEN3ZEFYbXBzTnF4MUNmTzh6VFloY3JGMDBMLWRCaEFPNExYMW8?oc=5",
+   "title": "Shift Key Classic: The Year China Shocked the World",
+   "source": "Heatmap",
+   "desk": "news",
+   "published": "2026-12-28T10:14:34+00:00",
+   "seen": "2026-12-28T19:03:04+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true,
+   "tags": [
+    "china"
+   ]
+  },
+  {
+   "url": "https://www.pv-magazine.com/2026/12/28/what-happens-when-agrivoltaics-doesnt-work-as-planned/",
+   "title": "What happens when agrivoltaics doesn’t work as planned?",
+   "source": "pv magazine",
+   "desk": "news",
+   "published": "2026-12-28T10:00:00+00:00",
+   "seen": "2026-12-28T19:03:04+00:00",
+   "cats": [
+    "Applications & Installations",
+    "Utility-scale"
+   ],
+   "description": "A 76 MW agrivoltaic plant in northeastern Germany is generating electricity as planned, but technical limitations affecting its solar trackers and delays in introducing poultry farming have complicated agricultural operations. The project highlights the challenges of combining utility-scale solar generation with commercial farming.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://www.pv-magazine.com/wp-content/uploads/2026/09/Vattenfall_Tuetzpatz_Agri-PV_Tracker_Schletter.jpg",
+   "paragraphs": [
+    "Germany’s 76 MW Tützpatz agrivoltaic plant, developed by Swedish energy company Vattenfall in the state of Mecklenburg-Western Pomerania, has encountered difficulties implementing its agricultural activities, despite operating at its full nominal solar capacity.",
+    "The project, inaugurated in September 2025, covers approximately 93 hectares and was designed to combine electricity generation with arable farming and poultry production. However, the agricultural component had not been fully implemented one year after commissioning.",
+    "According to Vattenfall, the problems affect all three sections of the installation, although the underlying causes differ. Two sections, Tützpatz 2 and Tützpatz 3, cover a combined 45.5 hectares and have a total capacity of 32.7 MW. They are equipped with single-axis solar trackers intended to allow agricultural machinery to operate between the module rows.",
+    "However, the trackers cannot be tilted to the angles originally envisaged for agricultural operations, according to Vattenfall spokesperson Maja Schubert. As a result, larger agricultural machinery cannot pass through the installation as planned. The project also initially experienced problems with cables buried at insufficient depths. Vattenfall said these issues have since been resolved.",
+    "The tracking systems were supplied by German mounting-system manufacturer Schletter. The company’s 2V/2P tracker configuration has a maximum rotation range of approximately 70 degrees in either direction. Photographs of the installation suggest that the systems can reach this specified range. This raises questions about whether the limitations stem from the equipment itself or from the requirements established for agricultural machinery during project planning.",
+    "Vattenfall has not provided detailed information about the discrepancy between the tracker movement available and the angles originally agreed upon for farming activities. The company said the limitations do not entirely prevent agricultural use but require substantial modifications to the original concept.",
+    "It is examining whether the trackers’ range of movement can be extended and is discussing alternative long-term agricultural arrangements with the landowner. Schletter declined to comment on technical or contractual details.",
+    "Agricultural activities have also progressed more slowly than expected in the project’s third section. Tützpatz 1 covers approximately 47.5 hectares and features fixed-tilt solar structures designed to accommodate mobile chicken coops.",
+    "The original plan envisaged introducing laying hens beneath the solar modules, with poultry farming eventually expanding to as many as 15,000 birds. However, the introduction of the chickens was delayed, partly because selecting a suitable agricultural partner took longer than expected.",
+    "The proposed mobile coops could accommodate up to 2,500 birds each under conventional farming arrangements or up to 2,000 birds under organic production standards. Vattenfall said the eventual farming model would depend partly on commercial opportunities for marketing eggs and poultry."
+   ],
+   "lede": "A 76 MW agrivoltaic plant in northeastern Germany is generating electricity as planned, but technical limitations affecting its solar trackers and delays in introducing poultry farming have complicated agricultural operations.",
+   "tags": [
+    "power"
+   ]
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPX1pQb2VNRE42RVpOQ0F0a0dTbTZONDJzakFnZTRNMXVsOTMzek80MzhlcjJHa2hpTGhBY1VNNzFHZkdvS09RcC1yellYUlAySzFtTXc4ajhZY3d6VkxTMkY2NXJyc3VvWkZfZnN4OFA4XzBWSzkwQXJHWTBwMXlCSkJyb0dUSjlFdkdKVzZjWTNEUVM3WFV3Mjdpb0thc0JzZWZMZHBjY0JfTFlqS2ZzMHFnNnNNUQ?oc=5",
+   "title": "China Tightens Corporate Payment Controls Following Cyberattacks",
+   "source": "Bloomberg",
+   "desk": "news",
+   "published": "2026-12-28T09:07:24+00:00",
+   "seen": "2026-12-28T19:03:04+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true,
+   "tags": [
+    "china"
+   ]
+  },
+  {
+   "url": "https://www.pv-magazine.com/2026/12/28/italian-researchers-develop-algorithm-to-identify-optimal-members-for-solar-energy-communities/",
+   "title": "Italian researchers develop algorithm to identify optimal members for solar energy communities",
+   "source": "pv magazine",
+   "desk": "news",
+   "published": "2026-12-28T09:00:00+00:00",
+   "seen": "2026-12-28T19:03:04+00:00",
+   "cats": [
+    "Markets & Policy",
+    "Commercial & industrial",
+    "Residential"
+   ],
+   "description": "Researchers at the University of Padua in Italy have developed an optimization algorithm to identify the ideal number and type of consumers for photovoltaic-powered renewable energy communities. In a 1 MW solar simulation, the model selected just five commercial and industrial consumers, achieving a 94% annual energy-sharing rate.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://www.pv-magazine.com/wp-content/uploads/2024/03/Italy.jpg",
+   "paragraphs": [
+    "Researchers at the University of Padua, Italy, have proposed a new approach to designing renewable energy communities (RECs), starting with a given photovoltaic generation capacity and determining the optimal composition of participating consumers.",
+    "The approach is presented in the study “ Optimal aggregation of users to form Energy Communities,” published in Renewable Energy. It uses a two-level evolutionary optimization algorithm to identify the number and type of electricity consumers that can maximize the economic benefits of a solar-powered community.",
+    "The researchers evaluated 50 simulated electricity consumers using demand profiles derived from real-world measurements collected in collaboration with Italian energy technology company Veil Energy.",
+    "For a 1 MW photovoltaic installation, the configuration maximizing the producer’s net present value (NPV) comprised just five consumers: four shopping centers and one small manufacturing facility.",
+    "Under this configuration, shared electricity reached 94% of the installation’s annual photovoltaic generation. The discounted payback period decreased from approximately 11 years without incentives to 6.9 years under the modeled incentive arrangement, while participating consumers achieved electricity bill savings of 7.7%.",
+    "The findings suggest that matching electricity consumption profiles with photovoltaic production may be more important for the economic performance of an energy community than maximizing its membership.",
+    "The initial optimization favored commercial and industrial consumers, whose electricity demand generally aligns more closely with daytime photovoltaic generation.",
+    "“Residential profiles typically have an evening peak and a secondary morning peak,” Enrico Dal Cin, one of the study’s authors, told pv magazine, explaining that household consumption is consequently less aligned with photovoltaic generation.",
+    "However, the original simulation did not account for a specific provision of Italy’s renewable energy community framework concerning the allocation of incentive payments above a 55% threshold.",
+    "Italy is providing financial incentives for electricity shared within CERs. The national framework includes requirements governing the allocation of incentive revenues, which can affect the economic attractiveness of different membership configurations."
+   ],
+   "lede": "Researchers at the University of Padua in Italy have developed an optimization algorithm to identify the ideal number and type of consumers for photovoltaic-powered renewable energy communities.",
+   "tags": [
+    "industry",
+    "policy",
+    "power"
+   ]
+  },
+  {
+   "url": "https://www.pv-magazine.com/2026/12/28/why-less-christmas-snow-doesnt-always-mean-morelight-for-solar-panels/",
+   "title": "Why less Christmas snow doesn’t always mean morelight for solar panels",
+   "source": "pv magazine",
+   "desk": "news",
+   "published": "2026-12-28T08:53:39+00:00",
+   "seen": "2026-12-28T19:03:04+00:00",
+   "cats": [
+    "Markets & Policy",
+    "Opinion",
+    "Utility-scale"
+   ],
+   "description": "In a new weekly update for pv magazine, Solcast, a DNV company, reports that Christmas snow cover is declining unevenly across the Northern Hemisphere, with notable reductions in parts of the US, Europe and Asia. For solar operators, reduced snowfall does not necessarily improve PV generation, as persistent cloud cover, lower ground reflectivity and shifting weather patterns affect irradiance.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://www.pv-magazine.com/wp-content/uploads/2026/12/Screenshot-2026-12-28-102653.png",
+   "paragraphs": [
+    "The Northern Hemisphere’s white Christmas belt is not retreating as a single front. The Solcast team at DNV compared Christmas snow cover in two periods: 1988–2006 and 2007–2025. In the comparison, declines in Christmas Day snow cover stand out in parts of the central and eastern US, southern Sweden and the Baltic states, inland Greece, and along Asia’s southern snow fringe. White Christmases remained common across much of Siberia, Finland and the Canadian Prairies, with little change between the two periods. Beyond snow cover, recurring pressure systems help explain why some regions see persistent cloud at Christmas, while others have clearer skies or are in their wet season. For solar operators, clear summer skies can coincide with lower holiday demand, while passing monsoon clouds can cause rapid swings in irradiance. Along the snow belt’s margins, less snow does not always mean more light reaches the modules.",
+    "Along parts of the southern edge of the Midwest’s snow belt, the share of white Christmases fell from around 60% in 1988–2006 to around 35% in 2007–2025, where here, we have classified a Christmas as white if snow was on the ground at any point from 24 to 26 December.",
+    "December temperatures along the southern edge of the Midwest’s snow belt fluctuate around freezing. Westerly winds can carry mild, moist air inland, bringing rain instead of snow or thawing snow already on the ground. The jet stream helps steer winter storms, so which areas see these mild spells can vary from one December to the next.",
+    "In parts of southern Sweden and the Baltic states, snow cover fell from nearly every Christmas to being present at about half. Across much of neighbouring Norway, the frequency changed little.",
+    "Christmas snow cover changed unevenly across Asia. In northern China and Mongolia, snow was on the ground in about 70% of Christmas periods in 1988–2006, compared with about 45% in 2007–2025. Elsewhere, snow cover was more consistent: about 95% of Christmas periods in southern Russia, and 70% in northern Japan. In southwestern China, around Chongqing, cloud rather than snow is the issue for irradiance: warmer air above cooler air near the ground can trap low cloud and fog, reducing the sunlight that reaches the surface.",
+    "The pressure systems that shape Christmas weather also help determine how much sunlight reaches the ground. Storm tracks associated with the Icelandic Low bring cloud to London, while those associated with the Aleutian Low bring cloud to Seattle and Vancouver. In both regions, cloud reduces irradiance on already short winter days. The Siberian High can bring clear skies despite intense cold, but when Siberian air crosses the Sea of Japan and picks up moisture, it can bring heavy snow to Sapporo. In Darwin, the monsoon trough brings deep cloud and heavy showers. Farther south, sinking air under subtropical high pressure favours clear skies around Perth, Cape Town and Santiago.",
+    "Where commercial and industrial demand falls over Christmas, strong midday irradiance can coincide with lower demand, increasing the risk of negative wholesale prices. On Christmas Day 2025, wholesale spot prices averaged AUD 83.76/MWh in South Australia and AUD 57.77/MWh in Victoria, according to Australian Energy Markey Operator (AEMO) data. In monsoon regions, the challenge is how quickly irradiance changes: passing afternoon storm clouds can cause sharp drops and recoveries that are harder to forecast than sustained low irradiance under winter overcast. Along the winter snow belt’s margins, milder storms can bring rain instead of snow. Less snow can leave PV modules uncovered, but thick storm cloud can still limit incoming irradiance. With less snow on the ground, bifacial modules also receive less reflected light."
+   ],
+   "lede": "In a new weekly update for pv magazine, Solcast, a DNV company, reports that Christmas snow cover is declining unevenly across the Northern Hemisphere, with notable reductions in parts of the US, Europe and Asia.",
+   "tags": [
+    "policy",
+    "power"
+   ]
+  },
+  {
+   "url": "https://www.pv-magazine.com/2026/12/28/south-korea-deploys-11-mw-of-solar-along-highways/",
+   "title": "South Korea deploys 11 MW of solar along highways",
+   "source": "pv magazine",
+   "desk": "news",
+   "published": "2026-12-28T08:35:57+00:00",
+   "seen": "2026-12-28T19:03:04+00:00",
+   "cats": [
+    "Applications & Installations",
+    "Asia-Pacific",
+    "Utility-scale"
+   ],
+   "description": "Korea Southern Power has commissioned 19 solar plants on unused land along highways in three South Korean provinces. The installations feature domestically manufactured solar modules and inverters, with local residents participating in the projects through bond investments.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://www.pv-magazine.com/wp-content/uploads/2026/12/temp_1798096862227100-scaled.jpeg",
+   "paragraphs": [
+    "South Korean utility Korea Southern Power (Kospo) has completed the construction of 11 MW of solar capacity on unused land along the country’s highway network.",
+    "The company said in a press release that the 19 PV installations entered commercial operation on Dec. 24. They include 16 facilities in Anseong and Pyeongtaek, Gyeonggi province, two in Chuncheon and Wonju, Gangwon province, and one in Cheonan, South Chungcheong province.",
+    "The solar arrays occupy highway embankments, enabling the utility to deploy PV capacity without acquiring large tracts of agricultural or undeveloped land.",
+    "Kospo secured the project in November 2022 through a tender launched by state-owned highway operator Korea Expressway Corp. The utility subsequently established a special-purpose vehicle to develop the installations through project financing. It will sell the electricity generated by the arrays under a direct power purchase agreement (PPA).",
+    "The utility sourced all solar modules and inverters from domestic manufacturers. Local residents can participate financially by purchasing bonds and receiving interest payments, according to media outlet The Korea Electric Power News.",
+    "The development of highway solar is particularly relevant in South Korea, where mountainous terrain, high population density, and competition for agricultural land limit the availability of suitable sites for utility-scale PV projects. Using existing transport infrastructure could reduce pressure on farmland and forests while mitigating land acquisition costs and conflicts over land use.",
+    "In April 2021, South Korea’s Ministry of Land, Infrastructure and Transport (MOLIT) unveiled a plan to deploy 243 MW of solar capacity along highways by 2025. The initiative formed part of a broader strategy to make the country’s highway network energy self-sufficient through solar and fuel cell installations.",
+    "The ministry identified highway embankments, interchanges, and noise barriers as potential locations for renewable energy installations. Its national road network development plan envisaged renewable electricity generation covering the power requirements of highway infrastructure, including streetlights, tunnels, and toll stations.",
+    "In February 2022, Korea Hydro and Nuclear Power (KHNP), a subsidiary of Korea Electric Power Corp. (Kepco), signed a memorandum of understanding with Hanmaeum Energy to deploy 100 MW of highway solar capacity. The proposed development comprised three phases and was expected to generate 130 GWh of electricity per year.",
+    "South Korea is also exploring the use of railway infrastructure for solar generation. In October 2026, an international research team identified more than 8.5 MW of potential PV capacity across suitable sections of five surface railway corridors in the country."
+   ],
+   "lede": "Korea Southern Power has commissioned 19 solar plants on unused land along highways in three South Korean provinces.",
+   "tags": [
+    "industry",
+    "power"
+   ]
+  },
+  {
+   "url": "https://www.canarymedia.com/articles/data-centers/americans-soured-on-data-centers",
+   "title": "In 2026, Americans soured on data centers and their energy demands",
+   "source": "Canary Media",
+   "desk": "news",
+   "published": "2026-12-28T08:30:00+00:00",
+   "seen": "2026-12-28T19:03:04+00:00",
+   "description": "Mounting public frustration over pollution and electricity costs is putting pressure on lawmakers to make the AI industry pay its way and use cleaner…",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://img.canarymedia.com/content/uploads/Imperial-California-data-center-protest-Huffaker_GettyImages-2286058558.jpg?auto=compress%2Cformat&crop=focalpoint&fit=crop&fp-x=0.5&fp-y=0.5&h=630&q=82&w=1200&s=5ed5149bc137862561205c7f276c98bb",
+   "lede": "Mounting public frustration over pollution and electricity costs is putting pressure on lawmakers to make the AI industry pay its way and use cleaner…",
+   "tags": [
+    "power"
+   ]
+  },
+  {
+   "url": "https://www.canarymedia.com/articles/balcony-solar/balcony-plug-in-solar-panels-us-states",
+   "title": "Balcony solar took off in the US in 2026. What’s in store for 2027?",
+   "source": "Canary Media",
+   "desk": "news",
+   "published": "2026-12-28T08:30:00+00:00",
+   "seen": "2026-12-28T19:03:04+00:00",
+   "description": "Ten states have legalized plug-in solar panels, though safety certification required in a few states is still pending. Expect more action from lawmakers…",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://img.canarymedia.com/content/uploads/Balcony-solar-metal-railing-peach-wall_AP26351702258139.jpg?auto=compress%2Cformat&crop=focalpoint&fit=crop&fp-x=0.5&fp-y=0.5&h=630&q=82&w=1200&s=8def1468169c317b189c79f484d7c223",
+   "lede": "Ten states have legalized plug-in solar panels, though safety certification required in a few states is still pending. Expect more action from lawmakers…",
+   "tags": [
+    "power",
+    "transport"
+   ]
+  },
   {
    "url": "https://www.pv-magazine.com/2026/12/28/stacking-incentives-could-cut-industrial-flywheel-payback-to-three-years/",
    "title": "Stacking incentives could cut industrial flywheel payback to three years",
@@ -237,6 +836,61 @@
    "tags": [
     "policy",
     "power"
+   ]
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOQllxTVVFcVA0cWs0eFFpSEY2UlhDX0FLMlVYa01tQ2I1R0gwTkMyU3o0WnpodGZucE44QXdTYXJOcjE0UzNHZ1QwNUlCWWRjbnF1RzlveG5JOFhWd1lyZHlJdjlnbTZjM21sSXJlWGhvRlZRVXRTS0ZYMkstMXNTUFRlSlM2M3dpaDdzaFRLZ2lvQmFmZWl1Z0hRbTlSS1RDR2xXNXhwd28zams?oc=5",
+   "title": "Dealmakers will find flimsy allure in vertical M&A",
+   "source": "Breakingviews",
+   "desk": "news",
+   "published": "2026-12-28T07:03:19+00:00",
+   "seen": "2026-12-28T19:03:04+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://www.energymonitor.ai/news/masdar-socar-open-bilasuvar-plant/",
+   "title": "Masdar and SOCAR Green open 445MW Bilasuvar PV plant in Azerbaijan",
+   "source": "Energy Monitor",
+   "desk": "news",
+   "published": "2026-12-28T06:58:41+00:00",
+   "seen": "2026-12-28T19:03:04+00:00",
+   "cats": [
+    "News"
+   ],
+   "description": "Masdar and SOCAR Green have inaugurated the 445MW Bilasuvar solar photovoltaic (PV) plant located in Azerbaijan.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://www.energymonitor.ai/wp-content/uploads/sites/2/2026/12/Bilasuvar-solar-PV-plant.jpg",
+   "paragraphs": [
+    "The project, launched during a formal ceremony attended by Azerbaijan President Ilham Aliyev and senior officials, marks a significant step in the country’s development of renewable energy infrastructure.",
+    "Combine business intelligence and editorial excellence to reach engaged professionals across 36 leading media platforms.",
+    "The Bilasuvar PV plant, a joint initiative between Masdar and SOCAR Green, a subsidiary of SOCAR, strengthens an energy partnership that has continued for more than eight years.",
+    "This latest facility follows the earlier development of the 230MW Garadagh solar PV plant, which was the country’s first foreign investment-based utility-scale solar project.",
+    "According to the companies, once fully operational, the Bilasuvar plant is projected to generate enough electricity to power more than 320,000 homes annually and could help avoid approximately 425,000t of carbon dioxide emissions each year.",
+    "The ceremony was attended by several senior government figures, including Azerbaijan Minister of Energy Parviz Shahbazov and Minister of Economy Mikayil Jabbarov, as well as Mohamed Jameel Al Ramahi, CEO of Masdar, and other officials.",
+    "Al Ramahi said: “At 445MW, Bilasuvar will be the country’s largest solar PV plant, reflecting the ambition of our partnership with SOCAR Green and our confidence in Azerbaijan’s long-term potential.”",
+    "The Bilasuvar solar PV plant is part of a broader 1GW renewable energy portfolio being developed by Masdar and SOCAR Green. This includes the 315MW Neftchala solar PV project and the 200MW Absheron wind power facility.",
+    "Financial closure for the Bilasuvar project was achieved during COP29 in Baku in November 2024. Funding was provided by the Asian Development Bank (ADB), the European Bank for Reconstruction and Development (EBRD), and the Asian Infrastructure Investment Bank (AIIB)."
+   ],
+   "lede": "Masdar and SOCAR Green have inaugurated the 445MW Bilasuvar solar photovoltaic (PV) plant located in Azerbaijan.",
+   "tags": [
+    "power"
+   ]
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOQnZWckFER0FXMVZOTXdUb3F0U3RCRU45clJMNDJQNWJKVWZYd0VXWXh5SWNYMEFIWU95RTJwOEYyQmJOaV9Gal9raDdlMjlpNjl6VVU5MENZeXAtMVJERDN3NnZIaHZIUHZIY1pQdElZUzQ5aWJMQlRLWHJHbXVraWNTVS1GUFU1bWJnZDZRMGRqMXJYV1NSN3NQN2pnWFVpYXdBc0p5eVhnUlBCdFpj?oc=5",
+   "title": "Grains Plunge as US Chip Curbs Risk China Trade Retaliation",
+   "source": "Bloomberg",
+   "desk": "news",
+   "published": "2026-12-28T05:14:00+00:00",
+   "seen": "2026-12-28T19:03:04+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true,
+   "tags": [
+    "china"
    ]
   },
   {
@@ -3682,6 +4336,17 @@
    "fetched": true,
    "image": "https://electrek.co/wp-content/uploads/sites/3/2026/12/GM-OnStar-AI-Assistant.jpeg?quality=82&strip=all&resize=1200,628",
    "lede": "General Motors is giving drivers another reason to talk to their cars. Its new AI-powered OnStar Assistant is now rolling..."
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQaXdQOG5lNTZvSDdSUGJqbW1IaW1sN3pjN0FzRFFTcklubWE5NVpZMDQxel9fQUR0NGVSeVJhbzA0QkNYZWhCUXRMUWpILW5Oa3FkbWpsazZNb3lPNU1oU21qZHlZdnVPLVlBcElPZGVWN082ZFR3b0hWQTFmMnVyMWhibHFLN1JMN0F0akVzNllEUWR3Y2laaHBieXBNQTNDT19zVmJIcF9FM3ZzNlJQc1VR?oc=5",
+   "title": "Venezuela Grants Shell Exploration License for Offshore Field",
+   "source": "Bloomberg",
+   "desk": "news",
+   "published": "2026-12-22T21:59:22+00:00",
+   "seen": "2026-12-28T19:03:04+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
   },
   {
    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBEY2ZUa3cxSnNtNElNc2xyS3ZPTHpCZldwRVY2X2tDOWZUNnlQT3AyeWVoYzNvY1FoVHF0eXBCU3J4SGYwbVNQaUdmUjkwVWZqMk5vN0lmZUlKS0FXTjNF?oc=5",
@@ -9362,464 +10027,6 @@
    "via_google": true,
    "ftries": 1,
    "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOWEU4TnoyN3JKSUtfdkNRZEZNbi0yWmJfVXlmcmptTmwwUlctc280QzhQVExwQ2NBQjFRNTA4UDhIYXZTTkFGb1c3eExKRm15c3E3Vmw2X3dsS2RXN0hsUHpxS3F3WFdwSVlrWUQyc3VRcHhOMlhsS2RBRGRSbXM1bFY1ZEs?oc=5",
-   "title": "Italy’s stance on climate reforms may risk EU budget talks, Sweden warns",
-   "source": "Financial Times",
-   "desk": "news",
-   "published": "2026-12-18T06:02:07+00:00",
-   "seen": "2026-12-19T02:13:38+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true,
-   "tags": [
-    "policy"
-   ]
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOZk9FV3FqejVMQ0tlazRIVEdhVGtaaVg1V2pQdTd2NHZtdHF4NTUyd0xyc0dTdmN4UHowd1lna2JTamg1aWw4VDJzT1VnUzVLT2ZYVlFneHhVd3o2aXBPS0U4alVBWnRNQ2kxR0xEckpEdTRyRlpOWFZZMjVyQW80ZnVhT3lVQlRzZzVJQVBPOG1VbVk0UmkyN2ZtcU11alJTMjZja1dGSlI2QTIyS3N3QmM3NGQ?oc=5",
-   "title": "Jaguar Land Rover Goes to Court to Block BYD’s Ti7 in Australia",
-   "source": "Bloomberg",
-   "desk": "news",
-   "published": "2026-12-18T05:55:00+00:00",
-   "seen": "2026-12-18T22:49:37+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true,
-   "tags": [
-    "china",
-    "transport"
-   ]
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxONmhrejZEcXlYTjZtaERUeXVwNzJpRjcyT0RoUk03OWxGb1VUbGVDMnEzcmtONU5ZUlNnWDRhZjZlUjRLUXh6b0FSWjlMVUZ0VnpzUXNvNlZUT2F4SXBzRWtaZW1faVlLaHlkQnQya1JzX3kwUXI5TVNpZ1ZLbWl6Mk9NNFA?oc=5",
-   "title": "Transcript: How China is winning the car wars. With Michael Dunne",
-   "source": "Financial Times",
-   "desk": "news",
-   "published": "2026-12-18T05:17:39+00:00",
-   "seen": "2026-12-20T22:25:37+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true,
-   "tags": [
-    "china"
-   ]
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOTVNlM0QzWkxVWjdJa3hkdFF0aXNaMUdnVm1Ldi1xV0NtenZtZGF4aHloNFl5dUVZZXB4UVh6akJ4bU9ZSzNBbkM2SFQwd3kxY1d0aDhhLXhtNUVZbHNvaUhKNTdKeDYxR2hGZW1jemMzQ1FaVHg0OUIyOGZLNGVLQlZrd0Y?oc=5",
-   "title": "Andy Burnham joins the ‘shoot-for-the-stars’ club",
-   "source": "Financial Times",
-   "desk": "news",
-   "published": "2026-12-18T05:02:31+00:00",
-   "seen": "2026-12-20T00:59:46+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxONW5kYlNGTlVwY09mTm5hSEE0Q05ERXlhV0ZJaHdVSmdFSWhjQXN3SmZTakVNVngwdU5mU2hxeng0dG1WZHVLNUg1TVRDSlNJaTFKTnpLWXQzMWh1TTJ1NGdQSGRSQ0g1Q2NFU3JMaGJhSHR6V2VTQTFXT0xXbHp1WTEtd0E?oc=5",
-   "title": "Why the world should hope for a ‘Goldilocks’ AI scare",
-   "source": "Financial Times",
-   "desk": "news",
-   "published": "2026-12-18T05:01:35+00:00",
-   "seen": "2026-12-19T14:13:35+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNbkJITU8taTU4UnZ4eGZ5Ry1odWNyem5lcWtfakRqVktsREI5dW1CSThQTm4yanVkWGtfRzFPTWpZVER5R2M3NUpWV3VoSG9qZk9QaU5jQ1BZUWxZNlRtajFuUVJsRF9VSlRIWTNHOHZKQmF6MHlJbmtmamdWTjFpLXdVOF8?oc=5",
-   "title": "How China is winning the car wars. With Michael Dunne",
-   "source": "Financial Times",
-   "desk": "news",
-   "published": "2026-12-18T05:00:00+00:00",
-   "seen": "2026-12-22T08:56:22+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true,
-   "tags": [
-    "china"
-   ]
-  },
-  {
-   "url": "https://www.pv-magazine.com/2026/12/18/recovery-remains-elusive/",
-   "title": "Recovery remains elusive",
-   "source": "pv magazine",
-   "desk": "news",
-   "published": "2026-12-18T05:00:00+00:00",
-   "seen": "2026-12-18T06:38:05+00:00",
-   "cats": [
-    "Markets & Policy",
-    "polysilicon",
-    "United States",
-    "Utility-scale"
-   ],
-   "description": "Polysilicon prices in China remain stable. OPIS’ China Mono Premium assessment, covering polysilicon used in n-type ingot production, stood at CNY 38.786 ($5.82)/kg, or $0.081/W, on Nov. 10, unchanged for six consecutive weeks. Manufacturers maintained...",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://www.pv-magazine.com/wp-content/uploads/2026/12/23640-pdf.jpg",
-   "lede": "Polysilicon prices in China remain stable. OPIS’ China Mono Premium assessment, covering polysilicon used in n-type ingot production, stood at CNY 38.786 ($5.82)/kg, or $0.081/W, on Nov. 10, unchanged for six consecutive weeks.",
-   "tags": [
-    "china",
-    "industry",
-    "policy",
-    "power"
-   ]
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQRHQtaXh2LXlZOUxRNUxRUHhaUjVpTjU4a1loWGU3dFZ3R1JOR3JCRHlUMExEM0hCRFR2VDQxeFZUYTFMVUt6Z28zcDRISkI4RjFLcGRJcmFWSTJBSVdPQWQtS0N4dmE3MjF5NXdycWdZMHpTaWl0eHE0bzdZQ1V2U0ROcFZBamZkenJZX2IyZ3Izd1F2cE1pSTVYeTBwWlFKdmRMOUYtdFZDOTdTbk9RRw?oc=5",
-   "title": "South Korea approves $7.6 billion for US investment project in Texas",
-   "source": "Reuters",
-   "desk": "news",
-   "published": "2026-12-18T02:40:12+00:00",
-   "seen": "2026-12-18T13:54:47+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQbzZTaXEtakk4NFR3eDYyRk1NN2JIdlItd2pIOHIxTnk0dXNfQnFOZTNSVkprRlUxcHpXWUd6V1o4UUwyQ1ZnY2xjeU9xb3dCQ1VBVW9jaVNuQTlsNHNOSTZUNmpKNEdvMXdTYm1XVVFrTDJTQnhaSUppUHZ4OGtlUTdMajVXdXdSakFiT0RJc3U0NHVELWdTU0F5TUdDQXlLYVN5TUlzTnFMTl8wdWVtQQ?oc=5",
-   "title": "Japan’s Tax Reforms Offer Glimpse Into Takaichi’s Challenges",
-   "source": "Bloomberg",
-   "desk": "news",
-   "published": "2026-12-18T02:26:00+00:00",
-   "seen": "2026-12-20T06:22:16+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiP0FVX3lxTFB0WkN4V0EyQVlleE9RZk1rRVV3MzRhdEoxU1ZKOS03bThjUlNrR3ZGanhKb2FpSlRMQmFJTlNucw?oc=5",
-   "title": "- Heatmap News",
-   "source": "Heatmap",
-   "desk": "news",
-   "published": "2026-12-18T00:00:51+00:00",
-   "seen": "2026-12-18T13:54:47+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQRWpQcmRlaXl2RUJlVDBBYUs1bmozbWd5VExaQTY5SWhkSG1YWFZzZzRYcjdjczIxcEtvdm9CV1Jjb2xucVg1QmMzQWJtamFLY25sNEdmSXFTZm5LdThLZ2Q5MFRMNXFfSktRUVBTanVacXJnanpwNlc2dVZiNW42dXdjS0dyNkpmNkRtYWNFby1oY3NQZmN4bDNLMXpHUEtNZlFZS2xR?oc=5",
-   "title": "Singapore Wants Me to Have a Baby. I’m Still Doing the Math",
-   "source": "Bloomberg",
-   "desk": "news",
-   "published": "2026-12-18T00:00:00+00:00",
-   "seen": "2026-12-21T02:08:02+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://electrek.co/2026/12/17/colorado-is-offering-up-to-7500-off-a-new-ev-but-theres-a-catch/",
-   "title": "Colorado is offering up to $7,500 off a new EV",
-   "source": "Electrek",
-   "desk": "news",
-   "published": "2026-12-17T23:36:18+00:00",
-   "seen": "2026-12-18T00:44:06+00:00",
-   "cats": [
-    "News"
-   ],
-   "description": "Colorado's new $3,000 EV rebate and bigger state tax credits could save buyers up to $7,500 on a new EV in 2027.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://electrek.co/wp-content/uploads/sites/3/2026/12/Top-10-EV-price-drops-tax-credit.jpeg?quality=82&strip=all&resize=1200,628",
-   "lede": "Colorado's new $3,000 EV rebate and bigger state tax credits could save buyers up to $7,500 on a new EV in 2027.",
-   "tags": [
-    "policy",
-    "transport"
-   ]
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQZFQ1X0lVM0hhQ196Y2xWVHlVbHNOdFByTTJ1YzY3Z0dUYUluaDlnLUxRcnZ1MmpYQmkxOWR5bVoxbmxsRHo5UEJibDJIS1ZGd2lxMkprVnNBek1SOTNPWEZQY1JKUU9TNjNQcGVtd09HZzcySEdrUlM4VFUtRnVnSWNoUGFSVkpKQW1zZUhCMzZQVVRNZGJGZ2NpTQ?oc=5",
-   "title": "US House votes to approve Chinese car ban, sends to Trump",
-   "source": "Reuters",
-   "desk": "news",
-   "published": "2026-12-17T23:23:27+00:00",
-   "seen": "2026-12-18T00:44:06+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true,
-   "tags": [
-    "china",
-    "policy"
-   ]
-  },
-  {
-   "url": "https://electrek.co/2026/12/17/30000-ev-offers-most-value/",
-   "title": "Which $30,000 EV offers the most value?",
-   "source": "Electrek",
-   "desk": "news",
-   "published": "2026-12-17T22:52:00+00:00",
-   "seen": "2026-12-18T00:44:06+00:00",
-   "cats": [
-    "News"
-   ],
-   "description": "You don’t have to spend a fortune to get a good electric car anymore. The Kia EV3, Chevy Bolt, and...",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://electrek.co/wp-content/uploads/sites/3/2026/12/Best-30000-EV-value.jpeg?quality=82&strip=all&resize=1200,628",
-   "lede": "You don’t have to spend a fortune to get a good electric car anymore. The Kia EV3, Chevy Bolt, and...",
-   "tags": [
-    "transport"
-   ]
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1FajAwTmI4b3JSdktmYjNNSTZ4MlNpeGpqcEM4NTc5YUhMcjNjN1VvWUFDRXUzY1V3eFEwNHY3LWxlT2Q3ZTZFcXhQTWxCN2hHSlpHTXZvYS1EZkNCWjlHZ1Y4eEVjWjRqeklUcnpoVU5TaHg1X0ZFM0xXWQ?oc=5",
-   "title": "How Well-Meaning Reformers ‘Accidentally Broke’ the U.S. Government",
-   "source": "Heatmap",
-   "desk": "news",
-   "published": "2026-12-17T22:34:50+00:00",
-   "seen": "2026-12-18T13:54:47+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true,
-   "tags": [
-    "policy"
-   ]
-  },
-  {
-   "url": "https://electrek.co/2026/12/17/bmws-new-ix4-400-miles-range-almost-here-images/",
-   "title": "BMW’s new iX4 promises 400+ miles of range, and it’s almost here [Images]",
-   "source": "Electrek",
-   "desk": "news",
-   "published": "2026-12-17T22:12:28+00:00",
-   "seen": "2026-12-18T00:44:06+00:00",
-   "cats": [
-    "News"
-   ],
-   "description": "BMW’s new iX4 is getting closer to hitting the road, with new images showing the electric SUV coupe arriving at...",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://electrek.co/wp-content/uploads/sites/3/2026/12/BMW-iX4-spotted-deliveries.jpeg?quality=82&strip=all&resize=1200,628",
-   "lede": "BMW’s new iX4 is getting closer to hitting the road, with new images showing the electric SUV coupe arriving at..."
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQeF9PeTdobVBPZFd5TU5jT1Y5U2t4c1NKeXRhV2Y3N2VNTXRlay1EaEJPNFlrT0E3MERHeGEweHFCVUdxbjgyTW1CanVhTmJvNnptTWJrNEpXRHROcldNQV9SbmEzQTRxZXZOQV9OMlpqalJzRTJJTzFkdDVCUlNEc0JTQzJnVlpyTEYxbTlOYWRtR2FsNU1CaDlSaw?oc=5",
-   "title": "Toyota Turns to China for Lessons in Building Cars Faster and Cheaper",
-   "source": "Bloomberg",
-   "desk": "news",
-   "published": "2026-12-17T22:00:18+00:00",
-   "seen": "2026-12-18T18:56:49+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true,
-   "tags": [
-    "china"
-   ]
-  },
-  {
-   "url": "https://www.canarymedia.com/articles/carbon-capture/nations-first-carbon-capture-plant-backlash",
-   "title": "Nation’s first carbon-capture gas plant sparks backlash in Illinois",
-   "source": "Canary Media",
-   "desk": "news",
-   "published": "2026-12-17T22:00:00+00:00",
-   "seen": "2026-12-18T00:44:06+00:00",
-   "description": "The Google-backed, 400-MW gas-fired facility is now under construction at an ADM site in central Illinois. Locals aren’t happy about the novel…",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://img.canarymedia.com/content/uploads/Decatur-ADM_GettyImages-2226885457.jpg?auto=compress%2Cformat&crop=focalpoint&fit=crop&fp-x=0.5&fp-y=0.5&h=630&q=82&w=1200&s=3f96e822c61670e14db26b48ef62ac97",
-   "paragraphs": [
-    "Construction started last week on the nation’s first natural gas power plant that aims to capture and sequester its carbon dioxide emissions.",
-    "It’s in the central Illinois city of Decatur, on the site of a massive Archer Daniels Midland ( ADM) ethanol and corn products plant where the agribusiness giant is already capturing and storing CO 2 in the region’s underlying sandstone. ADM will expand its existing project to inject carbon from the new 400 -megawatt power plant, known as the Broadwing Energy Center.",
-    "The gas plant will power Google data centers and send steam and some electricity to ADM. It’s among a number of sites nationwide where data center companies are banking on carbon capture and storage ( CCS) to radically reduce emissions from large-scale fossil-fueled electricity generation. Google claims the Broadwing plant will capture and permanently store at least 90 % of the associated emissions.",
-    "But Decatur locals are furious. The proposal combines two concepts highly unpopular in Illinois as elsewhere: data centers and carbon sequestration.",
-    "Residents worry about danger from CO 2 leaks underground and the contamination of Lake Decatur, which provides the city’s drinking water.",
-    "They — and state environmental leaders — also argue that a new gas plant is contrary to Illinois’ mandate of 100 % clean electricity generation by 2045, especially given uncertainty around CCS itself. The technology has been deployed at just a handful of power plants worldwide, and the only one to use it in the U.S., the coal-fired Petra Nova plant in Texas, has been plagued by operational problems.",
-    "For months, state lawmakers have been considering a bill that would mandate data centers bring their own energy. The Illinois POWER Act failed to pass in a veto session that wrapped up in early December but is likely to be raised again in the state’s lame-duck session in early January.",
-    "“ There’s agreement across stakeholders that data centers should have to bring their own energy. It’s now a question of what energy they should be bringing,” said Hannah Flath, director of communications and campaigns for the Illinois Environmental Council. She argues that the Decatur plant should not be built until a law is passed. ​ “ We shouldn’t be making any of these deals right now since we don’t have any statewide regulation in place. We don’t have a plan to protect our community.”",
-    "Decatur locals have mixed feelings about the ADM plant, which opened in 1939 and is the company’s largest in North America. It is one of the last major employers and economic engines in a city that industry has largely abandoned — but its carbon-capture efforts have won it few admirers.",
-    "ADM started an experimental CCS program more than a decade ago. Under former President Barack Obama, the U.S. Department of Energy funded ADM’s efforts as well as a national carbon sequestration research center at Richland Community College in Decatur."
-   ],
-   "lede": "Construction started last week on the nation’s first natural gas power plant that aims to capture and sequester its carbon dioxide emissions.",
-   "tags": [
-    "power"
-   ]
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPYWNMRG50LTZ1Tm1yRGgtZGJiOHNkbFZGUWlKZHViMGRPOUI3M2NtanNtdFhabVZ0bVNOaEFHRnJ4c3Y2bWE0LV9MZ3ppZHRocmZGcU1JeUFiYnZVUHNWR3RHOXlvZ2RMcHppTGxjN2lVaW5DelU1ZXZWTE94Q3NuWWZGOWg3MnprOHh4czVITEdTREg3N2tkR2RBZ2FvWDFjOExDeUNhM3UzY1FXNWhnek1qTGVnY05sVExYVWlB?oc=5",
-   "title": "EXCLUSIVE: US Energy Dept proposes phasing out nuclear worker radiation protection rule",
-   "source": "Reuters",
-   "desk": "news",
-   "published": "2026-12-17T21:53:00+00:00",
-   "seen": "2026-12-20T00:59:46+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true,
-   "tags": [
-    "power"
-   ]
-  },
-  {
-   "url": "https://electrek.co/2026/12/17/wawa-now-offers-ev-charging-at-1-in-4-stores/",
-   "title": "Wawa now offers EV charging at 1 in 4 stores",
-   "source": "Electrek",
-   "desk": "news",
-   "published": "2026-12-17T21:38:03+00:00",
-   "seen": "2026-12-18T00:44:06+00:00",
-   "cats": [
-    "News"
-   ],
-   "description": "Wawa now offers EV charging at more than 300 stores, with over 2,900 DC fast-charging stalls and 32 million charging sessions.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://electrek.co/wp-content/uploads/sites/3/2026/12/IONNA-Wawa-Chadds-Ford-PA.jpg?quality=82&strip=all&resize=1200,628",
-   "lede": "Wawa now offers EV charging at more than 300 stores, with over 2,900 DC fast-charging stalls and 32 million charging sessions.",
-   "tags": [
-    "transport"
-   ]
-  },
-  {
-   "url": "https://electrek.co/2026/12/17/chevy-gmc-cadillac-ev-drivers-gain-access-to-another-900-fast-chargers/",
-   "title": "Chevy, GMC, and Cadillac EV drivers gain access to another 900 fast chargers",
-   "source": "Electrek",
-   "desk": "news",
-   "published": "2026-12-17T21:08:11+00:00",
-   "seen": "2026-12-17T21:15:06+00:00",
-   "cats": [
-    "News"
-   ],
-   "description": "GM is making it easier for Chevrolet, GMC, and Cadillac EV drivers to find and use public DC fast-charging sites...",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://electrek.co/wp-content/uploads/sites/3/2026/12/GM-Red-E-fast-chargers.jpeg?quality=82&strip=all&resize=1200,628",
-   "lede": "GM is making it easier for Chevrolet, GMC, and Cadillac EV drivers to find and use public DC fast-charging sites...",
-   "tags": [
-    "transport"
-   ]
-  },
-  {
-   "url": "https://electrek.co/2026/12/17/volvo-charging-ev-at-home-cheaper-with-cash-back/",
-   "title": "Volvo wants to make charging your EV at home cheaper, with cash back",
-   "source": "Electrek",
-   "desk": "news",
-   "published": "2026-12-17T20:04:09+00:00",
-   "seen": "2026-12-17T21:15:06+00:00",
-   "cats": [
-    "News"
-   ],
-   "description": "Volvo wants to make charging your EV or PHEV at home more affordable by offering drivers cashback for plugging in....",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://electrek.co/wp-content/uploads/sites/3/2026/12/Volvo-home-EV-charging-cheaper.jpeg?quality=82&strip=all&resize=1200,628",
-   "lede": "Volvo wants to make charging your EV or PHEV at home more affordable by offering drivers cashback for plugging in....",
-   "tags": [
-    "transport"
-   ]
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQNm12dHNGQVNVNzVWTms5SXJsdXFzQko4ajJXb09rbFRpd2V5bVpLeFFrLXVtYmFIakR2M2xqcGRmRTVDRGs1Y2JaUUVRRWxzcjduQXRsWHExVUtyQ3NLTVAzNHROYVZMVGwzcTNGSHllMDl2WlZvbXJ1blVtQzhmZzJEb05DSkZxd1JiNmZ5M2pUNGJvVmRCQm5WOXItS3hGS2ln?oc=5",
-   "title": "Ban on Chinese cars makes US auto market envy of the world",
-   "source": "Reuters",
-   "desk": "news",
-   "published": "2026-12-17T19:46:00+00:00",
-   "seen": "2026-12-21T08:57:16+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true,
-   "tags": [
-    "china",
-    "transport"
-   ]
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNR1lCMERDOEFnancwYjV4YmVhWEJBRU9hZ2NPRkV1b01majI2NEJoZ1ptU3d0TlhhX1VtcVhEMVlsbTU4QzhyUm12S2pjTDE0M3pNY1ZEOEJ0cGExeVY1TzdiNDJsMEhYOHkwaXM0UEQyWGVyYmFjaU9WSEhUMFcwV2dRVVhGcUFQUGZncjhtcTBnY0d5b3k3am8xNHBpZFp6bDMwSENOX2hiN0FiVVVoMWJ5TlBHRjQtRE9OeGRR?oc=5",
-   "title": "British Columbia Explores Adding More Gas to Grid in Pro-Industry Push",
-   "source": "Bloomberg",
-   "desk": "news",
-   "published": "2026-12-17T19:35:52+00:00",
-   "seen": "2026-12-19T14:13:35+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true,
-   "tags": [
-    "power"
-   ]
-  },
-  {
-   "url": "https://electrek.co/2026/12/17/tesla-robotaxi-zero-injuries-waymo-safety-data/",
-   "title": "Tesla claims zero Robotaxi injuries, but Waymo’s rules would count two",
-   "source": "Electrek",
-   "desk": "news",
-   "published": "2026-12-17T19:27:56+00:00",
-   "seen": "2026-12-17T21:15:06+00:00",
-   "cats": [
-    "News",
-    "NHTSA",
-    "robotaxi",
-    "Tesla",
-    "Tesla Robotaxi",
-    "Waymo"
-   ],
-   "description": "Tesla claims zero Robotaxi injuries over 3.1 million miles. Counted by Waymo's rules, it's two, and a Robotaxi airbag has deployed since.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://electrek.co/wp-content/uploads/sites/3/2026/12/tesla-cybercab-waymo-ojai-robotaxi-safety.jpg?quality=82&strip=all&resize=1200,628",
-   "lede": "Tesla claims zero Robotaxi injuries over 3.1 million miles. Counted by Waymo's rules, it's two, and a Robotaxi airbag has deployed since.",
-   "tags": [
-    "transport"
-   ]
-  },
-  {
-   "url": "https://electrek.co/2026/12/17/yozma-launches-in-11-pro-electric-dirt-bike/",
-   "title": "Yozma launches IN 11 Pro e-dirt bike + $395 exclusive savings, Bluetti 1,005Wh Elite 100 Mini power station hits new $379 low, more",
-   "source": "Electrek",
-   "desk": "news",
-   "published": "2026-12-17T19:00:00+00:00",
-   "seen": "2026-12-17T21:15:06+00:00",
-   "cats": [
-    "News"
-   ],
-   "description": "Leading out deals today is the exclusive pre-order launch deal for Yozma’s new IN 11 Pro Stunt-Ready Electric Dirt Bike...",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://electrek.co/wp-content/uploads/sites/3/2026/12/Yozma-Bluetti-EcoFlow-Worx-GDs-FI.jpg?quality=82&strip=all&resize=1200,628",
-   "lede": "Leading out deals today is the exclusive pre-order launch deal for Yozma’s new IN 11 Pro Stunt-Ready Electric Dirt Bike..."
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBsamZadVV6cDNJTUVVNjJVX3ZsbTZGbEVmb182WnVwTXBjQTItdEV5VE42RkZuOWM0T0lQMTIzb2JmTU1YN21VejJ0YmIyQVgyY0kwU2c4c2RPRHNhYjdpM051aU02bnkt?oc=5",
-   "title": "How El Niño Is Already Showing Up in Electricity Bills",
-   "source": "Heatmap",
-   "desk": "news",
-   "published": "2026-12-17T18:49:48+00:00",
-   "seen": "2026-12-17T21:15:06+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true,
-   "tags": [
-    "power"
-   ]
-  },
-  {
-   "url": "https://electrek.co/2026/12/17/audis-next-suv-scout-dna/",
-   "title": "Audi’s next SUV will have Scout DNA",
-   "source": "Electrek",
-   "desk": "news",
-   "published": "2026-12-17T18:22:54+00:00",
-   "seen": "2026-12-17T21:15:06+00:00",
-   "cats": [
-    "News"
-   ],
-   "description": "The upcoming SUV will combine Audi’s premium design and tech with the rugged, go-anywhere capability Scout is building its name...",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://electrek.co/wp-content/uploads/sites/3/2026/12/Audi-off-road-SUV-US-1.jpeg?quality=82&strip=all&resize=1200,628",
-   "lede": "The upcoming SUV will combine Audi’s premium design and tech with the rugged, go-anywhere capability Scout is building its name..."
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNOGhpdE1GcFFDMjBSemNBZnJjcndSRlBlNGpuVkhnaHhFWFdjZnZRTVNialg0WmI3NVN4ZWFjYXFldGR1dHBIZFlUdzF3bmlLN29LU0tDZHBWUGIyZXd0M3NxR1dieFROWGNrTGd5UW1QclpqRV9wNEFNQUc0UmVURkJJeWlURFMtMUlmM3VB?oc=5",
-   "title": "Why China’s SAIC Should Dump GM",
-   "source": "Bloomberg",
-   "desk": "news",
-   "published": "2026-12-17T18:00:18+00:00",
-   "seen": "2026-12-20T18:24:52+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true,
-   "tags": [
-    "china"
-   ]
   }
  ],
  "dropped": []
