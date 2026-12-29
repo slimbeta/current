@@ -1,10 +1,22 @@
 {
- "updated": "2026-12-29T02:25:10+00:00",
+ "updated": "2026-12-29T11:00:16+00:00",
  "briefing": {
-  "headline": "AI’s power demand, solar and the grid",
-  "period": "Dec 22–28",
-  "made": "2026-12-28T19:03:04+00:00",
+  "headline": "Solar, the grid and AI’s power demand",
+  "period": "Dec 23–29",
+  "made": "2026-12-29T11:00:16+00:00",
   "bullets": [
+   {
+    "text": "UK solar broke new records in 2026 as government auctions secured 4.9 GW of capacity, rooftop installations surged and balcony PV became legal across Great Britain.",
+    "source": "pv magazine",
+    "url": "https://www.pv-magazine.com/2026/12/29/solar-yearbook-2026-uk-solar-breaks-records-as-balcony-pv-opens-new-market/",
+    "theme": "solar"
+   },
+   {
+    "text": "Inch Cape offshore wind farm has delivered electricity to the UK national grid for the first time, marking a key step for the project.",
+    "source": "Energy Monitor",
+    "url": "https://www.energymonitor.ai/news/inch-cape-offshore-wind-farm-first-power/",
+    "theme": "the grid"
+   },
    {
     "text": "How policymakers can prevent behind-the-meter gas generation from undermining climate progress.",
     "source": "Latitude Media",
@@ -12,38 +24,408 @@
     "theme": "AI’s power demand"
    },
    {
-    "text": "A model pairing rooftop PV with e-bikes and scooters could extend 15-minute city reach in 52 major cities worldwide, say researchers in China and Japan.",
-    "source": "pv magazine",
-    "url": "https://www.pv-magazine.com/2026/12/28/solar-powered-e-bikes-could-expand-15-minute-city-range-by-157-to-242/",
-    "theme": "solar"
-   },
-   {
-    "text": "Hornsea 3 is sending power to the UK grid for the first time and will generate enough electricity for more than 3.3 million homes.",
+    "text": "Companies announced $57.7 billion of investment in new US clean energy projects through September – 80% more than in all of 2025.",
     "source": "Electrek",
-    "url": "https://electrek.co/2026/12/26/the-worlds-largest-offshore-wind-farm-just-generated-its-first-power/",
-    "theme": "the grid"
-   },
-   {
-    "text": "Restricting the use of foreign-made grid equipment could delay critical energy projects and drive power costs even higher, writes Andy Klump, executive in residence at Engine Ventures.",
-    "source": "Utility Dive",
-    "url": "https://www.utilitydive.com/news/one-step-forward-two-steps-back-faster-permitting-with-no-hardware-doesn/886011/",
+    "url": "https://electrek.co/2026/12/22/us-clean-energy-investment-plans-blew-past-2025s-total-in-just-9-months/",
     "theme": "clean-energy finance"
-   },
-   {
-    "text": "Petrobras has partnered with EDF power solutions to construct a 167.4MW wind power plant in the state of Bahia, with commissioning targeted for 2029.",
-    "source": "Energy Monitor",
-    "url": "https://www.energymonitor.ai/news/petrobras-edf-167-4mw-wind-farm-bahia/",
-    "theme": "wind"
    },
    {
     "text": "Stephan Rohr, Founder and Co-CEO of TWAICE, discusses how the industry's approach to battery analytics is changing, as part of our annual Year in Review series.",
     "source": "Energy-Storage.news",
     "url": "https://www.energy-storage.news/year-in-review-twaice-on-the-bess-industrys-shifting-approach-to-battery-analytics/",
     "theme": "battery storage"
+   },
+   {
+    "text": "Chinese solar glass manufacturer Flat Glass has announced plans to build a solar glass manufacturing facility in Oman’s Duqm Special Economic Zone.",
+    "source": "pv magazine",
+    "url": "https://www.pv-magazine.com/2026/12/29/flat-glass-plans-solar-glass-factory-in-oman/",
+    "theme": "China"
    }
   ]
  },
  "articles": [
+  {
+   "url": "https://www.pv-magazine.com/2026/12/29/german-researchers-propose-new-designs-for-more-sustainable-repairable-solar-modules/",
+   "title": "German researchers propose new designs for more sustainable, repairable solar modules",
+   "source": "pv magazine",
+   "desk": "news",
+   "published": "2026-12-29T10:15:00+00:00",
+   "seen": "2026-12-29T11:00:16+00:00",
+   "cats": [
+    "Research & Development",
+    "Modules"
+   ],
+   "description": "Researchers at TH Köln have identified ways to improve the sustainability and repairability of solar modules, including thinner glass, alternative encapsulation materials and junction boxes designed to allow component replacement. The findings also suggest that existing testing standards may need to be adapted for new module materials.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://www.pv-magazine.com/wp-content/uploads/2026/12/TH_Koeln_nachhaltige_Module_Reycling_2.jpg",
+   "paragraphs": [
+    "Researchers at Germany’s TH Köln University of Applied Sciences have developed proposals for reducing the environmental impact of solar modules and making them easier to repair and recycle.",
+    "The work forms part of the GreenSolarModules collaborative research project, coordinated by the Fraunhofer Institute for Solar Energy Systems (Fraunhofer ISE). The Cologne Institute for Renewable Energy (CIRE), other research institutes and industry partners investigated ways to reduce material and energy consumption during manufacturing, avoid environmentally harmful substances, improve recyclability and increase energy yield.",
+    "The researchers focused initially on three components: solar glass, polymer films and potting compounds used to insulate electrical components. Tests involving particularly thin solar glass, which requires comparatively little energy to manufacture, revealed limitations in existing testing standards.",
+    "Oliver Pfeiffer, a research associate at CIRE, said the test procedures specified in current standards could not be applied to particularly thin glass and should therefore be adapted.",
+    "The researchers also found that solar glass could achieve the required light transmission without using antimony, a toxic metal commonly employed in glass production. Tests of more sustainable alternatives to conventional polymer films produced promising results. Some materials derived from natural resources, including wood fibers and rice waste, proved stable and recyclable.",
+    "The team also investigated removable potting compounds for junction boxes. Such materials could make it possible to replace defective connectors rather than discard or replace larger module components.",
+    "The researchers examined the economic and environmental performance of solar modules, comparing the manufacture of two module types in Germany and China, as well as material recovery at the end of their service lives.",
+    "One finding suggested that manufacturing modules in Germany could generate approximately 25% fewer greenhouse gas emissions than production in China. However, this comparison requires qualification, as emissions from Chinese manufacturing vary significantly depending on production location and the electricity mix used.",
+    "The project also examined the commercial prospects for more sustainable solar modules. According to the researchers, market adoption would require not only economic strategies but also appropriate regulatory and policy frameworks. A follow-up project focusing on solar glass recycling has been proposed.",
+    "Ulf Blieske, who led the TH Köln subproject, said industrial testing of the proposed solutions would be another worthwhile undertaking. He noted, however, that implementation could be complicated by the relocation of much of the solar manufacturing industry outside Europe."
+   ],
+   "lede": "Researchers at TH Köln have identified ways to improve the sustainability and repairability of solar modules, including thinner glass, alternative encapsulation materials and junction boxes designed to allow component replacement.",
+   "tags": [
+    "industry",
+    "power"
+   ]
+  },
+  {
+   "url": "https://www.pv-magazine.com/2026/12/29/solar-yearbook-2026-uk-solar-breaks-records-as-balcony-pv-opens-new-market/",
+   "title": "Solar Yearbook 2026: UK solar breaks records as balcony PV opens new market",
+   "source": "pv magazine",
+   "desk": "news",
+   "published": "2026-12-29T10:00:00+00:00",
+   "seen": "2026-12-29T11:00:16+00:00",
+   "cats": [
+    "Markets & Policy",
+    "UK"
+   ],
+   "description": "UK solar broke new records in 2026 as government auctions secured 4.9 GW of capacity, rooftop installations surged and balcony PV became legal across Great Britain. The arrival of plug-in solar opened new opportunities for households, while large solar-plus-storage projects and growing battery adoption strengthened the market despite grid connection challenges.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://www.pv-magazine.com/wp-content/uploads/2026/12/British-Gas-Solar-Images-PlugIn-Asset-web.jpg",
+   "paragraphs": [
+    "The United Kingdom’s solar market reached new milestones in 2026, combining record government-backed procurement, strong rooftop installations and the legalization of plug-in balcony photovoltaics. The regulatory change opened a new segment of the residential market, allowing households without suitable rooftops, including renters and apartment residents, to participate more easily in solar generation. By the end of November, cumulative installed solar capacity had reached 24.2 GW, while the number of new installations during the first 11 months climbed to a record 286,000.",
+    "The introduction of plug-in solar marked a significant change in British distributed energy policy. In August, new regulations allowed households in England, Wales and Scotland to install plug-in photovoltaic systems with inverter output of up to 800 W without requiring a certified installer. Previously, regulatory and technical requirements had limited the adoption of balcony solar, a technology already widely used in countries such as Germany. The reform created opportunities for retailers, manufacturers and installers to serve households seeking affordable, small-scale generation, although its commercial impact will become clearer as the market develops.",
+    "The move formed part of a broader revival in residential photovoltaics. By November, small-scale solar installations had already exceeded the previous annual record, supported by growing interest in energy independence and electricity bill savings. Household battery adoption also accelerated, with more than 73,000 certified installations recorded through October, compared with approximately 41,000 during all of 2025. The combination of conventional rooftop systems, plug-in solar and batteries is expanding the range of options available to British electricity consumers.",
+    "Utility-scale solar also achieved a major breakthrough. In February, the government’s seventh contracts for difference (CfD) allocation round awarded a record 4.9 GW of photovoltaic capacity across 157 projects. The 20-year contracts provide revenue certainty for developments expected to enter operation in 2028 and 2029. Meanwhile, planning approvals accelerated, including three projects totaling approximately 1.2 GW in July and nearly 2 GW of additional solar capacity in October. Many of the largest developments incorporate battery storage, reflecting the growing importance of hybrid projects.",
+    "The expansion was accompanied by growing solar electricity generation. Solar supplied 12.3% of UK electricity generation during the third quarter, producing 8.3 TWh, up 20% year on year. However, grid connection delays, construction costs and financing challenges continued to complicate project delivery. The regulator identified shortcomings in the implementation of grid connection reforms, underlining the gap between the volume of approved projects and the capacity that can be brought online.",
+    "The United Kingdom therefore ended 2026 with a more diversified solar market. Large-scale projects benefited from record procurement and planning approvals, rooftop installations continued to break records, and plug-in balcony solar opened a new route to participation for households previously excluded from conventional rooftop PV. The challenge for 2027 will be translating this momentum into operational capacity, developing a commercially viable plug-in solar market and expanding storage and grid infrastructure to support further growth."
+   ],
+   "lede": "UK solar broke new records in 2026 as government auctions secured 4.9 GW of capacity, rooftop installations surged and balcony PV became legal across Great Britain.",
+   "tags": [
+    "policy",
+    "power",
+    "transport"
+   ]
+  },
+  {
+   "url": "https://www.pv-magazine.com/2026/12/29/irrigation-pumps-soak-up-surplus-pv-and-cut-curtailment-by-90/",
+   "title": "Irrigation pumps soak up surplus PV and cut curtailment by 90%",
+   "source": "pv magazine",
+   "desk": "news",
+   "published": "2026-12-29T09:30:00+00:00",
+   "seen": "2026-12-29T11:00:16+00:00",
+   "cats": [
+    "Technology & Products",
+    "Commercial & industrial",
+    "Modules"
+   ],
+   "description": "Scientists developed a demand-side management strategy that redirects surplus PV electricity to irrigation pumps. Their simulations showed that a 100 kW agrivoltaic system could operate at full capacity during peak generation while maintaining grid exports at a safe limit of 55 kW.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://www.pv-magazine.com/wp-content/uploads/2026/12/Rural-Power-Lines-Meet-Agrivoltaic-Fields.png",
+   "paragraphs": [
+    "A research group from Brazil has proposed a novel strategy to reduce PV curtailment in weak rural grids by coordinating solar power generation with agricultural irrigation demand. The researchers focused on the unconventional three-phase two-wire (TPTW) electricity distribution topology, which uses the earth as an active third phase. These networks are susceptible to voltage increases and inverter control instability under high PV penetration, limiting the amount of solar power that can be safely exported to the grid.",
+    "“We propose Agrivoltaic Smart Dispatch for irrigation, acting not merely as an economic compensation for Volt-Watt curtailment, but as an exclusive, coordinated demand-side energy shifting strategy (localized active power sink) that effectively bypasses the dynamic collapse threshold and stabilizes the inverter without requiring inaccessible firmware updates,” the team explained.",
+    "“In the literature, there is no investigation into the dynamic control collapse of standard inverters operating at the limit of the highly unconventional TPTW topology, where the dynamic impedance of the earth-phase dictates stability,” they added. “Furthermore, leveraging Volt-Watt curtailment as an active trigger to dispatch agrivoltaic loads (demand-side energy shifting) automatically remains a largely unexplored stabilization tool in this specific context.”",
+    "To investigate the hosting capacity of TPTW networks, the researchers modeled a 100 kW PV system connected to a rural distribution feeder in MATLAB/Simulink. The system comprised a 111.1 kVA inverter operating at a 10 kHz switching frequency and a 45 kW irrigation pump modeled as a controllable constant-power load.",
+    "The team initially simulated a 50 km feeder to represent worst-case grid conditions, comparing two aluminum conductor sizes—4 AWG and 2 AWG. It also conducted a sensitivity analysis across feeder lengths ranging from 10 km to 50 km and soil resistivity ranging from 100 Ω·m to 1,000 Ω·m.",
+    "In addition, the researchers incrementally increased net power injection into the grid from 0 kW to 80 kW. They did so under three inverter operating strategies: conventional unity-power-factor operation; Volt-Var control, which absorbs reactive power to mitigate voltage increases; and combined Volt-Var and Volt-Watt control, which also limits active power injection.",
+    "“Results reveal that while traditional grid reconductoring postpones static violations from 52 kW to 65 kW, the aggressive reactive power absorption (Volt-Var) required to regulate voltage in highly inductive earth-return lines induces a harmonic positive feedback loop,” they found. “This degrades the point of common coupling voltage, causing the dynamic collapse of the inverter’s instantaneous p-q control loop between 56 kW and 70 kW, depending on soil resistivity.”",
+    "Moreover, the combined Volt-Var and Volt-Watt control strategy prevented inverter instability by limiting net grid exports to 55 kW. By activating the 45 kW irrigation pump during peak solar generation, the system accommodated the full 100 kW of PV output without exceeding the export limit."
+   ],
+   "lede": "Scientists developed a demand-side management strategy that redirects surplus PV electricity to irrigation pumps.",
+   "tags": [
+    "power"
+   ]
+  },
+  {
+   "url": "https://www.energymonitor.ai/news/inch-cape-offshore-wind-farm-first-power/",
+   "title": "Inch Cape offshore wind farm delivers first power to UK grid",
+   "source": "Energy Monitor",
+   "desk": "news",
+   "published": "2026-12-29T08:45:09+00:00",
+   "seen": "2026-12-29T11:00:16+00:00",
+   "cats": [
+    "News"
+   ],
+   "description": "Inch Cape offshore wind farm has delivered electricity to the UK national grid for the first time, marking a key step for the project.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://www.energymonitor.ai/wp-content/uploads/sites/2/2026/12/Inch-Cape-offshore-wind-farm.jpg",
+   "paragraphs": [
+    "Scotland’s Inch Cape offshore wind farm has delivered electricity to the UK national grid for the first time, marking a key step for the project located in the North Sea, 15km off the Angus coast.",
+    "The initial output follows the installation and commissioning of the first of the wind farm’s 72 planned 15MW turbines.",
+    "Combine business intelligence and editorial excellence to reach engaged professionals across 36 leading media platforms.",
+    "The project is owned by Inch Cape Offshore, which is a 50/50 joint venture between ESB and Red Rock Renewables.",
+    "Inch Cape project director John Hill said: “This is a proud moment and one of the most important milestones on the project. The first turbine generating electricity proves that each major component, from turbine through the transmission network and exporting to the grid, is operational from end to end.",
+    "“From financial close to first power has taken 24 months which is an exceptional achievement and a credit to the project team and our contractors for maintaining their focus on delivery of this major, complex infrastructure project.”",
+    "Turbine installation is being managed using the purpose-built Cadeler vessel Wind Mover, which operates out of Forth Ports’ Port of Dundee.",
+    "The port serves as a base where turbine components are marshalled and towers are pre-assembled across a 17ha yard.",
+    "The Wind Mover can install four 275m-tall Vestas V236-15.0 MW turbines per trip, aided by its 2,600 main crane and dynamic positioning system capable of working in water depths up to 65m.",
+    "Current workforce numbers on site include approximately 130 personnel from Inch Cape, Vestas, and other contractors."
+   ],
+   "lede": "Inch Cape offshore wind farm has delivered electricity to the UK national grid for the first time, marking a key step for the project.",
+   "tags": [
+    "power"
+   ]
+  },
+  {
+   "url": "https://www.pv-magazine.com/2026/12/29/italian-and-spanish-energy-sharing-models-reveal-trade-offs-between-efficiency-and-consumer-savings/",
+   "title": "Italian and Spanish energy-sharing models reveal trade-offs between efficiency and consumer savings",
+   "source": "pv magazine",
+   "desk": "news",
+   "published": "2026-12-29T08:45:00+00:00",
+   "seen": "2026-12-29T11:00:16+00:00",
+   "cats": [
+    "Markets & Policy",
+    "Commercial & industrial",
+    "Italy",
+    "Residential",
+    "Spain"
+   ],
+   "description": "Researchers have compared renewable energy community models in Italy and Spain, finding that maximizing shared electricity does not necessarily deliver the highest savings for individual participants. Simulations involving residential consumers show that Italy's approach can achieve high energy-sharing rates without complex optimization, while direct electricity bill reductions can generate higher average savings. The distribution of financial benefits, however, remains a separate question.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://www.pv-magazine.com/wp-content/uploads/2021/01/edf-solar-instalacion-autoconsumo-horfasa-lleida-06-1024x576-1.jpg",
+   "paragraphs": [
+    "Researchers from the University of Sannio in Italy and other European universities have compared energy-sharing and remuneration mechanisms for renewable energy communities (RECs), highlighting how different regulatory approaches can affect both overall community performance and the financial benefits received by individual members.",
+    "The study, “ Assessments of energy sharing models and economic remuneration schemes for renewable energy communities: impact on communities and individual members ,” published in Renewable Energy, examines the differences between Italy’s collective energy-sharing mechanism and Spain’s allocation-based approach.",
+    "The researchers assessed eight scenarios involving 10 residential electricity consumers in the province of Benevento, southern Italy. Using actual hourly consumption data, they simulated community photovoltaic installations ranging from 10 kW to 50 kW.",
+    "The analysis focuses on two distinct questions: how much photovoltaic electricity can be recognized as shared within a community, and how the resulting economic benefits are distributed among participants.",
+    "Under Italy’s regulatory framework, the amount of electricity shared within a renewable energy community is calculated hourly by the country’s energy services agency, Gestore dei Servizi Energetici (GSE).",
+    "The calculation compares the electricity injected into the grid by the community’s generation facilities with the combined electricity withdrawn by participating consumers. The smaller of the two quantities is recognized as shared electricity and forms the basis for the applicable incentives.",
+    "Spain uses a different mechanism, allocating a share of photovoltaic generation to individual participants through predefined distribution coefficients.",
+    "Under Spain’s Royal Decree 244/2019, subsequently amended by Order TED/1247/2021, these coefficients may vary hourly but must be established in advance. The resulting financial benefits are reflected through electricity billing arrangements.",
+    "The researchers also examined a hypothetical Spanish-style scenario in which allocation coefficients were optimized retrospectively using actual consumption data. Such ex-post optimization is not permitted under the current Spanish framework.",
+    "For a 10 kW photovoltaic installation, both the Italian mechanism and the hypothetical ex-post optimized allocation achieved 11,308 kWh of annual shared electricity, equivalent to 81% of simulated solar generation."
+   ],
+   "lede": "Researchers have compared renewable energy community models in Italy and Spain, finding that maximizing shared electricity does not necessarily deliver the highest savings for individual participants.",
+   "tags": [
+    "policy",
+    "power"
+   ]
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOM2NWRnEzLXFDYVpFbE5xTEh5a01MZU5xcDNvNmVIMV9aLW96eHluMWlRZVJ0NVU2RDZZbExyd29meElnSjQ5MHUyaUtKQkdkZHVmelljZkZuTVRHRDBrT0s0bTREWXY5SEFRbFE1by10TnlIM0txa29KRWYtVXB1UVE0clBiTEFZSDlaOWhqalJhSlBTRzdUVkhmcFBPb3FjSXJkUDZTOHhyVmRRSjlYSw?oc=5",
+   "title": "China’s Economic Support to Cuba Faces Test After US Strikes",
+   "source": "Bloomberg",
+   "desk": "news",
+   "published": "2026-12-29T08:42:34+00:00",
+   "seen": "2026-12-29T11:00:16+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true,
+   "tags": [
+    "china"
+   ]
+  },
+  {
+   "url": "https://www.pv-magazine.com/2026/12/29/flat-glass-plans-solar-glass-factory-in-oman/",
+   "title": "Flat Glass plans solar glass factory in Oman",
+   "source": "pv magazine",
+   "desk": "news",
+   "published": "2026-12-29T08:39:40+00:00",
+   "seen": "2026-12-29T11:00:16+00:00",
+   "cats": [
+    "Technology & Products",
+    "Middle East",
+    "Modules"
+   ],
+   "description": "Chinese solar glass manufacturer Flat Glass has announced plans to build a solar glass manufacturing facility in Oman’s Duqm Special Economic Zone. The company expects construction to take approximately 24 months.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://www.pv-magazine.com/wp-content/uploads/2023/03/IMAG5660.jpg",
+   "paragraphs": [
+    "The factory, to be located in the Special Economic Zone at Duqm (SEZAD), will have an annual production capacity of 1.25 million metric tons of solar glass.",
+    "The company said in a stock exchange filing that its board of directors approved the investment on Dec. 28. The project will be implemented through the unit Flat Solar (FZC), with construction expected to take approximately 24 months.",
+    "Flat Glass is one of the world’s largest manufacturers of photovoltaic glass, with a total annual production capacity of approximately 8.4 million metric tons in 2025, including furnaces undergoing maintenance.",
+    "The company, which is listed on both the Shanghai and Hong Kong stock exchanges, has been expanding its manufacturing footprint outside China for several years. In 2021, the company commissioned a new solar glass furnace with a daily production capacity of 1,000 metric tons at its factory in Vietnam, alongside a 1,200-metric-ton facility in China’s Anhui province.",
+    "This content is protected by copyright and may not be reused. If you want to cooperate with us and would like to reuse some of our content, please contact: [email protected]."
+   ],
+   "lede": "Chinese solar glass manufacturer Flat Glass has announced plans to build a solar glass manufacturing facility in Oman’s Duqm Special Economic Zone. The company expects construction to take approximately 24 months.",
+   "tags": [
+    "china",
+    "industry",
+    "power"
+   ]
+  },
+  {
+   "url": "https://www.canarymedia.com/articles/clean-energy/iran-war-energy-transition-solar-oil-electric-vehicles",
+   "title": "You can’t blockade the sun",
+   "source": "Canary Media",
+   "desk": "news",
+   "published": "2026-12-29T08:30:00+00:00",
+   "seen": "2026-12-29T11:00:16+00:00",
+   "description": "The Iran War spurred a massive energy supply shock and underscored the precarity of imported fossil fuels. The world may never be the same.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://img.canarymedia.com/content/uploads/Thailand-EV-charging_GettyImages-2267854094_2026-12-23-220423_jqej.jpg?auto=compress%2Cformat&crop=focalpoint&fit=crop&fp-x=0.5&fp-y=0.5&h=630&q=82&w=1200&s=bd4198337c61254bb79d1fa3e6e27437",
+   "lede": "The Iran War spurred a massive energy supply shock and underscored the precarity of imported fossil fuels. The world may never be the same."
+  },
+  {
+   "url": "https://www.canarymedia.com/articles/clean-energy/top-10-best-stories-2026",
+   "title": "10 stories Canary Media kicked ass on this year",
+   "source": "Canary Media",
+   "desk": "news",
+   "published": "2026-12-29T08:30:00+00:00",
+   "seen": "2026-12-29T11:00:16+00:00",
+   "description": "What’s derailing clean energy in rural America? Are plug-in solar panels worth it? Our favorite stories of 2026 explore these questions and more.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://img.canarymedia.com/content/uploads/Editors-pick.jpg?auto=compress%2Cformat&crop=focalpoint&fit=crop&fp-x=0.5&fp-y=0.5&h=630&q=82&w=1200&s=ec2c48ce0fb82bad00e700440f04a2cf",
+   "lede": "What’s derailing clean energy in rural America? Are plug-in solar panels worth it?",
+   "tags": [
+    "power",
+    "transport"
+   ]
+  },
+  {
+   "url": "https://www.pv-magazine.com/2026/12/29/bangladesh-launches-epc-tender-for-442-mw-solar-plus-storage-project/",
+   "title": "Bangladesh launches EPC tender for 442 MW solar-plus-storage project",
+   "source": "pv magazine",
+   "desk": "news",
+   "published": "2026-12-29T08:29:35+00:00",
+   "seen": "2026-12-29T11:00:16+00:00",
+   "cats": [
+    "Markets & Policy",
+    "Asia-Pacific",
+    "Utility-scale"
+   ],
+   "description": "The Bangladesh Power Development Board (BPDB) has launched a tender for the construction of the country’s largest solar power plant. The $200 million project will feature eight hours of battery storage, with bids due by Feb. 16, 2027.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://www.pv-magazine.com/wp-content/uploads/2026/04/Flag_of_Bangladesh.jpg",
+   "paragraphs": [
+    "The facility, set to become the country’s largest solar power plant, will be built on around 371.7 hectares of land in Rampal, previously earmarked for a second unit of a coal-fired power plant.",
+    "The selected contractor will be responsible for design, engineering, manufacturing, supply, installation, testing and commissioning.",
+    "The grid-connected solar plant will feature battery energy storage as Bangladesh seeks to address persistent electricity shortages and increase renewable energy generation. The government plans to implement the project between September 2026 and March 2029.",
+    "The facility will include eight hours of battery storage, twice the duration envisaged under the original plan, enabling more solar-generated electricity to be stored for use outside daylight hours.",
+    "Bangladesh has stepped up efforts to accelerate solar deployment in recent months amid worsening power shortages. The government’s Renewable Energy Development Policy 2026–2030 targets a 20% share of renewables in the country’s electricity generation mix by 2030, with rooftop solar expected to play a significant role.",
+    "Imran Chowdhury, deputy director for Bangladesh at German solar developer ib vogt, said BPDB’s tender reflects the government’s growing focus on expanding utility-scale renewable energy generation through publicly financed projects, alongside the traditional independent power producer (IPP) model.",
+    "“This is a significant opportunity for international solar EPC contractors looking to expand their overseas project portfolios, particularly in Bangladesh and the wider South Asian market,” he said.",
+    "Chowdhury said the single-stage, two-envelope procurement process allows BPDB to assess bidders’ technical qualifications and compliance before evaluating their financial proposals.",
+    "He added that the project also presents an opportunity to strengthen Bangladesh’s domestic solar EPC industry."
+   ],
+   "lede": "The Bangladesh Power Development Board (BPDB) has launched a tender for the construction of the country’s largest solar power plant. The $200 million project will feature eight hours of battery storage, with bids due by Feb. 16, 2027.",
+   "tags": [
+    "policy",
+    "power"
+   ]
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPNm4wUnJiWThVUXlzelNJaUgzUGJBbzZ5NUEzTjB0cHFoR2pHOXNNTmFTYXF3V0wyNEFhcjJqaF8wZzRLZEJSdGRIcld1c05iYUs5MDhvMnZjUWhNYmIxeWdtWGkySlVuNDNTSURyQ3pHQ3lIVE1QdmtpYi10Rk1abU1HdjhtNGI2LVhFVFk0eUNfQk0yWlBZV3M2NjFLdHp6YkhyVFh5VVBoajRQcEstSGZrR1dGR1Y3NHpN?oc=5",
+   "title": "Nissan to recall more than 196,000 US vehicles over rearview camera glitch, NHTSA says",
+   "source": "Reuters",
+   "desk": "news",
+   "published": "2026-12-29T08:26:33+00:00",
+   "seen": "2026-12-29T11:00:16+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://www.pv-magazine.com/2026/12/29/how-plug-in-solar-captured-the-american-imagination-in-2026/",
+   "title": "How plug-in solar captured the American imagination in 2026",
+   "source": "pv magazine",
+   "desk": "news",
+   "published": "2026-12-29T08:20:39+00:00",
+   "seen": "2026-12-29T11:00:16+00:00",
+   "cats": [
+    "Markets & Policy",
+    "Plug in solar",
+    "Residential"
+   ],
+   "description": "2026 was the year plug-in solar went mainstream in the U.S., with bills to enable the use of plug-in solar devices introduced by lawmakers in 36 states and the U.S. House of Representatives. Ten states have now enacted plug-in solar rules, with new additions all but certain in 2027.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://www.pv-magazine.com/wp-content/uploads/2025/04/NonProfitBalcony.image_.featured.jpg",
+   "paragraphs": [
+    "Plug-in (or balcony) solar panels are having a moment in the United States, with renters, homeowners and solar advocates urging lawmakers across the country to establish rules enabling the use of the small portable solar devices.",
+    "Beginning with the passage of Utah’s HB 340 in March 2025, ten states have now enacted laws that establish rules for connecting small-scale solar systems directly to residential wiring though electrical outlets. Late in the year, New York Governor Kathy Hochul vetoed a bill passed by the state legislature in May.",
+    "In total, legislation to authorize plug-in solar devices has been introduced in 36 states. A bill to enact national plug-in solar rules was introduced in October. While many of those efforts faltered in 2026, advocates in those states have promised to continue their push in the upcoming sessions.",
+    "It is not a coincidence that this groundswell arose largely after the end of the Section 25D federal tax credit. Traditional residential installations work best for people who own a home with a relatively new roof and excellent sun exposure. These installations often require a complicated permitting and inspection process coupled with long-term agreements to interconnect with the local utility. The tax credit sunset made these installations all the more expensive, and the benefits of third-party ownership models that have gained prominence accrue largely to those third parties.",
+    "In contrast, a balcony solar system can be set up by anyone with a sunny exterior space in less than an hour, plugged directly into an exterior outlet and used to offset only the immediate power needs of the owner. The potential energy production is small, but it is matched by the barrier to entry.",
+    "First gaining popularity in Germany, where it is known as Stecker-Solar-Geräte, plug-in solar has resulted in more than 1.5 million installations in that country, with that number growing rapidly since the start of the pandemic. Implementation there has been relatively smooth due to the country’s standard 230-volt, 16 amp electric outlets and government rules that both establish safety standards and guarantee the rights of renters and condominium owners to install the equipment.",
+    "The rollout across America has been less homogeneous, with a variety of rules that govern maximum system output and the protection of renter rights. National electrical and safety standards are still in the process of being drafted.",
+    "Most states have set an upper limit of 1,200 watts of output on a 120 volt, 15 amp circuit, while Colorado has instead opted for a limit of 1,920 watts on a dedicated 20 amp circuit. Three states include secondary wattage limits of between 391 and 420 watts, exempting these less powerful devices from rules regarding UL listing and electrical code compliance.",
+    "While 2026 was a watershed year for American plug-in solar advocates, much is left to be decided. Laws passed in five of the states will take effect in 2027, and several state oversight bodies will have the chance to weigh in on more specific rules under the established legal frameworks."
+   ],
+   "lede": "2026 was the year plug-in solar went mainstream in the U.S., with bills to enable the use of plug-in solar devices introduced by lawmakers in 36 states and the U.S. House of Representatives.",
+   "tags": [
+    "policy",
+    "power",
+    "transport"
+   ]
+  },
+  {
+   "url": "https://www.pv-magazine.com/2026/12/29/conventional-power-prediction-models-may-underestimate-bifacial-solar-module-losses-study-finds/",
+   "title": "Power models may underestimate losses in bifacial solar modules",
+   "source": "pv magazine",
+   "desk": "news",
+   "published": "2026-12-29T08:00:00+00:00",
+   "seen": "2026-12-29T11:00:16+00:00",
+   "cats": [
+    "Research & Development",
+    "Cells & modules",
+    "Modules"
+   ],
+   "description": "An international research team has found that accounting for module temperature, time of day and nonlinear irradiance response can reverse the apparent impact of uneven rear-side illumination. The findings are based on approximately 185,000 outdoor measurements from six bifacial solar modules in Denmark.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://www.pv-magazine.com/wp-content/uploads/2024/08/Seguidores-solars-bifaciales-de-Soltec.jpg",
+   "paragraphs": [
+    "An international research team has found that the choice of power prediction model can reverse the apparent impact of non-uniform rear-side irradiance on bifacial solar module performance. The same outdoor measurements can suggest either performance gains or losses, depending on how the expected power output is modeled.",
+    "“The novelty of our research lies in examining how the choice of environmental reference model influences the interpretation of performance losses associated with non-uniform rear-side irradiance in bifacial photovoltaic modules,” corresponding author Amina told pv magazine. “While previous studies have demonstrated that uneven illumination can cause electrical mismatch, we investigated a different question: how reliably can these effects be identified from long-term outdoor measurements?”",
+    "Using approximately 185,000 quality-controlled observations from six bifacial solar modules, the scientists found that the choice of reference model affected both the direction and magnitude of the apparent impact of rear-side irradiance non-uniformity.",
+    "“Our findings highlight the importance of distinguishing actual electrical losses from apparent performance differences introduced by incomplete environmental modeling,” Amina said.",
+    "The researchers analyzed nearly one year of outdoor measurements from six modules deployed at the Technical University of Denmark’s Risø test facility. They used three sensors installed at different heights behind the modules to classify rear-side irradiance non-uniformity as low, moderate or high.",
+    "The team developed five models to predict module power output, starting with a simple irradiance-based model and progressively incorporating additional parameters, including time of day and module temperature.",
+    "The scientists selected the preferred model based on its ability to accurately predict power output on dates excluded from model training under relatively uniform rear-side irradiance conditions. To compare observations characterized by high and low non-uniformity, they grouped the data by season and effective irradiance, identifying 19 groups with sufficient data for comparison.",
+    "“The most surprising finding was that the apparent relationship between rear-side irradiance non-uniformity and photovoltaic performance reversed direction when the environmental reference model was improved,” Amina said. “Simpler models, relying mainly on effective irradiance, suggested that stronger rear-side non-uniformity was associated with better relative performance.”",
+    "She added that, after the team accounted for the nonlinear response to irradiance, time of day and module temperature, 18 of the 19 groups showed larger power shortfalls under less uniform rear-side irradiance conditions.",
+    "The preferred model achieved a root mean square error (RMSE) of 4.591% of rated power on data excluded from model training. Median measured power was 0.022% of rated power above the model baseline under low non-uniformity and 0.264% and 1.030% below it under moderate and high non-uniformity, respectively."
+   ],
+   "lede": "An international research team has found that accounting for module temperature, time of day and nonlinear irradiance response can reverse the apparent impact of uneven rear-side illumination.",
+   "tags": [
+    "power"
+   ]
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNQ2tjNWtlTlhWaEt5ekRKdVhxeUZNZ2txbTVPV0lTZmNuZDRDZkVrWUtnVl9sNndOYkdaN3ZQc1ZuWVA5V0lNRFBBYTJqSVVlWjVoY09WcUlxcUlKX0dDX0RjT3cwTGwzX1JHNHdZbEtHUllYMzNjZi1uclJ3X2s5eGhVZ21yazNpekdVR3lWY2tYaG5SMUdaT3lPMnk4VERMTEhXSFQ2MG0xcTZNcFNfdmhlWUs1Wmp0?oc=5",
+   "title": "COMMENTARY: Which key trends will define energy markets in 2027?",
+   "source": "Reuters",
+   "desk": "news",
+   "published": "2026-12-29T07:12:20+00:00",
+   "seen": "2026-12-29T11:00:16+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNWFpISzZpZXAwTXYwaS1CUHkxeGpEY1NaSWVXTFZ2UGJORFU2TzdhSTVCQlRVYmM0RDF4cEl5LUVsNUJXZm9LdFhBTHVTblZNT1lJRDlSMHBCOW5aTmdna0VOdGJiZE9ac3hoWV91Nlo1c2JiNWpuRFJGeVdGNzl5eElrSTI?oc=5",
+   "title": "UK urged to stockpile critical minerals from old batteries",
+   "source": "Financial Times",
+   "desk": "news",
+   "published": "2026-12-29T05:01:55+00:00",
+   "seen": "2026-12-29T11:00:16+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true,
+   "tags": [
+    "industry"
+   ]
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMi8wNBVV95cUxPYmhiVTFJbzh0RGZHM1BLUTd6S0oyZEJ6YV8wUF9lTVF3Q1lNejJTd1dLSjhUbjlkbmZaajE1MFBrMVBQY1NZR082Umt3enVNYXp3R1NzWkkzWE1UeUpLX3ZRTFItRklwbFJ3RHVDT1I5WWYwVXpSZ0pHNXBtUzk2dXFiek11SGpuRGVCcml3U0Y3bHZHaUJxTG1ETFhqeWdoYS1HRjY0Tm1WMEwwZDdVc2VLZ3JKTGdEcWM3LUs4STd0Y1RVVUJjR19iOVhlNDJzdTJZZUVjNkM0bkw3QzBTU3FIZi1fYzV3X3pLZ25QcDVDTFVqMGpOcW52bkh3TWREaHhzZllYWW4tYzFNZGt4QkRVYV9RMUdpTlJUcEZkcVdqMHhQekRQc3p4cWxwMENleVNLanlMSEoyTEJMd09DMzd4bjhZNlptdi1wNHVhMkNvX1hhanhjazlCWHM2YVFtNXVsNlVEeDNZamkteFFTZTFWUUcyYlpZYVZIc29fVlRjaFZzSG1sdzFEMThMSWZYTXZlZks0cDZXMUVXd0Y1VWdKNTR0NnpGTGNXSl9QWFlnTUlNVXNKdGN0eGU2aEd4amY1cEJUQzlIV21VSkpKaFM5WnFSSGJQbkNIZ3RRbHZ1YmZ1VlIxeUdFX1dnY1RPYW1j?oc=5",
+   "title": "Search",
+   "source": "IRENA",
+   "desk": "analysis",
+   "published": "2026-12-29T03:30:50+00:00",
+   "seen": "2026-12-29T11:00:16+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
   {
    "url": "https://electrek.co/2026/12/28/patent-drawings-may-show-the-next-ferrari-ev-and-it-is-nothing-like-the-luce/",
    "title": "Patent drawings may show the next Ferrari EV",
@@ -792,6 +1174,34 @@
     "power",
     "transport"
    ]
+  },
+  {
+   "url": "https://www.energymonitor.ai/news/ares-to-acquire-xplr-infrastructure-1bn/",
+   "title": "Ares to acquire XPLR Infrastructure for about $1bn",
+   "source": "Energy Monitor",
+   "desk": "news",
+   "published": "2026-12-28T08:21:08+00:00",
+   "seen": "2026-12-29T11:00:16+00:00",
+   "cats": [
+    "News"
+   ],
+   "description": "Affiliates of an Ares Infrastructure Equity fund have agreed to acquire XPLR Infrastructure, a US-based owner of renewable energy assets, in an all-cash deal valued at around $1bn.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://www.energymonitor.ai/wp-content/uploads/sites/2/2026/12/PT-28Dec26-shutterstock_2779966751.jpg",
+   "paragraphs": [
+    "Combine business intelligence and editorial excellence to reach engaged professionals across 36 leading media platforms.",
+    "XPLR was created in 2014 by NextEra Energy to manage and operate energy assets and was originally named NextEra Energy Partners. The company adopted the XPLR name in a 2025 rebranding.",
+    "After the transaction is completed, the Ares fund is expected to hold approximately 70% of XPLR Infrastructure Operating Partners.",
+    "XPLR Infrastructure is associated with a nearly 10GW net portfolio of renewable generation and battery storage projects diversified in eight markets across 28 states and managed by NextEra Energy Resources and its affiliates, who will continue in this role.",
+    "The transaction received unanimous support from XPLR Infrastructure’s independent board conflicts committee, which also secured a fairness opinion from Evercore.",
+    "Terms of the deal provide for a 45-day period during which alternative proposals may be considered.",
+    "On completion, XPLR Infrastructure’s common units will be delisted from the New York Stock Exchange and no further distributions are anticipated prior to closing.",
+    "XPLR Infrastructure president and CEO Alan Liu said: “We believe this transaction provides compelling value and certainty to our unitholders.",
+    "“The transaction is expected to accelerate XPLR Infrastructure’s objectives to simplify its capital structure and unlocks value for XPLR Infrastructure’s unitholders in the form of cash consideration that represents a significant premium to the trading price of XPLR Infrastructure’s common units.”",
+    "Experience unmatched clarity with a single platform that combines unique data, AI, and human expertise."
+   ],
+   "lede": "Affiliates of an Ares Infrastructure Equity fund have agreed to acquire XPLR Infrastructure, a US-based owner of renewable energy assets, in an all-cash deal valued at around $1bn."
   },
   {
    "url": "https://www.pv-magazine.com/2026/12/28/stacking-incentives-could-cut-industrial-flywheel-payback-to-three-years/",
@@ -2076,6 +2486,20 @@
    "via_google": true,
    "ftries": 1,
    "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTHJITEhVelNSWXJuUks0RTZUYzI5d1gxTzVtZzRaX1NQenk5RFhKdmItMTk0V0theDI5aXVyLUVPc0l3dTVwT2ZPczNEclVQM0FWZk1lbFVpamJJeVc0cnlWblFJVVVnN1c3ZzZJNkItUXRlNkNXaVFQeVh3ZHdMZU9aN2lHdnFZZFUxRXNtdm8tZzZPTWtrQkhZb2tjelhkeUNjdC1QMi1qWkt1S2QtaWtNNFlRcDB1cUZxVzNQYmNISlk?oc=5",
+   "title": "Off-grid renewable energy statistics 2026",
+   "source": "IRENA",
+   "desk": "analysis",
+   "published": "2026-12-24T13:06:47+00:00",
+   "seen": "2026-12-29T11:00:16+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true,
+   "tags": [
+    "power"
+   ]
   },
   {
    "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQOHF0RXJ3ZDdtQTg3ZXVPMVFaczF5ZXJIMDNoMnR5cUg1Y1FiWC1vTExhS0xldzFWZHBlNm8tbWlEazRydHM0Tkw0aTI2aWdiMlBKeDd4Uy1yY0lYalVhZG1GSmhrLTI2Z1Nia2RVaVp1NFhsSEg1LXNYSTljRGRoVGh4U0xOS3lGMFItMXBmV2J5Q2JPeWpuSS1CaGpFSEk2bXZNQWtzZ25ld2ZqclNRWTdnX292dmFGX0dnN1BUU2NlaVVJV2xNTHB5YTNRaUxiWUFfdUh4cXZubHdIZ2pESA?oc=5",
@@ -4686,6 +5110,17 @@
    "desk": "news",
    "published": "2026-12-22T18:23:22+00:00",
    "seen": "2026-12-26T21:51:35+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPQ2JDUmpUN0piX0FIaWFzQWFONTJIZlAyX1hyc0lDRXgyU1hIMS1hVVBkNXQ1ZjBscjFrMWNsdTNKOGtfSnV3YlA0Sy02N1JlOTU1SlhMWjg3ZFlrVGppNnlGaG0zcmRHY2EzRW1fOFFUQ0VvWFFCQkVyN011Wmh1cjlmcnVnZy00Mm8zZnRiM1UyMnNUWVpnZ3FhVDhjU1JwRnRrdGpIU0tldjJWVFBtaWFiQkFTakdYRlk3bWN3?oc=5",
+   "title": "Mexico Aims to Keep Taiwan Servers From Inflating Its US Trade Surplus",
+   "source": "Bloomberg",
+   "desk": "news",
+   "published": "2026-12-22T18:18:09+00:00",
+   "seen": "2026-12-29T11:00:16+00:00",
    "via_google": true,
    "ftries": 1,
    "fetched": true
@@ -9546,411 +9981,6 @@
    "via_google": true,
    "ftries": 1,
    "fetched": true
-  },
-  {
-   "url": "https://www.energy-storage.news/interview-bw-esss-erik-stromso-expansion-macse-returns-bess-supplier-consolidation/",
-   "title": "Interview: BW ESS’s Erik Strømsø on expansion, MACSE returns and BESS supplier consolidation",
-   "source": "Energy-Storage.news",
-   "desk": "news",
-   "published": "2026-12-18T12:36:36+00:00",
-   "seen": "2026-12-18T13:54:47+00:00",
-   "cats": [
-    "Features",
-    "Interviews",
-    "bw ess",
-    "EnergyStorageEurope",
-    "france",
-    "germany",
-    "italy",
-    "macse"
-   ],
-   "description": "We catch up with the CEO of BESS owner-operator BW ESS Erik Strømsø following a busy 2026, with the company now among Europe’s leading owner-operators.",
-   "ftries": 3,
-   "lede": "We catch up with the CEO of BESS owner-operator BW ESS Erik Strømsø following a busy 2026, with the company now among Europe’s leading owner-operators.",
-   "tags": [
-    "power"
-   ]
-  },
-  {
-   "url": "https://www.pv-magazine.com/2026/12/18/unipers-first-uk-solar-farm-enters-commercial-operation-in-staffordshire/",
-   "title": "Uniper’s first UK solar farm enters commercial operation in Staffordshire",
-   "source": "pv magazine",
-   "desk": "news",
-   "published": "2026-12-18T12:33:31+00:00",
-   "seen": "2026-12-18T13:54:47+00:00",
-   "cats": [
-    "Applications & Installations",
-    "Uncategorized",
-    "Utility-scale"
-   ],
-   "description": "The 21 MW Totmonslow solar farm is the first of two Uniper solar projects in the Midlands to enter commercial operations. The German energy company previously owned the last operational UK coal-fired power station Ratcliffe-on-Soar.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://www.pv-magazine.com/wp-content/uploads/2026/12/Uniper-totmonslow-solar-farm_WEB.jpg",
-   "paragraphs": [
-    "Uniper’s first UK solar farm has entered commercial operation in Staffordshire, two years after it started decommissioning work at Britain’s last coal-fired power station – Ratcliffe on Soar.",
-    "The 21 MW Totmonslow solar farm is now able to export its full available output to the National Grid distribution network.",
-    "Construction at Totmonslow solar farm began in 2025 as one of two utility-scale projects announced by Uniper in the Midlands, alongside the 44 MW Tamworth solar farm, also in Staffordshire.",
-    "Uniper would not comment on the full scale of its UK solar pipeline, although a company spokesperson told pv magazine that the United Kingdom “remains and important market for Uniper, with further solar and onshore wind projects in development.” Other known pipeline projects include the developer’s first solar project in Scotland, the 69 MW Berryhill solar farm located north of Dundee, which has been jointly developed with UK-based partner Solar2.",
-    "In a press release, Iulia Tica, CEO of Uniper Renewables, said: “With Totmonslow now in commercial operation, we are expanding our renewable generation portfolio in the UK, complementing our established flexible generation business.”",
-    "Uniper’s existing UK portfolio includes five gas fired power stations, one gas-oil power plant, a fast-cycle gas storage facility, two high pressure gas pipelines, and regasification capacity at the Grain LNG terminal in Kent. The company is also progressing carbon capture and storage and hydrogen projects, alongside its solar and onshore wind pipeline.",
-    "This content is protected by copyright and may not be reused. If you want to cooperate with us and would like to reuse some of our content, please contact: [email protected]."
-   ],
-   "lede": "The 21 MW Totmonslow solar farm is the first of two Uniper solar projects in the Midlands to enter commercial operations. The German energy company previously owned the last operational UK coal-fired power station Ratcliffe-on-Soar.",
-   "tags": [
-    "power"
-   ]
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQWWdLZnVST29PSzVSVWpWYzRrX1FXZUxpMVJEbm50V0hxdGJqNkl1ODN0eFM4ZXBDMzhGZDNkcTdXbzRTRnplNHVXOVVobmdfTmFiT01Cc0tURlN1cUVaZ0xoWEpRWlZJcDRWVXN6N1F6R2tkNWF6YU5tdDN6Um5fdXVQaWI?oc=5",
-   "title": "UK government drops clean energy target",
-   "source": "Financial Times",
-   "desk": "news",
-   "published": "2026-12-18T12:17:01+00:00",
-   "seen": "2026-12-19T14:13:35+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true,
-   "tags": [
-    "policy"
-   ]
-  },
-  {
-   "url": "https://www.carbonbrief.org/what-the-democratic-republic-of-the-congos-2035-climate-pledge-means-for-forests",
-   "title": "What the Democratic Republic of the Congo’s 2035 climate pledge means for forests",
-   "source": "Carbon Brief",
-   "desk": "news",
-   "published": "2026-12-18T12:10:52+00:00",
-   "seen": "2026-12-18T13:54:47+00:00",
-   "cats": [
-    "Uncategorized",
-    "Climate pledge",
-    "Democratic Republic of Congo",
-    "DRC",
-    "Emissions",
-    "forests",
-    "Greenhouse gas emissions",
-    "Nationally Determined Contributions"
-   ],
-   "description": "The Democratic Republic of the Congo (DRC) has pledged to cut its greenhouse gas emissions by 21% by 2035.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://www.carbonbrief.org/wp-content/uploads/2026/12/2F8RKJJ.webp",
-   "paragraphs": [
-    "The country submitted a new UN climate pledge – called a “ nationally determined contribution ”, or NDC – during COP31 in November.",
-    "Most countries have by now submitted a 2035 NDC, almost two years after the near-universally missed UN deadline.",
-    "The DRC’s pledge says it will reduce emissions by 21% compared to a “business-as-usual” future scenario of emissions rising without new climate policies to stem them.",
-    "This represents a cumulative saving of around 700m tonnes of carbon dioxide by 2035, with most of its emissions-cutting efforts focused on tackling forest loss.",
-    "The climate-vulnerable nation produces few emissions from fossil fuel and industry, but high amounts from deforestation across its vast forested area.",
-    "The level of ambition in the DRC’s target is not “satisfactory”, a Congo basin researcher tells Carbon Brief.",
-    "The DRC is a megadiverse country that holds 60% of the Congo basin forest, the world’s second-largest tropical rainforest.",
-    "Based on emissions from fossil fuels and industry, the nation has the world’s lowest per-capita carbon emissions.",
-    "But, factoring in land-use emissions, it is a significant emitter due to deforestation and forest degradation."
-   ],
-   "lede": "The Democratic Republic of the Congo (DRC) has pledged to cut its greenhouse gas emissions by 21% by 2035.",
-   "tags": [
-    "policy"
-   ]
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPTVZRYnV0SGljbWs3N1ZDcS11RHluT0c0eFBMYWwtSUwwM3F2VzVROFdaY19MQ0Jja29JT2R6OVNfY3c4cEJNeTJiZjZkd3MzdDVoVXl4bW5Gd01jcFg5Z2o1YnpBN0NaX2YzMldZOUlHVERoMGFLel9BVWc1RDRCT2NFazc?oc=5",
-   "title": "What the G20 actually had to say about climate and clean energy",
-   "source": "Financial Times",
-   "desk": "news",
-   "published": "2026-12-18T12:01:09+00:00",
-   "seen": "2026-12-18T18:56:49+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQRE04VXZScGtCckxiYVRuTjFWbXd3cHdJRWVITWJYb085TzZ4ZEhMQTB5WE5mWGM1U3NuT21tSG9SX2FnRFJicDhCY2FKYmg2UmpHN3pYRVg4eTE2NXI0Sm05NGFYdU8zQ2JoNmprcWlwWkFaOE5hVUoyNzU3VzJNRUJOb09xeVNkXzBkdFZKeGUtZnRxVlYxMWFYdjBMQnY1enUxMHlrdjlyQ2lkNlFaTUcxNW5tSlVrTnZqMXRsTHFVQkVrdGE0cHh6TXlxbnVqZEJUX3N3?oc=5",
-   "title": "China confirms first MERS cases since 2015, with one death",
-   "source": "Reuters",
-   "desk": "news",
-   "published": "2026-12-18T11:56:32+00:00",
-   "seen": "2026-12-23T17:20:09+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true,
-   "tags": [
-    "china"
-   ]
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOUEQybWRQbHFtcWVMRkNUVUc3OGFHN29oZ01zWk1oX1luVnFVMkVuTHZ4V1FReWlXYlRkNlNZd0NEXzlMcGpZS3FXb2hya2txZlNwcEUwU1M1UVZNcFdyWGNVRHBNbkpFaDhtY2NLLS1hSGszcy1vUFhldEdjNERCc0phc29vOXQzOTZDdHF3VDNubTZZWFNzZlBIQWdOZXVXNnlvbGdzZjN0M2NUd3dscUlsenhZYmpSSDU2dExfMnBWdw?oc=5",
-   "title": "India tightens curbs on Chinese solar cells in clean energy projects from January 1",
-   "source": "Reuters",
-   "desk": "news",
-   "published": "2026-12-18T11:43:09+00:00",
-   "seen": "2026-12-18T18:56:49+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true,
-   "tags": [
-    "china",
-    "power"
-   ]
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOYUpybndRMElFMjJoQjBFV0FXb1hFeHJZWkYwbkFmRDJ2NlVhU3hQd1UyWUVSY1F4S2lKakkwRFNvWFpoTDJqYkp2TS1xR2Y1cWF4YmMzX29IQXFkTDJ0NWUwWWRnNE5DXzlFSlk5MVdibHhtWVM2Y1RtcjFXLV9lc0JZbGVJTHc3V3dBeVRKZ2ktblpfdXUtOHYzTzJzaHMwaFdRTGpqSDZoNWxDbGZKeHB3RUVSYnIzWEp4RVlNZWg?oc=5",
-   "title": "India halts subsidised rooftop solar applications after reaching target",
-   "source": "Reuters",
-   "desk": "news",
-   "published": "2026-12-18T11:36:37+00:00",
-   "seen": "2026-12-18T18:56:49+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true,
-   "tags": [
-    "policy",
-    "power"
-   ]
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQREZJaGVPUjAzRnpDS3ljd1dzd0NNak4tcFc5MUt2dFk3dlVBdGI4Q2tqZldRMlctUUMzM01Mc3lLR0ZOd0gxem11YUFWZG5Kc3hhXzZEYVFxU09GZ3RWSkg0MGM2MjBXRGM2c21TRjVjVVB1NEIzbWRyOHdkSFdSQU1PVUJxblQyci1BZXQ4NU5GUG9leGZrd1hYMEpfV0VPSm1LZUgyamVpZw?oc=5",
-   "title": "Toyota's China JV to fix parking-assist software in 50,000 electric SUVs",
-   "source": "Reuters",
-   "desk": "news",
-   "published": "2026-12-18T11:30:25+00:00",
-   "seen": "2026-12-19T02:13:38+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true,
-   "tags": [
-    "china"
-   ]
-  },
-  {
-   "url": "https://www.pv-magazine.com/2026/12/18/polands-solar-capacity-to-overtake-coal-in-2027/",
-   "title": "Poland’s solar capacity to overtake coal in 2027",
-   "source": "pv magazine",
-   "desk": "news",
-   "published": "2026-12-18T11:03:32+00:00",
-   "seen": "2026-12-18T13:54:47+00:00",
-   "cats": [
-    "Markets & Policy",
-    "Batteries",
-    "Commercial & industrial",
-    "Energy Storage",
-    "Europe",
-    "Highlights",
-    "Poland",
-    "Residential"
-   ],
-   "description": "Analysis by GlobalData forecasts Poland's solar capacity to grow at a compound annual growth rate of around 8% to 2035, with growth to be led by larger-scale market segments.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://www.pv-magazine.com/wp-content/uploads/2026/02/aliaksandra-yadzeshka-JdtTYa5EIMo-unsplash.jpg",
-   "paragraphs": [
-    "Solar energy in Poland is forecast to overtake coal as the country’s largest source of installed capacity in 2027, according to analysis by GlobalData.",
-    "The consultancy says Poland is “undertaking one of Europe’s largest coal-to-clean power transitions”, with solar capacity expected to more than double between 2025 and 2035. Over the same time period, coal capacity is forecast to decline by more than a third.",
-    "Attaurrahman Ojindaram Saibasan, Power Analyst at GlobalData, said solar has become the defining growth technology in Poland, with capacity growing at a compound annual growth rate of more than 40% during 2020 to 2025.",
-    "Saibasan told pv magazine Poland’s solar story so far has “really been a rooftop story”, with households driving the first wave of deployment thanks to generous net metering and residential solar and storage grant schemes.",
-    "While prosumers currently account for roughly half of installed solar capacity, Saibasan said the market segment began to change after net billing replaced net metering. “We expect steady, rather than explosive, growth in residential rooftops, with far more systems sold together with storage,” he predicted.",
-    "Looking over the forecast period, Saibasan said future growth in Poland’s solar market will be driven by the utility-scale and commercial and industrial market segments.",
-    "“Manufacturers are increasingly looking at on-site solar and corporate power purchase agreements to manage energy costs and meet decarbonisation goals,” Saibasan explained. “On the utility side, we see a shift toward hybrid projects, with solar sharing a grid connection with wind or batteries, and plants built on former coal sites.”",
-    "Saibasan said the grid stands as Poland’s biggest obstacle as its solar build-out continues, with a large queue of solar, wind and storage projects waiting for connections.",
-    "“The amendment to the grid connection law that took effect in April 2026 is a good step as it lets more projects share grid connections and cuts down on speculative applications,” he said.",
-    "GlobalData is expecting Poland’s solar capacity to grow at a compound annual growth rate of around 8% to 2035. Saibasan added this forecast is assuming battery storage keeps scaling up alongside solar."
-   ],
-   "lede": "Analysis by GlobalData forecasts Poland's solar capacity to grow at a compound annual growth rate of around 8% to 2035, with growth to be led by larger-scale market segments.",
-   "tags": [
-    "policy",
-    "power"
-   ]
-  },
-  {
-   "url": "https://www.volts.wtf/p/catching-up-with-us-green-banks",
-   "title": "Catching up with US green banks",
-   "source": "Volts",
-   "desk": "analysis",
-   "published": "2026-12-18T11:03:24+00:00",
-   "seen": "2026-12-18T13:54:47+00:00",
-   "byline": "David Roberts",
-   "description": "A conversation with Dan Adler and Bennett Byerley of Green Bank 50.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://substackcdn.com/image/fetch/$s_!CsJ2!,w_1200,h_600,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-video.s3.amazonaws.com%2Fvideo_upload%2Fpost%2F223282934%2F28f21879-a227-460f-ac19-34aa45e6d27a%2Ftranscoded-1796658682.png",
-   "paragraphs": [
-    "Green banks are one of the cleverest tools in clean energy policy: put public money in once, lend it out, get it back, lend it again. The Inflation Reduction Act was supposed to scale them up nationwide, until the Trump administration froze the money. Dan Adler and Bennett Byerley of the US Green Bank 50 explain what these small lenders have done since, how they reach communities banks ignore, and how a future Congress could build something harder to kill.",
-    "Unfortunately, the vast bulk of that money was never released. The Trump EPA froze the Greenhouse Gas Reduction Fund (GGRF) in early 2025; the money is still sitting at Citibank while the lawsuit makes its way, probably, to the Supreme Court.",
-    "That sounds nice, but it raises some questions. How much of that private money would have shown up anyway and how much did green banks actually unlock? Can a field this small scale up without a federal backstop? What might green banks want from the next Democratic administration, if there is one?",
-    "To explore these questions, I’ve got the coalition’s executive director, Dan Adler, a longtime figure in California clean energy finance, and its COO, Bennett Byerley, with me today. Let’s get into it.",
-    "AP: Trump wants the Supreme Court to let his EPA cancel billions in Biden-era climate grants",
-    "David Roberts: With no further ado, Dan Adler, Bennett Byerley, welcome to Volts. Thank you so much for coming.",
-    "David Roberts: All right. So let’s start with some basics. I described what a green bank is in the intro, but I will confess that I still am slightly hazy on what counts. So maybe Dan, let’s just start with you. I think when most people think of green banks, they think of something quasi-public, quasi-governmental, but that’s not always true. Is there a set definition or some sort of council that decides whether you are a green bank or not, or is it more informal? Basically what counts as a green bank? What kinds of animals fall under that phylum? I don’t know if I used that word right.",
-    "Dan Adler: I have always been confused by that one. They are defined by their actions, and you’re right that they are public and quasi-public with the mission of mobilizing capital for clean energy projects that benefit their communities. They take a variety of forms. Some have been around for 15 or more years. Others were created really to take advantage of the Greenhouse Gas Reduction Fund and the IRA.",
-    "But their basic mission is to organize capital and particularly do a lot of the early development work to make sure that projects are sufficiently de-risked, communities are aligned, developers are in place, and some of the early challenges are addressed so that there can be this partnership with the next phase of finance, and that can come from commercial lenders.",
-    "Increasingly, we’re seeing it coming from community development finance institutions and credit unions, which is a great natural partnership. So it’s a combination of orientation to the mission, getting clean energy assets financed with a strong emphasis on equity and support for communities that are underserved at this point, but providing a lot of technical assistance to make sure the projects mature and a lot of community alignment, and then building the ecosystem from there so that we can continuously recycle these funds (they are revolving funds by nature) and find access to scale capital in a variety of forms. So the GGRF was one example, but there’s tremendous appetite for financing these assets, and green banks are..."
-   ],
-   "lede": "A conversation with Dan Adler and Bennett Byerley of Green Bank 50.",
-   "tags": [
-    "policy"
-   ]
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZm51ZTc2TVRCdmxTQkN4MF9Kd0JzRjlUdV9UZ0h4NUdUcDE3b0FsN3duejZFYUpaZmlncF9jRHhabERWQWFYelFhcnJsd0lCZWNsS09EeU1DUGpKRzFYQnBLa0g1ZElpeVR0el9oU3A4d2NnR2pJNy1Ldm5abURzeTczUUpWbVhWOGIzNE1EWkVtcGxEM0JlSDVJY05zd21nTThtaVlhMjVUMUdiQThsYkl6VQ?oc=5",
-   "title": "India on Track to Meet Asset Sales, Dividend Goal, Official Says",
-   "source": "Bloomberg",
-   "desk": "news",
-   "published": "2026-12-18T10:52:59+00:00",
-   "seen": "2026-12-20T13:21:35+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://www.pv-magazine.com/2026/12/18/ampyr-distributed-energy-acquires-controlling-stake-in-ortus-energy-ireland/",
-   "title": "Ampyr Distributed Energy acquires controlling stake in Ortus Energy Ireland",
-   "source": "pv magazine",
-   "desk": "news",
-   "published": "2026-12-18T10:36:35+00:00",
-   "seen": "2026-12-18T13:54:47+00:00",
-   "cats": [
-    "Markets & Policy",
-    "Acquisition",
-    "Commercial & industrial",
-    "Ireland"
-   ],
-   "description": "Ampyr Distributed Energy plans to establish a dedicated Irish business for funded power purchase agreements using Ortus’ knowledge of the Irish C&I market.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://www.pv-magazine.com/wp-content/uploads/2026/07/commercial-solar-bernd-dittrich-unsplash-scaled.jpg",
-   "paragraphs": [
-    "Ampyr Distributed Energy (ADE) has expanded into Ireland, having completed its acquisition of Ortus Energy, a London-headquartered company operating in Ireland and the UK.",
-    "London-based ADE offers fully funded onsite energy to commercial customers in Europe via power purchase agreements (PPAs) and has worked on more than 150 sites.",
-    "Distributed energy enables businesses to reduce their costs and have more say in how they use their onsite energy source, ADE’s website says, claiming that no upfront capital is required.",
-    "Backed by investment firm Stonepeak, the company has more than 200 MW of contracted capacity in Europe.",
-    "Now, it is bringing its distributed PPA model to Irish customers, taking advantage of Ortus Energy’s experience of offering a similar product for commercial rooftop projects in the UK and Ireland through its partnership with SSE Energy Solutions.",
-    "Ireland’s pharmaceuticals, manufacturing, and technology businesses represent a significant opportunity for energy PPAs, said John Behan, CEO of ADE.",
-    "“Ireland is a market we have been following closely for some time. The fundamentals are attractive: a strong commercial and industrial customer base, growing demand for onsite renewable energy and significant scope for further deployment.”",
-    "He added that the Ortus team has strong customer relationships, local market expertise and a compelling pipeline of projects. “Combining that expertise with our capital and operational capabilities will enable us to accelerate delivery and scale the business,” the ADE CEO said.",
-    "“Our strategy is to build a leading European distributed energy platform, investing in markets where we see long-term demand and working with teams that understand how to deliver. This acquisition is a natural progression of that strategy.”",
-    "ADE’s controlling stake means Ortus will transition to its brand but will retain its management. Ortus Energy Ireland managing director Andrew Marsden said the company’s commitment to customers remains unchanged."
-   ],
-   "lede": "Ampyr Distributed Energy plans to establish a dedicated Irish business for funded power purchase agreements using Ortus’ knowledge of the Irish C&I market.",
-   "tags": [
-    "policy",
-    "power"
-   ]
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQRlhWOVNvQ0hoWEM5NktGUEJOVFhvYnZRMUlPeEc1VHlOUV9SYXZOM0ZXb3JZMDN5c1B1V3d6MVhySEExM0xsVUV0Mm0wOEtSZHZXekVBZmYzc3FZMm1XdUw1bjZ2bVdVenctVy1pZ0E3VGlQdTV3U0FMYTladG1sZzZJVnR2Y2JBSUF2TVM1a3JENzA?oc=5",
-   "title": "Most major central banks hiked in unison this year, but 2027 looks different",
-   "source": "Reuters",
-   "desk": "news",
-   "published": "2026-12-18T10:25:14+00:00",
-   "seen": "2026-12-23T22:58:25+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOSUx5Q3lWZFFvRnJpeHJjRlNSNWI4eF8yci1uQU9lZzRTRFpHeE9KVkJmMmhMbk5rSlIyaklYR1BhU040U0RHeTgwd0R6bW5OR3lXNDl1c0FVX3lycDZtQllxZ2haY2dTcl90X1RuSlgxUm44X1NsT1E4am5jUzJzN2VITFh1LThNUVpKUkRVOVVoNTBMTjdJRzJVU2VLNHVSUl9mTm1lb1p2MktSSU5FcUZHb2M?oc=5",
-   "title": "Singapore Banks Suffer $44 Billion Rout as AI Lending Fears Grow",
-   "source": "Bloomberg",
-   "desk": "news",
-   "published": "2026-12-18T10:05:21+00:00",
-   "seen": "2026-12-20T13:21:35+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://www.energy-storage.news/gigawatt-hour-scale-projects-and-growth-outside-of-china-defined-2026-in-battery-storage-benchmark-says/",
-   "title": "Gigawatt-hour-scale projects and growth outside of China defined 2026 in battery storage, Benchmark says",
-   "source": "Energy-Storage.news",
-   "desk": "news",
-   "published": "2026-12-18T10:03:27+00:00",
-   "seen": "2026-12-18T13:54:47+00:00",
-   "cats": [
-    "News",
-    "benchmark mineral intelligence",
-    "china",
-    "data centre",
-    "deployment figures",
-    "forecasts",
-    "market research",
-    "trends"
-   ],
-   "description": "This year saw a wave of gigawatt-hour-scale battery storage projects built in ten different countries, with total storage deployments expected to rise 34% from 2025 figures.",
-   "ftries": 3,
-   "lede": "This year saw a wave of gigawatt-hour-scale battery storage projects built in ten different countries, with total storage deployments expected to rise 34% from 2025 figures.",
-   "tags": [
-    "china",
-    "power"
-   ]
-  },
-  {
-   "url": "https://www.pv-magazine.com/2026/12/18/japan-funds-perovskite-control-and-battery-inspection-startup-studies/",
-   "title": "Japan funds perovskite control and battery inspection startup studies",
-   "source": "pv magazine",
-   "desk": "news",
-   "published": "2026-12-18T10:01:00+00:00",
-   "seen": "2026-12-18T13:54:47+00:00",
-   "cats": [
-    "Research & Development",
-    "Modules",
-    "perovskites"
-   ],
-   "description": "Japan's New Energy and Industrial Technology Development Organization (NEDO) says it has selected five startup and small-business projects for feasibility funding, including a perovskite module control system and X-ray CT inspection for stationary batteries.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://www.pv-magazine.com/wp-content/uploads/2020/01/1024px-Muza_Kawasaki2.jpg",
-   "paragraphs": [
-    "NEDO, Japan’s state-backed research agency, has selected five of 16 proposals in the second fiscal 2026 round of its New Energy SME/Startup Support Program. Each covers a different field: solar, small hydro, biomass, hydrogen and battery storage.",
-    "In solar, Tokyo-based EBOSI will study a high-performance, high-durability control system for perovskite solar modules.",
-    "In storage, Zodiac, a small Hamamatsu-based 3D image-processing and measurement software company founded in 2003, will develop X-ray CT technology to quantify the internal 3D structure of stationary batteries without dismantling them, and to verify how that structure correlates with performance.",
-    "The other three projects are an automated design tool to maximize the efficiency of small-hydro turbines from Calmarion, a microalgae-based system from Novelgen that recovers nitrogen and phosphorus from biomass digestate, and a water electrolysis system from Qolombo Elements that converts the anode reaction to cut power use.",
-    "Larger phases of the program offer up to JPY 150 million for practical-application R&D. In a separate notice the same day, NEDO said the second fiscal 2026 round of its Future-Type New Energy Demonstration Program, which offers up to JPY 300 million per project, received two proposals and selected none.",
-    "Japan’s 7th Strategic Energy Plan, approved in February 2025, targets about 20 GW of cumulative perovskite solar capacity by 2040.",
-    "Most of NEDO’s perovskite funding goes through much larger programs under the Green Innovation Fund. In May, the agency reopened its call for single-junction perovskite mass-production projects, following a tandem perovskite call in October 2025. NEDO also published design and construction guidelines for flexible solar installations in March. In September, Japan said it would exclude silicon solar from new subsidies and prioritize perovskite.",
-    "This content is protected by copyright and may not be reused. If you want to cooperate with us and would like to reuse some of our content, please contact: [email protected]."
-   ],
-   "lede": "Japan's New Energy and Industrial Technology Development Organization (NEDO) says it has selected five startup and small-business projects for feasibility funding, including a perovskite module control system and X-ray…",
-   "tags": [
-    "industry",
-    "power"
-   ]
-  },
-  {
-   "url": "https://www.energy-storage.news/enbw-luxcara-juniz-tesvolt-envision-advance-3-5gw-4-5-hour-germany-bess-2027-fid-deadline/",
-   "title": "EnBW, Luxcara and ju:niz, Tesvolt & Envision advance 3.5GWh of 4/5-hour German BESS ahead of 2027 FID deadline",
-   "source": "Energy-Storage.news",
-   "desk": "news",
-   "published": "2026-12-18T09:54:17+00:00",
-   "seen": "2026-12-18T13:54:47+00:00",
-   "cats": [
-    "News",
-    "enbw",
-    "envision",
-    "germany",
-    "ju:niz",
-    "ldes",
-    "luxcara",
-    "storagegermany"
-   ],
-   "description": "A flurry of Germany project news: EnBW has taken FID on a 2.7GWh BESS, Luxcara is proceeding to construction on a 600MWh one, while ju:niz Energy, Tesvolt & Envision have reached RTB on a 240MWh system.",
-   "ftries": 3,
-   "lede": "A flurry of Germany project news: EnBW has taken FID on a 2.7GWh BESS, Luxcara is proceeding to construction on a 600MWh one, while ju:niz Energy, Tesvolt & Envision have reached RTB on a 240MWh system.",
-   "tags": [
-    "power"
-   ]
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQYy1KektzQjEwSklFWVlCczE1dTNySDU4VVd0cEw0czhreU41eFlkLUhYZmwtOGlOSTJjYk9pNFlTMFRZSGk2S1JWd0RlTk11dTlWVXNnZnprMUh5TFFEYjlaNjh0V1VyZHFvckFPUDZwQWFDOTgwMEpEX3g3NWowOVMxT2kyOEl6ZDB2RGYtUU1TajBlNUYtZDlYNnBtelhnbFlSV0NtV2VoQjUzNFhTVWpGTHFIUjg?oc=5",
-   "title": "Japan unveils data centre action plan, activists stress follow-through",
-   "source": "Reuters",
-   "desk": "news",
-   "published": "2026-12-18T09:40:52+00:00",
-   "seen": "2026-12-19T18:28:47+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true,
-   "tags": [
-    "power"
-   ]
   }
  ],
  "dropped": []
