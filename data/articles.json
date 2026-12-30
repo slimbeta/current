@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T00:40:08+00:00",
+ "updated": "2026-12-30T07:55:10+00:00",
  "briefing": {
   "headline": "Solar, the grid and AI’s power demand",
   "period": "Dec 23–29",
@@ -44,6 +44,251 @@
   ]
  },
  "articles": [
+  {
+   "url": "https://www.pv-magazine.com/2026/12/30/fronius-confirms-limited-ransomware-attack-and-extortion-attempt/",
+   "title": "Fronius confirms limited ransomware attack and extortion attempt",
+   "source": "pv magazine",
+   "desk": "news",
+   "published": "2026-12-30T07:02:03+00:00",
+   "seen": "2026-12-30T07:55:10+00:00",
+   "cats": [
+    "Markets & Policy",
+    "Technology & Products",
+    "Cybersecurity",
+    "Inverter"
+   ],
+   "description": "Austrian inverter maker Fronius has confirmed a ransomware attack and an extortion attempt, saying it contained the incident quickly and that no customer data is affected.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://www.pv-magazine.com/wp-content/uploads/2024/09/SE_Product_Image_Image_Fronius_GEN24__.jpg",
+   "paragraphs": [
+    "Austria’s Fronius said it has contained a limited ransomware attack and a related extortion attempt by cybercriminals. The company said in a statement on Dec. 29 that it is analyzing its systems with external service providers and authorities.",
+    "The Pettenbach-based inverter manufacturer said that, according to its current analysis, no customer data is affected and customers do not need to take any measures. Its products and central services remain available and operational, the company said. Its cybersecurity experts are working on remediating all affected systems, and it will provide further updates.",
+    "Fronius did not say when the attack began, which systems were hit, or what the extortion attempt involved.",
+    "Ransomware trackers listed Fronius as an alleged victim on Dec. 28, a day before the company’s statement. The listing is unverified, and Fronius has not identified the attackers.",
+    "Fronius makes inverters, storage systems and battery charging technology, as well as welding equipment. The European Commission proposed a Diversification Instrument on Dec. 9 that could exclude high-risk inverter suppliers from EU-funded clean energy projects, citing dependency of 80% for solar inverters.",
+    "Inverter security has become a central question in European energy policy this year. Wood Mackenzie ranked Fronius fourth among global inverter makers in the first half of 2025, while the consultancy said Chinese suppliers accounted for more than 80% of European inverter shipments in 2025.",
+    "An EU expert group called for curbs on high-risk solar suppliers in October, and earlier this month, Poland named a Russian FSB unit as the threat actor behind a series of December 2025 attacks on at least 30 solar and wind farms.",
+    "This content is protected by copyright and may not be reused. If you want to cooperate with us and would like to reuse some of our content, please contact: [email protected]."
+   ],
+   "lede": "Austrian inverter maker Fronius has confirmed a ransomware attack and an extortion attempt, saying it contained the incident quickly and that no customer data is affected.",
+   "tags": [
+    "policy"
+   ]
+  },
+  {
+   "url": "https://www.pv-magazine.com/2026/12/30/united-solar-says-audit-traces-oman-polysilicon-back-to-quartz-mines/",
+   "title": "United Solar says audit traces Oman polysilicon back to quartz mines",
+   "source": "pv magazine",
+   "desk": "news",
+   "published": "2026-12-30T07:00:00+00:00",
+   "seen": "2026-12-30T07:55:10+00:00",
+   "cats": [
+    "Markets & Policy",
+    "polysilicon",
+    "Supply Chain"
+   ],
+   "description": "Oman-based polysilicon producer United Solar is marketing documented origin to manufacturers serving the United States, where new import rules have changed how buyers weigh sourcing.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://www.pv-magazine.com/wp-content/uploads/2026/12/Screenshot-2026-12-30-at-05.38.17.png",
+   "paragraphs": [
+    "United Solar said an independent audit by SLR Consulting has confirmed it can trace the polysilicon from its 100,000-metric-ton-per-year plant in Oman through each tier of its supply chain to the quartz mine sites where the raw material originates.",
+    "The audit covered Nov. 9, 2025, through Nov. 8, 2026, including raw material purchases made before production began in January 2026, United Solar said. SLR assessed the company against the five-step framework of the OECD Due Diligence Guidance for Responsible Supply Chains of Minerals from Conflict-Affected and High-Risk Areas.",
+    "It selected production batches from different months, matched each to the silicon rods and powder used, and cross-checked suppliers’ bills of lading, purchase orders, invoices, transportation records, tax documentation, and batch and production records at each tier. United Solar said the audit delivered a positive overall assessment, and that screening identified no conflict-affected or high-risk areas and no red flags in the assessed supply chain.",
+    "The announcement cites US import controls on forced-labor risk, sourcing restrictions tied to clean energy tax credits, and Section 232 measures as reasons buyers need to document the origin of their silicon. It does not say whether the audit tested against those requirements, and it does not say where the mines are. United Solar said it will make SLR’s summary report available to current and prospective customers on request, subject to confidentiality terms.",
+    "“SLR’s audit demonstrates how our robust traceability system works in practice, allowing auditors to trace polysilicon through every link in the chain back to the quartz mines,” said Binyam Giorgis, chief financial officer of United Solar.",
+    "On Dec. 24, United Solar announced a long-term agreement to supply polysilicon to Turkish manufacturer Fellow Energy for wafer-to-cell production in Turkey, supporting modules for US customers. Terms were not disclosed.",
+    "Origin documentation has been a customs issue before: in 2022, ROTH Capital Partners reported that US Customs and Border Protection was holding a shipment from an unnamed tier-one module supplier until it documented the source of the quartzite used to make polysilicon.",
+    "This content is protected by copyright and may not be reused. If you want to cooperate with us and would like to reuse some of our content, please contact: [email protected]."
+   ],
+   "lede": "Oman-based polysilicon producer United Solar is marketing documented origin to manufacturers serving the United States, where new import rules have changed how buyers weigh sourcing.",
+   "tags": [
+    "industry",
+    "policy",
+    "power"
+   ]
+  },
+  {
+   "url": "https://www.pv-magazine.com/2026/12/30/aes-and-totalenergies-launch-552-4-mwh-battery-project-in-dominican-republic/",
+   "title": "AES and TotalEnergies launch 552.4 MWh battery project in Dominican Republic",
+   "source": "pv magazine",
+   "desk": "news",
+   "published": "2026-12-30T06:00:00+00:00",
+   "seen": "2026-12-30T07:55:10+00:00",
+   "cats": [
+    "Applications & Installations",
+    "Energy Storage",
+    "Utility-scale"
+   ],
+   "description": "AES Dominicana and TotalEnergies have inaugurated the first phase of a $94 million battery energy storage project in the Dominican Republic, comprising four systems with combined capacity of 138.1 MW and 552.4 MWh.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://www.pv-magazine.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-17-at-2.13.30-PM-2048x1536-1.jpeg",
+   "paragraphs": [
+    "Dominican Republic President Luis Abinader led the inauguration of the first phase of a battery energy storage system (BESS) project developed by AES Dominicana Renewable Energy (ADRE), a company jointly owned by AES Dominicana and TotalEnergies. The first 47 MW comprises systems at the Santanasol and Bayasol solar plants, while the other two systems are in the final stages of commissioning.",
+    "According to an investor presentation by AES Dominicana, the storage systems at Bayasol, Santanasol, Mirasol and Peravia Solar I have power capacities of 20.2 MW, 27 MW, 40.5 MW and 50.4 MW, respectively. The four solar plants have a combined nominal capacity of 270 MW.",
+    "The batteries have a nominal four-hour duration and will allow daytime solar generation to supply electricity during periods of higher demand at night, while also reducing renewable energy curtailment.",
+    "Fluence Energy handled the technology integration of the systems, while Isotron carried out construction work at Santanasol, Servinca at Bayasol, and Imasa at Mirasol and Peravia Solar I.",
+    "In July 2025, TotalEnergies formalized the acquisition of a 50% stake in AES Dominicana’s portfolio of solar, wind and energy storage assets.",
+    "At the inauguration, Energy and Mines Minister Joel Santos said the government expects to add around 800 MW of storage and at least 1,000 MW of additional nonconventional renewable generation by 2028.",
+    "This content is protected by copyright and may not be reused. If you want to cooperate with us and would like to reuse some of our content, please contact: [email protected]."
+   ],
+   "lede": "AES Dominicana and TotalEnergies have inaugurated the first phase of a $94 million battery energy storage project in the Dominican Republic, comprising four systems with combined capacity of 138.1 MW and 552.4 MWh.",
+   "tags": [
+    "power"
+   ]
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQbjh4V09FZFJtVlpsMU4yVVhBX0IyVEJmdGh5Umk5REplaE1OcmlrS3JFZ01mMVNGV3JSbmlWRzdXcm5Qd0haUmdKWUw2Z0dfdW5MTG5aOTNrVTdHdzhqMTJDWTFnaEQ1dDZFMmlza0hkQ2JvdmJ0c1JMVFo1Ny1KMG0wQmE?oc=5",
+   "title": "Labour rediscovers its appetite for private finance",
+   "source": "Financial Times",
+   "desk": "news",
+   "published": "2026-12-30T05:08:00+00:00",
+   "seen": "2026-12-30T07:55:10+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPaXVna0VOMFhVeGp6Q1JCMnlyRkM2Vk9iMTgzaUk0MVJ0TjRmLXU2cV9NT0tacEVsaE5jUkZ6R3pOSmxFZzR3VkZpT0xEWmVfelVhZG9kVGZIblFRUkp4WVBaQk5yYjhRLU5LekVEeUVUcnUyU1NEUGhDUFQxZHpLSjloX3U?oc=5",
+   "title": "Big Tech’s thirst for water",
+   "source": "Financial Times",
+   "desk": "news",
+   "published": "2026-12-30T05:01:58+00:00",
+   "seen": "2026-12-30T07:55:10+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://www.pv-magazine.com/2026/12/30/demand-cools-in-the-middle-east/",
+   "title": "Demand cools in the Middle East",
+   "source": "pv magazine",
+   "desk": "news",
+   "published": "2026-12-30T05:00:00+00:00",
+   "seen": "2026-12-30T07:55:10+00:00",
+   "cats": [
+    "Markets & Policy",
+    "Energy Storage",
+    "Middle East",
+    "Utility-scale"
+   ],
+   "description": "The Middle East solar market retains room for medium- to long-term growth, driven by the energy transition and the development of utility-scale power plants. InfoLink analyst Jenny Lin takes a closer look at the region’s two leading markets.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://www.pv-magazine.com/wp-content/uploads/2026/12/23661.jpeg",
+   "paragraphs": [
+    "PV demand growth in the Middle East has slowed in 2026, as rising module costs, geopolitical risks, and project procurement timing all take their toll. China’s cancellation of export VAT rebates for PV and other products, effective April 1, 2026, has raised module export costs, which are gradually being reflected in quotes outside China. As …"
+   ],
+   "lede": "The Middle East solar market retains room for medium- to long-term growth, driven by the energy transition and the development of utility-scale power plants. InfoLink analyst Jenny Lin takes a closer look at the region’s two leading markets.",
+   "tags": [
+    "china",
+    "policy",
+    "power",
+    "transport"
+   ]
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQcER6SzdQVHR1N2NZY1FQOEdUX1hXVmNGWXdSNnEyQVctbXdES25Ga19ySF9hUzZaZzU2WnZRQW5MbjhRbDF5R0tSNVNtUmNNaTNVeDJ6djR5aEVWSHJxTnJoaUV1RU1TcjNHQkg4RzJZOWZZaEp1SUhseVVkRkk1Uzg3OV9GalZHN1BUU2xPdkJyV1dJNVdyX1A4WkQxajZRWlVzbGdiM3hCT2ozMUpiaVJR?oc=5",
+   "title": "Gold Holds Decline as Treasury Yields Climb on Inflation Risk",
+   "source": "Bloomberg",
+   "desk": "news",
+   "published": "2026-12-30T03:49:00+00:00",
+   "seen": "2026-12-30T07:55:10+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://electrek.co/2026/12/29/300-xcmg-autonomous-battery-swapping-haul-trucks-get-trucks-to-work/",
+   "title": "300 XCMG autonomous, battery-swapping haul trucks get trucks to work",
+   "source": "Electrek",
+   "desk": "news",
+   "published": "2026-12-30T01:47:41+00:00",
+   "seen": "2026-12-30T07:55:10+00:00",
+   "cats": [
+    "News",
+    "autonomous",
+    "china",
+    "heavy equipment",
+    "mining"
+   ],
+   "description": "Over 300 driverless, battery-electric haul trucks are currently hard at work in China’s Yimin open-pit mine, where automated battery swaps...",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://electrek.co/wp-content/uploads/sites/3/2026/12/xcmg_MAIN.jpg?quality=82&strip=all&resize=1200,628",
+   "paragraphs": [
+    "Over 300 driverless, battery-electric haul trucks are currently hard at work in China’s Yimin open-pit mine, where automated battery swaps take less than six minutes and the machines are built to keep working ’round the clock, in temperatures as low as -40° C.",
+    "With the deployment of 100 fresh Huaneng Ruichi ZNK95 autonomous electric mining trucks on 01DEC, the Yimin coal mining fleet at the Inner Mongolian operation reached a massive, 300-unit milestone that’s for equipment brand XCMG and its tech development partners at China Huaneng, Huawei, and State Grid Smart Internet of Vehicles.",
+    "Note, too, that this isn’t some small sample of machines being wheeled out for a technology demonstration or pilot program – this ultra-heavy haul fleet has already moved more than 70 million metric tonnes of material and covered more than 4.5 million all-electric miles, according to figures released by the project partners. That’s a number that, on its own, would earn headlines in a highway or hydrogen context, let along in the ultra tight and narrow confines of a high-altitude mining operation in extreme weather!",
+    "In addition to being electric, XCMG’s ZNK95 is unapologetically autonomous, and does away with the driver’s cab entirely, relying on a combination of cameras, millimeter-wave radar, LiDAR, and high-precision positioning pylons to navigate the mine. Chinese tech firm Huawei supplies the advanced 5G communications network and cloud-based fleet management system, while XCMG provides the heavy trucks and battery-swapping infrastructure.",
+    "That last part matters. Rather than tying up a 100-ton haul truck at a charging station for who knows how long, the ZNK95 can exchange its front-mounted, BYD-sourced, 568 kWh blade-style LFP battery in less than six minutes.",
+    "The big trucks are designed to work seamlessly alongside conventional support equipment, including water trucks, graders, and bulldozers, while the connected fleet system coordinates routes, loading positions, and dumping locations. XCMG and Huaneng say the trucks have maintained availability above 90%, with transport efficiency some 20% higher than comparable, human-operated operations (sorry).",
+    "Note that those figures are what’s bing reported, and don’t seem to be independently audited results. Even so, they’re certainly a more meaningful measure of the state-of-the-art of fully self-driving mining rigs than a flashy demo.",
+    "Rising energy costs mean more people than ever are considering home batteries and solar, and it’s always a good idea to get quotes from a few installers. To make sure you find a trusted, reliable installer near you at a competitive price, check out EnergySage, a free service that makes it easy for you to manage your home’s energy. It has hundreds of pre-vetted installers competing for your business, ensuring you get high-quality solutions and up to 30% compared to going it alone. Plus, it’s free to use, and you won’t get sales calls until you select an installer and share your phone number with them."
+   ],
+   "lede": "Over 300 driverless, battery-electric haul trucks are currently hard at work in China’s Yimin open-pit mine, where automated battery swaps take less than six minutes and the machines are built to keep working ’round the…",
+   "tags": [
+    "china",
+    "industry"
+   ]
+  },
+  {
+   "url": "https://electrek.co/2026/12/29/stihl-first-ever-electric-snow-blower-clears-a-10-car-driveway-on-a-single-charge/",
+   "title": "First-ever STIHL electric snow blower clears a 10 car driveway on a single charge",
+   "source": "Electrek",
+   "desk": "news",
+   "published": "2026-12-30T01:08:20+00:00",
+   "seen": "2026-12-30T07:55:10+00:00",
+   "cats": [
+    "News",
+    "power tools",
+    "snow blowers",
+    "stihl"
+   ],
+   "description": "As if to prove there’s no business like snow business the lawncare experts at STIHL are expanding their lineup with...",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://electrek.co/wp-content/uploads/sites/3/2026/12/stihl_MAIN.jpg?quality=82&strip=all&resize=1200,628",
+   "paragraphs": [
+    "As if to prove there’s no business like snow business the lawncare experts at STIHL are expanding their lineup with the new SFA 120, the company’s first-ever electric snow blower – and it’s packing with some pretty respectable driveway-clearing credentials!",
+    "STIHL says its all-new snow machine can clear a 10-car driveway on a single pair of fully batteries, giving existing STIHL customers yet another way to put their battery investments to work when mowing season gives way to snow season – and that’s new for STIHL. The SFA 120 marks the brand’s first entry into snow removal, expanding its battery-powered product portfolio beyond the chainsaws, trimmers, blowers, and lawn mowers that have established the brand.",
+    "It’s a logical next step for the fair weather STIHL brand, and a natural extension of the company’s ALLPRO battery platform that gives STIHL’s customers another reason to stick with the batteries they already use without asking existing them to invest in another separate, increasingly electric tool brand ecosystem for winter.",
+    "“Snow removal is a new category for us, but it’s a natural extension of the range of products we offer,” said Paul Beblowski, Senior Product Manager at STIHL.",
+    "The SFA 120 is designed primarily for homeowners and light professional use, with a 22-inch clearing width, a steel-framed auger with replaceable rubber paddles, and a 180-degree adjustable discharge chute. The chute can be controlled from the handlebar, allowing operators to redirect snow without stopping. There’s even a pair of LED headlights for early-morning snow blowing – without waking up the neighbors.",
+    "STIHL rates the SFA 120 for clearing up to a 10 car driveway (their words, not a scientific thing) following 2.75″ of fresh snowfall when equipped with two of the brand’s ALLPRO AP 300.0 P batteries. The machine has two battery bays and automatically switches to the second battery when the first runs down, as well as a cold-start function that allows the equipment to operate in temperatures as low as -4° F. That’s important for equipment that’s specifically designed to work in winter!",
+    "Rising energy costs mean more people than ever are considering home batteries and solar, and it’s always a good idea to get quotes from a few installers. To make sure you find a trusted, reliable installer near you at a competitive price, check out EnergySage, a free service that makes it easy for you to manage your home’s energy. It has hundreds of pre-vetted installers competing for your business, ensuring you get high-quality solutions and up to 30% compared to going it alone. Plus, it’s free to use, and you won’t get sales calls until you select an installer and share your phone number with them.",
+    "Your personalized home solar and battery quotes are easy to compare online and you’ll get access to unbiased Energy Advisors to help you every step of the way. Get started here.",
+    "NOTE: any opinions expressed here are solely my own and do not necessarily reflect those of the Federal government, the State of Illinois, Electrek, or anyone else. Nothing here should be interpreted as a statement of official policy, legal guidance, or an endorsement unless expressly labeled as such."
+   ],
+   "lede": "As if to prove there’s no business like snow business the lawncare experts at STIHL are expanding their lineup with the new SFA 120, the company’s first-ever electric snow blower – and it’s packing with some pretty…"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1tNDZyak94SktfdDc0cWFtYUdHdHVBLUM3S3NFSlcxeUNEd3hjazFDeGZLVl9kT29oTUhraVVjSjQ5Wmh1QkNpOG04enI?oc=5",
+   "title": "Is Cuba Really a Threat to America’s Energy Exports?",
+   "source": "Heatmap",
+   "desk": "news",
+   "published": "2026-12-30T00:49:34+00:00",
+   "seen": "2026-12-30T07:55:10+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPbmsyLUxwdVlCNUFPYWdsaUU4cUVzZHFYU2wzUzkyWUlISkZMRVZCd1IwZlZPMVlmdE5jOEp0bkY1V3hYY0NwVzJqd1NybXFXRDcxOGVEdzRnelFiQlljdzFjM1hhblJlZ2hsZk1HSFlKenlsN2JwbWNwM1pPZ3lZZmROeDk?oc=5",
+   "title": "Chinese companies expand R&D despite ‘involution’ crackdown",
+   "source": "Financial Times",
+   "desk": "news",
+   "published": "2026-12-30T00:26:53+00:00",
+   "seen": "2026-12-30T07:55:10+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true,
+   "tags": [
+    "china"
+   ]
+  },
   {
    "url": "https://electrek.co/2026/12/29/byd-brings-free-tesla-fsd-style-tech-to-3-million-cars-even-its-10k-ev/",
    "title": "BYD brings free Tesla FSD-style tech to 3 million cars, even its $10K EV. See it in action",
@@ -109,6 +354,17 @@
    ]
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQVmNiNzEzMVQxWnA0bklrdlVrNjM5RVdCOWxuN1dCQV9aUEVvSkhTam9GTDNzdERxYl9NTmFqeVdDTDJkMEg4UEY1MXpjTEN0S3A4enZRX1NZU2JHYnRyQTdhd092Qk1ndnBhRl9fRGtSQTM2dkRUTWNJU004N1JaRF83NjNZbXFITm1UMzZ5anVISzI4bTZKV2dfeVFvX1hlVkVfM0hsWU90ZEdxbkFZTQ?oc=5",
+   "title": "Turkey’s Karpowership Deploys First Power Barge in Venezuela",
+   "source": "Bloomberg",
+   "desk": "news",
+   "published": "2026-12-29T21:18:30+00:00",
+   "seen": "2026-12-30T07:55:10+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://electrek.co/2026/12/29/bmw-raises-ix5s-range-to-456-miles-putting-electric-suv-ahead-of-lucid/",
    "title": "BMW raises the iX5’s range to 456 miles, putting its electric SUV ahead of Lucid",
    "source": "Electrek",
@@ -135,6 +391,17 @@
     "The new tech also enables much faster charging. The iX5 supports peak DC charging speeds of up to 460 kW, allowing it to replenish the battery from 10% to 80% in around 22 minutes."
    ],
    "lede": "BMW’s upcoming electric SUV just got an even more impressive range estimate, and it puts the new iX5 ahead of one of its biggest luxury rivals, the Lucid Gravity."
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQNEdfSlNldFVlV19jVHc3VFRqZ3lJUTNGb2N0ZEJxQzBTT3hGLTlWSlBiTllMLVRYZFNYTGRZT0cxQ2l5X2IwOFcwdmxNWm1TV1cxR2pPUjJqSm5kVVgwLTJ3dUxaS3ducmdwTVF4MGV0dEVnY3JfejhVVEdRamZDdXduU0NDU3JvM2ZNWWlGTVNadl94TnpnTk1SWEhmaDdDdnZTR29iSy1jbWNJVU5wYQ?oc=5",
+   "title": "Nissan Shares Head for Worst Year Since 2008 as Woes Persist",
+   "source": "Bloomberg",
+   "desk": "news",
+   "published": "2026-12-29T20:00:00+00:00",
+   "seen": "2026-12-30T07:55:10+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
   },
   {
    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPSU95SHhuekF3aDg4MWpKaUtkSVFVRzJmWmJGRDVmRk5zOXVMN3BqWlp6ME5wYXlIQllEUUJJcmVMWmdVbXVqTnVWR1ZtcmNJczE2ejhjVG56b2taV1VfcHlGS3pfRDFFeDF3UXNDd2hNeDA0YXlJbE9BdXpQUjZzd0pLN3JGSlp3U2VxTHA3YWdKVGF1Vllpb2NtUW56bHVoNEx3TV83cw?oc=5",
@@ -238,6 +505,17 @@
    ]
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMigARBVV95cUxOTktVYTBpRGdzUndINm1RdjRnTmpRd1ZBVTMzdnVmaFFaOHZFcmo4T2YxSloybHN4Y085NWp3SXNFSEdnOWVTbEw4Y3dHdVY1UUpfZXkzUnpXSjJiUVJNdlhtZlhGa0x4QlJacHNNQm1qYnFndlZIY0dPSnVMQTNTYzB3Rm5ITVhZN1dhQW5kYWtzbXdiR2ZFVENEak92aW1tUWlXbDlxZW5zenVSRUtZNjNWdHJZS1dFNXVZR2NxZ1RSdjlDQVI5UFVrektPUlI4Z2R1TnprTVc5OUU4RVpRa2N0aUItamFrR1lzSFRkcG5BbTJHT2k1Sm95M3ozNTlONk1fUEkxa3lkT2lfbGJRWjVicEZjQWZBb09aSDVWWXNhZE4yeVlURnh4a0NETGdYOEJJNjFvRlhXMFk4M1R2Z0dQS09qdnlxdTNORUVLU3g4cWotZzg5d05VS3ppRWJXUVc5SzYtamVvUUFjNlZfbU1FdjJCVWVPWnV5LXhYTWJONTR0aW1VaHJyV3hxb0ExSTgyYVRmZ1I3V0JtcGJmcWNJbXlYU0N1Njc5Wk9VRXUtQzlRY1liVmo3d0VlZ3I2b1luaEdNSWFldFF5eFdTMkZWR3hmZVI1NTJCTDBkdm1HSG50ZlpnYU9RekwwelBxbVpaMlBmVlAyNlMxMVczVA?oc=5",
+   "title": "Search",
+   "source": "IRENA",
+   "desk": "analysis",
+   "published": "2026-12-29T16:49:29+00:00",
+   "seen": "2026-12-30T07:55:10+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNRVFZNi1CbGwwb2dGZ1NsdC02U1RuZThwWlFyaHhfMVcycmRHdFlFN1FwdlRYWjJsZlNqZU1ZV29DeXZsbmJFa21naVM4NFRRdDhFNXA4UG1vbFNMZnRuSXBiUnpmWWRLbFlrUTJObGR4QVlrUUFpUDhyVkw4Zk9idHBCYnRtaDNXMjNWRXlscUlycXVwNHpQWmhTdUhRbWw5NlpwZkl1bWlSYWw1aXJtWm9QZ3k?oc=5",
    "title": "China to Subsidize New Electric Cars and Pickups to Boost Sales",
    "source": "Bloomberg",
@@ -330,6 +608,20 @@
    "lede": "Volkswagen is bringing back a familiar name for its upcoming entry-level EV, but the new ID. Up has something its predecessor never did: software developed with Rivian.",
    "tags": [
     "transport"
+   ]
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPZHlfOFBKVzc2dURMNnlSRkYzaTRlMFBycEFxUUV0dEFVTzRuUzh5Q2VOU05mc1N3eTIyeXBpUjRrSXNMd2NxU0NBOVZ6ZlltR1hSekM5YWJCZUhQcC1ieThVbEMzTE1fd3gzM052QUVkNm51ZHdROWRiVjRXT3FrOVZ2VkZmOFNGckIxa3pNVjdTMzdmOUVkQVFxT3g1NlVteEFPay1BbEk1eXdocmYw?oc=5",
+   "title": "Donald Trump Opens New Front in Push to Reshape Americas",
+   "source": "Bloomberg",
+   "desk": "news",
+   "published": "2026-12-29T14:47:12+00:00",
+   "seen": "2026-12-30T07:55:10+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true,
+   "tags": [
+    "policy"
    ]
   },
   {
@@ -714,6 +1006,17 @@
    "fetched": true
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOQTFZcl9YNmgyM2p1a1djRDQzbmtkSnJrejBESEhKbDhNWDlKaUhxZzN3c25PcGZuaFpYLUp2Y2tra1lockpPZjlYdjJkSk5VQjRDRlgzSkFDWnJTbURzUWVkem9LUDFOVXNsaU5GTFVUV0dNZ0JIcmdXMlNSNWVHbXdDSi0zQTU4YVRYUnVBTFdhNVJUMVE5UWV0UmhuamZrQVhGTk9aY2t3cmhvYVkwbEZ6bUVVYjQ?oc=5",
+   "title": "Thailand hands Myanmar report on 33 sites tied to river pollution",
+   "source": "Reuters",
+   "desk": "news",
+   "published": "2026-12-29T08:59:27+00:00",
+   "seen": "2026-12-30T07:55:10+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://www.energymonitor.ai/news/inch-cape-offshore-wind-farm-first-power/",
    "title": "Inch Cape offshore wind farm delivers first power to UK grid",
    "source": "Energy Monitor",
@@ -962,6 +1265,37 @@
    ],
    "lede": "An international research team has found that accounting for module temperature, time of day and nonlinear irradiance response can reverse the apparent impact of uneven rear-side illumination.",
    "tags": [
+    "power"
+   ]
+  },
+  {
+   "url": "https://www.energymonitor.ai/news/envision-energy-dhl-wind-om-supply-chain-turkiye/",
+   "title": "Envision Energy, DHL to boost wind O&M supply chain in Türkiye",
+   "source": "Energy Monitor",
+   "desk": "news",
+   "published": "2026-12-29T07:58:02+00:00",
+   "seen": "2026-12-30T07:55:10+00:00",
+   "cats": [
+    "News"
+   ],
+   "description": "Envision Energy has entered a partnership with DHL for strengthening the operations and maintenance (O&M) supply chain for wind farms in Türkiye.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://www.energymonitor.ai/wp-content/uploads/sites/2/2026/12/PT-29Dec26-shutterstock_2660600985.jpg",
+   "paragraphs": [
+    "The partnership will examine combined warehousing, transport, and logistics approaches to aid wind farm operations, increase spare part availability, and boost local service response times.",
+    "Combine business intelligence and editorial excellence to reach engaged professionals across 36 leading media platforms.",
+    "The arrangement covers a range of logistics activities, including local storage, inventory oversight, and the handling of wind turbine components, spare parts, and O&M tools.",
+    "Envision Energy and DHL also plan to work together on customs clearance processes, documentation for imports and exports, material tracking, and the delivery of items from warehouses to installation sites.",
+    "According to Envision Energy, these efforts are intended to create an integrated logistics structure, ensuring efficient movement of supplies crucial to wind farm maintenance and operation throughout Türkiye.",
+    "DHL Global Forwarding Türkiye and Levant CEO Berna Ciğeroğlu said: “At DHL Global Forwarding, we combine our global network, project logistics expertise and local operational capabilities to develop solutions that address the evolving needs of the energy sector.",
+    "“We see the MoU with Envision Energy as an important step towards exploring new opportunities to support the logistics requirements of renewable energy projects in Türkiye and further strengthening our expertise in this field.”",
+    "The collaboration intends to store essential spare parts nearer to active wind farms and coordinate logistics with maintenance schedules.",
+    "This approach is expected to shorten supply lead times, support better maintenance planning, and enable faster responses to operational demands."
+   ],
+   "lede": "Envision Energy has entered a partnership with DHL for strengthening the operations and maintenance (O&M) supply chain for wind farms in Türkiye.",
+   "tags": [
+    "industry",
     "power"
    ]
   },
@@ -9446,6 +9780,17 @@
    "fetched": true
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQb2lPYnhLRmZ1TWJQanN2V0hzdXBIYjVEak82SmlQRWhhVEVkZjFXMlNnTTRZVTNMdDlMWm9yZGs1SmFyRFl1a0RBQUFmREZueEFyR1NmcW5WTmotQ25sWTkxSzFIN2tTU0pHYnZhSVRNS09kcnA2OGFpd3NNVWp5NXhnOGRMcWQ3WXNaRmVZV0tuVjQ1elRLZFY3VG16aTRXOEh4Smt0WFdKaWJEVnlWeGt1eXQ0bEdTZ19IZi1hUURBU29IZnN4QzFJbXZybmFqWmZxVVB4WXdRX3hPdXEzd0hnS2RENjNzMEJYZlhJakRGU19GT2RwZEp0TV9qZ1lH?oc=5",
+   "title": "C/31/7 Proposed RoP for the IRENA Council Disciplinary Committee",
+   "source": "IRENA",
+   "desk": "analysis",
+   "published": "2026-12-19T08:00:00+00:00",
+   "seen": "2026-12-30T07:55:10+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://www.pv-magazine.com/2026/12/19/6-mw-rooftop-pv-goes-live-in-ireland-thanks-to-funded-ppa-model/",
    "title": "6 MW rooftop PV goes live in Ireland thanks to funded PPA model",
    "source": "pv magazine",
@@ -9606,375 +9951,6 @@
    "via_google": true,
    "ftries": 1,
    "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPb2FJYnVYTGtwa05Jb2EzSmJQTm81Tng4TFZTcGIwS0FudUFIdWw1aG5NdEdqTXJyYzA4dWppN1BzendIbXNIQXdNN21JLVhMOVFKd0lnMXVlczdkdFZ2dnh1c01OZ1JkNFljamg0RDRGSjFjZFA1TnJuMGtUV1pKdzY3d01BdmpmTjNFdXBQbWVsU01TOWpCdmRTQzJNVVhfRUg0Sm4yTXBsNXVQckYyQWJB?oc=5",
-   "title": "China’s JAC Recalls 25,321 Luxury Vehicles Over Brake Flaw",
-   "source": "Bloomberg",
-   "desk": "news",
-   "published": "2026-12-19T03:39:00+00:00",
-   "seen": "2026-12-20T00:59:46+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true,
-   "tags": [
-    "china"
-   ]
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOcVBpTWRhYzNycnJiNDUwY2VnQXZwRndVZDV6LXktM2R4ODNFLVgxb0V3OXMxX0pCejhRZkhIWkkwd3JSaWF0Szc5QS1pcFVnenc3YmtUVmVUOTh1ZDRUc2lMQkFHUERCZGxydjRnUEpPODc4T1JManBma01hSTVmQ0JfWGRQUy0xQ1lLY1RQZDUtb1NOeW9GSlJtZG1TSzJtTmx3cXpQQWxOTWwzRXpmblpzdTkyQQ?oc=5",
-   "title": "China's JAC recalls over 25,000 Maextro EVs due to brake pedal flaw",
-   "source": "Reuters",
-   "desk": "news",
-   "published": "2026-12-19T03:33:43+00:00",
-   "seen": "2026-12-20T06:22:16+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true,
-   "tags": [
-    "china",
-    "transport"
-   ]
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQTEdTZG45NTZOb1hUZlNwZ19EaW9RVHpzYW1nUzBZM3JyazFmODZ5cjNIOFBnd0ExQWRYQ25xYkEzZTA2ekg2RFJnaWFpWWlRSERxR3JOeVc1RUxYMHcwbWlMdExGM2ZtZXJRM2h1eU5kaUJtejY2SFZFSVloVmlEdUlSZS1kekxtUDFlUXZweVE2cXZYU2lnbmw3OHhTS1FSN0o3ZlBhWHQyVkVmRURCSkpxVQ?oc=5",
-   "title": "Tesla Falters in California DMV Fight Over Autopilot Marketing",
-   "source": "Bloomberg",
-   "desk": "news",
-   "published": "2026-12-19T01:13:00+00:00",
-   "seen": "2026-12-19T14:13:35+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true,
-   "tags": [
-    "transport"
-   ]
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQTGc4aF9KdEIteHNlZktscFMwUXhwUmJnUXZGZi1hVTl0ODgwNGdqWlhzSllQTndDcnlzNHZHTkREX1YzT1ZRQjNpQS1ia2tzT0llVU9tQU5RZXBVMU9aektjaXJEWW85NlBLRTE0TmZ4VmlBeXp1Zzk3LWRGbko4MEpJVnUzcUtXSkxFbWxWdnJTV095dkJKUUE0c0E4SDRYdnp6dGxEUmx1WHM?oc=5",
-   "title": "Watch Wall Street Week | Making Cities Investable, Milk Tea Goes Global, AI’s Year in Review",
-   "source": "Bloomberg",
-   "desk": "news",
-   "published": "2026-12-19T00:41:21+00:00",
-   "seen": "2026-12-22T16:48:35+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://electrek.co/2026/12/18/evs-could-cost-2900-less-than-gas-cars-without-tax-credits/",
-   "title": "EVs could cost $2,900 less than gas cars",
-   "source": "Electrek",
-   "desk": "news",
-   "published": "2026-12-18T22:56:40+00:00",
-   "seen": "2026-12-19T02:13:38+00:00",
-   "cats": [
-    "News"
-   ],
-   "description": "A new study finds EVs could cost up to $2,900 less to buy than comparable gas cars by 2036–38, even without tax credits or rebates.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://electrek.co/wp-content/uploads/sites/3/2026/11/Kia-EV3-Chevy-Equinox-EV-range-price-comparison.jpeg?quality=82&strip=all&resize=1200,628",
-   "paragraphs": [
-    "Automotive engineering firm Roush crunched the numbers for the Environmental Defense Fund ( EDF) to find out how much EVs will cost to buy in 2036–38 compared to their internal combustion engine (ICE) counterparts.",
-    "Roush looked at three vehicle categories, and EVs came out cheaper in all three. Here’s how much you could save upfront by going electric:",
-    "What’s particularly interesting is how little Roush expects the cost of gas-powered vehicles to change over the next decade.",
-    "EV battery pack costs have already fallen 77% since 2015, and Roush expects the cost of manufacturing battery packs in the US to fall by nearly another 50% by 2036–38.",
-    "Even at today’s production levels, switching from nickel manganese cobalt batteries to lithium iron phosphate (LFP) batteries, which don’t require pricey nickel or cobalt, could cut battery manufacturing costs by 29%.",
-    "Roush also expects automakers to increasingly use electric motors that don’t require rare-earth magnets, further driving down costs and reducing their exposure to volatile mineral prices.",
-    "But what happens if the price of critical minerals skyrockets instead? Roush found that even then, small electric cars and small electric SUVs would still be cheaper to buy than their gas-powered counterparts.",
-    "If you’ve ever considered going solar, make it easy by finding a trusted, reliable solar installer near you that offers competitive pricing by checking out EnergySage. It has hundreds of pre-vetted solar installers competing for your business, ensuring you get high-quality solutions and save 20-30% compared to going it alone. Plus, it’s free to use, and you won’t get sales calls until you select an installer and share your phone number with them.",
-    "Your personalized solar quotes are easy to compare online, and you’ll get access to unbiased Energy Advisors to help you every step of the way. Get started here."
-   ],
-   "lede": "A new study finds EVs could cost up to $2,900 less to buy than comparable gas cars by 2036–38, even without tax credits or rebates.",
-   "tags": [
-    "policy",
-    "transport"
-   ]
-  },
-  {
-   "url": "https://electrek.co/2026/12/18/santa-gets-a-new-benz-big-trucks-get-funded-and-hd-charging-with-greenlane/",
-   "title": "Santa gets a new Benz, big trucks get funded, and HD charging with Greenlane",
-   "source": "Electrek",
-   "desk": "news",
-   "published": "2026-12-18T22:37:35+00:00",
-   "seen": "2026-12-18T22:49:37+00:00",
-   "cats": [
-    "News",
-    "electric trucks",
-    "ev charging",
-    "greenlane",
-    "Tesla"
-   ],
-   "description": "On today’s snow-capped episode of Quick Charge, we check out Santa’s new, 800 hp Mercedes-Benz, ZET Scale’s plans to put...",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://electrek.co/wp-content/uploads/sites/3/2026/12/image_fdee60e6.jpeg?quality=82&strip=all&resize=1200,628",
-   "paragraphs": [
-    "On today’s snow-capped episode of Quick Charge, we check out Santa’s new, 800 hp Mercedes-Benz, ZET Scale’s plans to put 2,500 new Tesla electric semi trucks on the road, and talk about how to charge them with Greenlane CEO Patrick MacDonald-King.",
-    "You read that right: Santa is giving his eight tiny reindeer a big, 800 hp break this year in the form of the biggest, Christmas-iest Mercedes-Benz you’ve ever seen – and he’s going to be rolling that big electric monument to capitalism right through Europe’s most picturesque Christmas villages all month long.",
-    "We also talk up ZET Scale’s massive, 2,500-unit Tesla Semi order as California Port operators start to receive their first new wave of HD electric trucks, and take a look ahead at some of the big funding initiatives coming your way in 2027.",
-    "Got news? Let us know! Drop us a line at tips@electrek.co. You can also rate us on Apple Podcasts and Spotify, or recommend us in Overcast to help more people discover the show.",
-    "Rising energy costs mean more people than ever are considering home batteries and solar, and it’s always a good idea to get quotes from a few installers. To make sure you find a trusted, reliable installer near you at a competitive price, check out EnergySage, a free service that makes it easy for you to manage your home’s energy. It has hundreds of pre-vetted solar installers competing for your business, ensuring you get high-quality solutions and save 20-30% compared to going it alone. Plus, it’s free to use, and you won’t get sales calls until you select an installer and share your phone number with them.",
-    "Your personalized home solar and battery quotes are easy to compare online and you’ll get access to unbiased Energy Advisors to help you every step of the way. Get started here.",
-    "NOTE: any opinions expressed here are solely my own and do not necessarily reflect those of the Federal government, the State of Illinois, Electrek, or anyone else. Nothing here should be interpreted as a statement of official policy, legal guidance, or an endorsement unless expressly labeled as such.",
-    "Establish office dominance with this super creamy blank key masterpiece that makes it easy.",
-    "Find a reliable home solar and battery installer and save 20-30% compared to going it alone."
-   ],
-   "lede": "On today’s snow-capped episode of Quick Charge, we check out Santa’s new, 800 hp Mercedes-Benz, ZET Scale’s plans to put 2,500 new Tesla electric semi trucks on the road, and talk about how to charge them with Greenlane…",
-   "tags": [
-    "transport"
-   ]
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNNWpHZm11dEM4MFktU1c0RzBIVTJnVVNjSmIzYnhTTEt3OG9yVWZxVHhZeW02dlhDTTZpMXp1dmxYSkVBRzZDRWNJdEFpMkdRc2VVZ3diaU9JUmZucGpKc1g2Z1VQeGRseVUxcENpOE5zRHJnd0I5SlBlZ0Z0TU94dVdKcVRLYVFoeFdyVGxNQXVma0gyQnZyWngyeWVyMlNOYTJIRjN3TnJUcHZidHdZRG5vNkFNd2JkdTU1azF2cDBfRkhjTnRDQlUzX2JSZw?oc=5",
-   "title": "Trump administration maintains oil, gas leasing ban near New Mexico's Chaco Canyon",
-   "source": "Reuters",
-   "desk": "news",
-   "published": "2026-12-18T22:37:28+00:00",
-   "seen": "2026-12-21T08:57:16+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true,
-   "tags": [
-    "policy"
-   ]
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1vMFhTT3RhZFpGVzBaX3dOamNwVEw2NUZBcEJuNm4wVmRIYTgyWnBkbnRNTk85em1xZXFTSDFmM2lkYUh4YTZFaTN1bXg4MjBibzJ1dXBjZEtaMXpQOW5GRWhNTzBjRDNsUkVmU3dDQnZIWTlRRlpzakdtRU8?oc=5",
-   "title": "What Does ‘Inclusive Abundance’ Mean for Energy?",
-   "source": "Heatmap",
-   "desk": "news",
-   "published": "2026-12-18T22:31:30+00:00",
-   "seen": "2026-12-18T22:49:37+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://electrek.co/2026/12/18/bmw-drops-another-gas-car-neue-klasse-evs-roll-out/",
-   "title": "BMW drops another gas car as its Neue Klasse EVs roll out",
-   "source": "Electrek",
-   "desk": "news",
-   "published": "2026-12-18T21:41:20+00:00",
-   "seen": "2026-12-18T22:49:37+00:00",
-   "cats": [
-    "News"
-   ],
-   "description": "BMW is making more changes to its lineup as it prepares for a new generation of vehicles, with another gas-powered...",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://electrek.co/wp-content/uploads/sites/3/2026/12/BMW-230i-discontinued.jpeg?quality=82&strip=all&resize=1200,628",
-   "paragraphs": [
-    "BMW is making more changes to its lineup as it prepares for a new generation of vehicles, with another gas-powered model now being phased out.",
-    "BMW has officially discontinued the 230i for 2027, dropping the entry-level model from its 2 Series coupe lineup.",
-    "A company spokesperson confirmed to Car and Driver that the 230i would not return for the 2027 model year.",
-    "The 230i is another change as BMW prepares for a much bigger transformation. The automaker has already begun the transition with Neue Klasse, its next-generation vehicle architecture that’s bringing drastic improvements to its electric vehicles.",
-    "BMW is rethinking every aspect of the vehicle, from performance, range, and charging to software and the cabin itself.",
-    "BMW’s new iX3 is the first to showcase the Neue Klasse tech and design. It introduces BMW’s sixth-generation eDrive system, including new cylindrical battery cells, an 800V electrical architecture, improved energy efficiency, and faster charging.",
-    "BMW said its Gen6 eDrive delivers up to 30% more range and faster charging than the previous generation.",
-    "Several new BMW electric vehicles offer an EPA range of over 400 miles. The 2027 BMW iX3 50 xDrive offers up to 434 miles of EPA range, the 2027 iX5 60 xDrive offers 447 miles, and the 2027 iX4 50 xDrive offers 428 miles.",
-    "At a media event in Southern California a few weeks ago, the new iX5 60 xDrive reached a peak charging rate of 464 kW.",
-    "With up to 460 kW peak charging, BMW says the 2027 iX5 60 xDrive can add up to 170 miles of range in 10 minutes. Charging the battery from 10% to 80% takes just 22 minutes."
-   ],
-   "lede": "BMW is making more changes to its lineup as it prepares for a new generation of vehicles, with another gas-powered model now being phased out.",
-   "tags": [
-    "transport"
-   ]
-  },
-  {
-   "url": "https://electrek.co/2026/12/18/connecticut-just-turned-its-lampposts-into-ev-chargers/",
-   "title": "Connecticut just turned its lampposts into EV chargers",
-   "source": "Electrek",
-   "desk": "news",
-   "published": "2026-12-18T21:34:49+00:00",
-   "seen": "2026-12-18T22:49:37+00:00",
-   "cats": [
-    "News"
-   ],
-   "description": "Voltpost has turned lampposts into Level 2 EV chargers in nine Connecticut communities. Here's where EV drivers can plug in today.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://electrek.co/wp-content/uploads/sites/3/2026/12/Voltpost-Avon-CT.jpg?quality=82&strip=all&resize=1200,628",
-   "paragraphs": [
-    "New York-based Voltpost has announced that its Air Level 2 chargers are up and running in Avon, Bridgeport, Brookfield, Danbury, East Hampton, Kent, New Haven, Stamford, and Winsted.",
-    "The great thing about retrofitting lampposts with EV chargers is that the electricity’s already there. So there’s a lot less digging involved, and you don’t have to put yet another pole on the sidewalk.",
-    "So where can you plug in? Bridgeport got both curbside and parking lot chargers, and Stamford installed them in its city parks.",
-    "And in East Hampton, you can plug in at the Air Line Trail parking lot and let your EV charge while you go for a bike ride.",
-    "“The newly installed lamppost chargers at the Air Line Trail parking lot are twin Level 2 chargers. They naturally encourage longer stays than rapid highway stations, making them well-suited for visiting our local shops and enjoying our walkable village center,” said Dean Markham, Town Council chairman, Town of East Hampton.",
-    "East Hampton and Brookfield also put chargers at their town halls. Brookfield Energy Advisory Board chair Liam Enea thinks the town might get a little something extra out of the deal.",
-    "“Installing these chargers at town hall could incentivize EV drivers to participate in town meetings more often and bring their kids to the park,” said Enea.",
-    "Connecticut’s Public Utilities Regulatory Authority chose Voltpost to pilot lamppost charging through the state’s Innovative Energy Solutions program. Eversource, United Illuminating, and local groups helped pick the sites. They looked at everything from where EV drivers live and how much public charging is already available to what the local grid can handle.",
-    "Connecticut had 75,211 registered EVs as of July 1, or 3.28% of all passenger vehicles registered in the state. That includes 49,396 battery EVs and 25,502 plug-in hybrids.",
-    "There are 40 newly installed Voltpost charging points in total in Connecticut, and you can find them on Google Maps, Apple Maps, and Waze. If you want to know whether someone’s already plugged in before you head over, check the Voltpost app."
-   ],
-   "lede": "Voltpost has turned lampposts into Level 2 EV chargers in nine Connecticut communities. Here's where EV drivers can plug in today.",
-   "tags": [
-    "transport"
-   ]
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOMGlQVlVPa2JEd0RpeFMyOHREYWJRWGlhZGZTWU1iQ21fY2NLWkdwWHZOOFNNQ0xBTWNGcklaaWRMTzczaTdvSWNiY0tVcDZNY3M1TXhzSFlRMlNTVnM5RU1LUGp6RTU3bVQzanZZWDRtZElnM0NTcG9lcEFzRTZ5ZVF2U0NlaDJtQW9zZDVFMFlmaGFHTVZrYWFFTkE5T1dacFBEMVpOQnVkOGZkUFJXblU2QV8?oc=5",
-   "title": "Congress Is Poised to Take the Lead on AI Regulation in 2027",
-   "source": "Bloomberg",
-   "desk": "news",
-   "published": "2026-12-18T21:23:19+00:00",
-   "seen": "2026-12-20T13:21:35+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true,
-   "tags": [
-    "policy"
-   ]
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWlloOFFBa2NiMXdkVGRCUGFfS1ZUNGFFd09LZWlzOXdIYzRpOWM3MkhTU1A0UzZIOUNhUUUxLUtkN25JQ1RMTlA4VmJrR2ZxTk1lMDZLUkNZa2lueXpRSGdzTDM5WllESmZUQTV6UmI1SDI2LW9LLWFGaXh1SFpmdWhxbVBnV19HTzRpa3JScEw2eTl1THB2UXhISTBrcWYxWUh6dXUwc191c05iUjByb0lkeWtHeHpF?oc=5",
-   "title": "US EPA finalizes rules easing Biden-era heavy-truck requirements",
-   "source": "Reuters",
-   "desk": "news",
-   "published": "2026-12-18T21:19:27+00:00",
-   "seen": "2026-12-19T18:28:47+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true,
-   "tags": [
-    "policy"
-   ]
-  },
-  {
-   "url": "https://www.latitudemedia.com/news/the-year-of-large-load-tariffs/",
-   "title": "The year of large load tariffs",
-   "source": "Latitude Media",
-   "desk": "news",
-   "published": "2026-12-18T21:12:53+00:00",
-   "seen": "2026-12-19T02:13:38+00:00",
-   "cats": [
-    "Data centers",
-    "Policy",
-    "Colorado",
-    "large load tariffs",
-    "Xcel"
-   ],
-   "description": "Pending and already approved tariffs have largely missed the mark on flexibility, as well as on clean energy.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://www.latitudemedia.com/wp-content/uploads/2026/12/Latitude-1920px-32-Image-2026-12-18T161151.645.jpg",
-   "paragraphs": [
-    "Almost exactly a year ago, I wrote that the large load tariff landscape was “unsettled.” At the time, there were at least 65 large load tariffs either pending or in place across 34 states — most of them newly implemented that year.",
-    "Utilities were scrambling to protect themselves and their existing ratepayers from an onslaught of AI data center development, and most didn’t have existing mechanisms designed for the sheer scale and impact of this new type of customer. The result was a national patchwork, in which rules and outcomes, including how much a utility could earn from its tariff, varied dramatically.",
-    "Some themes were starting to emerge around decade-plus contracts and exit fees, but at the time flexibility provisions were largely absent. Given the buzz around flexible data centers last year, we predicted that in 2026, the large load tariff focus would “likely shift to flexibility.”",
-    "Thanks to data from our new research arm, Latitude Intelligence, we’ve got a pretty good sense of the current landscape of large load tariffs. And according to research director Nick Zenkin, pending and already approved tariffs have largely missed the mark on flexibility, as well as on clean energy. Instead, both priorities are largely being handled outside of utility tariffs, including by state lawmakers and grid operators. That said, flexibility has certainly seen more momentum in 2026 than clean energy has.",
-    "Last week, Nick and I sat down with executive editor Stephen Lacey to chat through the AI power outlook for 2027 on a Latitude Dispatch that became this week’s Open Circuit episode. Nick, who spent most of 2026 building our research platform from scratch — which included reading more utility commission filings, rate case testimonies, and 400-page resource plans than any sane person should — pointed out some significant challenges ahead for clean energy.",
-    "“Fifty-nine percent of the data centers that we track that have contracts exist in states that have no renewables requirements,” he told us. “What we have to do is really think about what our clean energy laws are… and are they enough as written to actually make the meaningful change they were intended to make?”",
-    "Nick’s answer to his own rhetorical question was a resounding “absolutely not!” (Keep an eye out for more of his thoughts on this topic, as he said on the Dispatch that he wants to write an op-ed to dig in further: “I’m literally going to title it ‘Every single clean energy law needs to be rewritten,’ because I really think that.”)",
-    "One major exception to the generalization that tariffs aren’t tackling flexibility is Xcel Energy’s large load tariff in Colorado, which regulators tentatively approved earlier this week. As I explained in a story published this morning, that tariff includes both flexibility and clean energy mechanisms, distinguishing it from the approaches taken by most of Xcel’s utility peers.",
-    "For one thing, the proposal includes a version of the clean transition tariff, the incentive structure Google first unveiled in Nevada in mid-2024, which lets a large customer pay extra for power from emerging technologies. Colorado is the first state to approve a CTT as part of large load tariff design; while other utilities and states have taken steps to replicate Google’s Nevada framework, those have so far taken the form of special contracts, rather than utility-wide structures."
-   ],
-   "lede": "Pending and already approved tariffs have largely missed the mark on flexibility, as well as on clean energy.",
-   "tags": [
-    "policy",
-    "power"
-   ]
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB1czJhejdpQU5ZVmJpSXRUQXdKdkczeFMweWN1YUV4OXJpV3hqUS0zU3gyZjdCOF9nTE1mb2czc0VlSUVaSVU3ck1mUDB4TUF4STk2UG1YWUEzQkZGaGFVOVRLVUZqTlpGc0U2T3EtSHFmWkFY?oc=5",
-   "title": "Nuclear Energy Has a Data Center Problem",
-   "source": "Heatmap",
-   "desk": "news",
-   "published": "2026-12-18T20:11:09+00:00",
-   "seen": "2026-12-18T22:49:37+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true,
-   "tags": [
-    "power"
-   ]
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPaXhfLTliTTFYYjc2eUt1d3M3YUJFSWg3MlAzMUhzeFcwODZZX0U0di1HeXVyY1VMQWxaZEZHdXY5ZURNeFVzVWtESGhscDRDNGMta1lqT0xwMkM2WUV5Q2FoV096bzNpOVRTY0wybFN0TU5sXzJPNWIyRld1akZVYWZNZ1B6SG5lWU5PV0g5UVRqRlFEUVVydHNOSzZfdw?oc=5",
-   "title": "Oil Steadies After Two-Day Jump as Iran Steps Up Gulf Attacks",
-   "source": "Bloomberg",
-   "desk": "news",
-   "published": "2026-12-18T20:05:51+00:00",
-   "seen": "2026-12-20T06:22:16+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://electrek.co/2026/12/18/rivian-r2-canada-mid-2027-price-tariff/",
-   "title": "Rivian says R2 is coming to Canada in mid-2027, still without a price",
-   "source": "Electrek",
-   "desk": "news",
-   "published": "2026-12-18T19:28:59+00:00",
-   "seen": "2026-12-18T22:49:37+00:00",
-   "cats": [
-    "News",
-    "canada",
-    "rivian",
-    "Rivian R2",
-    "tariffs"
-   ],
-   "description": "Rivian says the R2 will reach Canada in mid-2027 but gives no price. A 25% tariff on US-built EVs could push the base SUV to about C$81,000.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://electrek.co/wp-content/uploads/sites/3/2026/10/rivian-r2-exterior.jpg?quality=82&strip=all&resize=1200,628",
-   "paragraphs": [
-    "Rivian has put a rough date on the R2’s Canadian launch: mid-2027. Chief Software Officer Wassym Bensaid shared the timing on X today.",
-    "What he didn’t share is a price. And with Canada charging a 25% tariff on US-built cars, that’s the number that matters most.",
-    "Bensaid was replying to a Canadian who asked CEO RJ Scaringe when the electric SUV would make it there:",
-    "This summer, Rivian emailed Canadian reservation holders to say order invites would start in the first half of 2027, according to RivianTrackr. Rivian’s Canadian R2 page still just says “Coming 2027,” with no price on any trim.",
-    "Every R2 is built in Normal, Illinois. Canada has had a 25% tariff on US-made vehicles since April 2025, its answer to Trump’s auto tariffs. Cars that comply with the North American trade deal only pay it on the content that isn’t Canadian or Mexican.",
-    "That’s our math, not Rivian’s. The company could absorb some of the tariff, and the R1 Quad’s markup is closer to 15%.",
-    "Mid-2027 is the easy part. I don’t see how Rivian makes the price work while this tariff is in place.",
-    "Tesla could do that because it has factories in Germany and China. Rivian doesn’t. It builds in Illinois, and its next plant is in Georgia, with production planned for 2028. That doesn’t help Canadians one bit.",
-    "Hopefully, the US-Canada relationship normalizes in the new year, with Democrats putting pressure on the Trump administration through control of Congress and the Senate.",
-    "It’s a shame, because the R2 is a hit. It helped make Rivian the number two EV brand in the US in the third quarter, behind only Tesla. Canadians should be able to buy it at a fair price."
-   ],
-   "lede": "Rivian says the R2 will reach Canada in mid-2027 but gives no price. A 25% tariff on US-built EVs could push the base SUV to about C$81,000.",
-   "tags": [
-    "policy",
-    "transport"
-   ]
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE53dGhIWlo0NWtBejYzcy03Ym9YTzFLb0R3LWlGbFhGSjFHMTNWSnZOZ1R5N3hCaENpTDI2UExmNDROSDlMNnd3cEtBWXU2cExCUXp4QTV0N19UcmgxMUlvVWdYZ1U4UQ?oc=5",
-   "title": "Despite Permitting Deal, Trump’s Wind Freeze Is Still On",
-   "source": "Heatmap",
-   "desk": "news",
-   "published": "2026-12-18T19:20:55+00:00",
-   "seen": "2026-12-18T22:49:37+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true,
-   "tags": [
-    "policy"
-   ]
-  },
-  {
-   "url": "https://electrek.co/2026/12/18/velotric-summit-2-smart-e-bike/",
-   "title": "Velotric Summit 2 smart e-bike at $1,999 low, EGO 2026 21-inch cordless snow blower kit new $650 low, Mammotion robot, more",
-   "source": "Electrek",
-   "desk": "news",
-   "published": "2026-12-18T19:00:00+00:00",
-   "seen": "2026-12-18T22:49:37+00:00",
-   "cats": [
-    "News"
-   ],
-   "description": "We’ve got Velotric e-bikes and EGO Power+ tools leading our Friday Green Deals this week, starting with the all-time lowest...",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://electrek.co/wp-content/uploads/sites/3/2026/12/Velotric-EGO-Mammotion-GDs-FI.jpg?quality=82&strip=all&resize=1200,628",
-   "paragraphs": [
-    "Head below for other New Green Deals we’ve found today and, of course, Electrek’s best EV buying and leasing deals. Also, check out the new Electrek Tesla Shop for the best deals on Tesla accessories.",
-    "You can learn all about the Velotric Summit 2 e-bike here in our original coverage of this deal.",
-    "You can learn about the Velotric Discover 3 e-bike here in our original coverage of this deal.",
-    "The savings this week are also continuing to a collection of other markdowns. To the same tune as the offers above, these all help you take a more energy-conscious approach to your routine. Winter means you can lock in even better off-season price cuts on electric tools for the lawn while saving on EVs and tons of other gear."
-   ],
-   "lede": "Head below for other New Green Deals we’ve found today and, of course, Electrek’s best EV buying and leasing deals. Also, check out the new Electrek Tesla Shop for the best deals on Tesla accessories.",
-   "tags": [
-    "transport"
-   ]
   }
  ],
  "dropped": []
