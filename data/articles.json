@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T18:50:49+00:00",
+ "updated": "2026-12-30T00:40:08+00:00",
  "briefing": {
   "headline": "Solar, the grid and AI’s power demand",
   "period": "Dec 23–29",
@@ -44,6 +44,131 @@
   ]
  },
  "articles": [
+  {
+   "url": "https://electrek.co/2026/12/29/byd-brings-free-tesla-fsd-style-tech-to-3-million-cars-even-its-10k-ev/",
+   "title": "BYD brings free Tesla FSD-style tech to 3 million cars, even its $10K EV. See it in action",
+   "source": "Electrek",
+   "desk": "news",
+   "published": "2026-12-29T23:11:24+00:00",
+   "seen": "2026-12-30T00:40:08+00:00",
+   "cats": [
+    "News"
+   ],
+   "description": "BYD is making advanced driver assistance much more accessible, bringing Tesla FSD-style city navigation to around 3 million vehicles in...",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://electrek.co/wp-content/uploads/sites/3/2026/12/BYD-free-city-navigation.jpeg?quality=82&strip=all&resize=1200,628",
+   "paragraphs": [
+    "The Chinese automaker announced its largest-ever driver-assistance over-the-air (OTA) update on December 27, introducing city navigation assistance to its entry-level God’s Eye C system.",
+    "BYD said during its Intelligent Launch event on Sunday that the new features will remain free for life, with no subscriptions or additional fees.",
+    "The rollout will happen in three batches. The first began on December 27 and covers models including the Fang Cheng Bao Tai 7, Han, Song Pro, Dolphin, and Sealion 06.",
+    "The second batch arrives at the end of January 2027, adding more affordable models like the Seagull, Yuan Up, and Win L. The final launch is expected by February 2027.",
+    "What’s particularly interesting is that BYD isn’t reserving the tech for its more expensive models. The new city navigation feature runs on the vision-based God’s Eye C system, which doesn’t require a LiDAR.",
+    "BYD offers three different God’s Eye driver-assistance systems: God’s Eye C, B, and A. The entry-level C relies on cameras and other vision-based sensors, and is typically reserved for BYD’s more affordable models.",
+    "God’s Eye B adds a LiDAR for improved perception, and the flagship A gets a more advanced multi-LiDAR setup and greater computing power.",
+    "Instead of relying on memorized routes, BYD’s upgraded God’s Eye C system uses an end-to-end approach to navigate city streets, handle unprotected left turns, and squeeze past oncoming traffic on narrow streets. You can see how it works in the video shown below.",
+    "Previously, BYD’s God’s Eye C system was limited to mostly highway navigation and automated parking.",
+    "Of course, it still isn’t fully autonomous driving. Although similar, Tesla’s Full Self-Driving (FSD) goes a bit further, with the ability to pull out of a parking spot, navigate city streets and highways, and park itself in a designated space."
+   ],
+   "lede": "The Chinese automaker announced its largest-ever driver-assistance over-the-air (OTA) update on December 27, introducing city navigation assistance to its entry-level God’s Eye C system.",
+   "tags": [
+    "china",
+    "transport"
+   ]
+  },
+  {
+   "url": "https://electrek.co/2026/12/29/china-is-using-7300-tons-of-molten-salt-to-make-room-for-wind-and-solar/",
+   "title": "China is using 7,300 tons of molten salt to make room for wind and solar",
+   "source": "Electrek",
+   "desk": "news",
+   "published": "2026-12-29T23:03:57+00:00",
+   "seen": "2026-12-30T00:40:08+00:00",
+   "cats": [
+    "News"
+   ],
+   "description": "China is using molten salt to store heat at a coal plant, freeing up grid space for wind and solar while keeping homes warm.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://electrek.co/wp-content/uploads/sites/3/2026/12/37c0ee7c-54ea-4c54-8395-af1a85b1760c.jpeg?quality=82&strip=all&resize=1200,628",
+   "paragraphs": [
+    "A coal-fired power plant in China can now go for more than six hours without sending a single kilowatt-hour of electricity to the grid, freeing up space for wind and solar – all while continuing to heat people’s homes.",
+    "State-owned power giant China Datang Corporation announced that China’s first “zero-power” grid connection project came online on December 5 at its Wangtan coal-fired power plant in Tangshan, in northern China’s Hebei province.",
+    "So why not just shut down the coal-fired unit when there’s plenty of wind and solar power available?",
+    "Because the coal plant also supplies heat to homes and steam to local businesses. And demand for heat in the middle of winter doesn’t go away just because the wind picks up.",
+    "Datang installed a 120-megawatt (MW) electric heater and a 480-megawatt-hour (MWh) molten salt thermal energy storage system at the coal plant in China.",
+    "When wind and solar farms are generating lots of electricity, the coal-fired unit uses the electricity it generates to heat molten salt from 210C (410F) to 390C (734F) instead of sending that power to the grid.",
+    "The hot molten salt then sits in an insulated tank until the heat is needed, such as when the wind dies down or the sun sets.",
+    "A heat exchanger transfers the heat from the molten salt to water to produce steam for the city’s district heating system and local businesses, including fish farms and grain storage facilities, reports state outlet Global Times. The cooled salt then heads back to a second tank, ready to be heated up again.",
+    "The coal-fired unit stays connected to the grid at all times, so it can resume supplying electricity when demand picks up without repeatedly shutting down and restarting.",
+    "Datang estimates that the molten salt storage system will make room for an additional 263 gigawatt-hours (GWh) of renewable electricity on the grid annually – enough to power 87,600 Chinese households annually – and cut CO2 emissions by 150,000 metric tons a year."
+   ],
+   "lede": "China is using molten salt to store heat at a coal plant, freeing up grid space for wind and solar while keeping homes warm.",
+   "tags": [
+    "china",
+    "power"
+   ]
+  },
+  {
+   "url": "https://electrek.co/2026/12/29/bmw-raises-ix5s-range-to-456-miles-putting-electric-suv-ahead-of-lucid/",
+   "title": "BMW raises the iX5’s range to 456 miles, putting its electric SUV ahead of Lucid",
+   "source": "Electrek",
+   "desk": "news",
+   "published": "2026-12-29T21:16:37+00:00",
+   "seen": "2026-12-30T00:40:08+00:00",
+   "cats": [
+    "News"
+   ],
+   "description": "BMW’s upcoming electric SUV just got an even more impressive range estimate, and it puts the new iX5 ahead of...",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://electrek.co/wp-content/uploads/sites/3/2026/12/BMW-iX5-EPA-range.jpeg?quality=82&strip=all&resize=1200,628",
+   "paragraphs": [
+    "BMW’s upcoming electric SUV just got an even more impressive range estimate, and it puts the new iX5 ahead of one of its biggest luxury rivals, the Lucid Gravity.",
+    "The 2027 BMW iX5 60 xDrive is now listed with up to 456 miles of estimated range on BMW’s US website, marking the second time the automaker has raised its range projection ahead of the SUV’s arrival in the US.",
+    "BMW initially estimated the iX5 would deliver up to 435 miles of EPA range, later raising that figure to 450 miles. Now, it’s gone even higher.",
+    "At 456 miles, that would give the iX5 a 119-mile advantage over the entry-level Lucid Gravity Touring, which has an EPA-estimated range of 337 miles.",
+    "The more expensive Gravity Grand Touring offers an EPA range of up to 450 miles in its two-row configuration, putting the iX5 six miles ahead. At least, according to BMW’s estimates.",
+    "There is a catch, though. The iX5’s maximum range is available when it’s equipped with 21″ wheels and summer tires.",
+    "With all-season tires, the estimated range drops to 447 miles. Opting for 22″ wheels brings it down further, to between 418 miles and 426 miles, depending on the tires.",
+    "The new BMW iX5 packs a massive 144 kWh battery and a dual-motor all-wheel-drive powertrain producing 570 hp and 590 lb-ft of torque.",
+    "It’s also the latest from BMW’s Neue Klasse lineup that uses its Gen6 eDrive technology, bringing an 800-volt architecture, newly developed cylindrical battery cells, and a more efficient electric motor setup.",
+    "The new tech also enables much faster charging. The iX5 supports peak DC charging speeds of up to 460 kW, allowing it to replenish the battery from 10% to 80% in around 22 minutes."
+   ],
+   "lede": "BMW’s upcoming electric SUV just got an even more impressive range estimate, and it puts the new iX5 ahead of one of its biggest luxury rivals, the Lucid Gravity."
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPSU95SHhuekF3aDg4MWpKaUtkSVFVRzJmWmJGRDVmRk5zOXVMN3BqWlp6ME5wYXlIQllEUUJJcmVMWmdVbXVqTnVWR1ZtcmNJczE2ejhjVG56b2taV1VfcHlGS3pfRDFFeDF3UXNDd2hNeDA0YXlJbE9BdXpQUjZzd0pLN3JGSlp3U2VxTHA3YWdKVGF1Vllpb2NtUW56bHVoNEx3TV83cw?oc=5",
+   "title": "The Real Good News on Climate You Missed This Year",
+   "source": "Bloomberg",
+   "desk": "news",
+   "published": "2026-12-29T19:00:29+00:00",
+   "seen": "2026-12-30T00:40:08+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://electrek.co/2026/12/29/ego-24-inch-two-stage-cordless-snow-blower/",
+   "title": "EGO 24-inch two-stage cordless snow blower hits $1,499 low + others from $299, 48V 14-inch Greenworks chainsaw kit $179, more",
+   "source": "Electrek",
+   "desk": "news",
+   "published": "2026-12-29T19:00:00+00:00",
+   "seen": "2026-12-30T00:40:08+00:00",
+   "cats": [
+    "News"
+   ],
+   "description": "Our penultimate Green Deals edition for 2026 is focusing on tool deals, starting with the roundup of EGO snow clearing...",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://electrek.co/wp-content/uploads/sites/3/2026/12/EGO-Greenworks-Worx-GDs-FI.jpg?quality=82&strip=all&resize=1200,628",
+   "paragraphs": [
+    "Head below for other New Green Deals we’ve found today and, of course, Electrek’s best EV buying and leasing deals. Also, check out the new Electrek Tesla Shop for the best deals on Tesla accessories."
+   ],
+   "lede": "Head below for other New Green Deals we’ve found today and, of course, Electrek’s best EV buying and leasing deals. Also, check out the new Electrek Tesla Shop for the best deals on Tesla accessories.",
+   "tags": [
+    "transport"
+   ]
+  },
   {
    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZGxEZlZvUTVwXy00cXlFdDhneER4VHhyam55aXQtcDNHOFN3ZmpSS21CSmpJNUNtalVfYmM0NkFiVi1VSUtvbEFMSVZJLWhDMno2VF9TVjVva0M3bENiTktTS2N3ck9oZmlmV09udThmTkhXSVZVMjVwMUlvVTVSanhzZkFwVmZ0TTZwVlQ4VS12dWNGQ1dnZEU3VndzLVlXRTU4YWFkalA1WjR5bHdF?oc=5",
    "title": "Cuba Clash Rockets to Top of Democrats’ Rapid-Fire Agenda",
@@ -385,6 +510,31 @@
    ]
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1wY19xWGtDUDlBTmN3eDl2aDBpTjNINGJEYkYtTEZMUTJOZkhrR3ZoMnVtc0tCWDRBWFQ0OXJnbzJUMEdiQ2tZdG9jNGp5NTJhM1lxZjJFMmJ6amdjU1Q1QTE1QkxYRTZTanptSGJ0ZmU?oc=5",
+   "title": "First Solar Inc (FSLRm.BA)",
+   "source": "Reuters",
+   "desk": "news",
+   "published": "2026-12-29T12:14:01+00:00",
+   "seen": "2026-12-30T00:40:08+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true,
+   "tags": [
+    "power"
+   ]
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQM0FEWnh2UFBWTS1HQjVMdDdXcFZGcXNGUmt0M2Fvc24tNDMybDVYTFkzYWZfZ2NzSWUtWlNPSXZ3QWRvWWx4aFlPVUp6TndzZjFkZVdSQ0pNYVNUZHFhVng2WTJiMlBsWTk5ZW1yZldkeFZWd29Ua09LRXpBSHZINEVWY0VjUXpIMGs1M3M4ZWs4Y1Z3MkIzeDBGLUZsOElYYS14WlR0YkFrZlF4NW9zaw?oc=5",
+   "title": "Banxico Loses Its Biggest Hawk as Credibility Concerns Mount",
+   "source": "Bloomberg",
+   "desk": "news",
+   "published": "2026-12-29T12:10:29+00:00",
+   "seen": "2026-12-30T00:40:08+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPS2pMSVV1VU9WNVJYT2FBUV9TRHlXTE44T213S3dKUkM2aDVMQkY3Yk1kM1F3R1RzN3FaTlVTNFFIWndCSFNJUkhUV2Z4U1FDcFp2WDhLV3BPYkxKWURzYm5RZTZtY2ptOGRITWVOSUpCTUViVnhDeVRrTENwYlhVM2l0alAzazVnODd6QW92SzFnSU44dEdqb2lHdGpDM1M5TWdEejZoYWhOVDNkdWxz?oc=5",
    "title": "US, Europe Look Beyond AI, Oil as Earnings Growth Diversifies",
    "source": "Bloomberg",
@@ -424,6 +574,17 @@
     "power",
     "transport"
    ]
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPX3BSMjRQOU5FQ1RaeVNqU2Z5bk5zVU1jVS1hY2pOckZ0LW1xRkV3QkFrRFJ2dUF0NTJWN0M3NndydERwc0JOMXhaZGdrUWlNd3M4MUI2MzJ2MG9DYVhnX2lURjlXNVViYXYwQlExMEx4bVNuQVhNWlFkbWxyLXh0N25PbGc?oc=5",
+   "title": "Tanker profits soar as freight rates hit records amid conflicts and droughts",
+   "source": "Financial Times",
+   "desk": "news",
+   "published": "2026-12-29T11:43:53+00:00",
+   "seen": "2026-12-30T00:40:08+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
   },
   {
    "url": "https://www.pv-magazine.com/2026/12/29/german-researchers-propose-new-designs-for-more-sustainable-repairable-solar-modules/",
@@ -500,6 +661,17 @@
    ]
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMiuwNBVV95cUxNSExVcENXMm9vSGxNRjd6cm40UXVjMGlxZk5Rcko4ZFoyUUVWQW1FdHBsTFIzSEhzNlRod2JLM1NaRlVzYTAyLUlFdnlHeW1wMDFvNEtEYTZEUU4zUU9rMzRmb2tYZ1R3Ny1yeDBlUm9QMkRxU1JxVmJFbno3a19EV3R5S0FSYnR0NVF0end2VzdGOENISU9mSk14OUhzdFA0RWs0ZTdhaWg0YlhYS1l3ZExERmRScEdaN0hBM19Nd1JmOXhlNGdPNkNtTHk1NFVyemdQbll2QXZnWWN0WWVIYjV0cHM4eWtrYU1sSGpUNDdMVG9fb1VJeXlteFc2SU9oSWNKNXRhaFBPRzlYZ1FvUWlQQ1pDLW1fSnRwV2hHSjB5b1UwMkxXQU9jMWRDQWI5UHpaMEdsRlBPeUxEcDE5OW1jUGxzME1CTk5oZWJGX3NqdWo1YVdFYl84SWpMRWV6RUc2U2hYZ08yNk5SUG5FaFU0aVJzWUpNWnFzbzZjekVxMWRkUU92anFiUi1hMWJzNWwtZHEwMkRoekVDR2VvQ2lkdWg4TmxuZXRYdG9ZSmY0VFEwYThWTEIzNA?oc=5",
+   "title": "Search",
+   "source": "IRENA",
+   "desk": "analysis",
+   "published": "2026-12-29T09:47:50+00:00",
+   "seen": "2026-12-30T00:40:08+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://www.pv-magazine.com/2026/12/29/irrigation-pumps-soak-up-surplus-pv-and-cut-curtailment-by-90/",
    "title": "Irrigation pumps soak up surplus PV and cut curtailment by 90%",
    "source": "pv magazine",
@@ -529,6 +701,17 @@
    "tags": [
     "power"
    ]
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE05YWtJcjVsTUZZalNOZHBUd0xnY09OQzNSRXJCMXBUMVktUURrUzZTSU9ublloMERMNEwyczI2cExURnNOOHp0aXJpaTU1Z0FFQXc4TmVGZ3ltdXNfZUxyVHNwS0lrdWxIUUJteW9vS2FKdw?oc=5",
+   "title": "2026 in graphics and visual stories",
+   "source": "Reuters",
+   "desk": "news",
+   "published": "2026-12-29T09:00:00+00:00",
+   "seen": "2026-12-30T00:40:08+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
   },
   {
    "url": "https://www.energymonitor.ai/news/inch-cape-offshore-wind-farm-first-power/",
@@ -825,6 +1008,17 @@
    "desk": "news",
    "published": "2026-12-29T05:00:00+00:00",
    "seen": "2026-12-29T18:50:49+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMi-wNBVV95cUxPSXJwMWI2c29IUS1EX1RoWnJsOWRtcF8yMTNRNGpxZnE3c1Btd1ZGQjRObWU0M1duX3d2bml4XzVMQWlySlRXMEdWZnNVeG9EaThTTTNOaEYzSFliSVdjOS1hUjFRVjQ5cFg0VlJ0YzQ1VWNPYXljdDNrdmd4U0lNbzZkWmcwVWNIUTZpVHE2T0FEVXJPWG9kbnBqY2tOWU1TdEs4Q09OeWJORWV4NDNtckZndkxmZmdTbmtOVm9fVWNqbTBvQWZhX0tQY0YxTmI1ZEpQTHBpU0ZoMlpVUHdoMS0yUXItYm5lZzJ4c1ZOMWtvdHVyNnlJcGdYenZCa0p4am90ejcwQlRIZ0UzZEdhclMxbk9YcFc4VEpTQU5ZWkFJSV9hbXZGOUhMajBXTDFIbkNkRkxDQm1DTkhPYmx1YW4yTC14MVJhd2ZjOUFOZjV5TWNqdXprUEJnY2xoWGJ3cnN0R1JadU5wRld3ZWZZWTNzSlJfWUVfLVNFdldHODdWV3JrLUM1dEI1dFRiQklVLTlHZWlIc3RkeTFOeUJweXpCOGN1UTFoWlRRdHZHVnlTazR3ek53T3hLUjRLYnRKTzFmdzY0U2NNMl9Oa3NWLWZJcE5kc0VvZGsxelFCcDMxZGpzQ0IzZ085d291ZWZhN01YaV9vbzd0MlE?oc=5",
+   "title": "Search",
+   "source": "IRENA",
+   "desk": "analysis",
+   "published": "2026-12-29T04:55:50+00:00",
+   "seen": "2026-12-30T00:40:08+00:00",
    "via_google": true,
    "ftries": 1,
    "fetched": true
@@ -2357,6 +2551,20 @@
    "tags": [
     "china",
     "industry"
+   ]
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1kbzdQcXFvRm4xZWFUTGItOVZGSVBVclFMRDMxMnhxblVoM2p2dFl0am40eldUNlBlTHdlcUNVSHl2OGtmbXlEdmVGRkZaLVY1NmlRMEJJSUs5bVRzdmpwSmtldW5hbXNuLTd4VHVGNA?oc=5",
+   "title": "ACME Solar Holdings Ltd (ACMO.BO)",
+   "source": "Reuters",
+   "desk": "news",
+   "published": "2026-12-25T17:03:41+00:00",
+   "seen": "2026-12-30T00:40:08+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true,
+   "tags": [
+    "power"
    ]
   },
   {
@@ -5081,6 +5289,20 @@
    "description": "Apollo-managed funds have agreed to purchase Shell's entire equity interest in Silicon Ranch, a US-based developer, for $1.46bn.",
    "ftries": 3,
    "lede": "Apollo-managed funds have agreed to purchase Shell's entire equity interest in Silicon Ranch, a US-based developer, for $1.46bn."
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE04a0pucDNrSGkyTEJ6UE5TQ09yZDJKWG1JOG9QU1dqU3l2bWhZbktxaG5nY2JVei1obEc3VmptY3RkVkVsTDJwWlJKNFFiaTBFOVhvX01kMF9ySExfQzd0Y1N4UWJyQkU5QVV4U2RCeTU?oc=5",
+   "title": "SMA Solar Technology AG (1S.MI)",
+   "source": "Reuters",
+   "desk": "news",
+   "published": "2026-12-23T08:00:00+00:00",
+   "seen": "2026-12-30T00:40:08+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true,
+   "tags": [
+    "power"
+   ]
   },
   {
    "url": "https://www.pv-magazine.com/2026/12/23/shell-sells-us-solar-developer-stake-to-investment-funds/",
@@ -9752,247 +9974,6 @@
    "lede": "Head below for other New Green Deals we’ve found today and, of course, Electrek’s best EV buying and leasing deals. Also, check out the new Electrek Tesla Shop for the best deals on Tesla accessories.",
    "tags": [
     "transport"
-   ]
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQNjJ3T2FXdTJGcTJBTGE1NlFIaFRDUXVVbWVNdWtKVWRBU18tWGFBWDVPT2t0OHVDcWVoY2d2YnVibllhYXRJeGJSOU1UZ0hhNEh5T0dUWTBEV05ENEN4LU9iYjRpT2R3YTF2MGtWWjRQTnkxWTNJY3RwQ1NQZ3dzU0hMTGZwSU01SGdvTmRRcmhScFlNTDNGRzBRa2VUQU1hSzRkMlUxM1k4bU9PQjBLaTFwX2I?oc=5",
-   "title": "New US Sanctions Target Cuba’s Reliance on Chinese Solar Panels",
-   "source": "Bloomberg",
-   "desk": "news",
-   "published": "2026-12-18T18:59:40+00:00",
-   "seen": "2026-12-18T22:49:37+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true,
-   "tags": [
-    "china",
-    "power"
-   ]
-  },
-  {
-   "url": "https://electrek.co/2026/12/18/subarus-next-electric-suv-looks-ready-to-get-dirty/",
-   "title": "Subaru’s next electric SUV looks ready to get dirty",
-   "source": "Electrek",
-   "desk": "news",
-   "published": "2026-12-18T18:42:19+00:00",
-   "seen": "2026-12-18T18:56:49+00:00",
-   "cats": [
-    "News"
-   ],
-   "description": "Subaru is preparing to unveil a new electric SUV, and it looks like the brand isn’t leaving its outdoorsy roots...",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://electrek.co/wp-content/uploads/sites/3/2026/12/Subaru-Wilderness-electric-SUV.jpeg?quality=82&strip=all&resize=1200,628",
-   "lede": "Subaru is preparing to unveil a new electric SUV, and it looks like the brand isn’t leaving its outdoorsy roots..."
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQd0xoY0Q5cXRneDVjYXp4dmhiZ0JvMHdSVlpxQkF5eVNEaUtsQ3VZNXYtN29YdndaZ0hsaEV0aXl6cEt6b2ZEZ2ZvblR4Q2NZR1BCanpyeVdjYzEyb2ZDWkdvZXVOS202ckhsTjhCVWtBNF9QSVRoWEdMeVA5VWVRZ09wRTg3UmZMU2lCZ3Vkdm04Wm1yRlloTDhBaG1ZSUJ1SEhkRGx6Z3VZb0ZnY0lrTnJXU0M?oc=5",
-   "title": "Micron’s Memory Supply Warning Spoils Investors’ Buoyant Mood",
-   "source": "Bloomberg",
-   "desk": "news",
-   "published": "2026-12-18T18:33:08+00:00",
-   "seen": "2026-12-19T22:11:48+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://electrek.co/2026/12/18/hyundais-new-santa-fe-hybrid-more-electric/",
-   "title": "Hyundai’s new Santa Fe Hybrid paves the way for something even more electric",
-   "source": "Electrek",
-   "desk": "news",
-   "published": "2026-12-18T17:10:56+00:00",
-   "seen": "2026-12-18T18:56:49+00:00",
-   "cats": [
-    "News"
-   ],
-   "description": "Hyundai is making the Santa Fe more efficient with its latest hybrid system, but that’s just the beginning. A new...",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://electrek.co/wp-content/uploads/sites/3/2026/12/Hyundai-new-Santa-Fe-Hybrid.jpeg?quality=82&strip=all&resize=1200,628",
-   "lede": "Hyundai is making the Santa Fe more efficient with its latest hybrid system, but that’s just the beginning.",
-   "tags": [
-    "transport"
-   ]
-  },
-  {
-   "url": "https://www.canarymedia.com/articles/food-and-farms/farm-bill-restores-rural-energy-for-america-program",
-   "title": "In major reversal, Farm Bill restores funding for farmers to go solar",
-   "source": "Canary Media",
-   "desk": "news",
-   "published": "2026-12-18T17:00:00+00:00",
-   "seen": "2026-12-18T18:56:49+00:00",
-   "description": "The Trump administration had sought to gut the popular Rural Energy for America Program, which has given farmers billions in grants to cut costs with…",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://img.canarymedia.com/content/uploads/Solar-panels-and-cows-Hinesburg-Vermont_GettyImages-451565276.jpg?auto=compress%2Cformat&crop=focalpoint&fit=crop&fp-x=0.5&fp-y=0.5&h=630&q=82&w=1200&s=09d8259eb4dd0679ab648205992b8379",
-   "paragraphs": [
-    "On Friday, the Senate passed the Farm Bill, a sweeping piece of legislation that governs crop insurance, ethanol regulations, food assistance, and more. The version now heading to President Donald Trump’s desk also includes an important piece of relief for farmers and rural small-business owners: The Rural Energy for America Program, or REAP, has been fully restored.",
-    "The Trump administration had gutted REAP grants for solar, most notably by publishing new rules in October that prohibited funding for solar on farmland and projects built with components from foreign adversaries — which would cover most solar arrays.",
-    "The Farm Bill declares those rules ​ “ null and void” and gives the U.S. Department of Agriculture, which administers REAP, 60 days to establish a program ​ “ substantially the same” as REAP circa 2024.",
-    "“ A bipartisan group of Senators, led by Republicans, are telling USDA that enough is enough,” Ann Mesnikoff, the federal legislative director for the Environmental Law & Policy Center, said via email. ​ “ We see the language as a remarkable rebuke of USDA’s efforts.”",
-    "The legislation is a dramatic pivot from a House version of the Farm Bill proposed last spring that would have enshrined the Trump administration’s limits on REAP into law. On Dec. 6, the House and Senate agriculture committees released a Farm Bill draft that included the REAP protections, and the House passed the legislation on Dec. 11.",
-    "“ It was a complete and total reversal with Congress taking back authority over a program that the administration has actively tried to change,” said Samantha Levy, senior policy manager for conservation and energy at America’s Farmland Trust, a nonprofit aimed at protecting agricultural land. ​ “ Instead, [Congress] just set it back on track.”",
-    "Since its creation as part of the 2008 Farm Bill, REAP has helped tens of thousands of farmers and business owners fund solar, biodigesters, wind turbines, and energy-efficiency improvements, with solar making up the largest portion of grants. Midwestern states and Republican-leaning congressional districts have been the leading beneficiaries, according to federal data.",
-    "The 2014 and 2018 Farm Bills allocated $ 50 million for REAP each year, with more discretionary funding possible. The 2018 Farm Bill expired in 2023, but its terms were extended when Congress failed to pass a new bill. The 2022 Inflation Reduction Act boosted REAP’s funding to $ 2 billion total through 2027, with grants allowed to cover up to half — rather than a quarter — of the cost of renewable projects.",
-    "But during Trump’s second term, REAP suffered a series of escalating attacks from USDA Secretary Brooke Rollins, who was clear about the department’s antipathy toward solar on farmland.",
-    "As utility-scale solar has proliferated in some agricultural states, opposition from landowners has risen. But advocates like Levy note that solar can actually help preserve farmland, since it boosts a farmer’s bottom line. And studies have shown that housing development drives much more agricultural land conversion than solar does; data centers represent a new threat to farmland."
-   ],
-   "lede": "On Friday, the Senate passed the Farm Bill, a sweeping piece of legislation that governs crop insurance, ethanol regulations, food assistance, and more.",
-   "tags": [
-    "policy",
-    "power"
-   ]
-  },
-  {
-   "url": "https://www.canarymedia.com/articles/clean-energy/biggest-us-clean-energy-stories-2026",
-   "title": "The 10 biggest US clean energy stories of 2026",
-   "source": "Canary Media",
-   "desk": "news",
-   "published": "2026-12-18T16:42:00+00:00",
-   "seen": "2026-12-18T18:56:49+00:00",
-   "description": "This year brought a war that drove gasoline prices sky high, a fresh round of attacks on offshore wind, and more developments that will carry into the new…",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://img.canarymedia.com/content/uploads/SunZia-turbine-and-transmission-tower_AP26086266459835.jpg?auto=compress%2Cformat&crop=focalpoint&fit=crop&fp-x=0.5&fp-y=0.5&h=630&q=82&w=1200&s=ac065f34d7a58d385c19f07037c22d6e",
-   "paragraphs": [
-    "Phew. We’ve nearly made it through a year that started with a war and ended with the passage of America’s most consequential energy permitting reform in a generation. Both of those things are sure to keep shaping the country’s energy landscape well into the future, but before you start thinking about all that, let’s pause for a second.",
-    "Here’s a recap of the 10 biggest clean energy stories that rocked the U.S. this past year.",
-    "February marked the beginning of war in Iran — and with it, a worldwide energy shakeup that still hasn’t settled. The conflict essentially shut down transport through the crucial Strait of Hormuz, driving up oil and gas prices around the globe and pushing some countries toward clean energy. In the U.S., the war’s main impact has been record-high gasoline prices, which may have helped EV sales make a slight recovery after the expiration of federal incentives sent them off a cliff late last year.",
-    "It took years of starts and stops, but just a few weeks ago, the U.S. finally managed to enact meaningful energy permitting reform. President Donald Trump signed the Bipartisan American Affordability and Jobs Act into law, setting off a series of changes that will accelerate both clean and dirty energy development.",
-    "Two decades after it was first proposed, the biggest U.S. clean energy project to date came online this year. SunZia Wind, a 916 -turbine wind farm in the New Mexico desert, reached full commercial operations in June. The roughly 3. 5 -gigawatt installation is now delivering power to California and Arizona via a 550 -mile transmission line — a rare bright spot for clean power given the unfriendly face in the White House.",
-    "Geothermal startups looking to access deeper, hotter areas of the Earth and provide round-the-clock clean power saw fundraising, technological, and legislative successes this year. Startup Fervo Energy is at the forefront of these developments: This year, its Cape Station project in Utah became the world’s first utility-scale, next-generation geothermal plant to sell power to the grid. And just this week, the company secured a conditional loan of up to $ 4. 8 billion from the Department of Energy to expand that effort.",
-    "After two years of dormancy in the U.S., nuclear power construction got a revival this past spring when Kairos Power broke ground on a demonstration reactor in Tennessee, and TerraPower began construction on its first reactor in Wyoming. The Trump administration meanwhile made sizable investments in other small reactor projects — though the commercial viability of that tech remains in question — and in nuclear uprates.",
-    "The U.S. installed 20 % more battery storage capacity through the first nine months of 2026 compared with the same period of 2025, putting the country on track for another record year. Solar, too, is on pace to exceed 2025’s deployment numbers. Even better, U.S. factories can now produce enough panels and grid batteries to satisfy all those installations.",
-    "The good news for U.S. offshore wind is that two new projects reached full operations this year. The bad news is that the Trump administration opened new lines of attack on the beleaguered industry. In March, the Interior Department reached the first of a handful of deals to refund offshore wind developers in exchange for returning their leases in federal waters. And in October, the department launched a campaign to reevaluate key approvals for already-permitted wind farms, including Revolution Wind, which had already been delivering power to the grid for months."
-   ],
-   "lede": "We’ve nearly made it through a year that started with a war and ended with the passage of America’s most consequential energy permitting reform in a generation.",
-   "tags": [
-    "policy",
-    "power"
-   ]
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOOHR4TzVvWGs0YUpiaHhMRkhPc0U0Y2VrZmJnVmFIc2MxRU5tTzdnU2VObkhYdzRVTWVlbDhsWlpLRmhXbUtWc21sRFFZSWxnZW9HNzdGMHgyWFlweDlSZ2xlM2tscDJjaGl4OUx5aVdsZUxMSFd6UENtNFNVRDNLNGVvRUNfUmR4aC1pVklRYlhMaG9WMmhScTFMX19sYWVXd0JrVmkyNEVoR1RLdTl3?oc=5",
-   "title": "RWE Reins In UK Investment as Burnham’s Reforms Raise Alarm",
-   "source": "Bloomberg",
-   "desk": "news",
-   "published": "2026-12-18T16:41:51+00:00",
-   "seen": "2026-12-19T14:13:35+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://www.pv-magazine.com/2026/12/18/france-ireland-electricity-interconnector-retains-late-2028-delivery-target-after-eu-grant-action/",
-   "title": "France-Ireland electricity interconnector retains late 2028 delivery target, after EU grant action",
-   "source": "pv magazine",
-   "desk": "news",
-   "published": "2026-12-18T16:40:36+00:00",
-   "seen": "2026-12-18T18:56:49+00:00",
-   "cats": [
-    "Applications & Installations",
-    "European Union",
-    "France",
-    "Grid infrastructure",
-    "Ireland"
-   ],
-   "description": "The European Union has extended its grant action period supporting the Celtic Interconnector electricity cable until September 2029, French and Irish grid operators confirmed.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://www.pv-magazine.com/wp-content/uploads/2026/12/Screenshot-2026-12-18-172636.png",
-   "paragraphs": [
-    "With onshore works for the interconnector cable completed in both Ireland and France, the European Union’s move to extend its grant period out until September 2029 means grid operators in the two countries are confident about retaining the initial commercial operations target date of Q4, 2028.",
-    "The extension in time will give Irish grid operator EirGrid and French grid operator RTE sufficient time to complete the reporting, evidence and other administrative requirements associated with the grant agreement, enabling them to keep the same delivery date.",
-    "EirGrid confirmed the energization of the Irish onshore converter station earlier in December, and the corresponding French station has already been completed.",
-    "When it is completed, the high-voltage direct-current (HVDC) cable will enable the French and Irish electricity grids to exchange around 700 MW of electricity, enough to power 450,000 homes.",
-    "This content is protected by copyright and may not be reused. If you want to cooperate with us and would like to reuse some of our content, please contact: [email protected]."
-   ],
-   "lede": "The European Union has extended its grant action period supporting the Celtic Interconnector electricity cable until September 2029, French and Irish grid operators confirmed.",
-   "tags": [
-    "policy",
-    "power"
-   ]
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOUzh5VS1heGd6ajZYNTNWTW1BR1l0aGZjUUlHTmNqY0NpbnRVajk2UnFDSUtWR1JXbjJPTXV5bm9uT0NGNF9jZ1RNUnJIMVlSYXMzazVRYVpnYWZxUFJZZXVHS05uQzFvdmlWMTFQbFI0NmhCaHJXOUt3dEZFX2VyVEZoMWwwaUh1TVZ6cGR2aEtLYWpaMmtscklKVE5jY1AtYU5EOWxDV0FKZWJianVGZnVGU1FXNkpLa0pqc25fSVJ5QQ?oc=5",
-   "title": "EXCLUSIVE: GM decelerates effort to pull supply chains from China, sources say",
-   "source": "Reuters",
-   "desk": "news",
-   "published": "2026-12-18T16:35:51+00:00",
-   "seen": "2026-12-20T18:24:52+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true,
-   "tags": [
-    "china",
-    "industry"
-   ]
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPbUZ0WW1PYXlHeW01UzN5TVpoZHFLOVhkOFZGVFFnLVhLRERVTm82YmV2OTlRZWo4eHo5QXZ1S1RqQUFBcWdWZ1UxWnR4NU1JQnZiZlFLbHFjdW9uOXRjNzBuOXlseFJKem9hWk9VNEhNaW4xS2Q3TjFjR05iSkhKSnk3OUd0UkJod3ZFc0ZRMEktMlZWVHdLX1RYV0lBUWppZHRoM3ZYVE9lNDMxRzUyWGdBQWVfMkEzdUZOd3dmMnNEUF9VT2xyM2NJcw?oc=5",
-   "title": "In boost for Shell, Dutch Supreme Court adviser recommends against emissions cut target in climate case",
-   "source": "Reuters",
-   "desk": "news",
-   "published": "2026-12-18T16:35:24+00:00",
-   "seen": "2026-12-19T22:11:48+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPbFg2VmlmRjAwWERKQk5Eek5wczgtd1ppWG9zRmJzNWZ3WFhsSkU2ZFM4SVphb1JEV1FWbHpHcHJQeTNtU2dRc0plaE9jcWRXRWc2NFZzZzNvR2lCV0ZpR3JRT1NMMzdaQjdrZjV6a3BFZEJoODdlUy11MFFJWVEzdzhPMnhLR3M3cEVTN2NGMVZvTTB0LVNyMklER2FfYjZZX0U3dnpEQm9iLUoyMUIySDcxcjRqMHRFbHlKT1NmMS04bzJ3cWlmVUhCWWNnNUxkc3c?oc=5",
-   "title": "EU, UK expected to agree two-year delay to post-Brexit EV trade deal to avoid tariffs, sources say",
-   "source": "Reuters",
-   "desk": "news",
-   "published": "2026-12-18T16:29:44+00:00",
-   "seen": "2026-12-19T02:13:38+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true,
-   "tags": [
-    "policy",
-    "transport"
-   ]
-  },
-  {
-   "url": "https://electrek.co/2026/12/18/state-ev-incentives-3500-mike-murphy-wrong-approach/",
-   "title": "Push for $3,500 EV incentives in up to 10 more states is the wrong fix",
-   "source": "Electrek",
-   "desk": "news",
-   "published": "2026-12-18T16:19:51+00:00",
-   "seen": "2026-12-18T18:56:49+00:00",
-   "cats": [
-    "News",
-    "california",
-    "ev incentives",
-    "EV tax credit",
-    "michigan",
-    "texas"
-   ],
-   "description": "State EV incentives worth $3,500 are being pitched in up to 10 more states. On-and-off subsidies already cut US EV sales 46% in a single quarter.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://electrek.co/wp-content/uploads/sites/3/2025/06/gas-vs-electric.png?resize=1200,628",
-   "lede": "State EV incentives worth $3,500 are being pitched in up to 10 more states. On-and-off subsidies already cut US EV sales 46% in a single quarter.",
-   "tags": [
-    "policy",
-    "transport"
-   ]
-  },
-  {
-   "url": "https://www.utilitydive.com/news/new-york-other-states-sue-trump-administration-over-122b-offshore-wind-b/886319/",
-   "title": "New York, other states sue Trump administration over $1.22B offshore wind buyback",
-   "source": "Utility Dive",
-   "desk": "news",
-   "published": "2026-12-18T16:12:41+00:00",
-   "seen": "2026-12-18T18:56:49+00:00",
-   "description": "The lawsuit, over a 2.8 GW project, is the fourth filed by New York State contesting the legality of the administration’s deals with energy companies to cancel such projects.",
-   "ftries": 3,
-   "lede": "The lawsuit, over a 2.8 GW project, is the fourth filed by New York State contesting the legality of the administration’s deals with energy companies to cancel such projects.",
-   "tags": [
-    "policy",
-    "power"
    ]
   }
  ],
