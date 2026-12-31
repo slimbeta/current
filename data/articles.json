@@ -1,49 +1,423 @@
 {
- "updated": "2026-12-31T02:44:03+00:00",
+ "updated": "2026-12-31T10:58:36+00:00",
  "briefing": {
-  "headline": "The grid, solar and EVs",
-  "period": "Dec 24–30",
-  "made": "2026-12-30T16:07:34+00:00",
+  "headline": "The grid, solar and battery storage",
+  "period": "Dec 25–31",
+  "made": "2026-12-31T10:58:36+00:00",
   "bullets": [
    {
-    "text": "Volvo CE just rolled out its biggest electric excavator yet, brining 155 tons’ worth of zero-emission plug-in power muscle and continuous grid-connected operation to some of the industry’s biggest digging jobs.",
-    "source": "Electrek",
-    "url": "https://electrek.co/2026/12/30/e-quipment-highlight-volvos-biggest-electric-excavator-is-built-to-move-mountains/",
+    "text": "Sodium-ion batteries moved from pilot lines to gigawatt-hour supply agreements and grid projects this year, even as they still cost more than lithium iron phosphate.",
+    "source": "pv magazine",
+    "url": "https://www.pv-magazine.com/2026/12/31/energy-shifts-2026-catls-60-gwh-deal-puts-sodium-ion-on-the-grid-map/",
     "theme": "the grid"
    },
    {
-    "text": "Researchers in Italy have assessed the economic and environmental performance of solar-powered electric vehicle charging hubs operating within a renewable energy community.",
-    "source": "pv magazine",
-    "url": "https://www.pv-magazine.com/2026/12/30/solar-carports-could-boost-ev-charging-profitability-through-energy-communities/",
+    "text": "Zelestra and Axpo have finalised three agreements in Spain to provide hybrid solar-plus-storage services, with a total of 291MW of solar power and about 1,000MWh of battery energy storage (BESS).",
+    "source": "Energy Monitor",
+    "url": "https://www.energymonitor.ai/news/zelestra-axpo-spanish-solar-storage-agreements/",
     "theme": "solar"
    },
    {
-    "text": "Canary Media dug into lots of data this year, crunching the numbers on everything from major solar milestones to slumping EV sales.",
-    "source": "Canary Media",
-    "url": "https://www.canarymedia.com/articles/clean-energy/10-charts-us-energy-transition",
-    "theme": "EVs"
-   },
-   {
-    "text": "Stephan Rohr, Founder and Co-CEO of TWAICE, discusses how the industry's approach to battery analytics is changing, as part of our annual Year in Review series.",
-    "source": "Energy-Storage.news",
-    "url": "https://www.energy-storage.news/year-in-review-twaice-on-the-bess-industrys-shifting-approach-to-battery-analytics/",
+    "text": "China's Shanghai Electric just rolled out its first huge 25 MW offshore wind turbine, and each one can have its own energy storage system.",
+    "source": "Electrek",
+    "url": "https://electrek.co/2026/12/30/china-just-rolled-out-a-massive-25-mw-offshore-wind-turbine/",
     "theme": "battery storage"
    },
    {
-    "text": "China EV subsidies are back for 2027: buyers get 6% off, up to 13,000 yuan, with no old car to trade in.",
-    "source": "Electrek",
-    "url": "https://electrek.co/2026/12/30/china-ev-subsidies-2027-gas-cars-cut-off/",
-    "theme": "China"
+    "text": "Test your knowledge of a grid-themed Super Bowl show, an affordable electric truck, America’s biggest clean energy project, a mega-polluting data center,…",
+    "source": "Canary Media",
+    "url": "https://www.canarymedia.com/articles/clean-energy/quiz-how-well-do-you-remember-2026s-top-clean-energy-news",
+    "theme": "AI’s power demand"
    },
    {
-    "text": "From the blue wave to local data center pushback: the storylines that defined a year of even higher energy demand.",
-    "source": "Latitude Media",
-    "url": "https://www.latitudemedia.com/news/our-top-five-stories-of-2026/",
-    "theme": "AI’s power demand"
+    "text": "BYD is planning to bring as many as 300 of its ultra-fast Flash Charging stations to Spain by 2028, expanding...",
+    "source": "Electrek",
+    "url": "https://electrek.co/2026/12/30/byd-to-put-300-of-its-5-minute-ev-flash-chargers-across-spain-by-2028/",
+    "theme": "EVs"
+   },
+   {
+    "text": "Spain’s solar market slowed sharply in 2026 as negative electricity prices, curtailment and falling PPA revenues undermined standalone projects, despite record photovoltaic generation.",
+    "source": "pv magazine",
+    "url": "https://www.pv-magazine.com/2026/12/31/solar-yearbook-2026-spains-solar-market-hits-a-turning-point/",
+    "theme": "power prices"
    }
   ]
  },
  "articles": [
+  {
+   "url": "https://www.pv-magazine.com/2026/12/31/waaree-expands-solar-glass-supply-with-new-manufacturing-venture-in-india/",
+   "title": "Waaree expands solar glass supply with new manufacturing venture in India",
+   "source": "pv magazine",
+   "desk": "news",
+   "published": "2026-12-31T10:45:00+00:00",
+   "seen": "2026-12-31T10:58:36+00:00",
+   "cats": [
+    "Technology & Products",
+    "Manufacturing",
+    "solar glass"
+   ],
+   "description": "Waaree Energies will take a 26% stake in a joint venture with Vishakha Renewables to build a 900 tpd solar glass plant, securing supply for up to 8 GW of annual module production.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://www.pv-magazine.com/wp-content/uploads/2026/12/Vishakha-Renewables-fully-automated-solar-manufacturing-facility.jpeg",
+   "paragraphs": [
+    "Waaree Energies’ board of directors has approved a joint venture with Vishakha Renewables to establish and operate a solar glass manufacturing facility in India with a production capacity of 900 metric tons per day (tpd). The board has also decided not to proceed with the previously approved INR 39 billion capital expenditure for its 2,500 tpd greenfield solar glass project, which was approved at a meeting on March 24, 2026.",
+    "The proposed joint venture facility is expected to provide Waaree with a committed solar glass supply sufficient to support 6 GW of solar module manufacturing capacity annually.",
+    "In addition, Waaree will have access to a committed solar glass supply equivalent to 2 GW per year from Vishakha Renewables’ other manufacturing facilities. Together, these arrangements will provide Waaree with access to an aggregate supply equivalent to approximately 8 GW per year, strengthening its supply chain security.",
+    "Under the proposed arrangement, Waaree Energies will hold a 26% equity stake in the joint venture company, while Vishakha Renewables will own the remaining 74%.",
+    "Vishakha Renewables manufactures products across the solar component supply chain, including solar glass, aluminum frames, encapsulants such as ethylene vinyl acetate and expandable polyethylene, and solar module backsheets.",
+    "Waaree said the proposed joint venture aims to enable it to enter the solar glass manufacturing segment by leveraging Vishakha Renewables’ technical expertise and manufacturing capabilities, alongside Waaree’s established presence in the solar manufacturing sector. It is also expected to provide solar glass supply assurance for Waaree’s PV module manufacturing facilities.",
+    "Separately, Waaree’s board approved additional capital expenditure of up to INR 4 billion for power and infrastructure development, on top of the INR 32.5 billion approved earlier. The additional expenditure will be undertaken through Waaree Green Data Centers Private Limited, a wholly owned subsidiary.",
+    "The board also approved capital expenditure of INR 600 million for a manufacturing unit in Gujarat to produce and supply diodes for junction boxes, a key solar module component, along with other semiconductor-related products. The facility will be developed through Waaree Semicon Private Limited, a step-down subsidiary.",
+    "The board also approved the sale of Waaree Energies’ 49% equity stake in Waasang Solar One Private Limited, a step-down subsidiary, to Waaree Renewable Technologies.",
+    "Waaree Renewable Technologies currently holds the remaining 51% stake in Waasang Solar One. Upon completion of the proposed transaction, Waasang Solar One will become a wholly owned subsidiary of Waaree Renewable Technologies while continuing to remain a step-down subsidiary of Waaree Energies."
+   ],
+   "lede": "Waaree Energies will take a 26% stake in a joint venture with Vishakha Renewables to build a 900 tpd solar glass plant, securing supply for up to 8 GW of annual module production.",
+   "tags": [
+    "industry",
+    "power"
+   ]
+  },
+  {
+   "url": "https://www.pv-magazine.com/2026/12/31/south-korea-designates-14-microgrid-zones-four-with-flow-batteries/",
+   "title": "South Korea designates 14 microgrid zones, four with flow batteries",
+   "source": "pv magazine",
+   "desk": "news",
+   "published": "2026-12-31T10:00:00+00:00",
+   "seen": "2026-12-31T10:58:36+00:00",
+   "cats": [
+    "Markets & Policy",
+    "Energy Storage",
+    "Microgrids"
+   ],
+   "description": "The South Korean government has approved local zones where solar and batteries supply apartments, villages and industrial parks directly under regulatory exemptions that allow direct power trading.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://www.pv-magazine.com/wp-content/uploads/2026/12/sugarman-joe-VwZsqx6L9Io-unsplash-1.jpg",
+   "paragraphs": [
+    "South Korea’s Ministry of Climate, Energy and Environment (MCEE) said that it has designated 14 areas in eight provinces and cities as community microgrid-type distributed energy zones, each pairing solar generation with energy storage.",
+    "An energy committee under the MCEE approved the designations after a call for proposals that opened in September and a review by government ministries and experts, the ministry said. The zones are led by local governments and residents and aim to produce and supply at least 70% of local power demand within the zone.",
+    "Under the zone rules, distributed energy operators can sell power directly to consumers, which the ministry said would let residents and businesses buy clean electricity at lower prices than Korea Electric Power Corp. (Kepco) tariffs. The ministry did not give tariff levels.",
+    "All 14 zones combine solar with storage. Four list flow batteries as the storage technology: an apartment complex in Jocheon-eup, a village in Gangjeong and an industrial park in Gujwa-eup, all on Jeju Island, and three villages in Napo-myeon, Gunsan. Jeju has four of the 14 zones, more than any other region.",
+    "The ministry specified vanadium flow technology only for the lava seawater industrial park in Gujwa-eup, where solar and storage will supply the lava seawater center, about 20 tenant companies and an electric vehicle charging station. It did not name the storage technology at the other 10 zones. Its project summary does not list storage capacities, costs or operators.",
+    "The zones span five types: two apartment complexes, six villages, two industrial parks, one bio-resource area and three others. In Yeoju, Gyeonggi Province, solar in three or four villages will be linked through a virtual power plant to supply about 60 homes, public facilities and businesses. In Goseong, Gangwon Province, solar and storage will first supply 22 public and commercial buildings, with biogas generation and heat supply to follow for 202 households. A sports complex in Chungju will operate bidirectional vehicle-to-grid chargers to test using visitors’ electric vehicles to handle peak demand on event days.",
+    "In 2027, local governments, the Korea Energy Agency, Kepco, the Korea Power Exchange and distributed energy operators will form a task force to monitor progress and resolve problems at project sites, the ministry said.",
+    "Second Vice Minister Lee Ho-hyun said the energy transition should deliver local production and consumption of power and higher resident incomes, and that the zones should serve as a catalyst for regional grid innovation.",
+    "The committee also reviewed plans to replace the country’s renewable portfolio standard with competitive auctions and long-term fixed-price contracts from Jan. 1, 2027.",
+    "This content is protected by copyright and may not be reused. If you want to cooperate with us and would like to reuse some of our content, please contact: [email protected]."
+   ],
+   "lede": "The South Korean government has approved local zones where solar and batteries supply apartments, villages and industrial parks directly under regulatory exemptions that allow direct power trading.",
+   "tags": [
+    "policy",
+    "power"
+   ]
+  },
+  {
+   "url": "https://www.energymonitor.ai/news/totalenergies-oqae-327mw-renewable-projects-oman/",
+   "title": "TotalEnergies, OQAE unveil 327MW renewable projects in Oman",
+   "source": "Energy Monitor",
+   "desk": "news",
+   "published": "2026-12-31T09:51:27+00:00",
+   "seen": "2026-12-31T10:58:36+00:00",
+   "cats": [
+    "News"
+   ],
+   "description": "French energy giant TotalEnergies and OQ Alternative Energy (OQAE) have inaugurated three renewable energy projects in Oman, delivering a combined export capacity of 327MW.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://www.energymonitor.ai/wp-content/uploads/sites/2/2026/12/EM-31Dec26-shutterstock_4210815725.jpg",
+   "paragraphs": [
+    "OQAE is the wholly owned renewable energy subsidiary of Oman’s state-owned energy group OQ.",
+    "Combine business intelligence and editorial excellence to reach engaged professionals across 36 leading media platforms.",
+    "The Riyah 1, Riyah 2, and North Oman Solar projects were developed through a partnership between OQAE, holding a 51% stake, and TotalEnergies, with the remaining 49%.",
+    "Power generated from the new facilities will be supplied to Petroleum Development Oman (PDO) under 18-year power purchase agreements (PPAs).",
+    "TotalEnergies Oman managing director and country chair Fares El Khazen said: “The successful delivery of these three projects demonstrates the strength of our partnership with OQ Alternative Energy and the importance of long-term collaboration with PDO.",
+    "“By combining our complementary expertise and capabilities, we are delivering renewable energy at scale while supporting the decarbonisation of PDO’s operations.”",
+    "Riyah 1 and Riyah 2 together form the largest wind development in Oman, using 36 turbines rated at 6.5MW each and spread across sites in Amin (Dhofar Governorate) and Nimr (Al Wusta Governorate), giving a combined export capacity of 222MW.",
+    "North Oman Solar is located in Saih Al Nihayda in A’Dakhiliyah Governorate and comprises over 208,000 photovoltaic (PV) modules with a total export capacity of 105MW.",
+    "The commissioning of Riyah 1, Riyah 2, and North Oman Solar aligns with the goals set out in Oman Vision 2040 and the country’s aim to reach net-zero emissions by 2050."
+   ],
+   "lede": "French energy giant TotalEnergies and OQ Alternative Energy (OQAE) have inaugurated three renewable energy projects in Oman, delivering a combined export capacity of 327MW.",
+   "tags": [
+    "policy"
+   ]
+  },
+  {
+   "url": "https://www.pv-magazine.com/2026/12/31/qatari-researchers-slash-solar-yield-prediction-errors-in-desert-climates/",
+   "title": "Qatari researchers slash solar yield prediction errors in desert climates",
+   "source": "pv magazine",
+   "desk": "news",
+   "published": "2026-12-31T09:45:00+00:00",
+   "seen": "2026-12-31T10:58:36+00:00",
+   "cats": [
+    "Research & Development",
+    "Modules",
+    "Utility-scale"
+   ],
+   "description": "Researchers at Hamad Bin Khalifa University have developed a PV simulation methodology that accounts for seasonal soiling losses and module degradation. Tested against operational data from a system in Doha, the approach reduced annual energy yield overestimation from 7.6%–14.6% to 1.8%–5.1%.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://www.pv-magazine.com/wp-content/uploads/2026/12/1-s2.0-S0038092X26010947-gr1_lrg.jpg",
+   "paragraphs": [
+    "A research team at Qatar’s Hamad Bin Khalifa University (HBKU) has developed a methodology to improve the accuracy of solar energy yield estimates in desert climates. The approach uses retrospective simulations to systematically evaluate irradiance transposition models, thermal configurations, module degradation, and time-dependent soiling losses, providing practical guidance for PV performance modelers and plant operators in arid regions.",
+    "“The novelty of our research lies in the systematic and critical evaluation of photovoltaic energy yield modeling approaches under desert climatic conditions through an integrated methodology,” corresponding author Sachin Jain told pv magazine.",
+    "“The broader objective is to provide practical guidance for PV developers, performance modelers, and plant operators on the effective use of existing simulation tools, such as PVsyst and SAM, under desert climatic conditions,” he added.",
+    "The methodology combines irradiance and temperature modeling with site-specific estimates of soiling and module degradation to improve PV energy yield assessments. The researchers first evaluated existing irradiance transposition and thermal models to identify suitable simulation configurations for desert conditions.",
+    "They then reconstructed historical soiling losses using atmospheric dust concentrations, rainfall data, and cleaning schedules, while estimating module degradation from operational performance data. The researchers incorporated these time-dependent losses into PVsyst simulations to provide a more realistic representation of PV performance than conventional simulations based on fixed environmental loss assumptions.",
+    "“Understanding these recurring climatological patterns provides a basis for more realistically incorporating seasonal environmental losses into long-term PV energy yield assessments, particularly in desert environments where conventional fixed annual soiling assumptions may fail to capture seasonal variability,” Jain explained.",
+    "To validate the methodology, the researchers analyzed operational data collected between 2014 and 2018 from a 1.88 kW PV system in Doha, Qatar, comprising eight 235 W heterojunction (HJT) modules. They used the System Advisor Model (SAM) to compare three irradiance transposition models and two thermal modeling approaches.",
+    "The researchers calibrated the Humboldt State University (HSU) soiling model against field measurements from 2023 and 2024 and estimated module degradation using RdTools. They then compared conventional and enhanced PVsyst simulations against actual DC energy production, using meteorological data from PVGIS, Meteonorm, and on-site measurements.",
+    "“One of the most interesting findings was the pronounced seasonal variability in atmospheric dust loading and reconstructed PV soiling losses during 2014–2018,” Jain said. “Approximately 46% of the three-hourly Copernicus Atmosphere Monitoring Service (CAMS) particulate matter with an aerodynamic diameter of ≤10 μm (PM10) concentrations during July and August exceeded 100 μg/m³, compared with less than 3% during November and December. Backward trajectory analysis associated representative high-dust conditions with air masses passing over potential dust source regions in Iraq, Kuwait, and Saudi Arabia.”"
+   ],
+   "lede": "Researchers at Hamad Bin Khalifa University have developed a PV simulation methodology that accounts for seasonal soiling losses and module degradation.",
+   "tags": [
+    "power"
+   ]
+  },
+  {
+   "url": "https://www.energymonitor.ai/news/zelestra-axpo-spanish-solar-storage-agreements/",
+   "title": "Zelestra, Axpo sign Spanish solar-storage agreements",
+   "source": "Energy Monitor",
+   "desk": "news",
+   "published": "2026-12-31T09:06:46+00:00",
+   "seen": "2026-12-31T10:58:36+00:00",
+   "cats": [
+    "News"
+   ],
+   "description": "Zelestra and Axpo have finalised three agreements in Spain to provide hybrid solar-plus-storage services, with a total of 291MW of solar power and about 1,000MWh of battery energy storage (BESS).",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://www.energymonitor.ai/wp-content/uploads/sites/2/2026/12/Zelestra-and-Axpo-Project.jpg",
+   "paragraphs": [
+    "The projects are designed to offer Switzerland-based Axpo a mix of solar generation and stored energy during peak demand periods.",
+    "Combine business intelligence and editorial excellence to reach engaged professionals across 36 leading media platforms.",
+    "The agreements rely on an existing solar project with more than 300MW of capacity. Bilbao-headquartered Zelestra plans to integrate this site with a battery system of 1,200MWh.",
+    "Of this, 170MW of solar power is already under contract through separate power purchase agreements (PPAs), while Axpo will source 139MW of solar energy and 500MWh of storage from the site.",
+    "In addition to the redevelopment of the operational solar facility, two further projects owned by Zelestra will see Axpo contract an additional 152MW of solar power and approximately 500MWh of battery storage.",
+    "Zelestra Spain CEO Jaime Burguete said: “This is a major step in our partnership with Axpo and a clear example of our customer-led approach. Together, these three agreements combine 291MW of solar with approximately 1,000MWh of storage, providing clean energy when the system needs it most.",
+    "“Spain needs more flexibility, and pairing solar with batteries is one of the most effective ways to deliver it. We look forward to building on this partnership in the Spanish market.”",
+    "As a result of these agreements, Zelestra has 1.48 GW of solar and 2,600 MWh of BESS contracted in Spain. Separately, 1.66 GW of capacity is currently in operation or under construction.",
+    "The partnership between Axpo and Zelestra follows a previous agreement announced in July for a 207MW battery storage project in northern Italy."
+   ],
+   "lede": "Zelestra and Axpo have finalised three agreements in Spain to provide hybrid solar-plus-storage services, with a total of 291MW of solar power and about 1,000MWh of battery energy storage (BESS).",
+   "tags": [
+    "power",
+    "transport"
+   ]
+  },
+  {
+   "url": "https://www.pv-magazine.com/2026/12/31/energy-shifts-2026-catls-60-gwh-deal-puts-sodium-ion-on-the-grid-map/",
+   "title": "Energy Shifts 2026: CATL’s 60 GWh deal puts sodium-ion on the grid map",
+   "source": "pv magazine",
+   "desk": "news",
+   "published": "2026-12-31T09:00:00+00:00",
+   "seen": "2026-12-31T10:58:36+00:00",
+   "cats": [
+    "Technology & Products",
+    "Energy Storage",
+    "sodium-ion"
+   ],
+   "description": "Sodium-ion batteries moved from pilot lines to gigawatt-hour supply agreements and grid projects this year, even as they still cost more than lithium iron phosphate.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://www.pv-magazine.com/wp-content/uploads/2026/12/CATL-Sodium-Ion-BESS-Shipment.jpg",
+   "paragraphs": [
+    "Lithium prices reached a two-year high in early 2026, and sodium-ion batteries, long pitched as a cheaper and more secure alternative, were back in the spotlight. By December, the chemistry had what CATL called the largest sodium-ion supply agreement to date, its first storage systems shipping in China, and a cathode supply chain taking shape in Europe.",
+    "CATL and Beijing HyperStrong Technology signed that agreement in late April, covering 60 GWh of sodium-ion batteries, to be delivered over three years, according to CATL. The companies called it a strategic cooperation agreement and did not disclose a value.",
+    "In the US market, Peak Energy agreed in November 2025 to supply up to 4.75 GWh of sodium-ion systems to Jupiter Power, with about 720 MWh due in 2027 and a 4 GWh option for 2028 through 2030. In February, Energy Vault signed a 1.5 GWh supply agreement with Peak Energy.",
+    "Production is also starting outside China. UNIGRID said in January that it had begun commercial-volume international shipments of its sodium-ion cells. Altris and Draslovka plan to make up to 350 metric tons of cathode material a year at Kolín in Czechia, enough for about 175 MWh of cells, and Draslovka said in October that the line was starting up. Separately, Benan Energy announced the commissioning of a 4.5 MW/9.44 MWh sodium-ion system at a data center in eastern China in December.",
+    "CATL said at its April launch that its sodium-ion storage cell can last more than 15,000 cycles at 80% capacity retention and operate from -40 C to 70 C. Sodium-ion cells also still cost more than lithium iron phosphate cells, although published estimates vary widely.",
+    "CATL has since signed further sodium-ion agreements in Europe, including 5 GWh with Alfen and 2 GWh with Solarpro. It also has up to 3 GWh with Intilion in development, which is a target rather than confirmed deliveries. In South Korea, HiNa Battery signed a 10 GWh, five-year supply agreement with Volta in September.",
+    "This content is protected by copyright and may not be reused. If you want to cooperate with us and would like to reuse some of our content, please contact: [email protected]."
+   ],
+   "lede": "Sodium-ion batteries moved from pilot lines to gigawatt-hour supply agreements and grid projects this year, even as they still cost more than lithium iron phosphate.",
+   "tags": [
+    "china",
+    "industry",
+    "power",
+    "transport"
+   ]
+  },
+  {
+   "url": "https://www.canarymedia.com/articles/clean-energy/quiz-how-well-do-you-remember-2026s-top-clean-energy-news",
+   "title": "Quiz: How closely did you follow clean energy news in 2026?",
+   "source": "Canary Media",
+   "desk": "news",
+   "published": "2026-12-31T08:30:00+00:00",
+   "seen": "2026-12-31T10:58:36+00:00",
+   "description": "Test your knowledge of a grid-themed Super Bowl show, an affordable electric truck, America’s biggest clean energy project, a mega-polluting data center,…",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://img.canarymedia.com/content/uploads/Quiz-2.jpg?auto=compress%2Cformat&crop=focalpoint&fit=crop&fp-x=0.5&fp-y=0.5&h=630&q=82&w=1200&s=c5145ee310c3e82b6f69d9238000331e",
+   "lede": "Test your knowledge of a grid-themed Super Bowl show, an affordable electric truck, America’s biggest clean energy project, a mega-polluting data center,…",
+   "tags": [
+    "power",
+    "transport"
+   ]
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNQ3h6aElEWTJaaEVyMWNXY1RVYjRFdkFLM2I0YjVzVjktTW1VUjR2SHliUmNYVUp1T2VycDJzY3paSk82YkVENTZiUXNHdTFZUF9ZTnptRnFNTUZvRFNWUlBIN19oXzVaWkJWVW4yNXlsX2swTkx2ZElicjliR0h3a2M5MU5waWJsVmFDQW81TFZYOVdfU2FIbENhaks2RmlFSjBDaU5taGQ0OFZLTjliN2lFYUtsMkJiZWlKZmk0TTFWTnhZOU9JZ2lJTQ?oc=5",
+   "title": "India proposes local battery storage equipment rules, would allow imported cells",
+   "source": "Reuters",
+   "desk": "news",
+   "published": "2026-12-31T08:25:26+00:00",
+   "seen": "2026-12-31T10:58:36+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true,
+   "tags": [
+    "power"
+   ]
+  },
+  {
+   "url": "https://www.pv-magazine.com/2026/12/31/solar-yearbook-2026-spains-solar-market-hits-a-turning-point/",
+   "title": "Solar Yearbook 2026: Spain’s solar market hits a turning point",
+   "source": "pv magazine",
+   "desk": "news",
+   "published": "2026-12-31T08:00:00+00:00",
+   "seen": "2026-12-31T10:58:36+00:00",
+   "cats": [
+    "Markets & Policy",
+    "Spain"
+   ],
+   "description": "Spain’s solar market slowed sharply in 2026 as negative electricity prices, curtailment and falling PPA revenues undermined standalone projects, despite record photovoltaic generation. Battery storage emerged as a priority, supported by €818 million in funding and a new capacity market framework, although financing and grid constraints remained major obstacles.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://www.pv-magazine.com/wp-content/uploads/2026/05/blog-plataforma.jpg",
+   "paragraphs": [
+    "Spain’s solar market reached a turning point in 2026 as rapid photovoltaic expansion collided with falling electricity prices, growing curtailment and insufficient storage capacity. Although solar generation reached new records and photovoltaics became the country’s leading source of electricity during several months, the economics of standalone projects deteriorated. New solar installations fell 34% year on year between January and October, according to figures discussed at pv magazine Week Europe, highlighting a sharp reversal after years of rapid growth.",
+    "The slowdown followed an exceptional year in 2025, when Spain installed 10.1 GW of photovoltaic capacity, including almost 9 GW of ground-mounted projects. The country’s solar fleet expanded much faster than electricity demand, transmission infrastructure and energy storage. As a result, growing volumes of low-cost solar electricity entered the market during the same midday hours, driving wholesale prices toward zero or into negative territory. By early December 2026, Spain had recorded more than 1,000 hours of zero or negative prices, with solar capture prices falling well below average wholesale electricity prices.",
+    "Curtailment became another defining challenge. Research published in April showed average photovoltaic curtailment of 3.83% across the locations studied, with significantly higher levels in certain regions, particularly Badajoz. Aurora Energy Research projected approximately 3.05 TWh of uncompensated renewable energy curtailment in 2026, reflecting persistent network constraints and operational restrictions. The combination of lost generation and lower electricity revenues undermined project profitability, particularly for developers exposed to wholesale markets rather than long-term power purchase agreements.",
+    "The financial consequences became increasingly visible. Prices for operational photovoltaic assets stabilized at approximately €596,000/MW after declining by around 50% over two years, while standalone solar PPA prices fell to €30.93/MWh in the third quarter. Hybrid solar-and-storage contracts, by contrast, reached approximately €48/MWh, illustrating the growing value of dispatchable generation. Developers consequently accelerated plans to add batteries to existing solar farms, although financing remained challenging because of uncertain revenues, lengthy permitting procedures and limited operating experience.",
+    "Government policy began responding to these structural problems. Spain allocated more than €818 million to energy storage projects totaling 2.2 GW/9.4 GWh, introduced a capacity market framework and increased planned electricity grid investment through 2030 to more than €17 billion. These measures aim to improve system flexibility and provide additional revenue opportunities for storage. At the Genera trade fair in November, industry representatives estimated that Spain could reach between 6 GW and 10 GW of battery capacity by 2030, although project bankability remained the central obstacle."
+   ],
+   "lede": "Spain’s solar market slowed sharply in 2026 as negative electricity prices, curtailment and falling PPA revenues undermined standalone projects, despite record photovoltaic generation.",
+   "tags": [
+    "policy",
+    "power"
+   ]
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNaUpTUEMzUXZiT3psekxpeE9oS09VcTJ2WjRiYlBIRjdEcEpnVzRnRTJfUWR6VTNKVndjY21VWkxCdkktNkMyWU94RHVpQ2twYzZ1WTBrOFRya3B4LXJ3NDJkY3pITFFoekh0c2VubWhla01xeTdVRXI5SUZNWDZ5MHdEbXZVbVVIbkZHdHVnX0JjRzR0UjFiQWVfS2h5TmYwRXJKVFVoeUtIM3lDal9VRUtYamk2dw?oc=5",
+   "title": "European Power Prices Ending Year at Highest Since Energy Crisis",
+   "source": "Bloomberg",
+   "desk": "news",
+   "published": "2026-12-31T07:59:00+00:00",
+   "seen": "2026-12-31T10:58:36+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true,
+   "tags": [
+    "power"
+   ]
+  },
+  {
+   "url": "https://www.pv-magazine.com/2026/12/31/chinese-machines-behind-us-solar-push-could-add-30-gw-of-ingot-capacity/",
+   "title": "Chinese machines behind US solar push could add 30 GW of ingot capacity",
+   "source": "pv magazine",
+   "desk": "news",
+   "published": "2026-12-31T07:30:00+00:00",
+   "seen": "2026-12-31T10:58:36+00:00",
+   "cats": [
+    "Markets & Policy",
+    "Ingot",
+    "Manufacturing"
+   ],
+   "description": "China shipped 2,266 silicon crystal pullers to the US in five months, but Beijing's proposed export licensing could limit the support the machines need to run.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://www.pv-magazine.com/wp-content/uploads/2026/12/Mono​_Crystalline_Rod.jpg",
+   "paragraphs": [
+    "China exported just 15 silicon crystal pullers to the United States in the 18 months through June 2026. In July alone, it shipped 540, according to Chinese customs data compiled by SemiAnalysis ChipBook.",
+    "Assuming 76 pullers per gigawatt, SemiAnalysis now estimates the machines could support 30 GW of annual ingot capacity, up from 28 GW. Estimates range from 25 GW to 39 GW depending on output per machine.",
+    "The 30 GW figure is nearly three times existing US ingot capacity. The Solar Energy Industries Association (SEIA) puts US module manufacturing capacity at 80.6 GW, compared with 10.3 GW each for ingots and wafers.",
+    "Crystal pullers grow silicon ingots for both solar and semiconductor wafers. The mix of equipment points to solar, SemiAnalysis said. From July through October, China shipped 86 ingot squaring and grinding machines and 507 wire saws to the US, but no semiconductor wafer polishers.",
+    "A source in the crystal growth division of a leading vertically integrated Chinese PV manufacturer told pv magazine that the original 28 GW estimate was reasonable but conservative. Mature Chinese lines producing large n-type ingots typically use 55 to 70 pullers per gigawatt. Extra machines could offset longer waits for spare parts and repairs overseas, the source said.",
+    "At 28 GW, the 507 saws equate to 18 per gigawatt, within the usual range of 10 to 25. The 86 grinders would suffice if they combined squaring, grinding and chamfering, the source said.",
+    "SemiAnalysis identified Zhejiang Jingsheng Mechanical & Electrical as the likely supplier, Tesla as the most likely buyer and SpaceX as another possible customer. The customs figures identify neither suppliers nor buyers.",
+    "Exporters registered in Zhejiang, Jingsheng’s home province, accounted for 98% of all pullers China exported from July through November, Eisenberg said. Liaoning, home to rival Dalian Linton, recorded none.",
+    "“On that basis we have high confidence that these orders are Jingsheng’s,” Eisenberg said.",
+    "In a US patent lawsuit cited by SemiAnalysis, Dalian Linton’s US subsidiary, Linton Crystal Technologies, said it lost a major solar equipment order to Jingsheng. Jingsheng disputed the infringement allegation in a September stock exchange filing."
+   ],
+   "lede": "China shipped 2,266 silicon crystal pullers to the US in five months, but Beijing's proposed export licensing could limit the support the machines need to run.",
+   "tags": [
+    "china",
+    "industry",
+    "policy",
+    "power"
+   ]
+  },
+  {
+   "url": "https://www.pv-magazine.com/2026/12/31/lower-cost-home-solar-and-batteries-could-cut-us-bills-by-6-5-billion-a-year/",
+   "title": "Lower-cost home solar and batteries could cut US bills by $6.5 billion a year",
+   "source": "pv magazine",
+   "desk": "news",
+   "published": "2026-12-31T06:45:00+00:00",
+   "seen": "2026-12-31T10:58:36+00:00",
+   "cats": [
+    "Markets & Policy",
+    "Energy Storage",
+    "Residential"
+   ],
+   "description": "A study commissioned by Permit Power estimates that reducing residential solar costs to $1/W could drive 42 GW of additional rooftop solar and 21 GW of home battery installations across seven US states by 2040, lowering electricity costs for all ratepayers.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://www.pv-magazine.com/wp-content/uploads/2026/12/pexels-robertkso-13558357-1.jpg",
+   "paragraphs": [
+    "The study estimates that only 4% to 14% of homeowners in the seven states have solar. Lower costs would stimulate more solar and battery installations, adding electricity supply to the grid, reducing energy prices and lowering electricity bills for households in all seven states compared with a baseline scenario in which home solar and batteries continue to follow their current cost trends.",
+    "The resulting buildout could add 42 GW of home solar and 21 GW of home batteries across the seven states by 2040, the report states.",
+    "“Cheaper home solar and batteries lower bills for the families who install them and for the neighbors who don’t,” said Nick Josefowitz, founder and CEO of Permit Power. “This isn’t a red-state or blue-state idea. It’s a pocketbook idea.”",
+    "The seven states included in the study have seen electric bills rise faster than inflation since 2020, by as much as 34% in Maryland. Electricity rates also show no sign of abating soon. In a recent auction in the PJM region, which supplies power in Maryland, New Jersey, Virginia and northern Illinois, prices are expected to hit the maximum allowed for the fourth auction in a row. As a result, customers will see prices rise through 2030.",
+    "Residential solar costs more than three times as much in each of the seven states in the study as in Australia or Germany. In the Solar Permitting Scorecard, none of the seven states earned better than a C for policies governing the permitting and inspection of residential solar and battery storage systems. The scorecard notes that soft costs, such as permitting, financing and labor, account for approximately 78% of the total cost of a residential solar energy system.",
+    "Looking ahead, a few of the seven states, including New Jersey, are rolling out permitting reform bills in 2027. Others, including Massachusetts and Illinois, have bills in development or pending.",
+    "To complete the study, Synapse Energy Economics used capacity expansion and production cost modeling of PJM, the New York Independent System Operator (NYISO) and ISO New England (ISO-NE) to analyze how deploying residential solar and batteries by 2040 would reduce costs for utilities and ratepayers compared with deploying these technologies at the current pace. In Illinois, Synapse modeled only the portion of the state that is in PJM.",
+    "This content is protected by copyright and may not be reused. If you want to cooperate with us and would like to reuse some of our content, please contact: [email protected]."
+   ],
+   "lede": "A study commissioned by Permit Power estimates that reducing residential solar costs to $1/W could drive 42 GW of additional rooftop solar and 21 GW of home battery installations across seven US states by 2040, lowering…",
+   "tags": [
+    "policy",
+    "power"
+   ]
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPalpiaEN5NjlSal9xQmphQzNfZGF5ZkZ4NXdCUllCVm9CdHFYX1BIUXVaSmVfeWxYMWNyd3R1QnZUUTM0V2tHWFMzajdtYTI5WnFMTUYwTXh5M1d0N1NRcjk5Q3FLdDBuNGNTYmpBeG1WWS1jczY0dXVDeER3NVF4VWsydnZwUTI3UjZyYmdPT3cwYkJBSFcwVmRxUVBjS2F2elRVa2xlSzJmdzJLRlpoSg?oc=5",
+   "title": "Turbulent Year for European Stocks Hinged on Iran War and AI",
+   "source": "Bloomberg",
+   "desk": "news",
+   "published": "2026-12-31T06:00:00+00:00",
+   "seen": "2026-12-31T10:58:36+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOSDFwTFkzRGZuWVpXVzlJYjBIbVk5T0Mya2RfcVJVaXFvRDkxV1RNZzRMcEd0ZHJDeHNmSFE1NlF3dG5SRHo3UVp2UEU4ZjZocVJOd2dIc1NuejA2Mm9tRWVoTGhsT1BrNlVrLWVBMmFJcUptNlh0RHBEZFM1b1pXajEtcTI?oc=5",
+   "title": "Offshore wind developers threaten to cancel or delay European projects",
+   "source": "Financial Times",
+   "desk": "news",
+   "published": "2026-12-31T05:01:13+00:00",
+   "seen": "2026-12-31T10:58:36+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true,
+   "tags": [
+    "power"
+   ]
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMGJGem1XR3ZpTklIMGFsVmM5LUNzUzNzTXFTQmd5enJWMjJiN2dPRFNLWVBZcmFkM3FuV25KU1dUVWstUXdyNjk1ZVNLNVlYelM2UkpKTGJHeHNhYWxRWnB4ams4Y3poM24zTUo2R0NfckJMYmZJQ0hjZVYtbXNEUE04NDIwNFJqQUdVMHQzWEdLTG5DTVdQdFBKTWdZY085T3U4NHh4MXZKVDJfWkVtYlV5NA?oc=5",
+   "title": "China Says Climate Adaptation May Cost Over $500 Billion a Year",
+   "source": "Bloomberg",
+   "desk": "news",
+   "published": "2026-12-31T04:21:00+00:00",
+   "seen": "2026-12-31T10:58:36+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true,
+   "tags": [
+    "china"
+   ]
+  },
   {
    "url": "https://electrek.co/2026/12/30/china-just-rolled-out-a-massive-25-mw-offshore-wind-turbine/",
    "title": "China just rolled out a massive 25 MW offshore wind turbine",
@@ -181,6 +555,17 @@
    "fetched": true,
    "image": "https://electrek.co/wp-content/uploads/sites/3/2026/12/Ford-Fiesta-electric-hot-hatch.jpeg?quality=82&strip=all&resize=1200,628",
    "lede": "Ford may have found a way to bring back one of its most beloved hot hatches, but this time, it..."
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNT1RaZFllY1RWaEdaVHB2ck1iVE51UzBNYlBCVmpIOTB0YUctRDZpQUo1ODZxWElWVm9TOXM2bEdQV2ptU2wtb1VwWFJfanBOdUdiV3cyZGs5NXRjTDlWTnlMLWxtNmR4cmwtcnAxRnJzdXhNTV91Q3BucnN6Z2RMZVFtSWFPX1BBMjBMVW85OWdOVGx1Vzh4QzRGSWMwWGVyUURUcEtkZzZYc25faWx4NVNLTFRfUQ?oc=5",
+   "title": "Eni JV secures €385 million in state incentives for Italy battery plant",
+   "source": "Reuters",
+   "desk": "news",
+   "published": "2026-12-30T16:51:20+00:00",
+   "seen": "2026-12-31T10:58:36+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
   },
   {
    "url": "https://www.pv-magazine.com/2026/12/30/zelestra-and-axpo-sign-three-spanish-hybrid-deals-with-1-gwh-of-storage/",
@@ -748,6 +1133,17 @@
    ]
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNbUFUbk1MeHFiZHpiMkxOX0xrNXJGXzMxTUNKeXZ4YzBSNEtkaW1YaUZXWW9wcmtBNkRFZHBoRXh5RGVybjJ0OTc1LWp1QUNnUEQxR0VMTm5EZVpBZU9tVl9nc3FyamtETEdGSzBOdGNJQWxBN05pU2ZUVVV4ei1iVjNBdWFDY1V5NTBPYld1OE0wcnM5aDhIMDJ3ZXBUMXJMM2x4NnRkRS1DZ2RHSFQxOGZKY3l6Ykg0cENjVWpsR3FvVC1i?oc=5",
+   "title": "COMMENTARY: Super-sized global trade imbalances are a ticking time bomb",
+   "source": "Reuters",
+   "desk": "news",
+   "published": "2026-12-30T11:01:14+00:00",
+   "seen": "2026-12-31T10:58:36+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://www.pv-magazine.com/2026/12/30/indias-commissioned-grid-scale-battery-storage-reaches-21-gwh/",
    "title": "India’s commissioned grid-scale battery storage reaches 21 GWh",
    "source": "pv magazine",
@@ -874,6 +1270,37 @@
    "fetched": true,
    "tags": [
     "china"
+   ]
+  },
+  {
+   "url": "https://www.energymonitor.ai/news/godrej-320m-indian-energy-infrastructure-orders/",
+   "title": "Godrej lands $320m Indian energy infrastructure orders",
+   "source": "Energy Monitor",
+   "desk": "news",
+   "published": "2026-12-30T09:21:00+00:00",
+   "seen": "2026-12-31T10:58:36+00:00",
+   "cats": [
+    "News"
+   ],
+   "description": "Godrej Enterprises Group’s (GEG) Energy Solutions business has secured about Rs30bn ($320.5m) in Indian substation and renewable energy orders through December 2026.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://www.energymonitor.ai/wp-content/uploads/sites/2/2026/12/Godrej-Project.jpg",
+   "paragraphs": [
+    "The portfolio covers large-scale extra high-voltage (EHV), substations and solar projects for public- and private-sector customers in multiple states.",
+    "Combine business intelligence and editorial excellence to reach engaged professionals across 36 leading media platforms.",
+    "Its substation work includes projects rated at up to 765kV using both air-insulated substation (AIS), and gas-insulated substation (GIS) technology.",
+    "A key component is a 765/400/220 kV substation in Lakadia, Gujarat, developed for Power Grid Corporation of India (PGCIL).",
+    "This facility, one of the largest undertaken by Godrej’s Energy Solutions business, will be capable of evacuating up to 9GW of power.",
+    "The Lakadia substation is a central element in supporting the evacuation of renewable energy under Gujarat’s Phase II project, slated to deliver 7.5GW.",
+    "The infrastructure aims to facilitate the movement of renewable power from production areas to the grid, further strengthening the backbone for India’s increasing renewable capacity.",
+    "Other secured projects include a 765 kV AIS substation and a 220 kV vertical GIS substation in Maharashtra, illustrating the business’s technical reach across high-voltage transmission infrastructure.",
+    "The current order book covers a mix of voltage ratings, technological approaches, and configuration types.",
+    "Beyond transmission, the Energy Solutions business is broadening its renewable energy presence through solar projects underway in Gujarat, Rajasthan, and Kerala."
+   ],
+   "lede": "Godrej Enterprises Group’s (GEG) Energy Solutions business has secured about Rs30bn ($320.5m) in Indian substation and renewable energy orders through December 2026.",
+   "tags": [
+    "power"
    ]
   },
   {
@@ -3737,6 +4164,17 @@
     "china",
     "transport"
    ]
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQNGJUTlAxVUtGaUJ2aEw3b0VrdU1hTGpHd0E2NmRaMkRNc1JndkVWSHljdFAteExZNmIxcTJzc3ZXa2tuZGFFUlhMMFlZOGN4dmhabGtHTlliY1gzNjNOY1VBZVQtRVU3NE54THRweFpiZXkwa0NJcXMwYU5wVHRjQkk3VDdLcm5teVdweGotSlNRWEVza3dUQ1BEU1FBcG0yaUxpMDFFa1U3ZVRrenloVlFmejJXS2NO?oc=5",
+   "title": "Vodafone says it was hit by cyberattack before Christmas",
+   "source": "Reuters",
+   "desk": "news",
+   "published": "2026-12-27T15:42:54+00:00",
+   "seen": "2026-12-31T10:58:36+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
   },
   {
    "url": "https://electrek.co/2026/12/27/theres-more-than-one-way-to-electrify-trucking-volvo-electric-semis-get-to-work/",
@@ -9468,410 +9906,6 @@
    "lede": "The Bipartisan American Affordability and Jobs Act will make building energy infrastructure easier, but states ultimately determine cost and pollution outcomes, writes Arjun Krishnaswami at Unlock the Grid.",
    "tags": [
     "power"
-   ]
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNN0t0SG0yeVh5OEhRYmxsdXJrUWJEUHQ4WUx5cHlSZTI3c3E0U1lmcTJ5VzJkeUo1M1BVQ3FOeXhvTmlOT1Uwc2RrY21KMTh1aGUyR0hlcWs5ZTd4b2g5cGE4YWd4TmduN1JBZENPUDFpekpsdDFleVpabWRiTDExcmNTblZNLV92bGdIS3Vfa1daVDdIcXBJNmJQZ203WU51LVJTZFVLYnoxMVhZNW9CTkVnLUFiYkE?oc=5",
-   "title": "US wireless carriers' JV names AST as first satellite partner",
-   "source": "Reuters",
-   "desk": "news",
-   "published": "2026-12-21T14:48:21+00:00",
-   "seen": "2026-12-23T17:20:09+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://www.energy-storage.news/leag-and-hyperstrong-partner-for-second-1-6gwh-bess-in-germany/",
-   "title": "LEAG and HyperStrong partner for second 1.6GWh BESS in Germany",
-   "source": "Energy-Storage.news",
-   "desk": "news",
-   "published": "2026-12-21T14:44:28+00:00",
-   "seen": "2026-12-21T18:59:25+00:00",
-   "cats": [
-    "News",
-    "germany",
-    "hyperstrong",
-    "LEAG",
-    "storagegermany"
-   ],
-   "description": "Power firm LEAG and system integrator HyperStrong have partnered for a 400MW/1.6GWh BESS in Germany, the Mehrum Power Plant, their second project of that size.",
-   "ftries": 3,
-   "lede": "Power firm LEAG and system integrator HyperStrong have partnered for a 400MW/1.6GWh BESS in Germany, the Mehrum Power Plant, their second project of that size.",
-   "tags": [
-    "power"
-   ]
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQdzNiei1NN3NhUzNMRTlrS0pDYW8zT0M2cWNqRTlZNWxrblF2X2Nsd3RQSm5FMVVHTFRraDNjYndkY1VuOExTVWYwTTY4RkFvSEdya3BZMXdoemsxLUR3b1VBODhTb09idkw2YkVBZk9hTXdkcnQ4WmduMzM2bnVnclpBTDBKNGtlcXM0TzdkV3RkMHA2ZWNoVUxObmRLQnJhdHdsOVZRZWpkS0FYR3ZBcFU3SVlJeEVWQklB?oc=5",
-   "title": "China’s Winning From a Green Export Boom That Trump Rejected",
-   "source": "Bloomberg",
-   "desk": "news",
-   "published": "2026-12-21T14:38:04+00:00",
-   "seen": "2026-12-23T10:04:53+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true,
-   "tags": [
-    "china",
-    "policy"
-   ]
-  },
-  {
-   "url": "https://www.energy-storage.news/massachusetts-city-council-approves-us280-million-agreement-for-2800mwh-jupiter-power-bess/",
-   "title": "Massachusetts city council approves US$280 million agreement for 2,800MWh Jupiter Power BESS",
-   "source": "Energy-Storage.news",
-   "desk": "news",
-   "published": "2026-12-21T14:04:11+00:00",
-   "seen": "2026-12-21T18:59:25+00:00",
-   "cats": [
-    "News",
-    "battery",
-    "bess",
-    "construction",
-    "hithium",
-    "jupiter power",
-    "labour",
-    "lfp"
-   ],
-   "description": "The Everett City Council of Massachusetts has approved an agreement with developer Jupiter Power for its 700MW/2,800MWh Trimount energy storage project in the US state.",
-   "ftries": 3,
-   "lede": "The Everett City Council of Massachusetts has approved an agreement with developer Jupiter Power for its 700MW/2,800MWh Trimount energy storage project in the US state.",
-   "tags": [
-    "power"
-   ]
-  },
-  {
-   "url": "https://www.volts.wtf/p/happy-holidays-from-volts",
-   "title": "Happy holidays from Volts!",
-   "source": "Volts",
-   "desk": "analysis",
-   "published": "2026-12-21T14:02:29+00:00",
-   "seen": "2026-12-21T18:59:25+00:00",
-   "byline": "David Roberts",
-   "description": "Thanks for listening this year. And remember: subscription prices are going up on Jan. 1.",
-   "image": "https://substackcdn.com/image/fetch/$s_!kTAx!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F04e2f064-6f8b-439f-9296-f120376071a6_1152x864.jpeg",
-   "ftries": 1,
-   "fetched": true,
-   "paragraphs": [
-    "First: Volts is taking the week off, out of respect for Santa Claus. We’ll be back with some great new pods next week. Abner & Mabel are very excited about it."
-   ],
-   "lede": "Thanks for listening this year. And remember: subscription prices are going up on Jan. 1."
-  },
-  {
-   "url": "https://www.energy-storage.news/new-jersey-approves-810mw-of-bess-through-state-energy-storage-programme/",
-   "title": "New Jersey approves 810MW of BESS through state energy storage programme",
-   "source": "Energy-Storage.news",
-   "desk": "news",
-   "published": "2026-12-21T14:02:08+00:00",
-   "seen": "2026-12-21T18:59:25+00:00",
-   "cats": [
-    "News",
-    "battery",
-    "bess",
-    "BESS procurement",
-    "marec action",
-    "new jersey",
-    "northland power",
-    "project awards"
-   ],
-   "description": "The New Jersey Board of Public Utilities (NJBPU) has approved 810MW of battery energy storage system (BESS) capacity across five projects in the US state.",
-   "ftries": 3,
-   "lede": "The New Jersey Board of Public Utilities (NJBPU) has approved 810MW of battery energy storage system (BESS) capacity across five projects in the US state.",
-   "tags": [
-    "power"
-   ]
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNS09IU2lDX1lvZk1sM3hsQ2hVal91aVN6X0NZdTlWVm1xMTc0VjBLXzZYbHY0eS1JVHNOd0JMX2VyYzFYcGFsMEVkdVpSTUVzQUgtaFBKY1dMcllqUE5DYXJfV0JtWFJobzN5WnY5OHhUWEhvLTVDeUNqbzdYeXZYcEpBakU?oc=5",
-   "title": "How should Democrats re-engage with the world?",
-   "source": "Financial Times",
-   "desk": "news",
-   "published": "2026-12-21T14:00:02+00:00",
-   "seen": "2026-12-23T02:23:38+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://www.eia.gov/todayinenergy/detail.php?id=68645",
-   "title": "EU natural gas storage levels are the lowest since 2012",
-   "source": "EIA Today in Energy",
-   "desk": "analysis",
-   "published": "2026-12-21T14:00:00+00:00",
-   "seen": "2026-12-21T18:59:25+00:00",
-   "description": "Energy Information Administration - EIA - Official Energy Statistics from the U.S. Government",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://www.eia.gov/todayinenergy/images/2026.12.21/main.png?1797879589",
-   "paragraphs": [
-    "Data source: Converted to billion cubic feet based on data from Gas Infrastructure Europe’s Aggregated Gas Storage Inventory. Note: Daily data are through December 14, 2026. EU natural gas inventories are the lowest they’ve been at this time of year since 2012. Slow injection rates during the refill season are contributing to the low inventories, with EU-wide storage beginning the winter season about 75% full as of October 31 compared with 81% at the same time in 2025, according to data from Gas Infrastructure Europe.",
-    "As of April 1, 2026, the first date of the natural gas storage refill season, storage levels for EU countries were at their lowest since 2022 and 16% lower than the five-year average. Meeting refill targets across the EU in 2026 has been a challenge because disrupted liquefied natural gas (LNG) exports from the Strait of Hormuz and increased EU natural gas consumption for power generation driven by higher-than-normal summer cooling demand compounded the effects of a narrowing list of import sources for Europe.",
-    "The EU historically relied on imported Russian natural gas because of geographical proximity and robust pipeline infrastructure. According to the Council of the European Union, in 2021 natural gas from Russia accounted for 41% of all natural gas pipeline imports to the EU and 12% of total EU natural gas imports. However, the ongoing Russia-Ukraine conflict prompted the European Commission to require member countries to maintain minimum storage fill levels and diversify their supply sources, with the United States and Qatar acting as alternative suppliers. More recently, EU member countries enacted a stepwise ban on Russian natural gas imports.",
-    "As pipeline imports decreased, the EU began importing more LNG. In the first quarter of 2026 (1Q26), total EU LNG imports were 38% higher than the five-year average for that time of year, mainly due to greater import volumes from the United States. Imports from the United States were below 1Q26 levels between May and September before increasing again in November to 8.8 billion cubic feet per day (Bcf/d), 61% more than the five-year average for that month.",
-    "Since March 2026, the ongoing disruption of vessel traffic through the Strait of Hormuz has significantly restricted Qatari LNG exports. Over 10 Bcf/d of Qatari exports, which were mostly sent to Asian destinations, have been disrupted, increasing global competition for spot cargoes from remaining suppliers, including the United States. As LNG exports out of the Middle East were constrained, EU LNG imports fell from 16.1 Bcf/d in March to 14.6 Bcf/d in April. Imports continued to drop, falling to a low of 9.8 Bcf/d in July. An uptick in LNG imports from the United States beginning in August helped increase inventory refill rates in the EU.",
-    "The EU is scheduled to end all LNG imports from Russia beginning on January 1, 2027. Data from Vortexa indicate that November imports of LNG from Russia increased to 2.02 Bcf/d, up 6% from November 2025.",
-    "Crude oil, gasoline, heating oil, diesel, propane, and other liquids including biofuels and natural gas liquids."
-   ],
-   "lede": "Data source: Converted to billion cubic feet based on data from Gas Infrastructure Europe’s Aggregated Gas Storage Inventory. Note: Daily data are through December 14, 2026.",
-   "tags": [
-    "policy"
-   ]
-  },
-  {
-   "url": "https://www.pv-magazine.com/2026/12/21/intertek-cea-sees-64-chance-of-us-section-232-curbs-on-battery-imports/",
-   "title": "Intertek CEA sees 64% chance of US Section 232 curbs on battery imports",
-   "source": "pv magazine",
-   "desk": "news",
-   "published": "2026-12-21T13:50:00+00:00",
-   "seen": "2026-12-21T18:59:25+00:00",
-   "cats": [
-    "Markets & Policy",
-    "Energy Storage",
-    "Policy",
-    "Section 232"
-   ],
-   "description": "Intertek CEA says the US government's Section 232 national security investigation into battery imports will most likely end in a 25% tariff, or in minimum import prices of $95/kWh for cells and $180/kWh for containerized systems plus a 15% tariff, with Jan. 1, 2028, as its base case for when they would take effect.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://www.pv-magazine.com/wp-content/uploads/2026/02/Screenshot-2026-02-20-085223.png",
-   "paragraphs": [
-    "Buyers still sourcing batteries for US projects safe-harbored before Jan. 1, 2026, stand to be hit hardest if the US Department of Commerce’s Section 232 investigation into battery imports ends in trade barriers, according to analysis by Intertek CEA.",
-    "The consultancy put the chance of either tariffs or a combination of minimum import prices (MIP) and tariffs at 64%, based on the outcomes of the 11 Section 232 investigations concluded so far under the second Trump administration.",
-    "Commerce initiated the investigation on Nov. 3, 2026. It covers battery cells and upstream components including anodes, cathodes and electrolytes, as well as the parts and components of battery energy storage systems (BESS), “such as inverters or other power conversion systems, capacitors, and battery management systems and associated software.”",
-    "If tariffs alone are imposed, Intertek CEA’s base case is a 25% rate. If Commerce opts for minimum import prices, the firm expects the structure and rates to mirror the earlier polysilicon Section 232 case.",
-    "“We believe that MIP levels in the polysilicon 232 were based on modeling the cost of an entirely US-based supply chain from polysilicon to module,” Intertek CEA said.",
-    "Intertek CEA said the earliest date for measures to take effect is April 1, 2027, and the latest April 1, 2028, with Jan. 1, 2028, as its base case. Under the statute, Commerce has 270 days from initiation to report its findings to the president, who then has 90 days to decide whether to act. The Bureau of Industry and Security is accepting public comments until Jan. 6, 2027.",
-    "An affirmative ruling would raise prices significantly for imported BESS, and modestly for domestically made systems by increasing the cost of upstream inputs, the firm said. However, it said the measures are “unlikely to result in significant demand destruction, as the US BESS market is already moving sharply away from imported BESS cells and modules.”",
-    "It attributed that shift to growing domestic cell supply, foreign entity of concern (FEOC) limits on the Section 48E tax credit, multiple Section 301 tariffs on imported BESS, and concerns about the implementation of the Bulk Power System executive order, EO 14421.",
-    "Intertek CEA said it expects buyers to accelerate imports of BESS products before any trade barriers take effect. It also said the measures are likely to strengthen the economic case for domestic production of cathode active material and anode active material, but that it is unclear whether they would be enough on their own to drive new upstream processing capacity, because of non-price factors.",
-    "This content is protected by copyright and may not be reused. If you want to cooperate with us and would like to reuse some of our content, please contact: [email protected]."
-   ],
-   "lede": "Intertek CEA says the US government's Section 232 national security investigation into battery imports will most likely end in a 25% tariff, or in minimum import prices of $95/kWh for cells and $180/kWh for…",
-   "tags": [
-    "policy",
-    "power"
-   ]
-  },
-  {
-   "url": "https://www.pv-magazine.com/2026/12/21/ads-tec-energy-secures-permit-for-1-gw-4-gwh-german-battery-project/",
-   "title": "Ads-Tec Energy secures permit for 1 GW/4 GWh German battery project",
-   "source": "pv magazine",
-   "desk": "news",
-   "published": "2026-12-21T13:45:00+00:00",
-   "seen": "2026-12-21T18:59:25+00:00",
-   "cats": [
-    "Applications & Installations",
-    "Markets & Policy",
-    "Energy Storage",
-    "permitting"
-   ],
-   "description": "German battery developer Ads-Tec Energy has secured construction and environmental permits for its 1 GW/4 GWh battery energy storage project in Baden-Württemberg. The company expects to complete its investor process in the first quarter of 2027.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://www.pv-magazine.com/wp-content/uploads/2026/12/Ads_Tec_Baugenehmigung_Ludwigsburg_Speicher-1536x864-1.jpg",
-   "paragraphs": [
-    "Ads-Tec Energy has received formal construction approval from the relevant authorities in Ludwigsburg, Germany, for a battery storage system with 1 GW of power and 4 GWh of capacity. The construction and emissions-control approval is a key requirement for completing project financing with potential investors and strategic partners.",
-    "The Nürtingen-based company is currently holding intensive discussions with them. Ads-Tec Energy expects these discussions to conclude in the first quarter of 2027, allowing construction to begin later that year, it said. The company aims to complete the large-scale storage project in 2029.",
-    "The large number of connection requests for major battery storage projects had overwhelmed many grid operators. However, grid connection commitments have now been secured. Against the backdrop of increased project requirements, Ads-Tec expects that “the number of expected projects likely to be realized on the transmission grid in the coming years will be reduced to a manageable number in the double digits.” Given the flexibility required in the energy system, the company said these large-scale projects will therefore play an important role.",
-    "“Germany can deliver large-scale projects, and we are proud that, despite extremely complex conditions and a very large number of stakeholders, such successes are possible in Baden-Württemberg,” said Thomas Speidel, founder and CEO of Ads-Tec Energy. “This project also involved bureaucracy as well as legitimate regulations. Working together toward a common goal and making use of the respective room for maneuver, a broad task force across social and political structures persistently brought the project to success,” Speidel added. He thanked everyone involved in obtaining the construction permit for such a large project in less than 24 months.",
-    "Ludwigsburg district administrator Dietmar Allgaier personally handed the building permit to Speidel on Friday. The city of Markgröningen is also actively supporting the project, the company said. It will be built close to the Pulverdingen substation, an important infrastructure requirement for a storage system of this size.",
-    "This content is protected by copyright and may not be reused. If you want to cooperate with us and would like to reuse some of our content, please contact: [email protected]."
-   ],
-   "lede": "German battery developer Ads-Tec Energy has secured construction and environmental permits for its 1 GW/4 GWh battery energy storage project in Baden-Württemberg.",
-   "tags": [
-    "policy",
-    "power"
-   ]
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQU09mbktsZE56c25wUHBBQ0FwSmE3d1NYeGNrNlBWUnlwN0F0emlOQ3Q3cEVZd2U1aERzSG5XNU9rVEpZOUZ4UjNZcUV6dE1zdERRQUhRSzYzZHFLWkhVWUdvc2dHN29OMFhKX0w0NWNSVEJDbWNWdmF2eUF5eEtUeHpaX0hOVkF6ZWdwbkpfV0hObm53YTNjYlVVTzVlSkRsbk05QjdEWGVxaHo5OWlOWGlEX001X0FrV1hBeXN3?oc=5",
-   "title": "COMMENTARY: OPEC was down in 2026, but the world shouldn’t want it out",
-   "source": "Reuters",
-   "desk": "news",
-   "published": "2026-12-21T13:31:53+00:00",
-   "seen": "2026-12-22T01:27:18+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://www.energymonitor.ai/features/2026-the-year-that-rewrote-the-energy-security-rulebook/",
-   "title": "2026: the year that rewrote the energy security rulebook",
-   "source": "Energy Monitor",
-   "desk": "news",
-   "published": "2026-12-21T13:18:59+00:00",
-   "seen": "2026-12-21T18:59:25+00:00",
-   "cats": [
-    "Analysis",
-    "Features"
-   ],
-   "description": "The Hormuz crisis has changed how governments, companies and households buy and use energy. Many of those changes will stay after the strait reopens, writes Sverre Alvik.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://www.energymonitor.ai/wp-content/uploads/sites/2/2026/12/shutterstock_2755727965-1.jpg",
-   "paragraphs": [
-    "In February 2026, after the US and Israeli strikes on Iran, most forecasters expected a short war. Oil prices would spike, inventories would cover the gap, and by the summer the market would be back to normal. At DNV, we assumed much the same. By the time we finalised our Energy Transition Outlook in October, the Strait of Hormuz was still highly disrupted, and our main forecast now assumes conditions settle during the first quarter of 2027. Admittedly, this is far from given, and we have also modelled an alternative longer conflict.",
-    "For almost a decade, the Paris Agreement was the leading factor for energy policy, at least in Europe. Over the last few years, and this year in particular, that has changed. The collapse of the COP31 talks in November confirmed what the Hormuz crisis had already made plain: energy security now shapes national energy decisions more than any shared climate goal. Energy security has always been important, but was for many years more or less taken for granted. Not so anymore.",
-    "Combine business intelligence and editorial excellence to reach engaged professionals across 36 leading media platforms.",
-    "Before the war, about 20% of global oil and LNG exports passed through Hormuz. This year, the Middle East and North Africa will produce 21% less oil than in 2025. Worldwide, output will be more than 5% lower, a drop of 4.5 million barrels a day. Diesel and jet fuel have cost almost twice their pre-war prices.",
-    "The disruption has also spread beyond one strait. The East-West Pipeline, which runs across Saudi Arabia, was supposed to be the way around Hormuz, and it has also been hit. Houthi threats to the Bab al-Mandeb Strait add to the pressure. If this becomes the norm, importers and exporters alike will have to stop assuming that energy can move freely by sea.",
-    "A short price spike changes behaviour temporarily. People drive less and fly less, and petrochemical plants put off production. A long one, though, changes what people buy. If you first buy an EV, nobody swaps their EV back for a petrol car, or converts a heat pump back to a boiler, because the oil price falls. That is why we pay more attention to how long the disruption lasts than to how high prices go.",
-    "The early signs are there. Oil used as petrochemical feedstock fell about 7% this year, mostly in China, where some producers have switched to coal. We expect that demand to end 2030 some 11% below what we forecast a year ago. Global EV sales rose 35% between the first and second quarters, and almost one in four new cars sold this year will be battery-electric hybrid.",
-    "We have seen this before. After the 1973 oil shock, the Philippines, which relied on imported oil for more than 90% of its energy, encouraged owners of jeepneys–leftover American Jeeps from World War II–to switch from petrol to diesel while promoting efficiency and burning more domestic coal. By 1985, its import dependence had fallen to 55%. Sitting in Manila traffic on a recent trip, I could see the next chapter starting. Officials want to electrify part of the jeepney fleet, and shopping malls are installing chargers. Europe has its own version. The REPowerEU gas regulation became binding law in February this year, four years after the 2022 Ukraine war gas shock and long after prices had fallen back."
-   ],
-   "lede": "The Hormuz crisis has changed how governments, companies and households buy and use energy. Many of those changes will stay after the strait reopens, writes Sverre Alvik.",
-   "tags": [
-    "policy",
-    "transport"
-   ]
-  },
-  {
-   "url": "https://www.energy-storage.news/dominican-republic-president-inaugurates-first-battery-storage-project-main-power-grid/",
-   "title": "Dominican Republic’s President Abinader inaugurates first battery storage project to connect to main power grid",
-   "source": "Energy-Storage.news",
-   "desk": "news",
-   "published": "2026-12-21T13:05:55+00:00",
-   "seen": "2026-12-21T18:59:25+00:00",
-   "cats": [
-    "News",
-    "aes",
-    "dominican republic",
-    "esslatam",
-    "joint venture",
-    "latin america",
-    "storagelatam"
-   ],
-   "description": "The first large-scale battery energy storage system (BESS) to connect to the Dominican Republic’s main power grid has gone into commercial operation.",
-   "ftries": 3,
-   "lede": "The first large-scale battery energy storage system (BESS) to connect to the Dominican Republic’s main power grid has gone into commercial operation.",
-   "tags": [
-    "power"
-   ]
-  },
-  {
-   "url": "https://www.latitudemedia.com/news/energy-companies-will-need-to-speak-democrat-in-2027/",
-   "title": "Energy companies will need to ‘speak Democrat’ in 2027",
-   "source": "Latitude Media",
-   "desk": "news",
-   "published": "2026-12-21T13:00:00+00:00",
-   "seen": "2026-12-21T18:59:25+00:00",
-   "cats": [
-    "Policy",
-    "U.S. market",
-    "Capitol Hill",
-    "Congress",
-    "data centers",
-    "Democrats",
-    "energy",
-    "Texas"
-   ],
-   "description": "Those who have operated in red states for years are adapting their pitch for the era of affordability and data center backlash.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://i0.wp.com/www.latitudemedia.com/wp-content/uploads/2026/12/Latitude-1920px-32-Image-2026-12-18T160339.351.jpg?fit=1920%2C1280&ssl=1",
-   "paragraphs": [
-    "Come January, energy executives, developers, and lobbyists will enter a much bluer landscape than they did in 2026.",
-    "Democrats not only gained a large margin of control in Congress in the midterm elections, but they also flipped party control of 12 state legislative chambers across nine states and six governorships. Thirty states will have Democratic governors in 2027; it’s the first time in 20 years that a majority will have Democratic leadership.",
-    "And that will require some adjustment in terms of how energy companies interact with policymakers. According to Cara Proszek, VP of communications at distributed generation IPP Clean Capital, clean energy companies that spent the last two years adjusting to a largely hostile atmosphere in Washington, D.C., will have a more receptive audience, albeit one with a renewed focus on keeping energy costs low.",
-    "“You’re going to see a whole new way that we’re communicating the values of renewable energy,” Proszek told Latitude Media.",
-    "That’s also, and perhaps especially, true on the state level. In some recently deep red states where Democrats will be taking power for the first time in many years, like Ohio and Texas, energy industry players that had long been accustomed to dealing almost exclusively with Republican decision makers are going to have to change the way they speak about their projects.",
-    "Just a day after the midterms, Joshua Rhodes, a research scientist with the Webber Energy Group at the University of Texas at Austin, told Latitude Media that many energy companies in Texas have “only really had to speak Republican.” Now, he said, “you’re going to have to learn how to speak Democrat, too.”",
-    "In Washington, the frequent shifts in party control over the years meant that the energy industry has learned to roll with the punches.",
-    "Many have quipped that the clean energy industry went from describing itself as “climate tech” in the Biden administration to emphasizing energy security and “dominance” since 2024. (“Can we say climate again?” was a popular refrain on social media in the weeks after Democrats nearly swept the midterms.) But a survey of public statements and press releases demonstrates that the change really has been striking.",
-    "From 2022 to 2024, the American Clean Power Association, the Business Council for Sustainable Energy, and the Solar Energy Industries Association collectively used the term “climate change” more than 120 times in press releases and statements. In those years, President Joe Biden’s administration was championing the Inflation Reduction Act, which it implemented in those years.",
-    "After Donald Trump’s victory in the 2024 election, though, the term nearly disappeared from the group’s communications. The total dropped to only 15 uses of “climate change” in 2025 and 2026 combined; in many instances the term was used simply in reference to U.N. bodies and conferences that include the phrase in their names. In that time, there was indeed a parallel uptick in terms like “energy security” and Trump favorite “energy dominance,” which showed up more than 100 times in the group’s releases in 2025 and 2026."
-   ],
-   "lede": "Those who have operated in red states for years are adapting their pitch for the era of affordability and data center backlash.",
-   "tags": [
-    "policy",
-    "power"
-   ]
-  },
-  {
-   "url": "https://www.pv-magazine.com/2026/12/21/how-a-350-mw-solar-farm-in-china-powered-its-own-maintenance/",
-   "title": "How a 350 MW solar farm in China powered its own maintenance",
-   "source": "pv magazine",
-   "desk": "news",
-   "published": "2026-12-21T13:00:00+00:00",
-   "seen": "2026-12-21T18:59:25+00:00",
-   "cats": [
-    "Applications & Installations",
-    "Energy Storage",
-    "Grid",
-    "Operations and maintenance"
-   ],
-   "description": "Sungrow says a single 3.2 MW array and 20 MWh of batteries formed an islanded microgrid that powered crews at CHN Energy's Puxi plant for nearly a month.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://www.pv-magazine.com/wp-content/uploads/2026/12/CHNEnergy-Puxi-Solar-Plant-02.jpg",
-   "paragraphs": [
-    "CHN Energy used a transmission outage in southwestern China to carry out maintenance at its 350 MW Puxi solar plant. Crews drew power for the work from the plant they were servicing.",
-    "Chinese inverter manufacturer Sungrow, which worked with CHN Energy’s Dadu River subsidiary on the project, told pv magazine that engineers used a single 3.2 MW PV array and two battery storage units with a combined capacity of 10 MW/20 MWh to establish an islanded microgrid.",
-    "That represents less than 1% of the plant’s rated solar capacity and around 29% of its installed 35 MW/70 MWh battery storage capacity.",
-    "The microgrid supplied maintenance operations and crew accommodation around the clock for nearly a month, according to a company statement published Dec. 11.",
-    "Puxi sits between 4,200 and 4,590 meters above sea level in Sichuan province’s Rangtang County, where winter snow can exceed 1.5 meters in depth. The alternatives for powering maintenance work included building a temporary power line or hauling diesel over mountain passes to run generators.",
-    "The batteries also played a central role in establishing the independent power supply. Conventional grid-following solar inverters require an external voltage and frequency reference to operate.",
-    "Sungrow said the battery power conversion system (PCS) used virtual synchronous generator (VSG) technology to form the microgrid. Its black-start capability enabled it to energize the local network without an external power supply, establishing the voltage and frequency reference for the PV inverters.",
-    "“No new hardware was added to this project,” Sungrow told pv magazine. “The existing configuration was adjusted manually.”",
-    "The company said the approach could be extended to other operating solar-plus-storage plants, subject to technical compatibility. An automated version of the solution, however, would require an additional controller and software upgrades.",
-    "For remote grid-connected plants, the ability to operate independently during transmission outages allows operators to use electricity they would otherwise have to curtail. Scheduling maintenance during those outages can also help avoid additional downtime and lost electricity sales."
-   ],
-   "lede": "Sungrow says a single 3.2 MW array and 20 MWh of batteries formed an islanded microgrid that powered crews at CHN Energy's Puxi plant for nearly a month.",
-   "tags": [
-    "china",
-    "power"
-   ]
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQbDg0U3h2ckJtalY5NktKanhRSnk3SDYzNlJJQVo2WjhEY2xnRGp0bnZsanhEbnFITGp1QmpwV1lTcDZPUi15RUN4Vm9uWl9NM0VfMjcxaXF1QWYzVF96c1NqSUc2cU5Pa1pFU1hXWkJOVF9NcnhQWFR6dmhDdnpVZ2hMdUZEOVE5Smp5X2lUcjhsSDBPT3B3U0NhZzVERHlnTVF0VWtIbmVzVUV1SnY1bVljWTQ?oc=5",
-   "title": "AI Boom Threatens US Cuts in Greenhouse Gas Emissions, BNEF Says",
-   "source": "Bloomberg",
-   "desk": "news",
-   "published": "2026-12-21T13:00:00+00:00",
-   "seen": "2026-12-21T18:59:25+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9OckpydUUzZTRRVU81WExNcnJsWWNuS08zMjEzclB4WnRackg2Qkc5UjVYZEN4ZG9MbUNCOFlCeUpXU2locmVhekZTZ3RqemdGd1E?oc=5",
-   "title": "Federal Court Orders Energy Department to Reinstate Terminated Grants",
-   "source": "Heatmap",
-   "desk": "news",
-   "published": "2026-12-21T12:56:33+00:00",
-   "seen": "2026-12-24T23:28:00+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQQllsMWkyNlBjT0NuTGM0X0RhakgtelZLZWktSGV0akdoRFBtS0M5QXQ2d1pfOEdBSnRscG5KQjctR2hSM2VrQ2lOZ3R6MmdFXzhQSDdBbnVsdm5ZbW9RTUFrbmNsTTZrUTRLU2d5S2pxNHluNDVWZ1dXN2hvbWtEeHNVR1lUR1pzZmoyV0FyV3ZIOFEwaGh2dk8wTGhBbnpO?oc=5",
-   "title": "EU talks on 'Made in Europe' rules and car CO2 targets collapse",
-   "source": "Reuters",
-   "desk": "news",
-   "published": "2026-12-21T12:33:32+00:00",
-   "seen": "2026-12-21T18:59:25+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true,
-   "tags": [
-    "policy"
-   ]
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQNEllVE9YbU1FcTdYakRucnY4NWdPelp4cVpFeFNBQTZCb2RXNDhoTThuSFdXUk04UWRYdEpxRVdsYnRTWFJuTW1MS3dmNW52WlBlODBnYlNkSHB4WXA4UGZ0WUVqWUM3eUtQX1V0Mmw4MTduZ25YMk5iZWpRY3hIZUJ0cHFVRU9NQllndHBjbF92T25SQWpRY2VVcEVsWkowWG8wM25EekNqeWVHX1dKR05tS2JLdw?oc=5",
-   "title": "Toyota Takes Fight For Global Car Dominance to BYD’s Backyard",
-   "source": "Bloomberg",
-   "desk": "news",
-   "published": "2026-12-21T12:19:12+00:00",
-   "seen": "2026-12-23T02:23:38+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true,
-   "tags": [
-    "china",
-    "transport"
    ]
   }
  ],
