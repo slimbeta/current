@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T22:06:19+00:00",
+ "updated": "2026-12-31T02:44:03+00:00",
  "briefing": {
   "headline": "The grid, solar and EVs",
   "period": "Dec 24–30",
@@ -45,12 +45,66 @@
  },
  "articles": [
   {
+   "url": "https://electrek.co/2026/12/30/china-just-rolled-out-a-massive-25-mw-offshore-wind-turbine/",
+   "title": "China just rolled out a massive 25 MW offshore wind turbine",
+   "source": "Electrek",
+   "desk": "news",
+   "published": "2026-12-30T23:13:41+00:00",
+   "seen": "2026-12-31T02:44:03+00:00",
+   "cats": [
+    "News"
+   ],
+   "description": "China's Shanghai Electric just rolled out its first huge 25 MW offshore wind turbine, and each one can have its own energy storage system.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://electrek.co/wp-content/uploads/sites/3/2026/12/Shanghai-Electric-25-MW-wind-turbine.jpg?quality=82&strip=all&resize=1200,628",
+   "lede": "China's Shanghai Electric just rolled out its first huge 25 MW offshore wind turbine, and each one can have its own energy storage system.",
+   "tags": [
+    "china",
+    "power"
+   ]
+  },
+  {
+   "url": "https://electrek.co/2026/12/30/byd-to-put-300-of-its-5-minute-ev-flash-chargers-across-spain-by-2028/",
+   "title": "BYD to put 300 of its 5 minute EV flash chargers across Spain by 2028",
+   "source": "Electrek",
+   "desk": "news",
+   "published": "2026-12-30T22:33:44+00:00",
+   "seen": "2026-12-31T02:44:03+00:00",
+   "cats": [
+    "News",
+    "byd",
+    "ev charging",
+    "spain"
+   ],
+   "description": "BYD is planning to bring as many as 300 of its ultra-fast Flash Charging stations to Spain by 2028, expanding...",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://electrek.co/wp-content/uploads/sites/3/2026/12/byd_SPAIN_MAIN.jpg?quality=82&strip=all&resize=1200,628",
+   "lede": "BYD is planning to bring as many as 300 of its ultra-fast Flash Charging stations to Spain by 2028, expanding...",
+   "tags": [
+    "china",
+    "transport"
+   ]
+  },
+  {
    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPQTdZSVMxdUxiaDQzZGlldWIxZi1MdHhJc1hmTVVGbTN4QW10Q212T3RqWXFzTFJjN0JGajl2S1V4cE04MXZDNk5VYTZmNG9hUEZtRW5Yc0MyNkdzNVNzcFdEVFp4aTVibnBGenloUjVQcXUxRzZiZlhoNDZvYzg1TU1weFMwZ1FjTnZ4c3Jsc0N2enZQOThyZjJOT1VIQ2pYMWozbEV6dFU1N081YlZLdA?oc=5",
    "title": "CoreWeave Readies for Another Dizzying Year in the AI Market",
    "source": "Bloomberg",
    "desk": "news",
    "published": "2026-12-30T21:03:59+00:00",
    "seen": "2026-12-30T22:06:19+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPS2xIUXBqUmNfcllWdzRIYjZ0ejZpTGdocldzOVpIVHN2WV8xVld5dFM3cWxMRElCajBUM0tNX0RYdlpHOEtEOEd1bXd2ZGNxaVQtOUxfVUZMQ203Tzd0X2FhTWx5cTR5dEZEMXZVdmZJdkRMQkFDMjRGQUlzR284Zk1hTnV0d285SlA2anpMekpzZEtqVVZ5c1pUUmZSZU5sSkdVejcxcllXdnFRSDFraHQ3b0RZRE1Ga1hv?oc=5",
+   "title": "Stellantis to sell US battery JV stake to Samsung SDI for $812 million",
+   "source": "Reuters",
+   "desk": "news",
+   "published": "2026-12-30T20:45:30+00:00",
+   "seen": "2026-12-31T02:44:03+00:00",
    "via_google": true,
    "ftries": 1,
    "fetched": true
@@ -100,6 +154,17 @@
    "tags": [
     "transport"
    ]
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNbHg5N3ZoYXVVOS10cm5zR2hxWnBXZzVtR3I1X0ZMSjlvcThoeFVhVHRNT3VEVGJCWUFuOWtCZzVKR2Z6eWdBRUxPMFpRMnA2czhBZ1RKTVpjYTcxckVCdGZYdm02LVd0TDk1NWR5NG96UWRGZkZDQ09mNUdFM1c3Ujh2QkFqWFZZUmRibzZEbU9KT1gxaFpDZ0VKYnc0V3NUWHpua1JWeFFjTDhIT2wwZ1BNVXdRcS16?oc=5",
+   "title": "More than 25 feared dead after Mediterranean migrant shipwreck, charity says",
+   "source": "Reuters",
+   "desk": "news",
+   "published": "2026-12-30T18:09:29+00:00",
+   "seen": "2026-12-31T02:44:03+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
   },
   {
    "url": "https://electrek.co/2026/12/30/fords-fiesta-st-comeback-electric-hot-hatch/",
@@ -1063,6 +1128,17 @@
    ]
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQSE45VDl5UTc2UXNGQnNTcWRuLXhNbXJqSDZTZHNzWnMwRUhmU1ByWWltMXpxMEsxRVdLb0E2QTR0alRUQTM2R1FmUFJwdm1lenZiaTVHRzV2ekRWOFZZd25TczhET1VrRkRwMGV0MVZzN1A2VG9DNksxRDBORFFTNzRDQmRPUmdTdlZhMVFxdkNkRTE0Q1hIejJaU3V3UWJwMXFBcDJqazlXQlpqRXdxVnpGWkU2MldrSWg0azdadWx5ODdLUHc?oc=5",
+   "title": "India's Vedanta group targets $50 billion revenue, $20 billion profit over next two years",
+   "source": "Reuters",
+   "desk": "news",
+   "published": "2026-12-30T05:23:35+00:00",
+   "seen": "2026-12-31T02:44:03+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQbjh4V09FZFJtVlpsMU4yVVhBX0IyVEJmdGh5Umk5REplaE1OcmlrS3JFZ01mMVNGV3JSbmlWRzdXcm5Qd0haUmdKWUw2Z0dfdW5MTG5aOTNrVTdHdzhqMTJDWTFnaEQ1dDZFMmlza0hkQ2JvdmJ0c1JMVFo1Ny1KMG0wQmE?oc=5",
    "title": "Labour rediscovers its appetite for private finance",
    "source": "Financial Times",
@@ -1721,6 +1797,17 @@
    ]
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPdFpsYmhWTVYzV1JTUEQ5aVZpOHlQblFCaktIZG01SEpJamtxVjg4Q2xYak9mR2c0bXJ4cWRKSzI5U2pxQVdFOE5lc2d0c2NLV0ppV25vVHJSamtjXzFJQUgtV290WDNDZVk1M2hDdjFnX2Vob1BMU2RwSHpkSTBsY2J1cGxNZVFCQzNfZ0xZZkREU0NCYzlRRXhUaU1GdkZsN1g5a3JhZw?oc=5",
+   "title": "Italy to hold off on military aid to Ukraine until after 2027 elections",
+   "source": "Reuters",
+   "desk": "news",
+   "published": "2026-12-29T13:22:34+00:00",
+   "seen": "2026-12-31T02:44:03+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://www.latitudemedia.com/news/our-top-five-stories-of-2026/",
    "title": "Our top five stories of 2026",
    "source": "Latitude Media",
@@ -2361,6 +2448,17 @@
    "fetched": true
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOSktwR3FRM05xR1I1R085dVpRZFptUGppOTV3cHV2TS1oWkFma0ZHUWRVUFFQOG80VmQtS21IcENPci1nOVVteWJWWU1UMzIxZWg4ZUhLWHl1a0pGRm9tbVFWQnBWTVlpaWViTHp3eU5LTlR2ZUc1WVdkejlIbkFkek5rQ0xiUXJVMFFPQ0RrbXpzdHMwU0pOc3dxQWhlZVhnLXRWdExiOWlweDFYdWYwOXRSZWNtQW9iTl9rcENFWQ?oc=5",
+   "title": "Ant Group-founded AI firm Robbyant raises $840 million in funding round",
+   "source": "Reuters",
+   "desk": "news",
+   "published": "2026-12-29T02:04:00+00:00",
+   "seen": "2026-12-31T02:44:03+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://electrek.co/2026/12/28/patent-drawings-may-show-the-next-ferrari-ev-and-it-is-nothing-like-the-luce/",
    "title": "Patent drawings may show the next Ferrari EV",
    "source": "Electrek",
@@ -2378,6 +2476,20 @@
    "fetched": true,
    "image": "https://electrek.co/wp-content/uploads/sites/3/2026/12/ferrari_MAIN.jpg?quality=82&strip=all&resize=1200,628",
    "lede": "New patent drawings have emerged in Vietnam showing what could be a new Ferrari hypercar just in time for the...",
+   "tags": [
+    "transport"
+   ]
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxONWxnWXVwQTJMRUtvV2VleU9vaGtPSTRPMGNDNFdWRXROcHI5NHhUenQ4V0NLTWs0Ql8wX3dlUVpTNmd0TEphSkRYRW82TmFsZjloTnJyeEdQU1RBT2kzYXk1WE9ncnRZOVl3Z2ZuNFBKLVk0aXA3amtNbkhrRDZ4RzF5YVlhX25FWkJXS1lBSmppdWZ6UkMxWlJ0YWlkdWJHcE42UnV2X2FxTmItckNpQjhacTdjUQ?oc=5",
+   "title": "US judge closes Musk, Tesla fund created through SEC settlement",
+   "source": "Reuters",
+   "desk": "news",
+   "published": "2026-12-28T23:34:34+00:00",
+   "seen": "2026-12-31T02:44:03+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true,
    "tags": [
     "transport"
    ]
@@ -2512,6 +2624,17 @@
    "tags": [
     "power"
    ]
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPZ3VYYlNkVmJEaXM5NU1wMzJlNVpMVzZ0anVKMVJ2SWRxS3NsVlpxdVdpRU5xWk5QT3Z4NjVyTjMybDVaS3JKNVBXRDdHSXhtLXpYbW96akpFdk10T2Z5Q1Q1YVlFbGxJLWgtbFltQjNsWW1RWVVIclRrMEZCdTNoNHV1OTVrOEt1MXp0MmdMNHUtaW9wOGI2Sk1Bcw?oc=5",
+   "title": "US prepared for Cuba retaliation that never came",
+   "source": "Reuters",
+   "desk": "news",
+   "published": "2026-12-28T19:25:00+00:00",
+   "seen": "2026-12-31T02:44:03+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
   },
   {
    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPWmNmVXo1QzI5Mk5aU2tUSmUzS1g3bm0xdEZLaUprRE5YUU1FZ0dvYkFLTHRUbml2bmhGd2JyajJ5bGptSDRfb0l4cnE3Vk11WTZ6c0JfN2xQYkxWVko1TDNUUEhRaWZzNV82cHJId19rVEVubml0OWZqdllYVmdVclBmS1VtZ3R4QmVBdVJ4T1hORDR1YzNwRDdSUE9uUQ?oc=5",
@@ -3054,6 +3177,21 @@
    "tags": [
     "policy",
     "power"
+   ]
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNYmtYd0VrRldMdk5kbUp0cUlrallhUE92N0lQdlppX0lHc1luZnN2YnBJZ3dUVG5lNzg0QWItaU50d1dkb3ZYMFRpNzlxeDJPUGlGQ1NOMVJxanVUX3pxeWJuQS0wMldYSEV6MTVYamN0TVZ0ZkFyeFdXV3FsS1VJT2FNdkdwNUJHZVpXQzYzYkFRbTREX1RWblJ6dw?oc=5",
+   "title": "Trump calls Taiwan part of China in social media post",
+   "source": "Reuters",
+   "desk": "news",
+   "published": "2026-12-28T08:51:02+00:00",
+   "seen": "2026-12-31T02:44:03+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true,
+   "tags": [
+    "china",
+    "policy"
    ]
   },
   {
@@ -9734,198 +9872,6 @@
    "tags": [
     "china",
     "transport"
-   ]
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOVEoycVNKN3h3ckRubUhjX2plT2NFSXBpeURXZEJBeW8teHQyMDBYejI1aWlFYWhJajFUelJzaGVzc0lWMFdDTm9LVzZCQkJCdVZBVHFQcllvV2FjcjlMZ2RaelFIc3I1MmZDTHE2anRtdmM5S05qOUx4WkFIR0g1VzUtSXpCT0FaQlROcHRpT1JjaE1sbHFVMXRzY053YVFoX0NISXZJV21nR19nLUE?oc=5",
-   "title": "Washington and Beijing Already Have an Energy Deal That Works",
-   "source": "Bloomberg",
-   "desk": "news",
-   "published": "2026-12-21T12:16:05+00:00",
-   "seen": "2026-12-22T08:56:22+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true,
-   "tags": [
-    "china"
-   ]
-  },
-  {
-   "url": "https://www.pv-magazine.com/2026/12/21/poland-names-russian-fsb-unit-behind-attacks-on-30-solar-and-wind-farms/",
-   "title": "Poland names Russian FSB unit behind attacks on 30 solar and wind farms",
-   "source": "pv magazine",
-   "desk": "news",
-   "published": "2026-12-21T12:15:00+00:00",
-   "seen": "2026-12-21T18:59:25+00:00",
-   "cats": [
-    "Markets & Policy",
-    "Cybersecurity",
-    "Poland",
-    "Policy"
-   ],
-   "description": "The Polish government says a Russian intelligence unit carried out the December 2025 attacks on at least 30 wind and solar farms, as renewable operators work toward new cybersecurity obligations under the country's NIS2 law.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://www.pv-magazine.com/wp-content/uploads/2026/07/06043_Poland_Vridium.jpg",
-   "paragraphs": [
-    "Poland has formally attributed the destructive cyberattacks on its renewable energy sites a year ago to Centre 16 of Russia’s Federal Security Service (FSB), naming the unit behind attacks that cut wind and solar farms off from grid operators.",
-    "The Polish Ministry of Foreign Affairs said last week that it had “very high confidence” in the attribution. It said the attacks, carried out on Dec. 29, 2025, targeted at least 30 wind and solar farms and a major combined heat and power plant.",
-    "The UK sanctioned Centre 16 the same day, imposing an asset freeze. The UK government said the unit was behind the attack in Poland, which it said could have cut power to 500,000 people. It added that the UK and the European Union had formally attributed the Poland attack in July 2026.",
-    "CERT Polska, the national computer emergency response team, said in its January incident report that the attackers went after each farm’s grid connection point, the substation linking the site to the distribution network. The equipment targeted included remote terminal units, local human-machine interfaces, protection relays, serial servers, modems, routers and switches.",
-    "Once inside the internal network, the attackers carried out reconnaissance, then damaged controller firmware, deleted system files or deployed custom wiper malware, according to CERT Polska. The sites lost communication with the distribution system operator and lost remote control, but electricity production was not affected.",
-    "CERT Polska based its attribution on infrastructure overlaps with the threat cluster tracked as Static Tundra, Berserk Bear, Ghost Blizzard or Dragonfly.",
-    "The attribution came three days before a separate incident at Polish state energy group Orlen. On Dec. 17, Orlen disconnected its Płock refinery from IT systems and suspended gas trading on the Polish Power Exchange, while card payments at its fuel stations were disrupted. Orlen said the refinery and its energy facilities kept operating, and that the attack likely came from the east. State utility Tauron reported a breach of IT systems at its sales subsidiaries the same day that may have exposed customer data. Officials said there was no evidence linking the two incidents, and no generation, renewable or storage assets have been reported as affected.",
-    "For renewable and storage operators, the compliance clock is already running. Poland’s amended National Cybersecurity System act, which transposes the EU’s NIS2 directive, has been in force since April 3, 2026. It classifies companies as key or important entities and applies mainly to medium-sized and large companies in the listed sectors, based on headcount and turnover rather than plant capacity.",
-    "Entities that met the criteria when the act took effect have 12 months to comply, which means building an information security management system, risk management and business continuity processes, and appointing and training cybersecurity staff. Key entities must complete their first security audit within 24 months. Registration was due in early October 2026. Incidents must be reported with an early warning within 24 hours, a notification within 72 hours and a final report within one month."
-   ],
-   "lede": "The Polish government says a Russian intelligence unit carried out the December 2025 attacks on at least 30 wind and solar farms, as renewable operators work toward new cybersecurity obligations under the country's NIS2 law.",
-   "tags": [
-    "policy",
-    "power"
-   ]
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQNUExdU5iZlpUTHFWbTM2UERLX2J1ZzltS0lPLVU3Q2d0Rk1wbWtOaEhoU0FyVkFwNXBlTWtvLWVvZjNncGs0QzVNNzd2ZU4xU3hrR2JMQkJnN1I4ZmkxTFRmeDNGM1JmMVNyVW1uWjdYc1JOeFVXTjZ0UDdyWTIyXzh1QVc4bHNpZll4c2loWnNjM0NWSHlLUUFjSV95SDQzVmk2UXVUcXpsNWFxVkkwd1k5VmQ?oc=5",
-   "title": "Chinese Car Brands Double European Sales Before EU Hybrid Limit",
-   "source": "Bloomberg",
-   "desk": "news",
-   "published": "2026-12-21T12:00:51+00:00",
-   "seen": "2026-12-22T01:27:18+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true,
-   "tags": [
-    "china",
-    "policy",
-    "transport"
-   ]
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOSnJoZDRock9GRGZJa1ZiNHhRZ2FFemFyYU8xemlSTXQ4ZXZqMmEtdnU1SzVzMDZlSTdMOWdETHJKMXBvWmcxUFRwMTAxNFROcFBSZlR6XzNuYnczemFiQm92OUhGbFFBNk9NdW5rc0FzWllOQ2h5bjNJSk9vN3J5WjNLQ1FUQnZXelVoajVCUzZ2NDlxX1VjYkg1LURLcVNrV3A2R1o5cDR2dnNDQlluclVKQ1kwM0k?oc=5",
-   "title": "US-based Lyten to buy German site from bankrupt battery maker Northvolt",
-   "source": "Reuters",
-   "desk": "news",
-   "published": "2026-12-21T11:54:07+00:00",
-   "seen": "2026-12-21T18:59:25+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQX2hPbGNoWVJFRXpmUjJabzlhYjZ2dlFqNncxdGtId0tJTmpZY0JOeDM5eGVJb0pMYlFZUVM5aVFNWEh4akRlSS1pazdRSTR1Qm4xNWF3VElQRG5kaGF1QVNuOGpUSW45Wm93bGNPZW8zWnAzQ1JtcHd5SzEtMHRpTS1ydlRFQy1sdDZ6b3ExMExGcS01LW1zYzhnRUExakpodk1QRF9BakZTdjcxajdBVjA0cG1rLXZQZ0N4a1Z2ejUwUVQ1?oc=5",
-   "title": "AI Giants Are Rushing to Recruit Energy Experts to Meet Massive Power Needs",
-   "source": "Bloomberg",
-   "desk": "news",
-   "published": "2026-12-21T11:30:13+00:00",
-   "seen": "2026-12-22T01:27:18+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPWEdPcGJ4LXFzektIYWpiZG9JeGVpRnMyRlhWMGEwbGxqeFZyU1lsVmpnOHRTY3gyRWV2cHFkRkVCN0NaeWRQV0JJWERYWVZfejVRQ0dkRHB4WGM3OFQybmEzWUpuMHpvbGZOSjlyREY3a3lTMmRUQlZ5OTQtMU9maExLVnc?oc=5",
-   "title": "EU talks on ‘Made in Europe’ rules and car emissions collapse",
-   "source": "Financial Times",
-   "desk": "news",
-   "published": "2026-12-21T11:20:25+00:00",
-   "seen": "2026-12-21T18:59:25+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true,
-   "tags": [
-    "policy"
-   ]
-  },
-  {
-   "url": "https://www.pv-magazine.com/2026/12/21/ai-data-centers-to-drive-new-global-storage-demand-in-2035/",
-   "title": "AI data centers to drive new global storage demand in 2035",
-   "source": "pv magazine",
-   "desk": "news",
-   "published": "2026-12-21T11:15:00+00:00",
-   "seen": "2026-12-21T18:59:25+00:00",
-   "cats": [
-    "Applications & Installations",
-    "Data Centers",
-    "Energy Storage"
-   ],
-   "description": "Over the past decade, global energy storage demand has largely been driven by the expansion of solar and wind power, with energy storage initially deployed to facilitate grid integration and renewable energy utilization. As AI computing capacity expands rapidly, a new source of demand is emerging: AI data centers.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://www.pv-magazine.com/wp-content/uploads/2026/12/image-32.png",
-   "paragraphs": [
-    "According to the base-case scenario in InfoLink’s 2026 solar PV and energy storage white paper, AI data centers are projected to account for around 5.2% of new global energy storage demand in 2027, up from around 2% in 2025, with the share rising to around 10.5% in 2030 and approximately 24% in 2035. This would make AI data centers one of the energy storage applications expected to see the fastest and most pronounced gains in demand share over the next decade.",
-    "Data centers have distinct load profiles compared with those of conventional commercial and industrial (C&I) users: high power density, continuous year-round operation, and more stringent requirements for power supply reliability and low-carbon electricity procurement. Meanwhile, data center development is shifting from individual sites toward regional clusters, with limited grid capacity already posing a major barrier to project deployment in some regions.",
-    "In this context, the value of energy storage extends beyond electricity price arbitrage to encompass backup power, load smoothing, renewable energy utilization, and the mitigation of grid connection constraints. While solar PV primarily provides additional low-carbon electricity, energy storage can be deployed on the load side, alongside co-located power generation facilities, or on the grid side, more directly addressing data centers’ needs for reliable power supply and flexible power management.",
-    "Historically, the energy storage market has focused primarily on cost per kWh when evaluating energy storage systems (ESS). For large-scale AI training centers, even brief power outages can result in substantial operational and financial losses. Voltage quality, instantaneous power support, backup power capabilities, and rapid response are becoming more important considerations than battery prices in investment decisions. AI is not only bringing new customers to the energy storage market but also broadening the criteria for evaluating ESS beyond cost per unit of capacity to include power response, power supply reliability, and system availability.",
-    "The growing share of energy storage demand from AI data centers signals a shift in the global energy storage demand mix. The share of storage paired with solar or wind power is expected to decline gradually from around 54% in 2025 to 33.5% in 2035, although absolute demand will continue to grow as renewable energy installations expand. Standalone storage is projected to increase its share from around 33% to 37% in 2030 before stabilizing at around 35%, while the share of behind-the-meter storage is expected to fall to around 6% by 2035. Annual global energy storage additions are forecast to grow from 315 GWh in 2025 to nearly 1,500 GWh in 2035."
-   ],
-   "lede": "Over the past decade, global energy storage demand has largely been driven by the expansion of solar and wind power, with energy storage initially deployed to facilitate grid integration and renewable energy utilization.",
-   "tags": [
-    "power"
-   ]
-  },
-  {
-   "url": "https://www.pv-magazine.com/2026/12/21/pakistans-solar-capacity-to-nearly-double-by-2035/",
-   "title": "Pakistan’s solar capacity to nearly double by 2035",
-   "source": "pv magazine",
-   "desk": "news",
-   "published": "2026-12-21T11:00:00+00:00",
-   "seen": "2026-12-22T01:27:18+00:00",
-   "cats": [
-    "Markets & Policy",
-    "Research & Development",
-    "Asia-Pacific",
-    "Batteries",
-    "Commercial & industrial",
-    "Energy Storage",
-    "Highlights",
-    "Residential"
-   ],
-   "description": "GlobalData finds that Pakistan’s rapid build out of distributed solar has pushed grid demand below 2021 levels, adding to financial challenges facing the power sector.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://www.pv-magazine.com/wp-content/uploads/2024/08/ali-khokhar-TlC4DzclSN8-unsplash.jpg",
-   "paragraphs": [
-    "Pakistan’s solar capacity is expected to almost double over the next decade, according to analysis from GlobalData.",
-    "Attaurrahman Ojindaram Saibasan, Power Analyst at GlobalData, told pv magazine that Pakistan’s solar capacity is expected to grow at a compound annual growth rate of nearly 7% between 2025 and 2035.",
-    "“By 2035, solar should make up close to two-thirds of the country’s total installed capacity,” he said.",
-    "Pakistan has seen one of the world’s fastest build outs of distributed solar, largely driven by rising tariffs and unreliable grid supply.",
-    "Saibasan added that with policy moving the sector toward a market-based model, with changes including the replacement of net metering with net billing, the market is expected “to cool from the frantic pace of 2024 and 2025, with systems to be sized for self-consumption rather than export.”",
-    "Saibasan added that the switch to net billing changes “why people install solar rather than whether they do”.",
-    "“The bigger change is that it makes batteries far more attractive,” he explained. “Storing cheap midday solar for the evening is now worth much more than selling it to the grid. In effect, net billing turns a solar boom into a solar-plus-storage market. It may also cause some consumer resistance, as people who planned around net metering see the economics shift.”",
-    "GlobalData’s analysis also reveals that Pakistan’s shift towards distributed solar drove grid electricity demand below 2021 levels during 2025.",
-    "The consultancy says this shift concentrates fixed capacity payments among a shrinking base of grid customers and adds to the financial strain on the sector.",
-    "When asked if battery storage can help address these challenges, Saibasan said that while batteries can help a lot on the operational side and somewhat on the financial side, they aren’t a cure-all."
-   ],
-   "lede": "GlobalData finds that Pakistan’s rapid build out of distributed solar has pushed grid demand below 2021 levels, adding to financial challenges facing the power sector.",
-   "tags": [
-    "policy",
-    "power"
-   ]
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQZ3AwRzZmYm93TWZmOUNocHVPQzNVVTduMXVFbHRjQ0pZZ290eV92eE9BUVVRejBNUzhpS0ZKRV9ZeEQxUHNWLTJnY1pLUzhKZE5NVmttaUR3Ums5ZldjWklVTkIwN2hwUHJkWU1nZGJMYkJuWTBrZXlRUWRySUZFa196WTRBNlVXOHkwa1E0VVg1OEFXaHVSMHhqazRwS3dzM2ZvcjZNb053OVU5cDd1Y2RLLXhXMmtTVW51ZnROR1lTUQ?oc=5",
-   "title": "India seeks parliament approval to spend additional $11.92 billion in full year 2027",
-   "source": "Reuters",
-   "desk": "news",
-   "published": "2026-12-21T10:57:50+00:00",
-   "seen": "2026-12-23T10:04:53+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPbXU2YkpzNndRZlBaZUY5WU9YUVVHVXo5RnRqT2JZLWkxbVd6cFE3d1g0QUUwUXgteG9lY213Wld1NVlPRmw3U1llMjZHRVFkU3pEOVl4NUFwV1JXY1AtQkZrVHlpa2VpRjF0NUFmRVQ2UmdYVW5LaC1HeHd2cVZwNUNUeWhkZlZLTkxnb3JaWUpkZjNRZllHYVlVM0RMOFJqWnQw?oc=5",
-   "title": "The Role of Geothermal in Unlocking More Solar PV and Wind in East Africa",
-   "source": "IEA",
-   "desk": "analysis",
-   "published": "2026-12-21T10:34:25+00:00",
-   "seen": "2026-12-25T13:50:45+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true,
-   "tags": [
-    "power"
    ]
   }
  ],
