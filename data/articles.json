@@ -1,49 +1,341 @@
 {
- "updated": "2027-01-01T08:23:04+00:00",
+ "updated": "2027-01-01T17:27:21+00:00",
  "briefing": {
-  "headline": "The grid, solar and battery storage",
-  "period": "Dec 25–31",
-  "made": "2026-12-31T10:58:36+00:00",
+  "headline": "The grid, AI’s power demand and solar",
+  "period": "Dec 26–Jan 1",
+  "made": "2027-01-01T17:27:21+00:00",
   "bullets": [
    {
-    "text": "Sodium-ion batteries moved from pilot lines to gigawatt-hour supply agreements and grid projects this year, even as they still cost more than lithium iron phosphate.",
-    "source": "pv magazine",
-    "url": "https://www.pv-magazine.com/2026/12/31/energy-shifts-2026-catls-60-gwh-deal-puts-sodium-ion-on-the-grid-map/",
+    "text": "A conversation with David Hothschild and Siva Gunda of the California Energy Commission.",
+    "source": "Volts",
+    "url": "https://www.volts.wtf/p/how-batteries-changed-californias",
     "theme": "the grid"
+   },
+   {
+    "text": "UK electricity demand rose for the third year in a row in 2026, after electric vehicle (EV) use surged, data centres expanded and cooling needs spiked in record summer heat.",
+    "source": "Carbon Brief",
+    "url": "https://www.carbonbrief.org/analysis-evs-data-centres-and-summer-heat-lifts-uk-electricity-use-again-in-2026",
+    "theme": "AI’s power demand"
+   },
+   {
+    "text": "Japan accelerated its push into perovskite solar in 2026, prioritizing next-generation photovoltaics through new subsidies, research funding and a national target of 20 GW by 2040.",
+    "source": "pv magazine",
+    "url": "https://www.pv-magazine.com/2027/01/01/solar-yearbook-2026-japan-bets-on-perovskites-to-reshape-its-solar-industry/",
+    "theme": "solar"
+   },
+   {
+    "text": "Spanish logistics operator Transbernal has already logged 850,000 km (~530,000 miles) across its seven Mercedes eActros 600 electric trucks: and...",
+    "source": "Electrek",
+    "url": "https://electrek.co/2026/12/31/money-talks-this-electric-truck-fleet-is-saving-35-for-every-100-miles-driven/",
+    "theme": "EVs"
    },
    {
     "text": "Zelestra and Axpo have finalised three agreements in Spain to provide hybrid solar-plus-storage services, with a total of 291MW of solar power and about 1,000MWh of battery energy storage (BESS).",
     "source": "Energy Monitor",
     "url": "https://www.energymonitor.ai/news/zelestra-axpo-spanish-solar-storage-agreements/",
-    "theme": "solar"
-   },
-   {
-    "text": "China's Shanghai Electric just rolled out its first huge 25 MW offshore wind turbine, and each one can have its own energy storage system.",
-    "source": "Electrek",
-    "url": "https://electrek.co/2026/12/30/china-just-rolled-out-a-massive-25-mw-offshore-wind-turbine/",
     "theme": "battery storage"
    },
    {
-    "text": "Test your knowledge of a grid-themed Super Bowl show, an affordable electric truck, America’s biggest clean energy project, a mega-polluting data center,…",
-    "source": "Canary Media",
-    "url": "https://www.canarymedia.com/articles/clean-energy/quiz-how-well-do-you-remember-2026s-top-clean-energy-news",
-    "theme": "AI’s power demand"
-   },
-   {
-    "text": "BYD is planning to bring as many as 300 of its ultra-fast Flash Charging stations to Spain by 2028, expanding...",
-    "source": "Electrek",
-    "url": "https://electrek.co/2026/12/30/byd-to-put-300-of-its-5-minute-ev-flash-chargers-across-spain-by-2028/",
-    "theme": "EVs"
-   },
-   {
-    "text": "Spain’s solar market slowed sharply in 2026 as negative electricity prices, curtailment and falling PPA revenues undermined standalone projects, despite record photovoltaic generation.",
+    "text": "The second round of Mexico's mixed-development program selected 11 solar projects and one wind project totaling 2,701 MW, with planned investment of $3.516 billion.",
     "source": "pv magazine",
-    "url": "https://www.pv-magazine.com/2026/12/31/solar-yearbook-2026-spains-solar-market-hits-a-turning-point/",
-    "theme": "power prices"
+    "url": "https://www.pv-magazine.com/2027/01/01/mexico-selects-11-solar-projects-in-second-renewable-energy-tender/",
+    "theme": "wind"
    }
   ]
  },
  "articles": [
+  {
+   "url": "https://www.pv-magazine.com/2027/01/01/solar-yearbook-2026-japan-bets-on-perovskites-to-reshape-its-solar-industry/",
+   "title": "Solar Yearbook 2026: Japan bets on perovskites to reshape its solar industry",
+   "source": "pv magazine",
+   "desk": "news",
+   "published": "2027-01-01T15:00:00+00:00",
+   "seen": "2027-01-01T17:27:21+00:00",
+   "cats": [
+    "Markets & Policy",
+    "Japan",
+    "Modules"
+   ],
+   "description": "Japan accelerated its push into perovskite solar in 2026, prioritizing next-generation photovoltaics through new subsidies, research funding and a national target of 20 GW by 2040. Panasonic, Sekisui and Ricoh advanced commercialization plans, while demonstrations on rooftops, windows and industrial infrastructure highlighted the technology’s potential beyond conventional solar installations.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://www.pv-magazine.com/wp-content/uploads/2026/06/release-20260608-2-1.jpg",
+   "paragraphs": [
+    "Japan’s solar industry entered a new phase in 2026 as policymakers and manufacturers increasingly shifted their attention from conventional crystalline-silicon photovoltaics toward perovskite solar technology. Facing limited land availability, mounting constraints on utility-scale development and strong competition from imported modules, Japan is seeking to establish a domestic industry built around lightweight, flexible solar cells that can be installed on buildings and other surfaces unsuitable for conventional panels.",
+    "The strategy reflects Japan’s ambition to deploy approximately 20 GW of perovskite solar capacity by 2040. Rather than competing directly with established Chinese manufacturers in conventional module production, Japanese companies are targeting applications where flexibility, low weight and building integration offer advantages. The country also controls roughly 30% of global iodine supply, a key raw material for perovskite cells, creating an opportunity to develop a more domestically integrated photovoltaic supply chain.",
+    "Government support became increasingly decisive during the year. In May, the New Energy and Industrial Technology Development Organization (NEDO) opened a new funding call to accelerate mass-production technologies for single-junction perovskite cells. In September, the Ministry of the Environment announced plans to exclude conventional silicon modules from newly introduced subsidy programs beginning in fiscal 2027, prioritizing perovskites and other next-generation technologies. The shift underlined Japan’s intention to use renewable energy policy to support industrial competitiveness as well as decarbonization.",
+    "Manufacturers began translating these ambitions into commercial projects. Panasonic started selling pre-production glass-based perovskite modules in September, bringing forward its full-scale manufacturing schedule to April 2029. Sekisui Chemical advanced plans for mass production of flexible film-type cells in fiscal 2027, with an initial 100 MW production line and ambitions to scale toward gigawatt-level capacity by 2030. Ricoh also announced plans to establish production capacity of several hundred megawatts by 2030, using its proprietary inkjet printing technology.",
+    "Demonstration projects expanded beyond conventional rooftops. Japanese companies tested perovskite modules on industrial buildings, agricultural land, windows and electrical infrastructure, seeking to establish viable applications and installation methods. NEDO also published guidelines for flexible photovoltaic systems, addressing structural loads, mounting methods and fire safety. These developments illustrated both the technology’s potential and the work still required to establish reliable, standardized products.",
+    "However, the transition remains at an early stage. Large-scale production has yet to begin, and manufacturers must demonstrate long-term durability, competitive costs and consistent performance outside laboratory conditions. Japan’s perovskite strategy therefore represents an industrial opportunity rather than an established replacement for silicon photovoltaics. The central challenge for 2027 will be turning research achievements, pilot installations and government incentives into commercially viable manufacturing and deployment."
+   ],
+   "lede": "Japan accelerated its push into perovskite solar in 2026, prioritizing next-generation photovoltaics through new subsidies, research funding and a national target of 20 GW by 2040.",
+   "tags": [
+    "industry",
+    "policy",
+    "power"
+   ]
+  },
+  {
+   "url": "https://www.volts.wtf/p/how-batteries-changed-californias",
+   "title": "How batteries changed California’s grid",
+   "source": "Volts",
+   "desk": "analysis",
+   "published": "2027-01-01T14:01:51+00:00",
+   "seen": "2027-01-01T17:27:21+00:00",
+   "byline": "David Roberts",
+   "description": "A conversation with David Hothschild and Siva Gunda of the California Energy Commission.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://substackcdn.com/image/fetch/$s_!yPoh!,w_1200,h_600,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-video.s3.amazonaws.com%2Fvideo_upload%2Fpost%2F225610248%2F6f20df56-e3d8-402a-810f-6d77bf2270f4%2Ftranscoded-1798671642.png",
+   "paragraphs": [
+    "Since 2019, California has gone from less than 700 megawatts of batteries to about 23,000. It hasn’t had to ask the public to conserve power in four years. I talk with David Hochschild and Siva Gunda, who lead the California Energy Commission, about what all that storage is doing for the grid and why electric bills keep rising anyway. I also ask what happens when you’ve built so many batteries that the next one isn’t worth much.",
+    "California has spent the past seven years running one of the biggest real-world tests of batteries anywhere. In 2019, the state had less than 700 megawatts of battery storage on its grid; today, counting everything from giant utility installations to residential units in garages, it has more than 21,000. On some evenings, the utility-scale batteries alone are the grid’s biggest power source.",
+    "That makes California a great place to look for answers to questions that every grid will face soon: What do batteries actually do to reliability and prices? How much gas do they push off the system? And what happens when you’ve built so much four-hour storage that the next four-hour battery isn’t worth much?",
+    "To talk it all through, I’ve got two people at the top of the California Energy Commission, the state’s main energy planning agency. David Hochschild has chaired the commission since 2019 and has been pushing solar since 2001. Siva Gunda, the vice chair, oversees the CEC’s forecasting and reliability work.",
+    "We’re going to talk all about California and batteries: how the state got here, what’s still in the way, and what comes next. Let’s dive in.",
+    "California Energy Commission - World’s largest solar and battery storage project approved in Fresno County",
+    "San Francisco Examiner - New East Bay nonprofit aims to jump-start battery manufacturing in state",
+    "David Roberts: With no further ado, David Hochschild, Siva Gunda, welcome to Volts. Thank you so much for coming.",
+    "David Roberts: Yeah, I’m really excited for this. Longtime Volts listeners know that I love batteries to the point of obsession, so this is right in my wheelhouse. So maybe, David, let’s start with you with just some background.",
+    "As I said, from 2019 to today, you went from 700 megawatts to 21,000 megawatts of batteries. That is pretty eye-popping. How did that happen, first of all, and then just give us a little sense of what kind of batteries these are. Where are they? What are we talking about when we talk about California’s batteries?"
+   ],
+   "lede": "A conversation with David Hothschild and Siva Gunda of the California Energy Commission.",
+   "tags": [
+    "power"
+   ]
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPbnRUUXhiVk9ZYzNEV0wtQ1FVdFlDai12X1hMZXZydlVWZU9oUDFkRzgtNmM1eU85eHkwbmNHdEE4aGtXTFVvQ05XMjVUN1F1d1JUZ1UwR3BqZnhiaTFleGR2Zk1JZE1CaENHenFuZU5qLXhPalRTSTR3eU1XU29XUk1rT2EzZWxsN180?oc=5",
+   "title": "Sales of Chinese cars in Norway rise in 2026, despite some security concerns",
+   "source": "Reuters",
+   "desk": "news",
+   "published": "2027-01-01T13:54:27+00:00",
+   "seen": "2027-01-01T17:27:21+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true,
+   "tags": [
+    "china"
+   ]
+  },
+  {
+   "url": "https://www.pv-magazine.com/2027/01/01/energy-shifts-2026-larger-storage-cells-reach-volume-production-as-lithium-prices-swing/",
+   "title": "Energy Shifts 2026: Larger storage cells reach volume production as lithium prices swing",
+   "source": "pv magazine",
+   "desk": "news",
+   "published": "2027-01-01T13:00:00+00:00",
+   "seen": "2027-01-01T17:27:21+00:00",
+   "cats": [
+    "Technology & Products",
+    "Batteries",
+    "Energy Storage"
+   ],
+   "description": "Storage cells rated 500Ah and above passed 10% of utility-scale shipments in the first half of 2026, but the system-level savings the larger format promises remain a forecast.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://www.pv-magazine.com/wp-content/uploads/2025/01/314Ah_Container_Side_230901_01-1536x986-1-600x385-1.jpg",
+   "paragraphs": [
+    "Lithium iron phosphate (LFP) storage cells rated 587Ah and 588Ah, larger than the 314Ah cells that remain the utility-scale workhorse, gained ground in 2026 as makers expanded production, while lithium carbonate peaked in May and fell sharply by December.",
+    "CATL said at the ESIE 2026 trade fair in Beijing in April 2026 that cumulative shipments of its 587Ah cell had exceeded 5 GWh. The company also said its new sodium-ion storage cell matches the enclosure dimensions of that lithium cell, which it said allows a high degree of compatibility in system design, manufacturing lines and supply chains.",
+    "Intertek CEA’s first-quarter storage price forecast, as reported in July, said wider 587Ah adoption is likely to lower battery energy storage system (BESS) costs through 2027 despite a sharp rise in lithium carbonate prices. The testing and advisory firm said the cell-level energy density gain is about 20%, but that manufacturers fitting the same number of cells into each module see a 60% to 80% gain at module or rack level.",
+    "In August, InfoLink said global storage cell shipments reached 467.84 GWh in the first half of 2026, up about 95% year on year, and that 500Ah-plus cells exceeded 10% of the utility-scale market. It said 587Ah and 588Ah cells remain the main focus of capacity expansion, but suppliers remain cautious about adding capacity.",
+    "In late September, Pylontech said it had started mass production of 588Ah and 601Ah cells at its Hefei base, with more than 100 MWh produced. The company said the 601Ah cell reaches 425.8 Wh/L and more than 12,000 cycles.",
+    "This week, in the final days of December 2026, SMM said battery-grade lithium carbonate averaged CNY 88,600/MT delivered to consumer works in China.",
+    "The savings remain a forecast. S&P Global Energy said in April that cells and modules accounted for 25% to 45% of total BESS capex in 2026, which limits how far a cell-level saving reaches system prices. The format is also unsettled: InfoLink said some makers are stretching cells to 648Ah by adding height, which can lift a 20-foot container to 6.9 MWh, while others have scaled back planned 588Ah lines. All cell specifications are company claims.",
+    "This content is protected by copyright and may not be reused. If you want to cooperate with us and would like to reuse some of our content, please contact: [email protected]."
+   ],
+   "lede": "Storage cells rated 500Ah and above passed 10% of utility-scale shipments in the first half of 2026, but the system-level savings the larger format promises remain a forecast.",
+   "tags": [
+    "industry",
+    "power"
+   ]
+  },
+  {
+   "url": "https://www.pv-magazine.com/2027/01/01/solar-yearbook-2026-indias-pv-market-hits-record-installations-as-manufacturing-expands/",
+   "title": "Solar Yearbook 2026: India’s PV market hits record installations as manufacturing expands",
+   "source": "pv magazine",
+   "desk": "news",
+   "published": "2027-01-01T11:45:00+00:00",
+   "seen": "2027-01-01T17:27:21+00:00",
+   "cats": [
+    "Markets & Policy",
+    "India"
+   ],
+   "description": "India’s solar market surged in 2026, with 35.2 GW installed in the first nine months, driven by utility-scale projects, rooftop PV and rapid domestic manufacturing expansion. However, grid bottlenecks, supply chain constraints and manufacturing overcapacity posed challenges, while energy storage gained momentum.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://www.pv-magazine.com/wp-content/uploads/2026/10/10022_Premier_Energies.jpg",
+   "paragraphs": [
+    "India’s solar market continued its rapid expansion in 2026, driven by strong utility-scale deployment, government procurement programs and accelerating demand from commercial, industrial and residential consumers. The country installed approximately 35.2 GW of photovoltaic capacity in the first nine months of the year, including 24.4 GW of utility-scale solar and 9.8 GW of rooftop installations. Cumulative installed solar capacity exceeded 171 GW by the end of September, reinforcing India’s position among the world’s largest photovoltaic markets.",
+    "The expansion reflects the combined effects of long-term renewable energy procurement, rising electricity demand and policies supporting domestic solar manufacturing. Projects awarded under the government’s annual 50 GW renewable energy bidding program continued to reach commercial operation, while developers accelerated construction ahead of changes to interstate transmission charges and domestic sourcing requirements. In the first quarter alone, India installed a record 15.3 GW of solar capacity, with utility-scale projects accounting for more than 80% of additions.",
+    "Manufacturing became an equally important driver of the market. India’s cumulative solar module production capacity reached 272 GW by the end of September, while cell manufacturing capacity expanded to 57 GW. The introduction of Approved List of Models and Manufacturers (ALMM) List-II requirements in June encouraged investment in domestic cell production, prompting manufacturers to expand beyond module assembly into more integrated photovoltaic supply chains. However, the rapid increase in module capacity also raised concerns about oversupply, factory utilization and the continued dependence on imported wafers and other upstream components.",
+    "Energy storage emerged as another priority as the electricity system sought to accommodate growing volumes of variable renewable generation. Developers increasingly combined solar projects with batteries to deliver power during peak demand periods, while public agencies expanded procurement of dispatchable renewable electricity. In December, the Solar Energy Corp. of India (SECI) launched a tender for 1.2 GW of solar capacity paired with 4.8 GWh of battery storage in Ladakh, alongside a separate 12 GWh pumped-storage procurement.",
+    "Despite record deployment, transmission bottlenecks, domestic solar cell shortages and changing regulatory requirements remained significant challenges. Some completed projects faced delays connecting to the grid, while manufacturers confronted an increasingly competitive market. India therefore ended 2026 with a substantially larger solar generation and manufacturing base, but the next phase of growth will depend on expanding grid infrastructure, strengthening upstream supply chains and integrating energy storage.",
+    "Here is a month-by-month overview of the key developments shaping India’s solar market in 2026.",
+    "January – India deploys 37.9 GW of solar in 2025. India added a record 37.9 GW of photovoltaic capacity in 2025, including 28.6 GW of utility-scale solar, 7.9 GW of rooftop installations and 1.35 GW of off-grid and distributed systems. Annual solar installations increased 54.7% year on year, establishing a strong starting point for further expansion in 2026."
+   ],
+   "lede": "India’s solar market surged in 2026, with 35.2 GW installed in the first nine months, driven by utility-scale projects, rooftop PV and rapid domestic manufacturing expansion.",
+   "tags": [
+    "industry",
+    "policy",
+    "power"
+   ]
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPeF9rVmxDSWxQZV94YmtZYVhySzFIZFpLYVVITGt4cE1uYjBNR2xCYUVQZFdyOVo5ZjdITE1haWtWSURSOE5rY1E0NHFaQWhtRGoxQXpzUEZOZXRpQnliMG9GY1NjeW5WN044WW1QejNxTDAxZzRmQmdPZ0g2azZQdGRjVlg?oc=5",
+   "title": "Fiji to turn cemeteries into solar farms",
+   "source": "Financial Times",
+   "desk": "news",
+   "published": "2027-01-01T11:00:09+00:00",
+   "seen": "2027-01-01T17:27:21+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true,
+   "tags": [
+    "power"
+   ]
+  },
+  {
+   "url": "https://www.pv-magazine.com/2027/01/01/energy-shifts-2026-grid-fees-give-german-batteries-a-hard-deadline/",
+   "title": "Energy Shifts 2026: Grid fees give German batteries a hard deadline",
+   "source": "pv magazine",
+   "desk": "news",
+   "published": "2027-01-01T10:45:00+00:00",
+   "seen": "2027-01-01T17:27:21+00:00",
+   "cats": [
+    "Markets & Policy",
+    "Energy Storage",
+    "Grid"
+   ],
+   "description": "Germany's final grid fee rules set a capacity charge for batteries from 2029 and a Dec. 31 investment cutoff for keeping their exemption, but dynamic fees are still to come.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://www.pv-magazine.com/wp-content/uploads/2026/12/AGEL-BESS-10-GWh-Global-first-scaled.jpg",
+   "paragraphs": [
+    "Germany’s Federal Network Agency (Bundesnetzagentur) published its final grid fee decision on Dec. 23, setting a capacity charge for grid-connected storage from Jan. 1, 2029, after a year of changing proposals on how batteries pay for the grid.",
+    "In late January 2026, agency representatives said the full exemption would end no later than 2029 and that the current system would not remain in place until 2045. In May, the agency backed away from charging all storage from 2029 and said batteries connected by Aug. 4, 2029, would keep the exemption for 20 years after commissioning. The August draft added a condition: developers had to reach a final investment decision before the determination was announced.",
+    "The final decision kept the Dec. 31 cutoff rather than extending it, and the agency said only well-advanced projects can benefit. Storage that reached a final investment decision before the decision’s Jan. 1, 2027, announcement date keeps its exemption from grid fees on the electricity it draws, with no commissioning deadline, according to the decision text. The text defines a final investment decision as binding orders for components covering at least half of the investment volume, from which the developer cannot withdraw without substantial financial loss.",
+    "Dynamic grid fees, which vary by time and region, are due for storage no earlier than Jan. 1, 2030, and no later than Jan. 1, 2033, the decision text says, with the design to be specified at least two years ahead.",
+    "The year also brought movement at EU level. EU energy ministers, meeting as the Council of the European Union, agreed a negotiating position on Dec. 10 on a European Commission proposal to amend the European Union’s rules on network charges. The council’s text says charges for storage installations should be “limited to the costs that these installations create” for transmission or distribution networks.",
+    "In October, the agency also approved rules for the market integration of storage systems and charging points, known as MiSpeL, which let batteries combine renewable and grid electricity while preserving support for eligible renewable power.",
+    "This content is protected by copyright and may not be reused. If you want to cooperate with us and would like to reuse some of our content, please contact: [email protected]."
+   ],
+   "lede": "Germany's final grid fee rules set a capacity charge for batteries from 2029 and a Dec. 31 investment cutoff for keeping their exemption, but dynamic fees are still to come.",
+   "tags": [
+    "policy",
+    "power"
+   ]
+  },
+  {
+   "url": "https://www.pv-magazine.com/2027/01/01/mexico-selects-11-solar-projects-in-second-renewable-energy-tender/",
+   "title": "Mexico selects 11 solar projects in second renewable energy tender",
+   "source": "pv magazine",
+   "desk": "news",
+   "published": "2027-01-01T10:00:00+00:00",
+   "seen": "2027-01-01T17:27:21+00:00",
+   "cats": [
+    "Markets & Policy",
+    "Tenders",
+    "Utility-scale"
+   ],
+   "description": "The second round of Mexico's mixed-development program selected 11 solar projects and one wind project totaling 2,701 MW, with planned investment of $3.516 billion. A third round is scheduled for Jan. 15, 2027.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://www.pv-magazine.com/wp-content/uploads/2027/01/zocalo-1024x461-1.jpeg",
+   "paragraphs": [
+    "The northeastern region accounts for 55.1% of the capacity allocated across both rounds, with 5,068 MW across 16 projects. It is followed by the western region with 1,065 MW, the Yucatán Peninsula with 957 MW, the eastern region with 611 MW, Baja California with 530 MW, the northwestern region with 389 MW, Baja California Sur with 313 MW, and the northern region with 270 MW.",
+    "A total of 17 business groups were selected across the two rounds: Actis, Alten, Aselco, Atlantica, Atlas Renewable Energy, Copenhagen Infrastructure Partners (CIP), Cubico, Elawan, Fisterra, Gemex, Pantera, Polaris, Progressum, Quantum, Selka Capital, SuKarne and Thermion. Mexican companies account for 46% of planned investment. Construction is scheduled to begin in 2027, once the outstanding permits have been obtained.",
+    "The official announcement does not provide a breakdown of allocated capacity by technology or energy storage capacity. In November, the CFE said the projects selected in the first round would include more than 2,500 MW of planned energy storage capacity.",
+    "The third and final round of the mixed-development program will be announced on Jan. 15, 2027, with the aim of allocating a further 5,172 MW. The Mexican government plans to add 22,376 MW of new renewable energy capacity, including 16,977 MW through mixed-development schemes, as part of its strategy to raise renewables’ share of national electricity generation to 38% by 2030.",
+    "This content is protected by copyright and may not be reused. If you want to cooperate with us and would like to reuse some of our content, please contact: [email protected]."
+   ],
+   "lede": "The second round of Mexico's mixed-development program selected 11 solar projects and one wind project totaling 2,701 MW, with planned investment of $3.516 billion. A third round is scheduled for Jan. 15, 2027.",
+   "tags": [
+    "policy",
+    "power"
+   ]
+  },
+  {
+   "url": "https://www.pv-magazine.com/2027/01/01/solar-yearbook-2026-mexico-revives-utility-scale-pv-development/",
+   "title": "Solar Yearbook 2026: Mexico revives utility-scale PV development",
+   "source": "pv magazine",
+   "desk": "news",
+   "published": "2027-01-01T09:15:00+00:00",
+   "seen": "2027-01-01T17:27:21+00:00",
+   "cats": [
+    "Markets & Policy",
+    "Mexico",
+    "Utility-scale"
+   ],
+   "description": "Mexico’s utility-scale solar market regained momentum in 2026 as new public-private investment schemes unlocked gigawatts of renewable energy projects. Major financing deals, regulatory approvals and solar-plus-storage developments signaled renewed investor confidence after years of uncertainty.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://www.pv-magazine.com/wp-content/uploads/2026/12/Plan-sonora.jpg",
+   "paragraphs": [
+    "Mexico made significant progress in reviving its utility-scale solar market in 2026, following several years of regulatory uncertainty and restrictions on private investment. The turning point came with the introduction of mixed-investment arrangements between state-owned utility Federal Electricity Commission (CFE) and private developers, establishing a new framework for renewable energy development while preserving state control over electricity generation.",
+    "The model has attracted considerable interest because it combines private-sector financing and development expertise with CFE’s participation as majority shareholder and electricity buyer. Under the arrangements, CFE holds a 54% stake in each project, while private partners retain 46% and provide construction financing. CFE commits to purchasing 70% of the electricity generated, leaving the remaining 30% available for market sales. This structure reduces offtake uncertainty and improves project bankability.",
+    "The results demonstrated strong developer interest. In June, CFE selected 37 renewable energy projects totaling 7,411 MW, exceeding the initial target of 6,500 MW. Solar dominated the selection, with 33 photovoltaic projects accounting for approximately 6,710 MW, almost twice the 3,550 MW initially sought for the technology.",
+    "The response reflects greater regulatory clarity, improved revenue visibility through CFE-backed electricity purchases, and opportunities for private developers to re-enter a market that had faced significant restrictions. In May, the Ministry of Energy (Sener) also introduced priority permitting procedures for projects aligned with national electricity planning.",
+    "However, grid constraints, transmission investment requirements and permitting timelines remain significant challenges. While the procurement rounds have successfully attracted developers and revived the project pipeline, the next test will be translating these commitments into operational solar capacity.",
+    "Here is a month-by-month overview of the key developments shaping Mexico’s utility-scale solar market in 2026.",
+    "January – Mexico grants environmental approval for 124 MW La Sauceda Solar project in Guanajuato. Mexico’s Ministry of Environment and Natural Resources (Semarnat) granted environmental authorization for the solar plant in the municipality of San Diego de la Unión. The project entered the environmental assessment process in April 2023.",
+    "February – Mexico’s Energy Ministry publishes guidelines for CFE mixed-development schemes. The Ministry of Energy (Sener) established the conditions governing partnerships between the state-owned utility and private investors, project selection procedures, and the contractual and financial models applicable to new power plants.",
+    "February – 496 MW Tamesí Solar project secures environmental approval in Tamaulipas. Solarig México’s project will have 496.4 MWp of installed capacity and 370 MW of nominal capacity. It will also include an 18.84 km, 115 kV transmission line connecting the facility to the Puerto Altamira Eléctrica substation."
+   ],
+   "lede": "Mexico’s utility-scale solar market regained momentum in 2026 as new public-private investment schemes unlocked gigawatts of renewable energy projects.",
+   "tags": [
+    "policy",
+    "power"
+   ]
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNR3JBQXFQTm9Cd1JvemdobEpzV05vQnZqdzZhN2J3T0I1Wkw3VTBSQmQ2UHNvY01VcVJOVU5VTFhiUmRiTnRKLVBNcEtsTWs5OTlXU2pnelN4RGZCbHhzQXpINFZBYUtab2htbERVd3h5YVI2Yk9HdkhvakZZUkkxcmxVdVM2andEa3NVeWJ6NEtXTHRVVy1pVDNidGdVMkNqaUlsYUU1Vl9VUUk?oc=5",
+   "title": "China vows countermeasures over US law banning Chinese cars",
+   "source": "Reuters",
+   "desk": "news",
+   "published": "2027-01-01T08:40:18+00:00",
+   "seen": "2027-01-01T17:27:21+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true,
+   "tags": [
+    "china"
+   ]
+  },
+  {
+   "url": "https://www.pv-magazine.com/2027/01/01/greece-installs-record-2-9-gw-of-solar-in-first-10-months-of-2026/",
+   "title": "Greece installs record 2.9 GW of solar in first 10 months of 2026",
+   "source": "pv magazine",
+   "desk": "news",
+   "published": "2027-01-01T08:30:00+00:00",
+   "seen": "2027-01-01T17:27:21+00:00",
+   "cats": [
+    "Markets & Policy",
+    "Policy",
+    "Utility-scale"
+   ],
+   "description": "Greece has installed more solar in 10 months than in any previous full year, while curtailment has cut income by 30% for projects on feed-in premiums.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://www.pv-magazine.com/wp-content/uploads/2026/07/sander-crombach-OQr38nR9DDs-unsplash.jpg",
+   "paragraphs": [
+    "Greece installed 2,935 MW of new PV capacity in the first 10 months of 2026, according to the Hellenic Association of Photovoltaic Companies (Helapco). The country is set to exceed 3 GW of newly added PV this year.",
+    "2026 is a record year for Greece’s solar sector, which saw the highest ever capacity of new PV systems installed in a single year. The data was presented by Helapco’s policy officer Stelios Psomas at a recent webinar hosted by renewable energy developer BayWa r.e. Greece. “This is the peak of new PV installations in a single year,” said Psomas, who said the sector will experience “a market correction” in the following years, offering installations more relevant to Greece’s size and market needs.",
+    "In contrast, Greece had installed about 1.9 GW of new solar capacity in 2025, while by the end of 2026 Greece’s cumulative PV capacity is set to reach 14.5 GW.",
+    "Psomas said Greece’s transmission grid operator IPTO has not published PV statistics since April, so he was unable to present how different segments of the PV market fared in 2026.",
+    "He did say that out of the 3 GW of new projects as of October, 2.6 GW were connected to the transmission grid and the remainder were connected to the distribution network.",
+    "Some might expect that, since most of the new capacity is linked to the transmission network, most new installations are large PV systems. This is not the case, Psomas said.",
+    "It is true, he said, that this year several large-scale PV projects are being installed, projects that received their permits four or five years ago but began construction only at the end of last year or this year. “But it is not just large-scale projects that are being connected to the transmission grid. IPTO is connecting numerous ‘cluster projects’ too.”",
+    "Cluster projects typically comprise individual 500 kW photovoltaic units sharing a common grid connection point. These units belong either to individual investors or to energy communities and can be remunerated via feed-in premiums (FIPs).",
+    "Psomas could not say how many of these cluster projects were installed in 2026, but said IPTO has issued grid connection terms for about 3.5 GW of such projects over the years.",
+    "The distribution network also saw another wave of small PV systems connected in 2026. About 250 MW of these systems are small PV parks up to 400 kW each that are installed through feed-in tariff (FIT) remuneration schemes. The remaining 150 MW are self-consumption projects."
+   ],
+   "lede": "Greece has installed more solar in 10 months than in any previous full year, while curtailment has cut income by 30% for projects on feed-in premiums.",
+   "tags": [
+    "policy",
+    "power"
+   ]
+  },
   {
    "url": "https://www.pv-magazine.com/2027/01/01/south-korean-investors-buy-into-australian-solar-park-with-220-mwh-bess/",
    "title": "South Korean investors buy into Australian solar park with 220 MWh BESS",
@@ -147,6 +439,28 @@
    ]
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOck5fRkR2c0YwZkpDMWNyTHdWc0Fra3RfNllUbFdnSmdVN0tLVWJkeFRwenVhdmZsMGZNX2U1NGlHTjF0bVBSd0hCUEpRQ1R2aXBLamFCLTktdjhVV0V5UG11RC1kRndId21pQjYwampxLVU4UG9lNUp4T2pQbmhod1k0c0Q?oc=5",
+   "title": "The world in business for 2027",
+   "source": "Financial Times",
+   "desk": "news",
+   "published": "2027-01-01T05:00:09+00:00",
+   "seen": "2027-01-01T17:27:21+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMisgNBVV95cUxQbUE0bnE2aU5xbnBxVjIzTHZzRTFoRWpLVHEyTl9GVzBHXzFYTjJpenBYQ1NuV3VTZW9tc2xqM1hHZTk0TGVzSjc1eldiWEY1cUloTnFranFmVTN5c2tnUlpiTW1fbGJRYUJQU0NwdnNJWVd5NmYwU0pFcUx1VHhqZm43clc1R0ozX19TY2JGOWJ0WTc2R3NHVk5iUXRFQ1doTVQzX3pjRXlybkt6RUdnRjVycU1EX1dveklYMmU2Vmg5TGZ1TjByS2huWFdvYklqZXpkT1VzZHdBN1lGX3RHN3Bhb2YtN1hock1YUHA1Xy1HQ1dBeTFwU2pXZng3ZnFKMTZ0MWN2OWlNbEtULUVOd19sTkhQN3VnTzRnQldvZG54WVh4LVBZdjZXd1VYeUhZZ29xTXJfM2VnY3haOU9KdUN0NWZ2eUh1YmVQbExsaDdpay1tQV9WZDNrUUJIMDZTQWtGaG5fcnRsXzF2a0Q1dzlrd2NSRl9KRF9PNG5RZlRiV3ZrbV9lTzg0SFZjSFFPN2k4VkdzRVR2S2dKZHlCY0p4SmZxQTRaZ0lZRUZaT0xUQQ?oc=5",
+   "title": "Search",
+   "source": "IRENA",
+   "desk": "analysis",
+   "published": "2027-01-01T02:17:36+00:00",
+   "seen": "2027-01-01T17:27:21+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://electrek.co/2026/12/31/cadillac-lyriq-v-2026-review/",
    "title": "2026 Cadillac Lyriq-V review: The best Cadillac I’ve reviewed",
    "source": "Electrek",
@@ -163,6 +477,17 @@
    "lede": "Cadillac Lyriq-V 2026 review: the 615 hp electric SUV is quick, comfortable, and sounds great, but efficiency and visibility hold it back."
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQaE5wdTZ0eXhrUlBrdTY0azljRVphOXJDZ1NsVk5rM05QcEhoUkZTcXN1SEptZWdxWGViVG9HaHBYdmw3M2VNTWZhZmxxNUUzTmtheTR6NDJRVkVGNk9HcDN2TksyaExUN1lvRVloQnRXSkNBUS12dVNrY1U0VWtnUUFEbFl6M05DZi03LVhXd2hRdW5FV2VPT1EwOTItZzNQNEE2YS1kNTlvN1hBb19FejdIT0pJX1NfWUF5OUxHcmh4ZFpyNzRj?oc=5",
+   "title": "Palestinian US citizen detained by Israel begins hunger strike, family says",
+   "source": "Reuters",
+   "desk": "news",
+   "published": "2026-12-31T19:45:52+00:00",
+   "seen": "2027-01-01T17:27:21+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOMTl5cndna3BrdzNyaTN5S29LUGNRQ3V1dE55TS13YmhfckNDbWl3MGdoUHV5aExUZXVHX1hRU2hNX3V5VU5TWWFjQUlGR2NGS2kwOWJjRDZoeVhCRVhHTEpZUnFELWVtVzFNMHU4WVpUeVhCQmxjOWkxV093Smg5QU1EVU50Q2R3WmdhNWNMLVAzdHFhd1NQVDRHY1lxT2k3NGI1cVB2MTFXYms3bkJ1ckszMW13UQ?oc=5",
    "title": "Nvidia-Backed Startup Wins FCC Approval for Orbital Data Centers",
    "source": "Bloomberg",
@@ -174,6 +499,21 @@
    "fetched": true,
    "tags": [
     "power"
+   ]
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOcGhweTVpTDFOaDlWeDkzLUdjODRUWmhEN0I2M2p0Z0NQMTVHa3M3ellEc05fUGtZR25ULTgtR1ZJX2szT2VkU0tNZktpdG5DWnRMOE1JSjlKVGRTOVpOWEtCWHZPSzAzUGlTVTBqbXIwSUFjTmtOQTNSS3lxdHc5TkRpZTU5YlA2Mzk5UHVtTWFGREQzM0FHQUc0Y2haX1N4ZVg5YW4xQQ?oc=5",
+   "title": "Trump signs legislation to ban Chinese cars through at least 2042",
+   "source": "Reuters",
+   "desk": "news",
+   "published": "2026-12-31T18:45:41+00:00",
+   "seen": "2027-01-01T17:27:21+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true,
+   "tags": [
+    "china",
+    "policy"
    ]
   },
   {
@@ -255,6 +595,17 @@
    "tags": [
     "transport"
    ]
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxONHlaTE5LTzd0YUxGazcyQk5mVnN2cUdsWGFHSEpScXdYS3VwZTB6YUh2ZldsRkxLX0pmSHlfb3U0V2VaUW1KQ0swYXdRRkhTdnNFUl94aU5WQ0NQZktMem9scFZCLXFoN00ySWFSSlY5YnJDN1NyUG9vZUNxdkxBMUFmbkNiT0N2ZG8zUHJzOWY4UVhZQWdRYUIxQ0x6M2x5aWRROFRhclJjaFFmSEtNcnBR?oc=5",
+   "title": "Nissan Weighs Equity Raise as Wall of Debt Looms, Lenders Balk",
+   "source": "Bloomberg",
+   "desk": "news",
+   "published": "2026-12-31T13:07:54+00:00",
+   "seen": "2027-01-01T17:27:21+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
   },
   {
    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPaV9XWXBXb0RhT3ZpZzU2dXRaYmFRRlMyTnBjQjJVTHpYOGtSNThBQ3ZvbFZycHNpVnVpWG9GRTVFMnJ3STNseDdqWFgxUXVzTFo0SjhFWTZoMzV1NHNjY2I2UlItU1A4aEZpN0Z1VngySzNGQWZfZTBNT1M1TDNWMnFGYW8?oc=5",
@@ -976,6 +1327,20 @@
    "lede": "Toyota has built its reputation on affordable small cars, but the next Yaris could be more than just another hybrid....",
    "tags": [
     "transport"
+   ]
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPWExMZkJpak5MOFZCZkNwaXBEVjUzSE1ZazFnYUdRY0NPWkhCRjZmUUxZUTZTU0ZWSzFxSWZZaDNDelppWk11T0NEZ09tTXJHSGhkVUtLaEo3bV90SGI0cUJfQ21lSGVjTXJRNURhVzJyN2tMSXZiU0w5ekMwbUlsWVRzUDgzUnZzc2NnaS1wTTdTTm9wa1c1aURUdXJQTnJaM19mQk9VU0xqbVFhX3B0ZXlnX2Q?oc=5",
+   "title": "Aclara Delays Rare Earth Production in Chile, US Pending Funding",
+   "source": "Bloomberg",
+   "desk": "news",
+   "published": "2026-12-30T18:24:16+00:00",
+   "seen": "2027-01-01T17:27:21+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true,
+   "tags": [
+    "industry"
    ]
   },
   {
@@ -9464,318 +9829,6 @@
    "via_google": true,
    "ftries": 1,
    "fetched": true
-  },
-  {
-   "url": "https://www.pv-magazine.com/2026/12/22/australian-utilities-take-online-portals-offline-amid-cyber-risks/",
-   "title": "Australian utilities take online portals offline amid cyber risks",
-   "source": "pv magazine",
-   "desk": "news",
-   "published": "2026-12-22T07:15:00+00:00",
-   "seen": "2026-12-22T08:56:22+00:00",
-   "cats": [
-    "Markets & Policy",
-    "Cybersecurity",
-    "Utility-scale"
-   ],
-   "description": "Australian electricity distributors Energex and Ergon Energy Network have temporarily shut down customer, retailer and contractor portals as a precaution amid heightened global cybersecurity risks. The companies say the electricity network has not been affected.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://www.pv-magazine.com/wp-content/uploads/2026/12/transmission-towers-2.jpg",
-   "paragraphs": [
-    "Queensland government-owned electricity distributors Energex and Ergon Energy Network, which operate under Energy Queensland, confirmed the shutdown in a public notice citing heightened global cybersecurity risks.",
-    "“As a precautionary measure in response to the current heightened global cyber risk environment, Ergon Energy Network and Energex have temporarily taken our Electrical Partner, Customer Self Service and Retailer Portals offline to safeguard our systems,” the companies said in a statement.",
-    "The move affects online services used by customers, electricity retailers and electrical contractors across Queensland.",
-    "Energex, which operates the electricity distribution network across southeast Queensland, and Ergon, which serves regional and remote communities throughout the state, said there was currently no impact on the electricity network.",
-    "“This is a precautionary measure to protect your privacy, which is our priority,” a notice on Ergon’s customer portal said. “We continue to actively monitor and review our systems to manage potential risks. Importantly, there currently is no impact to the electricity network.”",
-    "Electrical contractors have been asked to defer non-urgent applications and requests while the online systems remain unavailable. Energy Queensland has confirmed interim manual arrangements while the portals stay offline.",
-    "Neither public notice indicated that the companies had suffered a confirmed cyberattack or that customer information had been compromised.",
-    "The precautionary shutdowns come amid a succession of cybersecurity incidents affecting some of Australia’s largest companies, raising concerns about the exposure of essential services and critical infrastructure.",
-    "Woolworths, Australia Post, Bunnings and National Australia Bank are among the organizations that have disclosed cybersecurity incidents in recent weeks.",
-    "Origin Energy, one of Australia’s largest electricity retailers, confirmed last week that it was investigating a breach involving its online customer portal, separate from an earlier incident affecting its subsidiary 1Bill."
-   ],
-   "lede": "Australian electricity distributors Energex and Ergon Energy Network have temporarily shut down customer, retailer and contractor portals as a precaution amid heightened global cybersecurity risks.",
-   "tags": [
-    "policy",
-    "power"
-   ]
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNa2JNOWk2ZUlBZHh1cEVtNXBncFZIUkdGa3hEWXJnS2FNTDduRjlaX29NdDJfbHZSLWd2bS1xUVI2MFZ6Sk5qeHloekVvaWNDeWNUWGpid1IyX29OT2ozVkoycW5nc3QtSmxvVFNSS0lIcWtkTHk2dld1NW5QZzBEX0ZuMFIwS21RNTFPNFFIdDNWc2ltN29jZE5wRlN5NVk1UFZ6bWxRbTFJbEtvd0hvMFFFVWpKVjRhQk9ycEtlT0hVWms?oc=5",
-   "title": "CEOs See UK House Prices Dropping and Youth Jobs Crisis Persisting in 2027",
-   "source": "Bloomberg",
-   "desk": "news",
-   "published": "2026-12-22T06:45:00+00:00",
-   "seen": "2026-12-22T16:48:35+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPMWg0ajE2NUFFRlhmTFAzU1FocWIxSTVzTmtMWFZIUTAyXzdoZ2JlS3didTg5ak9fNjRKbTBvRi1sQWwtWUl2aEdpeHMzc05rbFFsU2trSFgzOHh3b2NwWUVWNkVYQlNUODB3N1dpZU1kdVg2Nmt0SEJCOHBaU1FyWUI5Z215ZUF2b1hkWEEzbzFoNlF2Rmp3NzZTMnQzZ1pJczg5MEZYZGdxeTFhZnBSV2hEVDk?oc=5",
-   "title": "Investors Bet on European Diversified Mining Stocks After Slump",
-   "source": "Bloomberg",
-   "desk": "news",
-   "published": "2026-12-22T06:32:00+00:00",
-   "seen": "2026-12-23T02:23:38+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true,
-   "tags": [
-    "industry"
-   ]
-  },
-  {
-   "url": "https://www.energymonitor.ai/news/sonnedix-ten-year-energy-deal-bondalti/",
-   "title": "Sonnedix signs ten-year renewable energy deal with Bondalti",
-   "source": "Energy Monitor",
-   "desk": "news",
-   "published": "2026-12-22T06:18:58+00:00",
-   "seen": "2026-12-22T08:56:22+00:00",
-   "cats": [
-    "News"
-   ],
-   "description": "Sonnedix has signed a ten-year power purchase agreement supplying 1.02TWh clean power to Bondalti operations in Spain and Portugal.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://www.energymonitor.ai/wp-content/uploads/sites/2/2026/12/Sonnedix-X-Bondalti.jpg",
-   "paragraphs": [
-    "Renewable energy company Sonnedix has entered into a ten-year power purchase agreement (PPA) to deliver 1.02TWh of clean power to Bondalti’s industrial operations in Cantabria, Spain, and Estarreja, Portugal.",
-    "The arrangement will cover up to 25% of the annual energy requirements of these facilities.",
-    "Combine business intelligence and editorial excellence to reach engaged professionals across 36 leading media platforms.",
-    "Sonnedix will supply the electricity from its Iberian portfolio, integrating solar photovoltaic (PV) and energy storage technologies.",
-    "The agreement is tailored to the operational requirements and consumption patterns of Bondalti, a Portuguese chemical producer with significant electricity demand.",
-    "The company aims to ensure that by 2030, all electricity used in its chemical production comes from renewable sources through a mix of self-consumption and long-term agreements.",
-    "In 2025, renewables accounted for approximately 40% of Bondalti’s group-wide electricity use, increasing to 44% at the Estarreja Chemical Complex.",
-    "The group plans to halve its direct emissions and eliminate those associated with purchased electricity by the end of this decade, using 2005 levels as a baseline.",
-    "The newly signed agreement with Sonnedix is expected to raise the proportion of renewable energy at Bondalti’s sites.",
-    "This is particularly the case in Estarreja, where a 30MWp solar facility for self-consumption and a 12MW battery energy storage system (BESS) are already operational."
-   ],
-   "lede": "Sonnedix has signed a ten-year power purchase agreement supplying 1.02TWh clean power to Bondalti operations in Spain and Portugal.",
-   "tags": [
-    "power"
-   ]
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1Ha0luQlpJVF83SldaSE1EZ3ZVNTJ1ZmpmTFpOS1pEeDgyNUxpX0hXVkNWZDFabHhqYThKejhIa1hUaHdkNmU4WldLQmliRkRTN2E1OVNvSjdsTU9mUkk5R0ctNW9TeWNTQ3dPaXNwTTY?oc=5",
-   "title": "Best of FT Alphaville’s 2026",
-   "source": "Financial Times",
-   "desk": "news",
-   "published": "2026-12-22T06:00:03+00:00",
-   "seen": "2026-12-22T16:48:35+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPazBsN3RXSG9raUExeGZXQTE3Zmx2YzlmWW9TTVV5ak9wTEJJTy1iWWVQZklPdDRxOXN4LURYM0R6TEdjYzJmZXpvUEp4MWk5TWRvZkhFZlcwNWkyZ05zSm11OTA1MngzQ2ZJTG5qalFuQXpOcmlpV0c0aFhidVpOODVldU0?oc=5",
-   "title": "The factories building China’s new world order",
-   "source": "Financial Times",
-   "desk": "news",
-   "published": "2026-12-22T05:01:11+00:00",
-   "seen": "2026-12-22T08:56:22+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true,
-   "tags": [
-    "china"
-   ]
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOaHRNWXUzZUxZLU1DbktlWkVOVUI3V2Y2cUdFSkxfS1htTy1wWFRubjBqbWhJUTEzWmRTYWt1TjByOTBoU2pFQUNZOHJhMUxmVDBYREFtbkFjcWlmRXRPc1k0cXIyd2N5eFVaQUswdmF4X3RDTEtSY0ZqRnFoX19aeUVfVlg?oc=5",
-   "title": "Big Tech carbon footprint from the grid grows with AI boom",
-   "source": "Financial Times",
-   "desk": "news",
-   "published": "2026-12-22T05:00:13+00:00",
-   "seen": "2026-12-22T16:48:35+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true,
-   "tags": [
-    "power"
-   ]
-  },
-  {
-   "url": "https://www.pv-magazine.com/2026/12/22/a-smaller-stronger-solar-pipeline/",
-   "title": "A smaller, stronger solar pipeline",
-   "source": "pv magazine",
-   "desk": "news",
-   "published": "2026-12-22T05:00:00+00:00",
-   "seen": "2026-12-22T08:56:22+00:00",
-   "cats": [
-    "Markets & Policy",
-    "Energy Storage",
-    "Modules",
-    "United Kingdom",
-    "Utility-scale"
-   ],
-   "description": "Great Britain has overhauled its grid connection process, replacing a congested first-come, first-served queue with one based on project readiness and system needs. For solar developers, investors and suppliers, the reforms provide greater certainty for projects that make the cut, creating a sharper divide between capacity in early development and capacity likely to commission.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://www.pv-magazine.com/wp-content/uploads/2026/12/23501-pdf.jpg",
-   "paragraphs": [
-    "Britain has 10 GW of utility-scale solar operating today, while 210 GW was registered in the grid connection pipeline before the recent reform. The grid connection queue had grown far beyond either expected deployment or Britain’s likely solar capacity requirements, with the pre-reform queue 20 times S&P Global Energy’s expected additions between 2026 and 2035. The problem …"
-   ],
-   "lede": "Great Britain has overhauled its grid connection process, replacing a congested first-come, first-served queue with one based on project readiness and system needs.",
-   "tags": [
-    "policy",
-    "power"
-   ]
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOXzlDXzZVUzZhU3QwQVU5WDR5ck8zNU5GWWc4N25fdHRTc3hvSVI5UXFCSVdEN2ZYcmFKcDVESzJxMEE2bVVXZ3RmOHJsZmlMQ3dNSlBlYVVkT0NqVURBcktjTWx4Y0ZUaVJMQzNhTlBLX1NEZk5qLTdYekdPd201eFhoSVR1NHRvdURKc1Q2dDAyYmFsc1NFYm5tcmVCUEdtdkJPY3NrNUJYVGJxUTU5a1NSRF9LUQ?oc=5",
-   "title": "Europe Car Sales Extend Gains as Chinese Rivals Turn Up Pressure",
-   "source": "Bloomberg",
-   "desk": "news",
-   "published": "2026-12-22T05:00:00+00:00",
-   "seen": "2026-12-22T08:56:22+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true,
-   "tags": [
-    "china"
-   ]
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPQXVEQmV3em9PcDdXM0ZKSUF1QXRZbzh3TDBEY1pGd25oWW53MUdkajhRRFZaSzlsWGI5N0wxY2o5MW5HNlc5cGNPcXNhV3g2dFBwSE5oRVg0RnVKRE9uNGl2LTVmNGxqRVEzTWhSNXlfN0lHTnRoQmpsVmdVZWlFekMtWUNrdzVqZ3p5LVd3SWRhOFg3Y3oxcU9mVk1KTmFnWExSM3huTkt6Rm9Ob1djUTFsY2Y?oc=5",
-   "title": "China ETFs Reach Record Sizes as National Team Ramps Up Support",
-   "source": "Bloomberg",
-   "desk": "news",
-   "published": "2026-12-22T04:55:00+00:00",
-   "seen": "2026-12-27T16:12:24+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true,
-   "tags": [
-    "china"
-   ]
-  },
-  {
-   "url": "https://www.energy-storage.news/catl-sues-pentagon-over-chinese-military-company-designation/",
-   "title": "CATL sues Pentagon over ‘Chinese military company’ designation",
-   "source": "Energy-Storage.news",
-   "desk": "news",
-   "published": "2026-12-22T04:23:18+00:00",
-   "seen": "2026-12-22T08:56:22+00:00",
-   "cats": [
-    "News",
-    "battery",
-    "bess",
-    "catl",
-    "china",
-    "department of defense",
-    "donald trump",
-    "evs"
-   ],
-   "description": "Leading China-based battery manufacturer CATL has filed a lawsuit against the US Department of Defense (DoD).",
-   "ftries": 3,
-   "lede": "Leading China-based battery manufacturer CATL has filed a lawsuit against the US Department of Defense (DoD).",
-   "tags": [
-    "china",
-    "industry",
-    "policy",
-    "power",
-    "transport"
-   ]
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNZUxKZ1k1YmhOTmxPSDBtQ2lDV1Vtb0x5WGxBbnhvSUVyazd4MVJFVkxQa0F2amxnTTlURlJxVFJlRENBY0NlQkxsWG1KWWp5YXFtVElwMDNZaWZCOVJEZlYtRnRvd25uclI1T1k0NUdmTl9QZVhiTG1naDJaT0dCdnZrTU5uMmhLejlpR0M5dG9CVTVPcEFwWkZLMnUzMTF0SWRMdjRlRnJsVzRsMWhudjZxdjZXVkxUS1RnT1hacU43QQ?oc=5",
-   "title": "South Korea to cut industrial electricity rates, with bigger cuts away from Seoul",
-   "source": "Reuters",
-   "desk": "news",
-   "published": "2026-12-22T04:16:21+00:00",
-   "seen": "2026-12-23T17:20:09+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQblg5eDNHLXpTRFNSejVYOVdOMl8yTXl6anJmY0RRaGd4MktNY0M4QWZFXzhPYkQ1N1VaODgwSGh0UjhULTVTU1U1Uk9EMWwyVTBpVmNrNnVvZ0pKeGFEaUxKTDdkRHJJLS03b0MtX1JXVUNENmp1aGtDWDlHN0dYUXpiei1hczdMUWtUa0J2SXNTUUFlMFpfTlVVU0pVMVMzWDhlRXBRYXlPVUp3RXBSYTZjRUV3cTlxY1JiV2gwZnR4TGM?oc=5",
-   "title": "WHO Probes Unexplained Spread of Deadly MERS Virus in China",
-   "source": "Bloomberg",
-   "desk": "news",
-   "published": "2026-12-22T02:53:00+00:00",
-   "seen": "2026-12-26T05:55:40+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true,
-   "tags": [
-    "china"
-   ]
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNOHo2dERSTzBZVWdDV0NNX3ZHRXpkZDVmdklxX3V4c3dvNTNzYWc2ZVFrWmJBU3VwMjJyR2NxSkVVRjViZDhSaFRva1ktS2dLTHFDem1QeWtRUmxla1NlcFBudGRJS2M5d1kwR21fYlhCSlU4aFhVeTZSOW1XN3N1bW5IU1lCOGh6eUMyT3RMcFpvQmtRWXlYdEsxOWN5N01GU01lRElHNnQ3MnFlT0E5Xw?oc=5",
-   "title": "Australia Clears $1.3 Billion Wind Project in Renewables Push",
-   "source": "Bloomberg",
-   "desk": "news",
-   "published": "2026-12-22T02:52:00+00:00",
-   "seen": "2026-12-22T16:48:35+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true,
-   "tags": [
-    "power"
-   ]
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQcjZBa2duU01TTHJLVVlST0tWaUpRWE9zMmdNMmVOWFlWbXdyZlVYZmRzaTd3UUtjZzhxQUNXRHFvbjUyQ3V2QmZUMzhpc1JxRWU2ejVxdFFoZjNOZGxGWVUxN2o3VFFmdkZPSlFzdWc3cVVYcFlGQ3R4SFJmRmRacC1Ya0tKWUpjeGZqRHZHeG1jeUY0ZDFBN2xfai1RdF9LMVROeE1oMU9BbGxtZmhqNlpHUEs3dw?oc=5",
-   "title": "China’s Rare-Earth Magnet Exports to US Highest Since Early 2025",
-   "source": "Bloomberg",
-   "desk": "news",
-   "published": "2026-12-22T02:36:00+00:00",
-   "seen": "2026-12-22T08:56:22+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true,
-   "tags": [
-    "china"
-   ]
-  },
-  {
-   "url": "https://electrek.co/2026/12/21/made-in-america-toyotas-new-100-million-electric-forklift-factory/",
-   "title": "Made in America: Toyota’s $100 million electric forklift factory",
-   "source": "Electrek",
-   "desk": "news",
-   "published": "2026-12-22T02:02:26+00:00",
-   "seen": "2026-12-22T08:56:22+00:00",
-   "cats": [
-    "News",
-    "forklifts",
-    "heavy equipment",
-    "logistics",
-    "toyota"
-   ],
-   "description": "Toyota Material Handling “officially” kicked off production at its new $100 million electric forklift factory in Indiana to much fanfare...",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://electrek.co/wp-content/uploads/sites/3/2026/12/toyota_forklift.jpg?quality=82&strip=all&resize=1200,628",
-   "paragraphs": [
-    "Toyota may have gotten off to a slow start when it comes to road-going EVs, but on the equipment side? Nearly one out of three forklifts sold in the US today is made by either Raymond or Toyota Material Handling – both Toyota brands and both established leaders in the evolving market for electric manual and automated lift trucks.",
-    "“In 2023, 66% of all lift trucks sold in North America were electric-powered, and currently the market is approximately 70% electric,” stated Brett Wood, president and CEO of Toyota Material Handling, during the opening ceremony. “Electric forklift demand is likely to reach 80% before 2035, and our new factory is poised to address this electrification trend.”",
-    "The first products rolling off Toyota’s new Columbus, Indiana assembly lines are electric Class I stand-up counterbalanced forklifts, including Toyota’s CORE electric forklift. Previously manufactured at Raymond’s facility in Greene, New York (fun fact: I married a Greene girl!), the production shift will free up capacity at the New York plant for other equipment, including Raymond-branded reach trucks, order pickers, and autonomous material-handling systems.",
-    "The Toyota CORE Electric Turret Forklift is a standout model in the CORE series, designed for narrow-aisle storage and high-density warehouse operations. With a lifting capacity of up to 2,500 lbs. and a maximum lift height of nearly 20 feet, it helps warehouses maximize vertical storage while working in aisles as narrow as seven feet. Its 36/38-volt battery-electric powertrain, high-torque AC motors, and regenerative braking to help it deliver efficient performance to handle the most demanding logistical operations.",
-    "Investing in more American manufacturing could ultimately pay off for Toyota, particularly as domestic sourcing becomes an increasingly important consideration for equipment buyers. Federal Build America, Buy America (BABA) requirements can favor domestically manufactured equipment in qualifying federally funded infrastructure projects, while utility programs across the country offer rebates to businesses replacing propane- and diesel-powered forklifts with battery-electric alternatives. The EPA’s Diesel Emissions Reduction Act (DERA) program also makes federal funding available for replacing older diesel-powered cargo-handling equipment with zero-emission alternatives.",
-    "Rising energy costs mean more people than ever are considering home batteries and solar, and it’s always a good idea to get quotes from a few installers. To make sure you find a trusted, reliable installer near you at a competitive price, check out EnergySage, a free service that makes it easy for you to manage your home’s energy. It has hundreds of pre-vetted solar installers competing for your business, ensuring you get high-quality solutions and up to 30% compared to going it alone. Plus, it’s free to use, and you won’t get sales calls until you select an installer and share your phone number with them.",
-    "Your personalized home solar and battery quotes are easy to compare online and you’ll get access to unbiased Energy Advisors to help you every step of the way. Get started here."
-   ],
-   "lede": "Toyota may have gotten off to a slow start when it comes to road-going EVs, but on the equipment side?",
-   "tags": [
-    "industry",
-    "transport"
-   ]
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOVWZFYndTSHBMR1NSQmZqdk5YMlhWWjlPRHdvX3dzU25DeGpqUTdDejZMM2ludnBMbXdXM19aWGdVNUJfSjBhWlRLWWFwQVdMLXUxQlNUaU1KRkRfNEpwczRjM2Q5YTQ1OXk3djV0QU9BbFlwXzllUDJfN1pFSHlua2g1cXB5Zk8tOTZRVWtHVG9ZUmM?oc=5",
-   "title": "Exclusive: Over 850 Local Laws Now Restrict Data Centers in U.S.",
-   "source": "Heatmap",
-   "desk": "news",
-   "published": "2026-12-22T01:31:34+00:00",
-   "seen": "2026-12-22T08:56:22+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true,
-   "tags": [
-    "power"
-   ]
   }
  ],
  "dropped": []
