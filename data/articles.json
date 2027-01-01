@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T18:47:31+00:00",
+ "updated": "2027-01-01T00:39:15+00:00",
  "briefing": {
   "headline": "The grid, solar and battery storage",
   "period": "Dec 25–31",
@@ -44,6 +44,36 @@
   ]
  },
  "articles": [
+  {
+   "url": "https://electrek.co/2026/12/31/cadillac-lyriq-v-2026-review/",
+   "title": "2026 Cadillac Lyriq-V review: The best Cadillac I’ve reviewed",
+   "source": "Electrek",
+   "desk": "news",
+   "published": "2027-01-01T00:08:33+00:00",
+   "seen": "2027-01-01T00:39:15+00:00",
+   "cats": [
+    "News"
+   ],
+   "description": "Cadillac Lyriq-V 2026 review: the 615 hp electric SUV is quick, comfortable, and sounds great, but efficiency and visibility hold it back.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://electrek.co/wp-content/uploads/sites/3/2026/11/IMG_4541_00-e1794500646618.jpeg?quality=82&strip=all&resize=1200,628",
+   "lede": "Cadillac Lyriq-V 2026 review: the 615 hp electric SUV is quick, comfortable, and sounds great, but efficiency and visibility hold it back."
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOMTl5cndna3BrdzNyaTN5S29LUGNRQ3V1dE55TS13YmhfckNDbWl3MGdoUHV5aExUZXVHX1hRU2hNX3V5VU5TWWFjQUlGR2NGS2kwOWJjRDZoeVhCRVhHTEpZUnFELWVtVzFNMHU4WVpUeVhCQmxjOWkxV093Smg5QU1EVU50Q2R3WmdhNWNMLVAzdHFhd1NQVDRHY1lxT2k3NGI1cVB2MTFXYms3bkJ1ckszMW13UQ?oc=5",
+   "title": "Nvidia-Backed Startup Wins FCC Approval for Orbital Data Centers",
+   "source": "Bloomberg",
+   "desk": "news",
+   "published": "2026-12-31T19:17:04+00:00",
+   "seen": "2027-01-01T00:39:15+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true,
+   "tags": [
+    "power"
+   ]
+  },
   {
    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOc0RpUWRZQnFYUTN5ckNGdElDWGREaFFYUy1KZnJiS1JCTlBpSlJoR2Z0MUpaU2FiQnloMjFYZ0FZY2ZZbkVPQ1RfQmJOdmU0NU1SWjRibXR1a3pJYXNLYVdNcHdrZXk2amMwWWJTVXFWUmZGVS1FczRKWG1wSGowNkhXRkY3NzI5UldxVThwM0s5cVV5ajFfeA?oc=5",
    "title": "World welcomes 2027 with fireworks and hopes for peace",
@@ -267,6 +297,20 @@
    "tags": [
     "policy",
     "power"
+   ]
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOYVJlZnNEZlIwM1J0WFk5cTRYQzB2OEZBcG5zQWVTakhoaE5ndDN6eExUNXJrb3lrc2xzSWpHclNWcm13TDBWTUhDeEtwLXN5bG9Kd19FWjVLcHJHOGhlVFJ1T0V1MklNLVdMRzZWV1ZqbVh6T2d2Y0JfZ3RlLWlmcVVhNF8?oc=5",
+   "title": "Channel this dinosaur if you want to compete with China and the US",
+   "source": "Financial Times",
+   "desk": "news",
+   "published": "2026-12-31T11:00:07+00:00",
+   "seen": "2027-01-01T00:39:15+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true,
+   "tags": [
+    "china"
    ]
   },
   {
@@ -2460,6 +2504,17 @@
    ]
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPOElRUjVVUnhMYUE4MG43dXpBRnNsYkwxelJ2dkVlZXlnM1B6Rk9zOG5SWUhRaG1QVUhsd2hnOEZJYjlxNEEtWXNpWktKRmtZVEc4eXJtSmhoX3V5Y2x6cXA0LXlPU3RQQko3Y05YV2NyNnk1M1ExSUp6NGU0RXZIOHdhTV9VM25ELS05TUc3TTBrV2xiQkhFYzVGUEV4elJlTVN2ZzVuRQ?oc=5",
+   "title": "Tanker attacked off Iraq, another in Hormuz, UKMTO says",
+   "source": "Reuters",
+   "desk": "news",
+   "published": "2026-12-29T13:22:50+00:00",
+   "seen": "2027-01-01T00:39:15+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPdFpsYmhWTVYzV1JTUEQ5aVZpOHlQblFCaktIZG01SEpJamtxVjg4Q2xYak9mR2c0bXJ4cWRKSzI5U2pxQVdFOE5lc2d0c2NLV0ppV25vVHJSamtjXzFJQUgtV290WDNDZVk1M2hDdjFnX2Vob1BMU2RwSHpkSTBsY2J1cGxNZVFCQzNfZ0xZZkREU0NCYzlRRXhUaU1GdkZsN1g5a3JhZw?oc=5",
    "title": "Italy to hold off on military aid to Ukraine until after 2027 elections",
    "source": "Reuters",
@@ -2531,6 +2586,17 @@
     "industry",
     "power"
    ]
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNTmRPT3dYWGpVd0o5bElvT0VKZVFORG9FRl91dmN5blBFbGFUMmxuUnh3enNqbmhOZ20zWk4wSG9IZlFBSm9xQ3Q5VmpWTk42TWRya09tc3gwekxPUklHTDdvakVqNnZDN19pb2tPUmhPMUpienJmZUdZNW9fQVNmUEJ4RkY0ZWt2eWZPQTZwYnN2dUdEUmExLXBIMU1LVmprQ3BERA?oc=5",
+   "title": "Lithuania detains 5 over suspected supplies to Russian military",
+   "source": "Reuters",
+   "desk": "news",
+   "published": "2026-12-29T12:55:16+00:00",
+   "seen": "2027-01-01T00:39:15+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
   },
   {
    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOdXBFQ2VWMml3eXNrbk9JQ3MwRnZJS1BiNzVMZEhrdmVwWDhfNGtJQjRuREJ5bU5wWUFXTnV4ZFFjdGJWcmFpWkNTYzE0UUd3Y2VwMkRVMy1lc01TczlHV2lyUnJXSmRBalZKa0VYRDhleVp2azRQZUJjSG9pWHFLVTBOUzNaOGJhNU04aW1ITGxsclk0WHFIZnlPVnZvTndSSFNnRHZTREV1eThwSEd5LXR0OUM?oc=5",
@@ -2616,6 +2682,17 @@
    "desk": "news",
    "published": "2026-12-29T11:43:53+00:00",
    "seen": "2026-12-30T00:40:08+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPWWFyeGQ0aHZYUWlOSDJfQWc5XzktNE9tZVJFN1p1eHhKNDl1M09DU0VCejlwWlhkS1BoT3N6YTBWY1Y2UmNaZVJiZW4wUEJaNFdiQzlIUWRuX3dSeU1EdlQ3NFRnWUJtODVSQ2FoNU5felF5THM5dm9wXzJhZ25kQWdUcHJRS3M0cU12cmZDN0ZnN1RWYkUzcnZoZUFHSlZQRzlJcDZIV0FuZ0hrOWJHSVMxUGZEWU8ya0Jkcm1ma0JzRE9mVWFMR2Iwbw?oc=5",
+   "title": "South Korea says 398,000 foreigners' personal information leaked in website hacks",
+   "source": "Reuters",
+   "desk": "news",
+   "published": "2026-12-29T11:26:43+00:00",
+   "seen": "2027-01-01T00:39:15+00:00",
    "via_google": true,
    "ftries": 1,
    "fetched": true
@@ -3382,6 +3459,20 @@
    ]
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOWG53Nnd5c1M2V2IzdDRzVTQ2NFZGTlhrVnRzbWx4S1NETHEydlBPOVRGZ1RGWUhJUUdqQW1LY3YxeDFGMjg0a0RXTHJVUTNvczBJdWt3djRuLTgtYUJIT3lIMEtldmhJUXhwcDhPbkNzaTlrek0xTTBpdGZiZTRFeUZKS1FpQ3kyd29wc1l3T05YcFRDYWw1SHp5VFpPZw?oc=5",
+   "title": "Trump's Cuba strikes defy voters' midterm rebuke",
+   "source": "Reuters",
+   "desk": "news",
+   "published": "2026-12-28T17:20:39+00:00",
+   "seen": "2027-01-01T00:39:15+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true,
+   "tags": [
+    "policy"
+   ]
+  },
+  {
    "url": "https://electrek.co/2026/12/28/tesla-ai4-self-driving-computer-backup-patents/",
    "title": "Tesla still doesn’t know how much compute self-driving needs",
    "source": "Electrek",
@@ -3499,6 +3590,17 @@
    "tags": [
     "transport"
    ]
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOWXFvV2d2dy1JbDQ2blNscnI2eDJROTJYbE41dGhRdFdGSkp0OWxUa3ZrQnRub0NSQUotalVwTGx6TVo2T1h4UTFGNWVBTVpDWHcwd0NKeHl3QWdBY2lVazJyTFhieWdkZkl5TndNdkZCem1jaDNUZDNsa05vcGVodGFRLTBkZ2xkMVN4dEo1V052eTg?oc=5",
+   "title": "US attack on Cuba divides Washington's allies",
+   "source": "Reuters",
+   "desk": "news",
+   "published": "2026-12-28T14:35:26+00:00",
+   "seen": "2027-01-01T00:39:15+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
   },
   {
    "url": "https://electrek.co/2026/12/28/tesla-q4-2026-deliveries-483900-record/",
@@ -4337,6 +4439,17 @@
     "policy",
     "power"
    ]
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQdTM2TEZzNWpBaDE1bkJ0azZRUDNrUzJ1QkxVVGQwcVFVeU5QcDFnQU5LcmlhbFJsZlVVa2oyemQ0SG15TXA4NXlEQUNXMHBKS09rVE1ZbzJIbmQ5bFk5WHZKT0FhZEx1YW1leXZ4SThQbDk0eDJuZ2gxdUtjSmtfYV9uQ0MzWkU1T2p5VUxMaU91X0VhdzN1N1ZPVWNEQ25Xdmd0MC1IMGZZek5rdzZ1U1dYcGdDWjA?oc=5",
+   "title": "Bank of Japan debated inflationary impact of weak yen, December summary shows",
+   "source": "Reuters",
+   "desk": "news",
+   "published": "2026-12-28T00:15:00+00:00",
+   "seen": "2027-01-01T00:39:15+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
   },
   {
    "url": "https://electrek.co/2026/12/27/new-electric-bmw-m3-proves-to-be-quicker-than-bmw-m4-gt4-video/",
@@ -9675,189 +9788,6 @@
     "Inside, the EV4 features a nearly 30″ panoramic display stretching across the dash, combining a 12.3″ digital instrument cluster, a 12.3″ infotainment screen, and a 5.3″ climate control touchscreen."
    ],
    "lede": "The EV4 is the affordable electric hatchback we’d love to see in the US, but it’s one of those Kia models we’ll have to admire from afar."
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNWkpTTHZKTUx3aGVJQmgwLWphSVpWOEJuUHJwYm1hS3NWS3V4NHB1NDlZN3ZZeTdEMkFUWG1WT1lLa1Z0N2w1Q0dNZDRZeTJSX2dBV2FudkNaQjR5Q0JDX0NpZFZERmxJSDFSTm55NFF2cXlsVzFWQnJJZmlBTE5UWHJBSnFTRkJYNmJyOVFQeXpyMTdqdVRIcEpvRWZ6c1BJZVpMcFNBU21nYkpXN1JtWUZ3WEh2QQ?oc=5",
-   "title": "SpaceX Lands Starship Booster, Aims for First Double Catch",
-   "source": "Bloomberg",
-   "desk": "news",
-   "published": "2026-12-21T21:45:09+00:00",
-   "seen": "2026-12-22T08:56:22+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://electrek.co/2026/12/21/the-chevy-silverado-ev-starts-at-65k-but-300-miles-costs-more/",
-   "title": "The 2027 Chevy Silverado EV starts at $65,000, unless you want 300+ miles of range",
-   "source": "Electrek",
-   "desk": "news",
-   "published": "2026-12-21T20:15:02+00:00",
-   "seen": "2026-12-22T01:27:18+00:00",
-   "cats": [
-    "News"
-   ],
-   "description": "With the Ford F-150 Lightning gone, Chevy now has America’s most affordable full-size electric pickup. But you’ll have to pay...",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://electrek.co/wp-content/uploads/sites/3/2026/12/Chevy-Silverado-EV-2027-price-range.jpeg?quality=82&strip=all&resize=1200,628",
-   "paragraphs": [
-    "With the Ford F-150 Lightning gone, Chevy now has America’s most affordable full-size electric pickup. But you’ll have to pay more to get over 300 miles of range in the 2027 Silverado EV.",
-    "The electric pickup market looks a little different heading into 2027. Ford discontinued the F-150 Lightning ahead of its new electric pickup, the Fathom, coming next year. Tesla is also winding down Cybertruck production through the end of next summer.",
-    "That leaves the Chevrolet Silverado EV as the most affordable among full-size electric trucks. At least, for the moment.",
-    "Chevy’s electric truck lineup looks a bit different for 2027 with two trims (LT and Trail Boss) and three battery options (Standard, Extended, and Max Range).",
-    "All 2027 models come standard with a dual-motor, all-wheel-drive powertrain and a single-speed direct-drive transmission, with horsepower and torque varying by battery and configuration. Like all new 2027 GM EVs, it also comes with a built-in NACS charging port.",
-    "Inside, all 2027 Chevy Silverado EVs also get an 11″ digital driver display, a large 17.7″ touchscreen infotainment, heated front seats, and a heated steering wheel.",
-    "The latter delivers up to 478 miles of range, GM says, 750 horsepower, and 775 lb-ft of torque with Wide Open Watts. It can also tow up to 12,500 lbs.",
-    "Chevy’s Trail Boss edition adds a two-inch suspension lift, 35″ all-terrain tires, standard four-wheel steering, and off-road design elements.",
-    "I think the smaller Ford Fathom thats incoming would be better. Not everyone really needs a full sized pickup truck. Not unless its going to be carrying a lot every day or towing. The argument that you will always be ready for big jobs when you are rarely doing big jobs doesn't hold up. It doesn't hold up for the price either. Advertisers still convince people they need these, and of course the auto manufacturers love people buying big and expensive vehicles.",
-    "Rivian’s electric pickup also uses a dual-motor AWD powertrain that delivers 665 hp and 829 lb-ft of torque."
-   ],
-   "lede": "With the Ford F-150 Lightning gone, Chevy now has America’s most affordable full-size electric pickup. But you’ll have to pay more to get over 300 miles of range in the 2027 Silverado EV.",
-   "tags": [
-    "transport"
-   ]
-  },
-  {
-   "url": "https://www.canarymedia.com/articles/fossil-fuels/trump-keeps-minnesota-coal-plant-open",
-   "title": "Trump keeps Minnesota coal plant open amid its clean energy transition",
-   "source": "Canary Media",
-   "desk": "news",
-   "published": "2026-12-21T20:00:00+00:00",
-   "seen": "2026-12-22T01:27:18+00:00",
-   "description": "Trump ordered a coal-fired unit at Sherco to keep running right before its planned retirement, despite years of work to replace it with cleaner, cheaper…",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://img.canarymedia.com/content/uploads/Sherburne-County-Generating-Station_GettyImages-629552629.jpg?auto=compress%2Cformat&crop=focalpoint&fit=crop&fp-x=0.5&fp-y=0.5&h=630&q=82&w=1200&s=131a240f9f45acb461408962fded48ab",
-   "lede": "Trump ordered a coal-fired unit at Sherco to keep running right before its planned retirement, despite years of work to replace it with cleaner, cheaper…",
-   "tags": [
-    "policy",
-    "transport"
-   ]
-  },
-  {
-   "url": "https://electrek.co/2026/12/21/denmark-is-the-second-country-where-nobody-is-buying-gas-cars-anymore/",
-   "title": "Denmark is the second country where *nobody* buys gas cars anymore",
-   "source": "Electrek",
-   "desk": "news",
-   "published": "2026-12-21T19:29:40+00:00",
-   "seen": "2026-12-22T01:27:18+00:00",
-   "cats": [
-    "News"
-   ],
-   "description": "Denmark hit its 2030 EV goal 3 years early, even after strengthening that goal. It joins Norway with effectively no private gas car sales.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://electrek.co/wp-content/uploads/sites/3/2026/12/ezgi-deliklitas-6izOzSrFhVA-unsplash-e1797881221364.jpg?quality=82&strip=all&resize=1200,628",
-   "paragraphs": [
-    "Denmark has met the goal it set in 2020 for EV sales, now having 777,000 battery electric vehicles on its roads, and has become the second country with virtually no new gasoline-powered private car sales (though there’s an asterisk on that, stay tuned).",
-    "The goal was originally set for 2030 and was even strengthened since then, setting an example of how strong targets can be met if they are held to, and if fossil fuel lobbying is ignored.",
-    "A lot has been said about Denmark’s neighbor, Norway, in terms of electric car sales. The country is an electric car paradise, has consistently been the world leader in EV sales, and managed to reach its own no-gas-cars target years ahead of schedule.",
-    "For months now, there have been effectively no new private gas car sales in the country. Last month, 98% of private car sales were fully electric (in the beginning of the year, the number was 94% ).",
-    "(Notably, this is only private car sales. The overall EV market share stood at 90%, because many cars in Denmark are purchased or leased by companies rather than private buyers, and those have been behind on the adoption curve.)",
-    "So at this point, there are basically no actual people buying gas cars in the country. Congratulations Denmark, you have stopped putting new poison sources on your roads. This makes Denmark the second country to meet this landmark, behind Norway (as long as we handwave the corporate leases a little bit…)",
-    "And it turns out, the landmark was met years ahead of schedule. In 2020, Denmark set a goal to have 775,000 EVs on its roads by 2030 – similar to Norway’s 2025 100% EV target which it set in 2017. At the time the goal was set, Denmark had ~32k EVs on its roads",
-    "And as of today, there are now 777,000 EVs on Danish roads, exceeding the 2030 goal before the end of 2026. And 235,000 of those were added in 2026 alone.",
-    "The achievement is made all the more impressive because the goal was strengthened since 2020. At the time, Denmark counted plug-in hybrids (PHEVs) as EVs, but it changed the definition along the way to only count battery electric vehicles (BEVs)",
-    "PHEVs saw a burst of popularity in Denmark, peaking not long after the target was set. But, as is often the case, as drivers were exposed to the benefits of electric transport, they figured why drag along a dirty gas engine when they can go full EV, and PHEV sales dropped while BEV sales continued to rise."
-   ],
-   "lede": "Denmark hit its 2030 EV goal 3 years early, even after strengthening that goal. It joins Norway with effectively no private gas car sales.",
-   "tags": [
-    "transport"
-   ]
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQd2xWUFZvRUNnd1hLZnRLMWQtYmVDYkZRNGgwNUVMUkRyWVV0bkxyOERfTjhRV1NrX3B2ZGNSTGJoYlluMkZmTXU1V2hlaGwzREo4ZURfMHBWZVJ3clY5bGxDaVZCcEtoZWtmejdRaXJHeVdJeWtCRmhfRzZLSTBncDBxcEpfM21MbnJBbkRiNV92aFQ4S2dvOXJMOU1JclFlRXo1eEwtd0x3V1o0NnVWcUg4dkFzbVByYVRqdmdDOA?oc=5",
-   "title": "Winter Storm Threatens US Holiday Travel Starting Tuesday",
-   "source": "Bloomberg",
-   "desk": "news",
-   "published": "2026-12-21T19:04:54+00:00",
-   "seen": "2026-12-22T16:48:35+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://electrek.co/2026/12/21/ecoflow-delta-3-max-power-station/",
-   "title": "EcoFlow DELTA 3 Max power station + 2x modular solar panels $1,229, Greenworks snow shovels/blowers 25% off, more",
-   "source": "Electrek",
-   "desk": "news",
-   "published": "2026-12-21T19:00:00+00:00",
-   "seen": "2026-12-22T01:27:18+00:00",
-   "cats": [
-    "News"
-   ],
-   "description": "EcoFlow is leading this week’s kickstart of Green Deals with a new 48-hour flash sale lineup that is seeing up...",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://electrek.co/wp-content/uploads/sites/3/2026/12/EcoFlow-Greenworks-GoTrax-DEWALT-GDs-FI.jpg?quality=82&strip=all&resize=1200,628",
-   "paragraphs": [
-    "Head below for other New Green Deals we’ve found today and, of course, Electrek’s best EV buying and leasing deals. Also, check out the new Electrek Tesla Shop for the best deals on Tesla accessories.",
-    "***Note: The overall sale’s bonus savings code EFXMASAFF works on the DELTA 3 Ultra and TITAN bundles below, so be sure to use it to get the prices you see listed below.",
-    "The savings this week are also continuing to a collection of other markdowns. To the same tune as the offers above, these all help you take a more energy-conscious approach to your routine. Winter means you can lock in even better off-season price cuts on electric tools for the lawn while saving on EVs and tons of other gear."
-   ],
-   "lede": "Head below for other New Green Deals we’ve found today and, of course, Electrek’s best EV buying and leasing deals. Also, check out the new Electrek Tesla Shop for the best deals on Tesla accessories.",
-   "tags": [
-    "power",
-    "transport"
-   ]
-  },
-  {
-   "url": "https://electrek.co/2026/12/21/bmws-cheapest-electric-suv-overhaul-more-range-high-tech-interior/",
-   "title": "BMW’s cheapest electric SUV is getting an overhaul with more range and a high-tech interior",
-   "source": "Electrek",
-   "desk": "news",
-   "published": "2026-12-21T18:14:50+00:00",
-   "seen": "2026-12-21T18:59:25+00:00",
-   "cats": [
-    "News"
-   ],
-   "description": "BMW is preparing to rework its smallest electric SUV from the ground up, bringing new batteries for more range, 800V...",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://electrek.co/wp-content/uploads/sites/3/2026/10/BMW-new-iX1-spotted.jpeg?quality=82&strip=all&resize=1200,628",
-   "paragraphs": [
-    "BMW is preparing to rework its smallest electric SUV from the ground up, bringing new batteries for more range, 800V charging, and a redesigned interior packed with its latest tech.",
-    "First introduced in 2022, the iX1 has served as BMW’s entry-level electric SUV, sharing its underpinnings with the gas-powered X1.",
-    "That will change with the next-generation model, which is expected to arrive in 2027 as a 2028 model.",
-    "The new iX1 will reportedly use a shortened version of the dedicated Neue Klasse architecture, along with BMW’s sixth-generation (Gen6) eDrive technology, new cylindrical battery cells, and an 800-volt electric system.",
-    "BMW’s current iX1 offers up to 319 miles (514 km) of WLTP range and DC fast charging at up to 130 kW.",
-    "While BMW hasn’t released official specs, the new platform could bring charging speeds close to 400 kW, like its other Neue Klasse models.",
-    "Inside, expect BMW’s new Panoramic iDrive system, including a 17.9″ central infotainment touchscreen and a full-width display spanning across the bottom of the windshield.",
-    "The new iX1 should also benefit from BMW’s latest Operating System X and its four high-performance computers, which BMW calls “Superbrains.”",
-    "The centralized computing setup delivers up to 30% more processing power, helping improve everything from the infotainment system and driver assistance to overall vehicle performance.",
-    "During its Capital Market Day in late September, BMW announced plans to launch a new fully electric entry-level model from the Neue Klasse in 2028, which is expected to be the i1, followed by the iX1 crossover SUV."
-   ],
-   "lede": "BMW is preparing to rework its smallest electric SUV from the ground up, bringing new batteries for more range, 800V charging, and a redesigned interior packed with its latest tech.",
-   "tags": [
-    "transport"
-   ]
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQcjdjRmVudVpDSE9wLUdtdmVhOWRSVHFkTkhxLUtHRENIN19pdlFRTWp6RkdSeURFSnl6bS1ESXRqc3BKYW9zbXdsUlU1NlNOMnhYWVZlMFlDd0dvUGZtZi1kc3dUVTg4MFNyUTczVHFFaVh1R2FfdXI1anBORExFdlloNldFZFNINVVmZmIwQ0p5ME1CTTVwVDZoaW9PMzZrUXhpdHNjY1BaSlBhdFFlZw?oc=5",
-   "title": "French Lawmakers Ask Constitutional Council to Review Budget",
-   "source": "Bloomberg",
-   "desk": "news",
-   "published": "2026-12-21T18:13:11+00:00",
-   "seen": "2026-12-24T23:28:00+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOTnJHNDVHN2dZaXk4UHhiMW4tWXVOXzhnWXUwaUdXODZLWTdVbXUyOXdVQW5yaXV5TUZ6T0ZoR0h2V2JlV2dodkdrcXk4a3NVQ1VTUC1RQ1lOd3llR1loSElISEwybmxwbzg3REJiWC02dHNKUmxKR05tVUlnZGt2UWpaS1JoZXJRNUx2cmtCWHBiaEloRGFLUF9EblFhYTNFNGRoSVVudVdWOS1C?oc=5",
-   "title": "My $27,000 Chinese EV Won’t Lead to a Mad Max Future",
-   "source": "Bloomberg",
-   "desk": "news",
-   "published": "2026-12-21T18:01:13+00:00",
-   "seen": "2026-12-22T01:27:18+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true,
-   "tags": [
-    "china",
-    "transport"
-   ]
   }
  ],
  "dropped": []
