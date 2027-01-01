@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T17:27:21+00:00",
+ "updated": "2027-01-01T23:40:52+00:00",
  "briefing": {
   "headline": "The grid, AI’s power demand and solar",
   "period": "Dec 26–Jan 1",
@@ -398,6 +398,32 @@
     "policy",
     "power"
    ]
+  },
+  {
+   "url": "https://hannahritchie.substack.com/p/ambulance-slow-england",
+   "title": "Why are ambulances in England so slow?",
+   "source": "Sustainability by Numbers",
+   "desk": "analysis",
+   "published": "2027-01-01T06:19:30+00:00",
+   "seen": "2027-01-01T23:40:52+00:00",
+   "byline": "Hannah Ritchie",
+   "description": "And why are so many spending more than four hours in A&E?",
+   "image": "https://substackcdn.com/image/fetch/$s_!1pSX!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe8ea8038-103e-40cd-b159-0aca76ce9c85_2048x1329.png",
+   "ftries": 1,
+   "fetched": true,
+   "paragraphs": [
+    "If you had a stroke or a heart attack in England, the target is that an ambulance should get to you in an average time of 18 minutes.",
+    "I recently built a new page on UK by Numbers that looks at nationwide data on NHS and Healthcare, including response times, waiting lists, staffing and other key metrics. When I shared this point about the 18-minute target, some people from elsewhere in the world were appalled.",
+    "But that wasn’t even my point. It’s that the actual average response time in November was twice as long: more than 36 minutes! 1 England doesn’t just have a lax target, it’s nowhere close to meeting it. As you can see in the chart below, it hit this target in just three months — May, June and July 2020 — since records began in 2017.",
+    "Things aren’t any better when we look at performance once patients reach the hospital. In November, 27% of Accident and Emergency (A&E) patients had to wait more than four hours to be admitted to hospital, or treated and sent home. At major A&E units, this was over 40%. The target is 5%.",
+    "As you can see in the chart below, the other three UK nations do even worse than England. In Northern Ireland, more than half of all patients wait more than four hours.",
+    "Our instinct is to look at what’s happening in ambulances and A&E departments. Perhaps the number of patients calling or showing up has increased so rapidly that the system can’t keep up. Perhaps the number of doctors and paramedics has dropped, and staffing is the constraint.",
+    "Neither of these explanations is satisfying. Since 2019, the number of major A&E visits is up 9%. But staffing has more than kept up: the number of hospital doctors is up 35% and ambulance staff, 46%. There are about half as many A&E visits per doctor as there were in 2010.",
+    "The biggest bottleneck in the system is downstream: the number of available beds in other parts of the hospital. A recommended safe target for bed occupancy — that is, the share of beds being used at any given time — is around 85%. 2 That leaves enough slack in the system to absorb unexpected waves or a particularly busy day of admissions.",
+    "England’s bed occupancy rate hasn’t been below 85% for years. Over the past year, it’s been at 92%. In winters, it’s often at 94%. These gaps might seem small — surely a 7 percentage point difference isn’t enough to mess up the system — but it makes a huge difference.",
+    "Imagine you have a hospital with 100 beds; 11 people leave, and 11 arrive every day. At 85% capacity, there are 15 free beds; giving quite a bit of slack for a busy day of arrivals, or a few slow discharges. At 95%, there are only a handful; those five beds can quite easily get filled, leaving patients in A&E with no place to go."
+   ],
+   "lede": "And why are so many spending more than four hours in A&E?"
   },
   {
    "url": "https://www.carbonbrief.org/analysis-evs-data-centres-and-summer-heat-lifts-uk-electricity-use-again-in-2026",
@@ -9818,17 +9844,6 @@
     "power",
     "transport"
    ]
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOTkZ5QkR0SEFTZzQxMlZJcHZxMENRcWJBR3A5OTFKTnl5emFRN3cxclluSm1sWU8tbzhuNE85NHJSeHI3VDktaXp4b2hfVGJqLUp0Z1FGUHA3VXhjcFlJeE9KMzVZUDVfMTJuTHhSMU5XODE0T09nNkJQSC1DWEdiUDZMSXRxU0xNTm5tSUtWcmtMMUVRekR4dDNxeFFDRnM?oc=5",
-   "title": "A shortage of power will cut the cord on AI mania",
-   "source": "Breakingviews",
-   "desk": "news",
-   "published": "2026-12-22T07:22:54+00:00",
-   "seen": "2026-12-22T16:48:35+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
   }
  ],
  "dropped": []
