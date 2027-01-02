@@ -1,14 +1,14 @@
 {
- "updated": "2027-01-02T06:21:33+00:00",
+ "updated": "2027-01-02T14:30:04+00:00",
  "briefing": {
   "headline": "The grid, AI’s power demand and solar",
-  "period": "Dec 26–Jan 1",
-  "made": "2027-01-01T17:27:21+00:00",
+  "period": "Dec 27–Jan 2",
+  "made": "2027-01-02T14:30:04+00:00",
   "bullets": [
    {
-    "text": "A conversation with David Hothschild and Siva Gunda of the California Energy Commission.",
-    "source": "Volts",
-    "url": "https://www.volts.wtf/p/how-batteries-changed-californias",
+    "text": "Brazil’s utility-scale solar market slowed in 2026 as widespread curtailment, grid constraints and high financing costs discouraged new investment.",
+    "source": "pv magazine",
+    "url": "https://www.pv-magazine.com/2027/01/02/solar-yearbook-2026-brazils-utility-scale-pv-market-slows-as-energy-storage-gains-momentum/",
     "theme": "the grid"
    },
    {
@@ -18,9 +18,9 @@
     "theme": "AI’s power demand"
    },
    {
-    "text": "Japan accelerated its push into perovskite solar in 2026, prioritizing next-generation photovoltaics through new subsidies, research funding and a national target of 20 GW by 2040.",
-    "source": "pv magazine",
-    "url": "https://www.pv-magazine.com/2027/01/01/solar-yearbook-2026-japan-bets-on-perovskites-to-reshape-its-solar-industry/",
+    "text": "Zelestra and Axpo have finalised three agreements in Spain to provide hybrid solar-plus-storage services, with a total of 291MW of solar power and about 1,000MWh of battery energy storage (BESS).",
+    "source": "Energy Monitor",
+    "url": "https://www.energymonitor.ai/news/zelestra-axpo-spanish-solar-storage-agreements/",
     "theme": "solar"
    },
    {
@@ -30,9 +30,9 @@
     "theme": "EVs"
    },
    {
-    "text": "Zelestra and Axpo have finalised three agreements in Spain to provide hybrid solar-plus-storage services, with a total of 291MW of solar power and about 1,000MWh of battery energy storage (BESS).",
-    "source": "Energy Monitor",
-    "url": "https://www.energymonitor.ai/news/zelestra-axpo-spanish-solar-storage-agreements/",
+    "text": "From residential solar to energy storage, here are the clean energy companies that failed to make it to the end of the year.",
+    "source": "Canary Media",
+    "url": "https://www.canarymedia.com/articles/clean-energy/clean-energy-companies-bankrupt-out-of-business-2026",
     "theme": "battery storage"
    },
    {
@@ -44,6 +44,96 @@
   ]
  },
  "articles": [
+  {
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNN3FqZFFIY0tSTmVPOUVGME0xYmJzTHdyUldkSEp3VGFJeG05RUxxX01qQ1RRbDJ5M20tYUdoblV3R29hUWxLU1oxeWxDSzM0cTduMTJnMUVKcmllWEJNdm0xN0RaSXpzS1BMT1YxYkllODFwdWQ4aG5US2ppanp6Y3VXVFU?oc=5",
+   "title": "Western brands bet big on China. How is it working out now?",
+   "source": "Financial Times",
+   "desk": "news",
+   "published": "2027-01-02T10:33:37+00:00",
+   "seen": "2027-01-02T14:30:04+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true,
+   "tags": [
+    "china"
+   ]
+  },
+  {
+   "url": "https://www.pv-magazine.com/2027/01/02/solar-yearbook-2026-australias-solar-investment-hits-record-highs-as-battery-storage-accelerates/",
+   "title": "Solar Yearbook 2026: Australia’s solar investment hits record highs",
+   "source": "pv magazine",
+   "desk": "news",
+   "published": "2027-01-02T10:30:00+00:00",
+   "seen": "2027-01-02T14:30:04+00:00",
+   "cats": [
+    "Markets & Policy",
+    "Australia"
+   ],
+   "description": "Australia’s solar market gained momentum in 2026, with record utility-scale investment decisions and 3.47 GW of rooftop PV installed through November, supported by government-backed renewable energy tenders. Battery storage and hybrid solar projects expanded rapidly, although transmission constraints, grid connection delays and project delivery costs remained key challenges.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://www.pv-magazine.com/wp-content/uploads/2023/02/FRV-solar-farm-in-Winton-Queensland.jpg",
+   "paragraphs": [
+    "Australia’s solar market continued to expand in 2026, supported by record investment decisions for utility-scale projects, strong rooftop photovoltaic installations and rapid growth in battery energy storage. The country’s energy transition increasingly centered on combining solar generation with storage, as developers sought to improve dispatchability and address grid integration challenges. By October, large-scale solar projects totaling 3.5 GW had reached final investment decision during the year, surpassing the previous annual record by approximately 30%.",
+    "A major driver of this investment was the federal government’s Capacity Investment Scheme (CIS), which provides long-term revenue support for renewable energy generation and storage projects. By reducing exposure to wholesale electricity price volatility, the scheme helps developers secure financing and advance projects that might otherwise struggle to reach financial close. In May, the government selected 19 renewable energy projects totaling 7.8 GW of generation capacity and 7.9 GWh of storage under one tender round. A further 17 projects, representing 5.4 GW of generation and 6.5 GWh of storage, were selected in December.",
+    "The investment momentum was accompanied by progress in project delivery. According to the Australian Energy Market Operator (AEMO), a record 9.1 GW of new generation and storage capacity reached full output in the 2025–26 financial year, more than double the previous year’s total. Meanwhile, five renewable generation projects totaling 1.4 GW entered operation during the first half of 2026, alongside 2.3 GW/7.1 GWh of battery storage capacity.",
+    "Australia’s distributed solar market also reached new heights. Rooftop photovoltaic installations totaled 3.47 GW between January and November, up 39% year on year, while government incentives accelerated the adoption of household batteries. The growing combination of rooftop solar and storage is reshaping electricity demand patterns and increasing the need for grid flexibility, particularly during periods of high midday solar generation.",
+    "Despite these achievements, transmission constraints, grid connection delays and rising project delivery costs remained significant challenges. The Australian Renewable Energy Agency (ARENA) identified faster and more efficient construction of large-scale solar projects as a key requirement for reducing generation costs. Australia therefore ended 2026 with a stronger investment pipeline and a rapidly expanding storage market, but the next challenge will be converting supported projects into operational capacity while strengthening transmission infrastructure.",
+    "Here is a month-by-month overview of the key developments shaping Australia’s solar and energy storage markets in 2026.",
+    "March – Australian regulator ramps up battery inspections. More than 254,800 households, small businesses and community organizations had installed batteries under the federal Cheaper Home Batteries Program since its launch in July 2025. The installations represented approximately 6.3 GWh of storage capacity, exceeding the combined capacity of the 12 largest operational utility-scale batteries in the National Electricity Market."
+   ],
+   "lede": "Australia’s solar market gained momentum in 2026, with record utility-scale investment decisions and 3.47 GW of rooftop PV installed through November, supported by government-backed renewable energy tenders.",
+   "tags": [
+    "policy",
+    "power",
+    "transport"
+   ]
+  },
+  {
+   "url": "https://www.pv-magazine.com/2027/01/02/solar-yearbook-2026-brazils-utility-scale-pv-market-slows-as-energy-storage-gains-momentum/",
+   "title": "Solar Yearbook 2026: Brazil’s utility-scale PV market slows, energy storage gains momentum",
+   "source": "pv magazine",
+   "desk": "news",
+   "published": "2027-01-02T09:00:00+00:00",
+   "seen": "2027-01-02T14:30:04+00:00",
+   "cats": [
+    "Markets & Policy",
+    "Batteries",
+    "Brazil",
+    "Energy Storage",
+    "Utility-scale"
+   ],
+   "description": "Brazil’s utility-scale solar market slowed in 2026 as widespread curtailment, grid constraints and high financing costs discouraged new investment. Meanwhile, energy storage gained momentum, with the country’s first battery auctions securing 3 GW of capacity and opening new opportunities for renewable energy integration.",
+   "ftries": 1,
+   "fetched": true,
+   "image": "https://www.pv-magazine.com/wp-content/uploads/2025/08/Brazil.jpeg",
+   "paragraphs": [
+    "Brazil’s solar market faced mounting challenges in 2026 as widespread generation curtailment, grid constraints and high financing costs weighed on utility-scale investment. Although the country continued to add substantial photovoltaic capacity, the slowdown in new project development contrasted with growing interest in battery energy storage, which emerged as a potential solution to the sector’s structural problems.",
+    "The difficulties reflect Brazil’s rapid solar expansion in recent years, which has outpaced transmission infrastructure development in several regions. Grid congestion and restrictions on renewable electricity dispatch have reduced revenues for existing plants and undermined the financial viability of new projects. Curtailment rates of around 25% in affected areas have prompted some developers to reconsider investments or relinquish project authorizations.",
+    "The impact has become increasingly visible in market indicators. Brazil added approximately 4.4 GW of solar capacity in the first quarter of 2026, including 2.3 GW of utility-scale installations, but demand for new large-scale projects weakened considerably. In the first half of the year, photovoltaic module imports fell 48% year on year, while imports destined for utility-scale projects declined by 82%.",
+    "Energy storage, meanwhile, gained momentum as developers and policymakers sought ways to increase system flexibility and accommodate renewable generation. Brazil approved its first co-located solar and battery project in April, while new regulations and capacity reserve auctions established a framework for larger storage investments. In December, the country’s first battery auctions secured approximately 3 GW of capacity, creating opportunities for developers and equipment suppliers.",
+    "The contrasting trends point to a structural shift in Brazil’s renewable energy market. While solar development remains constrained by curtailment, financing conditions and regulatory uncertainty, storage is attracting investment as a means of improving grid reliability and renewable energy integration. The challenge for 2027 will be translating this emerging storage market into improved conditions for photovoltaic investment.",
+    "Here is a month-by-month overview of the key developments shaping Brazil’s solar and energy storage markets in 2026.",
+    "February – Brazil targets 107 GW of solar by 2035 under energy plan. The Ministry of Mines and Energy opened consultations on its Ten-Year Energy Expansion Plan (PDE) 2035, which projects 107 GW of solar capacity by 2035, including 78 GW of distributed generation. The plan also envisages 7 GW of battery storage, establishing a longer-term framework for renewable energy expansion and grid flexibility.",
+    "March – RayGen rolls out 1 MW ‘solar hydro’ power plant in Brazil. Australian technology company RayGen commissioned a 1 MW integrated solar electricity and thermal energy storage plant with local power company Axia Energia. The project demonstrates an alternative approach to combining solar generation with long-duration energy storage."
+   ],
+   "lede": "Brazil’s utility-scale solar market slowed in 2026 as widespread curtailment, grid constraints and high financing costs discouraged new investment.",
+   "tags": [
+    "policy",
+    "power"
+   ]
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNRDVnSDR0Z1YtQV9EUnIxaXhCV1pjZFNqbHlmU0pOYlB4RUlUQnVIWnNjS3dMbWVLdVh3NUw3ajVUOWJvQjA2NFczMWhGSDg4S3ZoR0h3dmVaYjNsSzdmWFlwTDdaaDlNSnBjS3JYUmlFS3J4VmdPYk01TmhkUl9uSGdBNW4yLVdZZVI5UTlGQVBPaXJrb3p5Z1RZanRpdXFNVlhmcnhiX3RpcW1YZ2hjOU1WdmxtVmZ0ZTlB?oc=5",
+   "title": "Extortion Gangs Are Disrupting India’s Renewable-Energy Boom",
+   "source": "Bloomberg",
+   "desk": "news",
+   "published": "2027-01-02T05:01:00+00:00",
+   "seen": "2027-01-02T14:30:04+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
   {
    "url": "https://news.google.com/rss/articles/CBMiPEFVX3lxTE8tZ2hNa2FhcURvbGFUZGY4clA5d1FnWlJWbnIzV2dfOFVDdDRNQ25lY2s2dzFLV2ZYRHBldA?oc=5",
    "title": "Reuters",
@@ -202,6 +292,17 @@
     "policy",
     "power"
    ]
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOTU5UOW9acFZRLXJWbGl4NGtGWU1haThZUWsyZUJvTnZiUmZQcXA3cjZqcFhycjVqWFpVaE1RbzdLMkpVbXQ3bEt5WXZ6M1dTaXVLS0tXM3MxY3U1Qi01NlkyMzNjTzVHcEk1bEk5YmNsX3F0d0VxUG90ZGRyeEFwTG9ESkxMQkp6N0JsLUZVN0h2aFZsTldfS05hME1icVMyQloxcDJsWVktT3l0RkdLaGFEbGJKZWtyUlhtTkdEZ29mMW40?oc=5",
+   "title": "New York’s AI safety law takes effect, requiring developers to report critical incidents within 72 hours",
+   "source": "Reuters",
+   "desk": "news",
+   "published": "2027-01-01T11:43:52+00:00",
+   "seen": "2027-01-02T14:30:04+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
   },
   {
    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPeF9rVmxDSWxQZV94YmtZYVhySzFIZFpLYVVITGt4cE1uYjBNR2xCYUVQZFdyOVo5ZjdITE1haWtWSURSOE5rY1E0NHFaQWhtRGoxQXpzUEZOZXRpQnliMG9GY1NjeW5WN044WW1QejNxTDAxZzRmQmdPZ0g2azZQdGRjVlg?oc=5",
@@ -605,12 +706,38 @@
    ]
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQd0FnSV9XVXljUURKN1ZpSlRzZjNRNXVEcHFYaGx3WFlpenBMZUczbzdtRlNMV1BfdXJRN1l0U0JUVzloaEs0VEtMOVhHVXZQVUthUXNPUmRqVjZncVFIUlVDWWxvaTEtajJWN2JfVzJkNEhnQWk2NzBNS3lGSUZaaWhvUGw5U3FKa2wyT2RZSE5waDEtVlpGTmN2VG1NcTRhbFY1b01TS1U3NmNERjBzamtZOA?oc=5",
+   "title": "Trump Signs Chinese Car Ban Bill in Fresh Threat to Trade Ties",
+   "source": "Bloomberg",
+   "desk": "news",
+   "published": "2026-12-31T18:30:37+00:00",
+   "seen": "2027-01-02T14:30:04+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true,
+   "tags": [
+    "china",
+    "policy"
+   ]
+  },
+  {
    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOc0RpUWRZQnFYUTN5ckNGdElDWGREaFFYUy1KZnJiS1JCTlBpSlJoR2Z0MUpaU2FiQnloMjFYZ0FZY2ZZbkVPQ1RfQmJOdmU0NU1SWjRibXR1a3pJYXNLYVdNcHdrZXk2amMwWWJTVXFWUmZGVS1FczRKWG1wSGowNkhXRkY3NzI5UldxVThwM0s5cVV5ajFfeA?oc=5",
    "title": "World welcomes 2027 with fireworks and hopes for peace",
    "source": "Reuters",
    "desk": "news",
    "published": "2026-12-31T17:18:28+00:00",
    "seen": "2026-12-31T18:47:31+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNOVpNY2Q4eXJGTDFITGsxdmJIc0tQZ2I5RHc3cHdudVYzQkZDbWdDbTkteXVTQ29Td0NJSzFUcUVPS29GWUdnbXZldV9Fa19BTWhnYTQzbjhoSDYtcTRmR3R5TVlubXo4SkhIdGRKdzJIZnhDUXctcFZIWkFHRkt4bkN0QVNNS2dYYi05SEk5bndxNVpJMURIUk9STkxrVGRSdnBlcTlaeHZDZ3J4dXYwOEtJNzZTZw?oc=5",
+   "title": "Cuba’s Fuel Crisis Delays Crucial Lifeline of Goods From Florida",
+   "source": "Bloomberg",
+   "desk": "news",
+   "published": "2026-12-31T15:56:30+00:00",
+   "seen": "2027-01-02T14:30:04+00:00",
    "via_google": true,
    "ftries": 1,
    "fetched": true
@@ -641,6 +768,17 @@
     "policy",
     "power"
    ]
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOS25nZ3c4VmtDZllqZnc2RlNKajJGeVpzQXpIZDBBVkYwbmdTSXFhckNhc0ZyWVVTSjhhN0IxNWs4Rl9qME9RQmlQZFdGMTdGTUxCMEkwRllaT3k0NDhuaWx5R2U5eGZWWVlweHFraW0wakpBcjliZEFQeXZsYU9vUlY2NWNLX2F1RDRoNVdLZkNNMHQwVWZmQjdPRlI5bkxNUWxZN0xn?oc=5",
+   "title": "European shares end 2026 with fourth straight annual gain",
+   "source": "Reuters",
+   "desk": "news",
+   "published": "2026-12-31T14:13:57+00:00",
+   "seen": "2027-01-02T14:30:04+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
   },
   {
    "url": "https://electrek.co/2026/12/31/these-were-the-coolest-wildest-and-strangest-non-car-electric-vehicles-i-tested-this-year/",
@@ -795,6 +933,17 @@
     "policy",
     "power"
    ]
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPaVpBWm1yS1JzRGkzbHdyNkdVN1V4VTVhdWREUkN3VDFTZnVrbGpndVdITHU2MkJnUVBnQWt4TjNqNkF2eWdTdEpRLXVhUk56a2tYRU5sNDZnTWdWLWRjRDUxX2dWS0lHdmRCWnVfLUxOWnhUX0ZES1F6Y0pZbmJ2U3FxWUZuSWp5bTZLX3JDWDExMnZQSHVBRTRZRGJhRUw4aEF0UjQzU0lOYWFtVGNianJxRk9jSWhoWkJVZTMyRUttT2RJ?oc=5",
+   "title": "The World’s Richest Got Richer for a Fourth Straight Year in 2026",
+   "source": "Bloomberg",
+   "desk": "news",
+   "published": "2026-12-31T12:00:24+00:00",
+   "seen": "2027-01-02T14:30:04+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true
   },
   {
    "url": "https://www.pv-magazine.com/2026/12/31/solar-yearbook-2026-italy-closes-in-on-7-gw-of-annual-solar-installations/",
@@ -2539,6 +2688,20 @@
    "via_google": true,
    "ftries": 1,
    "fetched": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPVGYzOC00VHVBVVlYV04yRHNhUHQwY19yTFB2b2xzaC1XRU1nNF9NVTBfLUVhcE5PNHVaM0JqeDctMzc4N01oTGdWekI0REF2QmZpUXUweEluU2NsR21pZ1lnN2J4MkZtLTVFcFhVR0FpZ2hhZUxaQ0hXOWJXOEJaOVZXVkI?oc=5",
+   "title": "German electricity grid faces hostile attacks ‘every day’",
+   "source": "Financial Times",
+   "desk": "news",
+   "published": "2026-12-30T05:01:00+00:00",
+   "seen": "2027-01-02T14:30:04+00:00",
+   "via_google": true,
+   "ftries": 1,
+   "fetched": true,
+   "tags": [
+    "power"
+   ]
   },
   {
    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOVWt2bFBvOHcxbUZXaHJBZ2c3d2wzYktla09Celd3clpDb2RfT1RtemJzSXJXRW9QTWlPOW0zQWpuNzQ5N21VZFBVMHlva2tNaUxiVk5aODBEU1llVTJRRlgtZnpFMjhGVDE5VWFFRVZpNjVrRWNidXQwZGhWbmZubkx0Mmxxa1Bpa09jWm02Rm1xOHNQZjN6cUN3VVYxOG1aZ1lYazVLZmQwV05IUzFmaw?oc=5",
@@ -9484,236 +9647,6 @@
    "fetched": true,
    "tags": [
     "industry"
-   ]
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOTlljUWxYQi1XVDdTZTRMeWNScmhoTEFXbmRzTVhnNGp4QW9PNE9KbWhHM0RLdjA3bFA2TnVSRHBXMGo5RndGZHdTUnJrc0xLOUJyUXN2ZEJoNjVMU0t1R2lETDBUVUU0RVdTSWxvZTRqYW1PdG52cGxVQW9IQUs4MXFib0E2QlFheGVsZTZMbmJQT1B2bWk2VUhOMkhxcGxIUExRdXI0dF9SRE9aNkpiX19VQVpjRHJuSWJONFhXZy1Ydw?oc=5",
-   "title": "UK's Persia International Bank seeks court administration order, BoE says",
-   "source": "Reuters",
-   "desk": "news",
-   "published": "2026-12-22T12:23:44+00:00",
-   "seen": "2026-12-23T10:04:53+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://www.pv-magazine.com/2026/12/22/who-pays-to-protect-a-battery-projects-revenue-start-date/",
-   "title": "Who pays to protect a battery project’s revenue start date?",
-   "source": "pv magazine",
-   "desk": "news",
-   "published": "2026-12-22T12:16:00+00:00",
-   "seen": "2026-12-22T16:48:35+00:00",
-   "cats": [
-    "Applications & Installations",
-    "Batteries",
-    "Energy Storage",
-    "Finance",
-    "Utility-scale"
-   ],
-   "description": "A battery project can have a transformer quote and still miss its delivery window. InfraDBM CEO Catherine Federici argues that the cost of protecting that date belongs in the investment case.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://www.pv-magazine.com/wp-content/uploads/2026/12/transgrid-transformer.jpg",
-   "paragraphs": [
-    "Think about a hypothetical battery project that needs its main transformer on site in June. The supplier says it can make June if the order is released by September. The developer doesn’t expect to reach a final investment decision until November, and the contractor bidding for the engineering, procurement, and construction (EPC) work has no authority to reserve a factory slot before it’s appointed.",
-    "Everyone in that example knows the lead time, and the supplier has been clear about what it needs. The decision for the owner is how much it’s prepared to put at risk before November to protect the date the project starts earning.",
-    "Before I started InfraDBM, I ran transformation projects at one of Australia’s largest electricity networks. In conversations with contractors and suppliers, I’ve come to see how much of a procurement outcome can be settled by decisions made before anyone is authorized to place an order.",
-    "Experienced developers and EPC contractors already test specifications and lead times early, and some owners reserve capacity or buy critical equipment directly while other work carries on. A long development program gives them room to do that, but it doesn’t settle who can commit when the order deadline arrives before the money has been approved.",
-    "A transformer quote gives the team a price and a lead time to work with. For the investment case, it matters whether the supplier has agreed to hold that delivery window, what it will cost to hold it, and what happens if the project slips.",
-    "Networks deal with the same problem at a much larger scale, and HumeLink in New South Wales shows one way through it. Transgrid used an approved early-works pathway to commit to long-lead equipment ahead of the main delivery approval.",
-    "The Chichester Solar Gas Hybrid Project in Western Australia’s Pilbara region is a developer’s version of the same idea. Australian energy company Alinta bought the main transformers and high-voltage switchgear directly while its EPC contractors handled most of the other procurement.",
-    "Alinta reported that buying the equipment early took it off the critical path. The owner also had to manage the interfaces between the equipment it bought and the installation work it contracted out. That division of responsibility has to make sense for the project.",
-    "Back on the battery project, by September I’d want the owner’s investment committee to see two figures. One is how much money the project could lose if it reserves the slot and the investment doesn’t go ahead or the design changes. The other is what it could cost to wait until November if the slot goes and energization slips. That second figure could include extra financing and holding costs, deferred revenue, and any effect on contracted milestones. It depends on whether the transformer would actually hold up energization.",
-    "A capped reservation may be worth paying for if the schedule is tight and the exposure from a delay is large. If the design is still moving or there’s enough time in the program to absorb a later delivery, waiting may be the better use of capital. The contract matters here. Before paying to reserve anything, the owner needs to know what the supplier will hold and how much of the payment the project could lose."
-   ],
-   "lede": "A battery project can have a transformer quote and still miss its delivery window. InfraDBM CEO Catherine Federici argues that the cost of protecting that date belongs in the investment case.",
-   "tags": [
-    "industry",
-    "power"
-   ]
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQcHRXUVhrUHJOTkdsTGxLWFlLQVp4aGoyN2NUdGFabDRNMWxfdlQySjNMZzdJREdxaWpWN1o0Q294R2FSVUZjQVE1cXJnM3VHdVhaOGFDYUFEeFpjU1dieXNsd0Zaemx3V1EtdHh0UTZsSUJNNmZPcFJ3cG1DUEI5Vkpnd2lSWGI0S2RiMm43TDRtNzZNOEFvenB1andpdDFrOUFNNzhqQzliODQ?oc=5",
-   "title": "Iran’s Caspian Port Routes Show How Trade Skirts US Blockade",
-   "source": "Bloomberg",
-   "desk": "news",
-   "published": "2026-12-22T12:00:01+00:00",
-   "seen": "2026-12-24T11:30:02+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://www.energy-storage.news/energy-storage-news-most-read-news-stories-of-2026/",
-   "title": "Energy-Storage.news most-read news stories of 2026",
-   "source": "Energy-Storage.news",
-   "desk": "news",
-   "published": "2026-12-22T11:57:28+00:00",
-   "seen": "2026-12-22T16:48:35+00:00",
-   "cats": [
-    "Editor's blog",
-    "Features",
-    "capacity market",
-    "community engagement",
-    "fire safety",
-    "flow battery",
-    "sodium-ion",
-    "uk"
-   ],
-   "description": "Time for our yearly look back at the most-read news articles published here at Energy-Storage.news, with a mix of familiar names and some surprise inclusions.",
-   "ftries": 3,
-   "lede": "Time for our yearly look back at the most-read news articles published here at Energy-Storage.news, with a mix of familiar names and some surprise inclusions.",
-   "tags": [
-    "power"
-   ]
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9QZ1NHMC0yVlk3Y0xsVlU2V1REdUNVLVVkWkdIbGlQTVQwbkJOTE5PZnF5dDBadjFvTUp3V0JIT0Jnd2hjdnU4WUlmS0lvX2Z4UTBSbmhtR3pheFJURVdEb3RBaXU?oc=5",
-   "title": "Why Protecting Ratepayers Is Harder Than It Sounds",
-   "source": "Heatmap",
-   "desk": "news",
-   "published": "2026-12-22T11:46:34+00:00",
-   "seen": "2026-12-22T16:48:35+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true
-  },
-  {
-   "url": "https://www.energymonitor.ai/news/seg-solar-4gw-module-factory-texas/",
-   "title": "SEG Solar to open 4GW AI-driven module factory in Texas by 2027",
-   "source": "Energy Monitor",
-   "desk": "news",
-   "published": "2026-12-22T11:41:45+00:00",
-   "seen": "2026-12-22T16:48:35+00:00",
-   "cats": [
-    "News"
-   ],
-   "description": "SEG Solar has announced plans to build a fully automated, AI-powered solar module factory at its Tomball Industrial Campus in Texas, US.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://www.energymonitor.ai/wp-content/uploads/sites/2/2026/12/Tomball-3.jpg",
-   "paragraphs": [
-    "SEG Solar has announced plans to build a fully automated, AI-powered solar module factory at its Tomball Industrial Campus in the Greater Houston area of Texas, US.",
-    "The 4GW facility, named Tomball #3, will be the company’s fourth module manufacturing plant in the US and its first to operate as a “smart” factory, according to SEG Solar.",
-    "Combine business intelligence and editorial excellence to reach engaged professionals across 36 leading media platforms.",
-    "SEG Solar indicated that, once Tomball #3 begins production, its annual US module capacity will reach 14.6GW.",
-    "The facility is designed to produce heterojunction (HJT) solar modules using four fully automated lines. These lines will handle the entire process from cell sorting through to finished-product packaging.",
-    "The company described that production scheduling will be managed by an automated system, and materials will be moved by automated guided vehicles (AGVs). Key processes such as stringing, framing, lamination, and testing will use automated equipment operating with minimal manual intervention.",
-    "SEG Solar said AI inspection and electroluminescence testing checkpoints will be located at multiple points along the production line, allowing defects to be identified and removed from the process in real time.",
-    "The company added that its enterprise resource planning, manufacturing execution, and warehouse management systems will be combined to create fully digital, traceable records for each module produced.",
-    "Barcodes will be linked to material types, models, batches, and production dates, supporting quality assurance and warranty tracking.",
-    "SEG Solar CEO Jim Wood said: “The Tomball Industrial Campus is the anchor of our US manufacturing build-out and our move into AI-driven manufacturing."
-   ],
-   "lede": "SEG Solar has announced plans to build a fully automated, AI-powered solar module factory at its Tomball Industrial Campus in Texas, US.",
-   "tags": [
-    "industry",
-    "power"
-   ]
-  },
-  {
-   "url": "https://www.pv-magazine.com/2026/12/22/laos-weighs-3-28-gw-solar-project-with-6-56-gwh-of-storage/",
-   "title": "Laos weighs 3.28 GW solar project with 6.56 GWh of storage",
-   "source": "pv magazine",
-   "desk": "news",
-   "published": "2026-12-22T11:30:00+00:00",
-   "seen": "2026-12-22T16:48:35+00:00",
-   "cats": [
-    "Markets & Policy",
-    "Energy Storage",
-    "Utility-scale"
-   ],
-   "description": "A Vietnamese hydropower developer has signed a feasibility study agreement for a $3 billion project in southern Laos that could supply power to Vietnam.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://www.pv-magazine.com/wp-content/uploads/2025/09/alexander-schimmeck-Laos-unsplash.jpg",
-   "paragraphs": [
-    "Vietnamese hydropower developer Viet Lao Power and the government of Laos have agreed to study a 3.28 GW solar complex in the southern province of Attapeu. The proposed project would have more than three times the 1,058 MW of PV capacity that the International Renewable Energy Agency recorded for Laos at the end of 2025.",
-    "The Vietnamese developer and Laos’ Investment Promotion and Management Committee signed a memorandum of understanding in Laos’ capital, Vientiane, on Dec. 18, according to the state-run Vietnam News Agency (VNA).",
-    "The agreement covers surveys and a feasibility study. The parties have yet to announce an investment decision or a construction timetable.",
-    "A proposed 1.64 GW/6.56 GWh battery energy storage system could discharge at half the solar plant’s rated capacity for four hours. It would shift some of the daytime solar output to the evening peak and could help regulate grid frequency when generation drops sharply.",
-    "The feasibility study will cover solar resources, land use, plant layout, and grid connection options. The partners also plan to assess battery safety, examine environmental and social impacts, and consult local communities.",
-    "Viet Lao Power Chairman Nguyen Duc Cu said at the signing that the company planned to expand into solar and storage after developing hydropower plants in Laos. Its 322 MW Xekaman 1 hydropower complex in Attapeu already supplies Vietnam via a transmission line to the Pleiku 2 substation.",
-    "Vietnam is also a potential market for the solar project. VNA said the proposed Xaysettha site lies about 70 km by road from the planned 500 kV Hatxan substation and the Bo Y border crossing with Vietnam.",
-    "The two countries aim to raise Laotian power exports to Vietnam to at least 8 GW by 2030. In January, state-owned utility Vietnam Electricity said Laotian plants with a combined capacity of 2,379 MW were already supplying Vietnam.",
-    "Laotian power producers typically export electricity to Vietnam via dedicated transmission lines. On Dec. 7, the Asian Development Bank said it would support a separate study into whether multiple producers could use a shared transmission corridor.",
-    "For the Attapeu project, the partners have yet to determine how much power the grid could carry from the two sites, who would buy the electricity, and at what price."
-   ],
-   "lede": "A Vietnamese hydropower developer has signed a feasibility study agreement for a $3 billion project in southern Laos that could supply power to Vietnam.",
-   "tags": [
-    "policy",
-    "power"
-   ]
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxON1RGRDlxa2FQNmNtUE1ib3ZFc24ySERqczROVnk3d3RTMlAyVFBPWENvbkZvTENfZVVrbGx0d3UtWXNYdm9GdDZpaHZnSDhhY3BTb0g2c1dKUUpvZ3FMVmEtQlFxODVXdWFaZEppTm5FQ09xaE1wNmNHYWpURk9kakM5bzlLZy1MR1dSMjF2ekgwUlZBWkppbzdxT0ZlR25rbmRhYkc5WE1pWHVLazFJalo4Wkw?oc=5",
-   "title": "What to Know About MERS Virus as Mystery Infections Emerge in China",
-   "source": "Bloomberg",
-   "desk": "news",
-   "published": "2026-12-22T11:28:30+00:00",
-   "seen": "2026-12-26T05:55:40+00:00",
-   "via_google": true,
-   "ftries": 1,
-   "fetched": true,
-   "tags": [
-    "china"
-   ]
-  },
-  {
-   "url": "https://www.energy-storage.news/bess-is-a-success-story-being-failed-by-gb-market-design/",
-   "title": "BESS is ‘a success story being failed by GB market design’",
-   "source": "Energy-Storage.news",
-   "desk": "news",
-   "published": "2026-12-22T10:48:45+00:00",
-   "seen": "2026-12-22T16:48:35+00:00",
-   "cats": [
-    "News",
-    "duration",
-    "EnergyStorageEurope",
-    "gb",
-    "market design",
-    "uk"
-   ],
-   "description": "The UK government is not adequately modernising the energy system and thus risks failing the ‘success story’ that BESS has been to-date.",
-   "ftries": 3,
-   "lede": "The UK government is not adequately modernising the energy system and thus risks failing the ‘success story’ that BESS has been to-date.",
-   "tags": [
-    "policy",
-    "power"
-   ]
-  },
-  {
-   "url": "https://www.pv-magazine.com/2026/12/22/spanish-solar-capture-price-reaches-e121-11-mwh-in-november/",
-   "title": "Spanish solar capture price reaches €121.11/MWh in November",
-   "source": "pv magazine",
-   "desk": "news",
-   "published": "2026-12-22T10:45:00+00:00",
-   "seen": "2026-12-22T16:48:35+00:00",
-   "cats": [
-    "Markets & Policy",
-    "Energy pricing",
-    "Policy"
-   ],
-   "description": "Spain's solar fleet captured an average price of €121.11 ($129.44)/MWh in November 2026, equivalent to 72% of the wholesale market average. Scheduled solar generation fell from 3.70 TWh to 3.15 TWh between the base and final operating programs, while non-integrable renewable energy reached 134.4 GWh.",
-   "ftries": 1,
-   "fetched": true,
-   "image": "https://www.pv-magazine.com/wp-content/uploads/2026/12/Captura-de-pantalla-2026-12-21-a-las-14.21.39-2048x1039-1.jpeg",
-   "paragraphs": [
-    "According to the November report by APPA Renovables, PV captured a price of €121.11/MWh in Spain during November 2026, equivalent to 72% of the average electricity market price. This compares with €43.31/MWh for the technology over the first 11 months of the year.",
-    "Solar’s captured price was below those recorded by biomass, at €178.11/MWh; hydropower, at €164.97/MWh; and wind, at €142.48/MWh. For wind, the captured price represented 85% of the average market price.",
-    "The wholesale market recorded an average price of €167.89/MWh in November, up 186.3% from November 2025. Meanwhile, the MIBGAS index rose from €45/MWh in June to €87.4/MWh in November, an increase of 192.3% year over year.",
-    "The price difference between midday hours and the rest of the day narrowed compared with previous months. The cheapest 15-minute period in November recorded €100.08/MWh at 12:30 p.m., while the highest price reached €241.59/MWh at 6:45 p.m.",
-    "The number of periods with prices at or below zero also declined. November recorded 86 15-minute periods with zero or negative prices, compared with 851 in February. Across 2026, these periods accounted for 13.4% of the total.",
-    "Scheduled renewable generation in the day-ahead market also fell during system operation. In November, the difference between the base operating program (PBF) and the final operating program (P48) amounted to 1.92 TWh of renewable generation, equivalent to 14.6% of initially scheduled production. Wind generation fell from 7.89 TWh in the PBF to 6.79 TWh in the P48, while solar PV generation declined from 3.70 TWh to 3.15 TWh.",
-    "Conversely, combined-cycle gas turbine generation increased from 1.04 TWh in the initial program to 3.95 TWh in the final operating program.",
-    "Technical restrictions on renewable generation also increased during 2026. Between January and October, renewable generation reductions in Phase I of the daily program exceeded 6,300 GWh, compared with about 3,500 GWh for all of 2025. The monthly peak was recorded in July, at 1,423 GWh.",
-    "Non-integrable renewable energy (ERNI) reached 134.4 GWh in November. The year-to-date total exceeded 4,300 GWh, with a monthly peak of 885 GWh recorded in July.",
-    "System adjustment services recorded an average cost of €22.9/MWh in November, up 29.4% from the same month in 2025."
-   ],
-   "lede": "Spain's solar fleet captured an average price of €121.11 ($129.44)/MWh in November 2026, equivalent to 72% of the wholesale market average.",
-   "tags": [
-    "policy",
-    "power"
    ]
   }
  ],
